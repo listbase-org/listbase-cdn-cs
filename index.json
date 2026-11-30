@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-11-30T02:10:22.765Z",
-  "total_datasets": 602,
-  "total_records": 427524,
+  "generated": "2026-11-30T02:10:31.513Z",
+  "total_datasets": 603,
+  "total_records": 427562,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -346,6 +346,46 @@
         "xlsx": {
           "name": "cs-sklizen-ovoce_CS.xlsx",
           "size": 10552
+        }
+      }
+    },
+    {
+      "id": "cs-sklizen-zeleniny",
+      "name": "Sklizeň zeleniny v Česku (2009–2025)",
+      "category": "agriculture",
+      "record_count": 38,
+      "columns": [
+        "druh_zeleniny",
+        "uroven",
+        "rok_2009",
+        "rok_2010",
+        "rok_2011",
+        "rok_2012",
+        "rok_2013",
+        "rok_2014",
+        "rok_2015",
+        "rok_2016",
+        "rok_2017",
+        "rok_2018",
+        "rok_2019",
+        "rok_2020",
+        "rok_2021",
+        "rok_2022",
+        "rok_2023",
+        "rok_2024",
+        "rok_2025"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/ZEM03G",
+      "updated": "2026-11",
+      "size": 22300,
+      "files": {
+        "csv": {
+          "name": "cs-sklizen-zeleniny_CS.csv",
+          "size": 6064
+        },
+        "xlsx": {
+          "name": "cs-sklizen-zeleniny_CS.xlsx",
+          "size": 11298
         }
       }
     },
