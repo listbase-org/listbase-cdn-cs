@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-11-27T02:10:41.761Z",
-  "total_datasets": 601,
-  "total_records": 427499,
+  "generated": "2026-11-30T02:10:22.765Z",
+  "total_datasets": 602,
+  "total_records": 427524,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -299,6 +299,53 @@
         "xlsx": {
           "name": "cs-osevni-plochy-plodin_CS.xlsx",
           "size": 23980
+        }
+      }
+    },
+    {
+      "id": "cs-sklizen-ovoce",
+      "name": "Sklizeň ovoce v Česku (2002–2025)",
+      "category": "agriculture",
+      "record_count": 25,
+      "columns": [
+        "druh_ovoce",
+        "uroven",
+        "rok_2002",
+        "rok_2003",
+        "rok_2004",
+        "rok_2005",
+        "rok_2006",
+        "rok_2007",
+        "rok_2008",
+        "rok_2009",
+        "rok_2010",
+        "rok_2011",
+        "rok_2012",
+        "rok_2013",
+        "rok_2014",
+        "rok_2015",
+        "rok_2016",
+        "rok_2017",
+        "rok_2018",
+        "rok_2019",
+        "rok_2020",
+        "rok_2021",
+        "rok_2022",
+        "rok_2023",
+        "rok_2024",
+        "rok_2025"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/ZEM03D",
+      "updated": "2026-11",
+      "size": 20032,
+      "files": {
+        "csv": {
+          "name": "cs-sklizen-ovoce_CS.csv",
+          "size": 4826
+        },
+        "xlsx": {
+          "name": "cs-sklizen-ovoce_CS.xlsx",
+          "size": 10552
         }
       }
     },
