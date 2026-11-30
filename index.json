@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-11-30T02:10:40.739Z",
-  "total_datasets": 604,
-  "total_records": 427642,
+  "generated": "2026-11-30T02:25:39.522Z",
+  "total_datasets": 605,
+  "total_records": 427762,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -16356,6 +16356,35 @@
         "xlsx": {
           "name": "cs-vyznamne-dny-ceskoslovenska-1948-1989_CS.xlsx",
           "size": 9980
+        }
+      }
+    },
+    {
+      "id": "cs-zmeny-letniho-casu",
+      "name": "Změny letního a zimního času v Česku (1916–2026)",
+      "category": "time",
+      "record_count": 120,
+      "columns": [
+        "rok",
+        "okamzik_utc",
+        "mistni_cas_pred_zmenou",
+        "mistni_cas_po_zmene",
+        "posun_pred",
+        "posun_po",
+        "oznaceni_po",
+        "druh_zmeny"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/europe",
+      "updated": "2026-11",
+      "size": 39185,
+      "files": {
+        "csv": {
+          "name": "cs-zmeny-letniho-casu_CS.csv",
+          "size": 13739
+        },
+        "xlsx": {
+          "name": "cs-zmeny-letniho-casu_CS.xlsx",
+          "size": 11964
         }
       }
     },

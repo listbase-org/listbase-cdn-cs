@@ -1,0 +1,1266 @@
+{
+  "id": "cs-zmeny-letniho-casu",
+  "name": "Změny letního a zimního času v Česku (1916–2026)",
+  "title": "Změny letního a zimního času v Česku (1916–2026)",
+  "description": "Všechny přechody mezi středoevropským časem a letním časem na území dnešního Česka od roku 1916 do roku 2026 – okamžik změny v UTC a v místním čase, posun vůči UTC před a po změně a označení času dle IANA (CET = SEČ, CEST = SELČ, GMT v zimě 1946/47). Zdroj: databáze časových pásem IANA (zóna Europe/Prague, verze 2026f).",
+  "category": "time",
+  "source": "https://github.com/eggert/tz/blob/main/europe",
+  "source_url": "https://github.com/eggert/tz/blob/main/europe",
+  "updated": "2026-11",
+  "record_count": 120,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "okamzik_utc",
+      "label": "Okamzik Utc",
+      "type": "date"
+    },
+    {
+      "key": "mistni_cas_pred_zmenou",
+      "label": "Mistni Cas Pred Zmenou",
+      "type": "date"
+    },
+    {
+      "key": "mistni_cas_po_zmene",
+      "label": "Mistni Cas Po Zmene",
+      "type": "date"
+    },
+    {
+      "key": "posun_pred",
+      "label": "Posun Pred",
+      "type": "string"
+    },
+    {
+      "key": "posun_po",
+      "label": "Posun Po",
+      "type": "string"
+    },
+    {
+      "key": "oznaceni_po",
+      "label": "Oznaceni Po",
+      "type": "string"
+    },
+    {
+      "key": "druh_zmeny",
+      "label": "Druh Zmeny",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1916,
+      "okamzik_utc": "1916-04-30 22:00",
+      "mistni_cas_pred_zmenou": "1916-04-30 23:00",
+      "mistni_cas_po_zmene": "1916-05-01 00:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1916,
+      "okamzik_utc": "1916-09-30 23:00",
+      "mistni_cas_pred_zmenou": "1916-10-01 01:00",
+      "mistni_cas_po_zmene": "1916-10-01 00:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1917,
+      "okamzik_utc": "1917-04-16 01:00",
+      "mistni_cas_pred_zmenou": "1917-04-16 02:00",
+      "mistni_cas_po_zmene": "1917-04-16 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1917,
+      "okamzik_utc": "1917-09-17 01:00",
+      "mistni_cas_pred_zmenou": "1917-09-17 03:00",
+      "mistni_cas_po_zmene": "1917-09-17 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1918,
+      "okamzik_utc": "1918-04-15 01:00",
+      "mistni_cas_pred_zmenou": "1918-04-15 02:00",
+      "mistni_cas_po_zmene": "1918-04-15 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1918,
+      "okamzik_utc": "1918-09-16 01:00",
+      "mistni_cas_pred_zmenou": "1918-09-16 03:00",
+      "mistni_cas_po_zmene": "1918-09-16 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1940,
+      "okamzik_utc": "1940-04-01 01:00",
+      "mistni_cas_pred_zmenou": "1940-04-01 02:00",
+      "mistni_cas_po_zmene": "1940-04-01 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1942,
+      "okamzik_utc": "1942-11-02 01:00",
+      "mistni_cas_pred_zmenou": "1942-11-02 03:00",
+      "mistni_cas_po_zmene": "1942-11-02 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1943,
+      "okamzik_utc": "1943-03-29 01:00",
+      "mistni_cas_pred_zmenou": "1943-03-29 02:00",
+      "mistni_cas_po_zmene": "1943-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1943,
+      "okamzik_utc": "1943-10-04 01:00",
+      "mistni_cas_pred_zmenou": "1943-10-04 03:00",
+      "mistni_cas_po_zmene": "1943-10-04 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1944,
+      "okamzik_utc": "1944-04-03 01:00",
+      "mistni_cas_pred_zmenou": "1944-04-03 02:00",
+      "mistni_cas_po_zmene": "1944-04-03 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1944,
+      "okamzik_utc": "1944-10-02 01:00",
+      "mistni_cas_pred_zmenou": "1944-10-02 03:00",
+      "mistni_cas_po_zmene": "1944-10-02 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1945,
+      "okamzik_utc": "1945-04-02 01:00",
+      "mistni_cas_pred_zmenou": "1945-04-02 02:00",
+      "mistni_cas_po_zmene": "1945-04-02 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1945,
+      "okamzik_utc": "1945-10-01 01:00",
+      "mistni_cas_pred_zmenou": "1945-10-01 03:00",
+      "mistni_cas_po_zmene": "1945-10-01 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1946,
+      "okamzik_utc": "1946-05-06 01:00",
+      "mistni_cas_pred_zmenou": "1946-05-06 02:00",
+      "mistni_cas_po_zmene": "1946-05-06 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1946,
+      "okamzik_utc": "1946-10-06 01:00",
+      "mistni_cas_pred_zmenou": "1946-10-06 03:00",
+      "mistni_cas_po_zmene": "1946-10-06 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1946,
+      "okamzik_utc": "1946-12-01 02:00",
+      "mistni_cas_pred_zmenou": "1946-12-01 03:00",
+      "mistni_cas_po_zmene": "1946-12-01 02:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+00:00",
+      "oznaceni_po": "GMT",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1947,
+      "okamzik_utc": "1947-02-23 02:00",
+      "mistni_cas_pred_zmenou": "1947-02-23 02:00",
+      "mistni_cas_po_zmene": "1947-02-23 03:00",
+      "posun_pred": "UTC+00:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1947,
+      "okamzik_utc": "1947-04-20 01:00",
+      "mistni_cas_pred_zmenou": "1947-04-20 02:00",
+      "mistni_cas_po_zmene": "1947-04-20 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1947,
+      "okamzik_utc": "1947-10-05 01:00",
+      "mistni_cas_pred_zmenou": "1947-10-05 03:00",
+      "mistni_cas_po_zmene": "1947-10-05 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1948,
+      "okamzik_utc": "1948-04-18 01:00",
+      "mistni_cas_pred_zmenou": "1948-04-18 02:00",
+      "mistni_cas_po_zmene": "1948-04-18 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1948,
+      "okamzik_utc": "1948-10-03 01:00",
+      "mistni_cas_pred_zmenou": "1948-10-03 03:00",
+      "mistni_cas_po_zmene": "1948-10-03 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1949,
+      "okamzik_utc": "1949-04-09 01:00",
+      "mistni_cas_pred_zmenou": "1949-04-09 02:00",
+      "mistni_cas_po_zmene": "1949-04-09 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1949,
+      "okamzik_utc": "1949-10-02 01:00",
+      "mistni_cas_pred_zmenou": "1949-10-02 03:00",
+      "mistni_cas_po_zmene": "1949-10-02 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1979,
+      "okamzik_utc": "1979-04-01 01:00",
+      "mistni_cas_pred_zmenou": "1979-04-01 02:00",
+      "mistni_cas_po_zmene": "1979-04-01 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1979,
+      "okamzik_utc": "1979-09-30 01:00",
+      "mistni_cas_pred_zmenou": "1979-09-30 03:00",
+      "mistni_cas_po_zmene": "1979-09-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1980,
+      "okamzik_utc": "1980-04-06 01:00",
+      "mistni_cas_pred_zmenou": "1980-04-06 02:00",
+      "mistni_cas_po_zmene": "1980-04-06 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1980,
+      "okamzik_utc": "1980-09-28 01:00",
+      "mistni_cas_pred_zmenou": "1980-09-28 03:00",
+      "mistni_cas_po_zmene": "1980-09-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1981,
+      "okamzik_utc": "1981-03-29 01:00",
+      "mistni_cas_pred_zmenou": "1981-03-29 02:00",
+      "mistni_cas_po_zmene": "1981-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1981,
+      "okamzik_utc": "1981-09-27 01:00",
+      "mistni_cas_pred_zmenou": "1981-09-27 03:00",
+      "mistni_cas_po_zmene": "1981-09-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1982,
+      "okamzik_utc": "1982-03-28 01:00",
+      "mistni_cas_pred_zmenou": "1982-03-28 02:00",
+      "mistni_cas_po_zmene": "1982-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1982,
+      "okamzik_utc": "1982-09-26 01:00",
+      "mistni_cas_pred_zmenou": "1982-09-26 03:00",
+      "mistni_cas_po_zmene": "1982-09-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1983,
+      "okamzik_utc": "1983-03-27 01:00",
+      "mistni_cas_pred_zmenou": "1983-03-27 02:00",
+      "mistni_cas_po_zmene": "1983-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1983,
+      "okamzik_utc": "1983-09-25 01:00",
+      "mistni_cas_pred_zmenou": "1983-09-25 03:00",
+      "mistni_cas_po_zmene": "1983-09-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1984,
+      "okamzik_utc": "1984-03-25 01:00",
+      "mistni_cas_pred_zmenou": "1984-03-25 02:00",
+      "mistni_cas_po_zmene": "1984-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1984,
+      "okamzik_utc": "1984-09-30 01:00",
+      "mistni_cas_pred_zmenou": "1984-09-30 03:00",
+      "mistni_cas_po_zmene": "1984-09-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1985,
+      "okamzik_utc": "1985-03-31 01:00",
+      "mistni_cas_pred_zmenou": "1985-03-31 02:00",
+      "mistni_cas_po_zmene": "1985-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1985,
+      "okamzik_utc": "1985-09-29 01:00",
+      "mistni_cas_pred_zmenou": "1985-09-29 03:00",
+      "mistni_cas_po_zmene": "1985-09-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1986,
+      "okamzik_utc": "1986-03-30 01:00",
+      "mistni_cas_pred_zmenou": "1986-03-30 02:00",
+      "mistni_cas_po_zmene": "1986-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1986,
+      "okamzik_utc": "1986-09-28 01:00",
+      "mistni_cas_pred_zmenou": "1986-09-28 03:00",
+      "mistni_cas_po_zmene": "1986-09-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1987,
+      "okamzik_utc": "1987-03-29 01:00",
+      "mistni_cas_pred_zmenou": "1987-03-29 02:00",
+      "mistni_cas_po_zmene": "1987-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1987,
+      "okamzik_utc": "1987-09-27 01:00",
+      "mistni_cas_pred_zmenou": "1987-09-27 03:00",
+      "mistni_cas_po_zmene": "1987-09-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1988,
+      "okamzik_utc": "1988-03-27 01:00",
+      "mistni_cas_pred_zmenou": "1988-03-27 02:00",
+      "mistni_cas_po_zmene": "1988-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1988,
+      "okamzik_utc": "1988-09-25 01:00",
+      "mistni_cas_pred_zmenou": "1988-09-25 03:00",
+      "mistni_cas_po_zmene": "1988-09-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1989,
+      "okamzik_utc": "1989-03-26 01:00",
+      "mistni_cas_pred_zmenou": "1989-03-26 02:00",
+      "mistni_cas_po_zmene": "1989-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1989,
+      "okamzik_utc": "1989-09-24 01:00",
+      "mistni_cas_pred_zmenou": "1989-09-24 03:00",
+      "mistni_cas_po_zmene": "1989-09-24 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1990,
+      "okamzik_utc": "1990-03-25 01:00",
+      "mistni_cas_pred_zmenou": "1990-03-25 02:00",
+      "mistni_cas_po_zmene": "1990-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1990,
+      "okamzik_utc": "1990-09-30 01:00",
+      "mistni_cas_pred_zmenou": "1990-09-30 03:00",
+      "mistni_cas_po_zmene": "1990-09-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1991,
+      "okamzik_utc": "1991-03-31 01:00",
+      "mistni_cas_pred_zmenou": "1991-03-31 02:00",
+      "mistni_cas_po_zmene": "1991-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1991,
+      "okamzik_utc": "1991-09-29 01:00",
+      "mistni_cas_pred_zmenou": "1991-09-29 03:00",
+      "mistni_cas_po_zmene": "1991-09-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1992,
+      "okamzik_utc": "1992-03-29 01:00",
+      "mistni_cas_pred_zmenou": "1992-03-29 02:00",
+      "mistni_cas_po_zmene": "1992-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1992,
+      "okamzik_utc": "1992-09-27 01:00",
+      "mistni_cas_pred_zmenou": "1992-09-27 03:00",
+      "mistni_cas_po_zmene": "1992-09-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1993,
+      "okamzik_utc": "1993-03-28 01:00",
+      "mistni_cas_pred_zmenou": "1993-03-28 02:00",
+      "mistni_cas_po_zmene": "1993-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1993,
+      "okamzik_utc": "1993-09-26 01:00",
+      "mistni_cas_pred_zmenou": "1993-09-26 03:00",
+      "mistni_cas_po_zmene": "1993-09-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1994,
+      "okamzik_utc": "1994-03-27 01:00",
+      "mistni_cas_pred_zmenou": "1994-03-27 02:00",
+      "mistni_cas_po_zmene": "1994-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1994,
+      "okamzik_utc": "1994-09-25 01:00",
+      "mistni_cas_pred_zmenou": "1994-09-25 03:00",
+      "mistni_cas_po_zmene": "1994-09-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1995,
+      "okamzik_utc": "1995-03-26 01:00",
+      "mistni_cas_pred_zmenou": "1995-03-26 02:00",
+      "mistni_cas_po_zmene": "1995-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1995,
+      "okamzik_utc": "1995-09-24 01:00",
+      "mistni_cas_pred_zmenou": "1995-09-24 03:00",
+      "mistni_cas_po_zmene": "1995-09-24 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1996,
+      "okamzik_utc": "1996-03-31 01:00",
+      "mistni_cas_pred_zmenou": "1996-03-31 02:00",
+      "mistni_cas_po_zmene": "1996-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1996,
+      "okamzik_utc": "1996-10-27 01:00",
+      "mistni_cas_pred_zmenou": "1996-10-27 03:00",
+      "mistni_cas_po_zmene": "1996-10-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1997,
+      "okamzik_utc": "1997-03-30 01:00",
+      "mistni_cas_pred_zmenou": "1997-03-30 02:00",
+      "mistni_cas_po_zmene": "1997-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1997,
+      "okamzik_utc": "1997-10-26 01:00",
+      "mistni_cas_pred_zmenou": "1997-10-26 03:00",
+      "mistni_cas_po_zmene": "1997-10-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1998,
+      "okamzik_utc": "1998-03-29 01:00",
+      "mistni_cas_pred_zmenou": "1998-03-29 02:00",
+      "mistni_cas_po_zmene": "1998-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1998,
+      "okamzik_utc": "1998-10-25 01:00",
+      "mistni_cas_pred_zmenou": "1998-10-25 03:00",
+      "mistni_cas_po_zmene": "1998-10-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 1999,
+      "okamzik_utc": "1999-03-28 01:00",
+      "mistni_cas_pred_zmenou": "1999-03-28 02:00",
+      "mistni_cas_po_zmene": "1999-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 1999,
+      "okamzik_utc": "1999-10-31 01:00",
+      "mistni_cas_pred_zmenou": "1999-10-31 03:00",
+      "mistni_cas_po_zmene": "1999-10-31 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2000,
+      "okamzik_utc": "2000-03-26 01:00",
+      "mistni_cas_pred_zmenou": "2000-03-26 02:00",
+      "mistni_cas_po_zmene": "2000-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2000,
+      "okamzik_utc": "2000-10-29 01:00",
+      "mistni_cas_pred_zmenou": "2000-10-29 03:00",
+      "mistni_cas_po_zmene": "2000-10-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2001,
+      "okamzik_utc": "2001-03-25 01:00",
+      "mistni_cas_pred_zmenou": "2001-03-25 02:00",
+      "mistni_cas_po_zmene": "2001-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2001,
+      "okamzik_utc": "2001-10-28 01:00",
+      "mistni_cas_pred_zmenou": "2001-10-28 03:00",
+      "mistni_cas_po_zmene": "2001-10-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2002,
+      "okamzik_utc": "2002-03-31 01:00",
+      "mistni_cas_pred_zmenou": "2002-03-31 02:00",
+      "mistni_cas_po_zmene": "2002-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2002,
+      "okamzik_utc": "2002-10-27 01:00",
+      "mistni_cas_pred_zmenou": "2002-10-27 03:00",
+      "mistni_cas_po_zmene": "2002-10-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2003,
+      "okamzik_utc": "2003-03-30 01:00",
+      "mistni_cas_pred_zmenou": "2003-03-30 02:00",
+      "mistni_cas_po_zmene": "2003-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2003,
+      "okamzik_utc": "2003-10-26 01:00",
+      "mistni_cas_pred_zmenou": "2003-10-26 03:00",
+      "mistni_cas_po_zmene": "2003-10-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2004,
+      "okamzik_utc": "2004-03-28 01:00",
+      "mistni_cas_pred_zmenou": "2004-03-28 02:00",
+      "mistni_cas_po_zmene": "2004-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2004,
+      "okamzik_utc": "2004-10-31 01:00",
+      "mistni_cas_pred_zmenou": "2004-10-31 03:00",
+      "mistni_cas_po_zmene": "2004-10-31 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2005,
+      "okamzik_utc": "2005-03-27 01:00",
+      "mistni_cas_pred_zmenou": "2005-03-27 02:00",
+      "mistni_cas_po_zmene": "2005-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2005,
+      "okamzik_utc": "2005-10-30 01:00",
+      "mistni_cas_pred_zmenou": "2005-10-30 03:00",
+      "mistni_cas_po_zmene": "2005-10-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2006,
+      "okamzik_utc": "2006-03-26 01:00",
+      "mistni_cas_pred_zmenou": "2006-03-26 02:00",
+      "mistni_cas_po_zmene": "2006-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2006,
+      "okamzik_utc": "2006-10-29 01:00",
+      "mistni_cas_pred_zmenou": "2006-10-29 03:00",
+      "mistni_cas_po_zmene": "2006-10-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2007,
+      "okamzik_utc": "2007-03-25 01:00",
+      "mistni_cas_pred_zmenou": "2007-03-25 02:00",
+      "mistni_cas_po_zmene": "2007-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2007,
+      "okamzik_utc": "2007-10-28 01:00",
+      "mistni_cas_pred_zmenou": "2007-10-28 03:00",
+      "mistni_cas_po_zmene": "2007-10-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2008,
+      "okamzik_utc": "2008-03-30 01:00",
+      "mistni_cas_pred_zmenou": "2008-03-30 02:00",
+      "mistni_cas_po_zmene": "2008-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2008,
+      "okamzik_utc": "2008-10-26 01:00",
+      "mistni_cas_pred_zmenou": "2008-10-26 03:00",
+      "mistni_cas_po_zmene": "2008-10-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2009,
+      "okamzik_utc": "2009-03-29 01:00",
+      "mistni_cas_pred_zmenou": "2009-03-29 02:00",
+      "mistni_cas_po_zmene": "2009-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2009,
+      "okamzik_utc": "2009-10-25 01:00",
+      "mistni_cas_pred_zmenou": "2009-10-25 03:00",
+      "mistni_cas_po_zmene": "2009-10-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2010,
+      "okamzik_utc": "2010-03-28 01:00",
+      "mistni_cas_pred_zmenou": "2010-03-28 02:00",
+      "mistni_cas_po_zmene": "2010-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2010,
+      "okamzik_utc": "2010-10-31 01:00",
+      "mistni_cas_pred_zmenou": "2010-10-31 03:00",
+      "mistni_cas_po_zmene": "2010-10-31 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2011,
+      "okamzik_utc": "2011-03-27 01:00",
+      "mistni_cas_pred_zmenou": "2011-03-27 02:00",
+      "mistni_cas_po_zmene": "2011-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2011,
+      "okamzik_utc": "2011-10-30 01:00",
+      "mistni_cas_pred_zmenou": "2011-10-30 03:00",
+      "mistni_cas_po_zmene": "2011-10-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2012,
+      "okamzik_utc": "2012-03-25 01:00",
+      "mistni_cas_pred_zmenou": "2012-03-25 02:00",
+      "mistni_cas_po_zmene": "2012-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2012,
+      "okamzik_utc": "2012-10-28 01:00",
+      "mistni_cas_pred_zmenou": "2012-10-28 03:00",
+      "mistni_cas_po_zmene": "2012-10-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2013,
+      "okamzik_utc": "2013-03-31 01:00",
+      "mistni_cas_pred_zmenou": "2013-03-31 02:00",
+      "mistni_cas_po_zmene": "2013-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2013,
+      "okamzik_utc": "2013-10-27 01:00",
+      "mistni_cas_pred_zmenou": "2013-10-27 03:00",
+      "mistni_cas_po_zmene": "2013-10-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2014,
+      "okamzik_utc": "2014-03-30 01:00",
+      "mistni_cas_pred_zmenou": "2014-03-30 02:00",
+      "mistni_cas_po_zmene": "2014-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2014,
+      "okamzik_utc": "2014-10-26 01:00",
+      "mistni_cas_pred_zmenou": "2014-10-26 03:00",
+      "mistni_cas_po_zmene": "2014-10-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2015,
+      "okamzik_utc": "2015-03-29 01:00",
+      "mistni_cas_pred_zmenou": "2015-03-29 02:00",
+      "mistni_cas_po_zmene": "2015-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2015,
+      "okamzik_utc": "2015-10-25 01:00",
+      "mistni_cas_pred_zmenou": "2015-10-25 03:00",
+      "mistni_cas_po_zmene": "2015-10-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2016,
+      "okamzik_utc": "2016-03-27 01:00",
+      "mistni_cas_pred_zmenou": "2016-03-27 02:00",
+      "mistni_cas_po_zmene": "2016-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2016,
+      "okamzik_utc": "2016-10-30 01:00",
+      "mistni_cas_pred_zmenou": "2016-10-30 03:00",
+      "mistni_cas_po_zmene": "2016-10-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2017,
+      "okamzik_utc": "2017-03-26 01:00",
+      "mistni_cas_pred_zmenou": "2017-03-26 02:00",
+      "mistni_cas_po_zmene": "2017-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2017,
+      "okamzik_utc": "2017-10-29 01:00",
+      "mistni_cas_pred_zmenou": "2017-10-29 03:00",
+      "mistni_cas_po_zmene": "2017-10-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2018,
+      "okamzik_utc": "2018-03-25 01:00",
+      "mistni_cas_pred_zmenou": "2018-03-25 02:00",
+      "mistni_cas_po_zmene": "2018-03-25 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2018,
+      "okamzik_utc": "2018-10-28 01:00",
+      "mistni_cas_pred_zmenou": "2018-10-28 03:00",
+      "mistni_cas_po_zmene": "2018-10-28 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2019,
+      "okamzik_utc": "2019-03-31 01:00",
+      "mistni_cas_pred_zmenou": "2019-03-31 02:00",
+      "mistni_cas_po_zmene": "2019-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2019,
+      "okamzik_utc": "2019-10-27 01:00",
+      "mistni_cas_pred_zmenou": "2019-10-27 03:00",
+      "mistni_cas_po_zmene": "2019-10-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2020,
+      "okamzik_utc": "2020-03-29 01:00",
+      "mistni_cas_pred_zmenou": "2020-03-29 02:00",
+      "mistni_cas_po_zmene": "2020-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2020,
+      "okamzik_utc": "2020-10-25 01:00",
+      "mistni_cas_pred_zmenou": "2020-10-25 03:00",
+      "mistni_cas_po_zmene": "2020-10-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2021,
+      "okamzik_utc": "2021-03-28 01:00",
+      "mistni_cas_pred_zmenou": "2021-03-28 02:00",
+      "mistni_cas_po_zmene": "2021-03-28 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2021,
+      "okamzik_utc": "2021-10-31 01:00",
+      "mistni_cas_pred_zmenou": "2021-10-31 03:00",
+      "mistni_cas_po_zmene": "2021-10-31 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2022,
+      "okamzik_utc": "2022-03-27 01:00",
+      "mistni_cas_pred_zmenou": "2022-03-27 02:00",
+      "mistni_cas_po_zmene": "2022-03-27 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2022,
+      "okamzik_utc": "2022-10-30 01:00",
+      "mistni_cas_pred_zmenou": "2022-10-30 03:00",
+      "mistni_cas_po_zmene": "2022-10-30 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2023,
+      "okamzik_utc": "2023-03-26 01:00",
+      "mistni_cas_pred_zmenou": "2023-03-26 02:00",
+      "mistni_cas_po_zmene": "2023-03-26 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2023,
+      "okamzik_utc": "2023-10-29 01:00",
+      "mistni_cas_pred_zmenou": "2023-10-29 03:00",
+      "mistni_cas_po_zmene": "2023-10-29 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2024,
+      "okamzik_utc": "2024-03-31 01:00",
+      "mistni_cas_pred_zmenou": "2024-03-31 02:00",
+      "mistni_cas_po_zmene": "2024-03-31 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2024,
+      "okamzik_utc": "2024-10-27 01:00",
+      "mistni_cas_pred_zmenou": "2024-10-27 03:00",
+      "mistni_cas_po_zmene": "2024-10-27 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2025,
+      "okamzik_utc": "2025-03-30 01:00",
+      "mistni_cas_pred_zmenou": "2025-03-30 02:00",
+      "mistni_cas_po_zmene": "2025-03-30 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2025,
+      "okamzik_utc": "2025-10-26 01:00",
+      "mistni_cas_pred_zmenou": "2025-10-26 03:00",
+      "mistni_cas_po_zmene": "2025-10-26 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    },
+    {
+      "rok": 2026,
+      "okamzik_utc": "2026-03-29 01:00",
+      "mistni_cas_pred_zmenou": "2026-03-29 02:00",
+      "mistni_cas_po_zmene": "2026-03-29 03:00",
+      "posun_pred": "UTC+01:00",
+      "posun_po": "UTC+02:00",
+      "oznaceni_po": "CEST",
+      "druh_zmeny": "posun vpřed (+)"
+    },
+    {
+      "rok": 2026,
+      "okamzik_utc": "2026-10-25 01:00",
+      "mistni_cas_pred_zmenou": "2026-10-25 03:00",
+      "mistni_cas_po_zmene": "2026-10-25 02:00",
+      "posun_pred": "UTC+02:00",
+      "posun_po": "UTC+01:00",
+      "oznaceni_po": "CET",
+      "druh_zmeny": "posun vzad (−)"
+    }
+  ],
+  "meta": {
+    "title": "Změny letního a zimního času v Česku (1916–2026) - Free Download",
+    "description": "Všechny přechody mezi středoevropským časem a letním časem na území dnešního Česka od roku 1916 do roku 2026 – okamžik změny v UTC a v místním čase, posun vůči UTC před a po změně a označení času dle IANA (CET = SEČ, CEST = SELČ, GMT v zimě 1946/47). Zdroj: databáze časových pásem IANA (zóna Europe/Prague, verze 2026f). Contains 120 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Změny letního a zimního času v Česku (1916–2026) | ListBase",
+    "seo_description": "Download Změny letního a zimního času v Česku (1916–2026) — 120 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 120 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://github.com/eggert/tz/blob/main/europe"
+    ]
+  }
+}
