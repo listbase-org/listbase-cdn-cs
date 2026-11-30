@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-11-30T02:10:31.513Z",
-  "total_datasets": 603,
-  "total_records": 427562,
+  "generated": "2026-11-30T02:10:40.739Z",
+  "total_datasets": 604,
+  "total_records": 427642,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -197,6 +197,31 @@
         "xlsx": {
           "name": "cs-hospodarska-zvirata-stavy_CS.xlsx",
           "size": 10043
+        }
+      }
+    },
+    {
+      "id": "cs-lov-zvere-a-kmenove-stavy",
+      "name": "Lov zvěře a jarní kmenové stavy v Česku (2015–2024)",
+      "category": "agriculture",
+      "record_count": 80,
+      "columns": [
+        "zver",
+        "rok",
+        "odstrel_kusy",
+        "jarni_kmenovy_stav_kusy"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/LES020215",
+      "updated": "2026-11",
+      "size": 12104,
+      "files": {
+        "csv": {
+          "name": "cs-lov-zvere-a-kmenove-stavy_CS.csv",
+          "size": 2961
+        },
+        "xlsx": {
+          "name": "cs-lov-zvere-a-kmenove-stavy_CS.xlsx",
+          "size": 8574
         }
       }
     },

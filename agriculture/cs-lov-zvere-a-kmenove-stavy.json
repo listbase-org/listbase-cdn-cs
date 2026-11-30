@@ -1,0 +1,526 @@
+{
+  "id": "cs-lov-zvere-a-kmenove-stavy",
+  "name": "Lov zvěře a jarní kmenové stavy v Česku (2015–2024)",
+  "title": "Lov zvěře a jarní kmenové stavy v Česku (2015–2024)",
+  "description": "Skutečný odstřel a sčítané jarní kmenové stavy vybraných druhů zvěře (jelení, srnčí, černá, zajíci, bažanti aj.) v Česku podle let, data Českého statistického úřadu.",
+  "category": "agriculture",
+  "source": "https://data.csu.gov.cz/opendata/sady/LES020215",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/LES020215",
+  "updated": "2026-11",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "zver",
+      "label": "Zver",
+      "type": "string"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "odstrel_kusy",
+      "label": "Odstrel Kusy",
+      "type": "number"
+    },
+    {
+      "key": "jarni_kmenovy_stav_kusy",
+      "label": "Jarni Kmenovy Stav Kusy",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "zver": "Bažanti",
+      "rok": 2015,
+      "odstrel_kusy": 465284,
+      "jarni_kmenovy_stav_kusy": 186407
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2016,
+      "odstrel_kusy": 471473,
+      "jarni_kmenovy_stav_kusy": 185361
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2017,
+      "odstrel_kusy": 451457,
+      "jarni_kmenovy_stav_kusy": 179522
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2018,
+      "odstrel_kusy": 458776,
+      "jarni_kmenovy_stav_kusy": 176238
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2019,
+      "odstrel_kusy": 455677,
+      "jarni_kmenovy_stav_kusy": 180756
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2020,
+      "odstrel_kusy": 331432,
+      "jarni_kmenovy_stav_kusy": 184316
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2021,
+      "odstrel_kusy": 357463,
+      "jarni_kmenovy_stav_kusy": 171976
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2022,
+      "odstrel_kusy": 378349,
+      "jarni_kmenovy_stav_kusy": 163414
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2023,
+      "odstrel_kusy": 370284,
+      "jarni_kmenovy_stav_kusy": 167854
+    },
+    {
+      "zver": "Bažanti",
+      "rok": 2024,
+      "odstrel_kusy": 367935,
+      "jarni_kmenovy_stav_kusy": 161598
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2015,
+      "odstrel_kusy": 18968,
+      "jarni_kmenovy_stav_kusy": 31099
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2016,
+      "odstrel_kusy": 20402,
+      "jarni_kmenovy_stav_kusy": 32880
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2017,
+      "odstrel_kusy": 23069,
+      "jarni_kmenovy_stav_kusy": 33734
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2018,
+      "odstrel_kusy": 23800,
+      "jarni_kmenovy_stav_kusy": 34950
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2019,
+      "odstrel_kusy": 28978,
+      "jarni_kmenovy_stav_kusy": 37799
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2020,
+      "odstrel_kusy": 30982,
+      "jarni_kmenovy_stav_kusy": 39058
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2021,
+      "odstrel_kusy": 33250,
+      "jarni_kmenovy_stav_kusy": 41663
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2022,
+      "odstrel_kusy": 38653,
+      "jarni_kmenovy_stav_kusy": 42452
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2023,
+      "odstrel_kusy": 45335,
+      "jarni_kmenovy_stav_kusy": 46914
+    },
+    {
+      "zver": "Daňčí",
+      "rok": 2024,
+      "odstrel_kusy": 50245,
+      "jarni_kmenovy_stav_kusy": 47659
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2015,
+      "odstrel_kusy": 23978,
+      "jarni_kmenovy_stav_kusy": 28223
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2016,
+      "odstrel_kusy": 26152,
+      "jarni_kmenovy_stav_kusy": 29495
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2017,
+      "odstrel_kusy": 27878,
+      "jarni_kmenovy_stav_kusy": 29789
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2018,
+      "odstrel_kusy": 28287,
+      "jarni_kmenovy_stav_kusy": 30289
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2019,
+      "odstrel_kusy": 29017,
+      "jarni_kmenovy_stav_kusy": 29773
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2020,
+      "odstrel_kusy": 29842,
+      "jarni_kmenovy_stav_kusy": 31039
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2021,
+      "odstrel_kusy": 30792,
+      "jarni_kmenovy_stav_kusy": 31916
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2022,
+      "odstrel_kusy": 32884,
+      "jarni_kmenovy_stav_kusy": 31784
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2023,
+      "odstrel_kusy": 35779,
+      "jarni_kmenovy_stav_kusy": 32839
+    },
+    {
+      "zver": "Jelení",
+      "rok": 2024,
+      "odstrel_kusy": 35001,
+      "jarni_kmenovy_stav_kusy": 32209
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2015,
+      "odstrel_kusy": 255195,
+      "jarni_kmenovy_stav_kusy": 118779
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2016,
+      "odstrel_kusy": 249560,
+      "jarni_kmenovy_stav_kusy": 116932
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2017,
+      "odstrel_kusy": 238511,
+      "jarni_kmenovy_stav_kusy": 107398
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2018,
+      "odstrel_kusy": 238346,
+      "jarni_kmenovy_stav_kusy": 115168
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2019,
+      "odstrel_kusy": 243028,
+      "jarni_kmenovy_stav_kusy": 117753
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2020,
+      "odstrel_kusy": 206979,
+      "jarni_kmenovy_stav_kusy": 116711
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2021,
+      "odstrel_kusy": 208899,
+      "jarni_kmenovy_stav_kusy": 115905
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2022,
+      "odstrel_kusy": 221447,
+      "jarni_kmenovy_stav_kusy": 109180
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2023,
+      "odstrel_kusy": 201582,
+      "jarni_kmenovy_stav_kusy": 104205
+    },
+    {
+      "zver": "Kachny (kachna divoká)",
+      "rok": 2024,
+      "odstrel_kusy": 197056,
+      "jarni_kmenovy_stav_kusy": 105968
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2015,
+      "odstrel_kusy": 9495,
+      "jarni_kmenovy_stav_kusy": 20471
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2016,
+      "odstrel_kusy": 9506,
+      "jarni_kmenovy_stav_kusy": 21143
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2017,
+      "odstrel_kusy": 9400,
+      "jarni_kmenovy_stav_kusy": 21707
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2018,
+      "odstrel_kusy": 9531,
+      "jarni_kmenovy_stav_kusy": 21663
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2019,
+      "odstrel_kusy": 10105,
+      "jarni_kmenovy_stav_kusy": 20949
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2020,
+      "odstrel_kusy": 10580,
+      "jarni_kmenovy_stav_kusy": 22138
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2021,
+      "odstrel_kusy": 10019,
+      "jarni_kmenovy_stav_kusy": 22730
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2022,
+      "odstrel_kusy": 10245,
+      "jarni_kmenovy_stav_kusy": 22029
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2023,
+      "odstrel_kusy": 11033,
+      "jarni_kmenovy_stav_kusy": 23067
+    },
+    {
+      "zver": "Mufloní",
+      "rok": 2024,
+      "odstrel_kusy": 11009,
+      "jarni_kmenovy_stav_kusy": 22631
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2015,
+      "odstrel_kusy": 99828,
+      "jarni_kmenovy_stav_kusy": 291241
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2016,
+      "odstrel_kusy": 100834,
+      "jarni_kmenovy_stav_kusy": 294952
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2017,
+      "odstrel_kusy": 103455,
+      "jarni_kmenovy_stav_kusy": 298852
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2018,
+      "odstrel_kusy": 102229,
+      "jarni_kmenovy_stav_kusy": 293283
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2019,
+      "odstrel_kusy": 103018,
+      "jarni_kmenovy_stav_kusy": 291070
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2020,
+      "odstrel_kusy": 105570,
+      "jarni_kmenovy_stav_kusy": 292311
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2021,
+      "odstrel_kusy": 107433,
+      "jarni_kmenovy_stav_kusy": 293565
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2022,
+      "odstrel_kusy": 114100,
+      "jarni_kmenovy_stav_kusy": 295327
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2023,
+      "odstrel_kusy": 124897,
+      "jarni_kmenovy_stav_kusy": 298635
+    },
+    {
+      "zver": "Srnčí",
+      "rok": 2024,
+      "odstrel_kusy": 137408,
+      "jarni_kmenovy_stav_kusy": 298347
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2015,
+      "odstrel_kusy": 36181,
+      "jarni_kmenovy_stav_kusy": 240045
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2016,
+      "odstrel_kusy": 32785,
+      "jarni_kmenovy_stav_kusy": 242751
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2017,
+      "odstrel_kusy": 26729,
+      "jarni_kmenovy_stav_kusy": 229545
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2018,
+      "odstrel_kusy": 28941,
+      "jarni_kmenovy_stav_kusy": 238310
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2019,
+      "odstrel_kusy": 43579,
+      "jarni_kmenovy_stav_kusy": 250949
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2020,
+      "odstrel_kusy": 32210,
+      "jarni_kmenovy_stav_kusy": 256197
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2021,
+      "odstrel_kusy": 29009,
+      "jarni_kmenovy_stav_kusy": 249156
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2022,
+      "odstrel_kusy": 33691,
+      "jarni_kmenovy_stav_kusy": 252836
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2023,
+      "odstrel_kusy": 40699,
+      "jarni_kmenovy_stav_kusy": 256692
+    },
+    {
+      "zver": "Zajíci",
+      "rok": 2024,
+      "odstrel_kusy": 36412,
+      "jarni_kmenovy_stav_kusy": 255916
+    },
+    {
+      "zver": "Černá",
+      "rok": 2015,
+      "odstrel_kusy": 185496,
+      "jarni_kmenovy_stav_kusy": 60966
+    },
+    {
+      "zver": "Černá",
+      "rok": 2016,
+      "odstrel_kusy": 160139,
+      "jarni_kmenovy_stav_kusy": 62134
+    },
+    {
+      "zver": "Černá",
+      "rok": 2017,
+      "odstrel_kusy": 229182,
+      "jarni_kmenovy_stav_kusy": 58746
+    },
+    {
+      "zver": "Černá",
+      "rok": 2018,
+      "odstrel_kusy": 137823,
+      "jarni_kmenovy_stav_kusy": 54456
+    },
+    {
+      "zver": "Černá",
+      "rok": 2019,
+      "odstrel_kusy": 239818,
+      "jarni_kmenovy_stav_kusy": 60863
+    },
+    {
+      "zver": "Černá",
+      "rok": 2020,
+      "odstrel_kusy": 160811,
+      "jarni_kmenovy_stav_kusy": 59086
+    },
+    {
+      "zver": "Černá",
+      "rok": 2021,
+      "odstrel_kusy": 230905,
+      "jarni_kmenovy_stav_kusy": 62676
+    },
+    {
+      "zver": "Černá",
+      "rok": 2022,
+      "odstrel_kusy": 177877,
+      "jarni_kmenovy_stav_kusy": 61915
+    },
+    {
+      "zver": "Černá",
+      "rok": 2023,
+      "odstrel_kusy": 258253,
+      "jarni_kmenovy_stav_kusy": 67462
+    },
+    {
+      "zver": "Černá",
+      "rok": 2024,
+      "odstrel_kusy": 193554,
+      "jarni_kmenovy_stav_kusy": 67498
+    }
+  ],
+  "meta": {
+    "title": "Lov zvěře a jarní kmenové stavy v Česku (2015–2024) - Free Download",
+    "description": "Skutečný odstřel a sčítané jarní kmenové stavy vybraných druhů zvěře (jelení, srnčí, černá, zajíci, bažanti aj.) v Česku podle let, data Českého statistického úřadu. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lov zvěře a jarní kmenové stavy v Česku (2015–2024) | ListBase",
+    "seo_description": "Download Lov zvěře a jarní kmenové stavy v Česku (2015–2024) — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/LES020215"
+    ]
+  }
+}
