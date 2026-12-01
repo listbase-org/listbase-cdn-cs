@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-01T02:09:07.379Z",
-  "total_datasets": 607,
-  "total_records": 428298,
+  "generated": "2026-12-01T02:09:16.413Z",
+  "total_datasets": 608,
+  "total_records": 428508,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1914,6 +1914,32 @@
         "xlsx": {
           "name": "cs-nejvetsi-zamestnavatele_CS.xlsx",
           "size": 8589
+        }
+      }
+    },
+    {
+      "id": "cs-prumerna-mzda-podle-kraju",
+      "name": "Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025)",
+      "category": "economy",
+      "record_count": 210,
+      "columns": [
+        "kraj",
+        "rok",
+        "prumerna_hruba_mzda_kc",
+        "mezirocni_index_mzdy_pct",
+        "zamestnanci_tis"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/MZDR",
+      "updated": "2026-12",
+      "size": 39414,
+      "files": {
+        "csv": {
+          "name": "cs-prumerna-mzda-podle-kraju_CS.csv",
+          "size": 10670
+        },
+        "xlsx": {
+          "name": "cs-prumerna-mzda-podle-kraju_CS.xlsx",
+          "size": 12576
         }
       }
     },

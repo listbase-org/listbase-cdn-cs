@@ -1,0 +1,1521 @@
+{
+  "id": "cs-prumerna-mzda-podle-kraju",
+  "name": "Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025)",
+  "title": "Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025)",
+  "description": "Průměrná hrubá měsíční mzda (na přepočtené počty zaměstnanců, Kč), její meziroční index a průměrný evidenční počet zaměstnanců v jednotlivých krajích Česka za roky 2011–2025 (pracovištní metoda), podle Českého statistického úřadu.",
+  "category": "economy",
+  "source": "https://data.csu.gov.cz/opendata/sady/MZDR",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/MZDR",
+  "updated": "2026-12",
+  "record_count": 210,
+  "columns": [
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "prumerna_hruba_mzda_kc",
+      "label": "Prumerna Hruba Mzda Kc",
+      "type": "number"
+    },
+    {
+      "key": "mezirocni_index_mzdy_pct",
+      "label": "Mezirocni Index Mzdy Pct",
+      "type": "number"
+    },
+    {
+      "key": "zamestnanci_tis",
+      "label": "Zamestnanci Tis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 32821,
+      "mezirocni_index_mzdy_pct": 105.2,
+      "zamestnanci_tis": 726.3
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 33292,
+      "mezirocni_index_mzdy_pct": 101.4,
+      "zamestnanci_tis": 741.3
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 32706,
+      "mezirocni_index_mzdy_pct": 97.7,
+      "zamestnanci_tis": 742.2
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 33461,
+      "mezirocni_index_mzdy_pct": 102.4,
+      "zamestnanci_tis": 752.3
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 34508,
+      "mezirocni_index_mzdy_pct": 102.9,
+      "zamestnanci_tis": 761.1
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 35341,
+      "mezirocni_index_mzdy_pct": 102.5,
+      "zamestnanci_tis": 801.8
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 37689,
+      "mezirocni_index_mzdy_pct": 105.5,
+      "zamestnanci_tis": 798.9
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 40150,
+      "mezirocni_index_mzdy_pct": 106.5,
+      "zamestnanci_tis": 839
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 43062,
+      "mezirocni_index_mzdy_pct": 107.3,
+      "zamestnanci_tis": 836.7
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 44939,
+      "mezirocni_index_mzdy_pct": 104.4,
+      "zamestnanci_tis": 824.1
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 47301,
+      "mezirocni_index_mzdy_pct": 105.3,
+      "zamestnanci_tis": 820.9
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 49797,
+      "mezirocni_index_mzdy_pct": 105.3,
+      "zamestnanci_tis": 839.4
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 53063,
+      "mezirocni_index_mzdy_pct": 106.6,
+      "zamestnanci_tis": 864.7
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 57787,
+      "mezirocni_index_mzdy_pct": 108.9,
+      "zamestnanci_tis": 819.8
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 63022,
+      "mezirocni_index_mzdy_pct": 109.1,
+      "zamestnanci_tis": 774.2
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 24202,
+      "mezirocni_index_mzdy_pct": 104,
+      "zamestnanci_tis": 365.7
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 24764,
+      "mezirocni_index_mzdy_pct": 102.3,
+      "zamestnanci_tis": 373.2
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 25005,
+      "mezirocni_index_mzdy_pct": 101.5,
+      "zamestnanci_tis": 368
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 25756,
+      "mezirocni_index_mzdy_pct": 103.1,
+      "zamestnanci_tis": 373.8
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 26575,
+      "mezirocni_index_mzdy_pct": 103.3,
+      "zamestnanci_tis": 386.6
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 27931,
+      "mezirocni_index_mzdy_pct": 104.9,
+      "zamestnanci_tis": 390.6
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 29954,
+      "mezirocni_index_mzdy_pct": 107.5,
+      "zamestnanci_tis": 407.2
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 32725,
+      "mezirocni_index_mzdy_pct": 109.3,
+      "zamestnanci_tis": 408.5
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 35608,
+      "mezirocni_index_mzdy_pct": 108.8,
+      "zamestnanci_tis": 410.5
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 36922,
+      "mezirocni_index_mzdy_pct": 103.7,
+      "zamestnanci_tis": 408.3
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 38652,
+      "mezirocni_index_mzdy_pct": 104.7,
+      "zamestnanci_tis": 415.1
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 40530,
+      "mezirocni_index_mzdy_pct": 104.9,
+      "zamestnanci_tis": 416.5
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 43357,
+      "mezirocni_index_mzdy_pct": 107,
+      "zamestnanci_tis": 417.4
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 46286,
+      "mezirocni_index_mzdy_pct": 106.8,
+      "zamestnanci_tis": 427.8
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 49220,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 429.5
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21758,
+      "mezirocni_index_mzdy_pct": 101.4,
+      "zamestnanci_tis": 217.8
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22302,
+      "mezirocni_index_mzdy_pct": 102.5,
+      "zamestnanci_tis": 214.2
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22328,
+      "mezirocni_index_mzdy_pct": 100.1,
+      "zamestnanci_tis": 211.5
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23034,
+      "mezirocni_index_mzdy_pct": 102.6,
+      "zamestnanci_tis": 214.9
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 23844,
+      "mezirocni_index_mzdy_pct": 103.4,
+      "zamestnanci_tis": 218.4
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 24962,
+      "mezirocni_index_mzdy_pct": 104.7,
+      "zamestnanci_tis": 217.2
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 26689,
+      "mezirocni_index_mzdy_pct": 106.7,
+      "zamestnanci_tis": 223
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 28907,
+      "mezirocni_index_mzdy_pct": 108.3,
+      "zamestnanci_tis": 223.4
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 31310,
+      "mezirocni_index_mzdy_pct": 108.3,
+      "zamestnanci_tis": 223.4
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 32775,
+      "mezirocni_index_mzdy_pct": 104.7,
+      "zamestnanci_tis": 219.6
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 35016,
+      "mezirocni_index_mzdy_pct": 106.8,
+      "zamestnanci_tis": 219
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 36534,
+      "mezirocni_index_mzdy_pct": 104.3,
+      "zamestnanci_tis": 218.7
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 39080,
+      "mezirocni_index_mzdy_pct": 107,
+      "zamestnanci_tis": 218.1
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 41541,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 221.2
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 44054,
+      "mezirocni_index_mzdy_pct": 106.1,
+      "zamestnanci_tis": 223.9
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 23196,
+      "mezirocni_index_mzdy_pct": 100.1,
+      "zamestnanci_tis": 201.3
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 23753,
+      "mezirocni_index_mzdy_pct": 102.4,
+      "zamestnanci_tis": 202.5
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 23832,
+      "mezirocni_index_mzdy_pct": 100,
+      "zamestnanci_tis": 201.9
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 24603,
+      "mezirocni_index_mzdy_pct": 102.7,
+      "zamestnanci_tis": 203.7
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 25447,
+      "mezirocni_index_mzdy_pct": 103.4,
+      "zamestnanci_tis": 208.8
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 26812,
+      "mezirocni_index_mzdy_pct": 105.3,
+      "zamestnanci_tis": 209
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 28970,
+      "mezirocni_index_mzdy_pct": 108.4,
+      "zamestnanci_tis": 214.1
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 31156,
+      "mezirocni_index_mzdy_pct": 107.5,
+      "zamestnanci_tis": 215.4
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 33615,
+      "mezirocni_index_mzdy_pct": 107.9,
+      "zamestnanci_tis": 213.2
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 34961,
+      "mezirocni_index_mzdy_pct": 104,
+      "zamestnanci_tis": 210.3
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 36854,
+      "mezirocni_index_mzdy_pct": 105.4,
+      "zamestnanci_tis": 213.9
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 37877,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 216.1
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 40507,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 219.4
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 43007,
+      "mezirocni_index_mzdy_pct": 106.2,
+      "zamestnanci_tis": 224.4
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 45591,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 228.9
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 20761,
+      "mezirocni_index_mzdy_pct": 101,
+      "zamestnanci_tis": 93.5
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 21304,
+      "mezirocni_index_mzdy_pct": 102.6,
+      "zamestnanci_tis": 90.7
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 21371,
+      "mezirocni_index_mzdy_pct": 100.4,
+      "zamestnanci_tis": 88.4
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 21786,
+      "mezirocni_index_mzdy_pct": 101.8,
+      "zamestnanci_tis": 88.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 22576,
+      "mezirocni_index_mzdy_pct": 103.8,
+      "zamestnanci_tis": 89.7
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 23769,
+      "mezirocni_index_mzdy_pct": 105.3,
+      "zamestnanci_tis": 88.7
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 25995,
+      "mezirocni_index_mzdy_pct": 108.2,
+      "zamestnanci_tis": 90.3
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 27995,
+      "mezirocni_index_mzdy_pct": 107.7,
+      "zamestnanci_tis": 89.3
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 30179,
+      "mezirocni_index_mzdy_pct": 107.8,
+      "zamestnanci_tis": 87.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 31236,
+      "mezirocni_index_mzdy_pct": 103.5,
+      "zamestnanci_tis": 83.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 33220,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 81.9
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 34471,
+      "mezirocni_index_mzdy_pct": 103.8,
+      "zamestnanci_tis": 81.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 37041,
+      "mezirocni_index_mzdy_pct": 107.5,
+      "zamestnanci_tis": 83.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 39257,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 85.6
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 41903,
+      "mezirocni_index_mzdy_pct": 106.7,
+      "zamestnanci_tis": 87.4
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21957,
+      "mezirocni_index_mzdy_pct": 100.7,
+      "zamestnanci_tis": 247.8
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22406,
+      "mezirocni_index_mzdy_pct": 102,
+      "zamestnanci_tis": 244.4
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22664,
+      "mezirocni_index_mzdy_pct": 101.4,
+      "zamestnanci_tis": 235.5
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23256,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 235.6
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 24042,
+      "mezirocni_index_mzdy_pct": 103.3,
+      "zamestnanci_tis": 239.4
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 25372,
+      "mezirocni_index_mzdy_pct": 105.5,
+      "zamestnanci_tis": 240.6
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 27073,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 248.2
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 29341,
+      "mezirocni_index_mzdy_pct": 108.4,
+      "zamestnanci_tis": 251
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 31939,
+      "mezirocni_index_mzdy_pct": 108.9,
+      "zamestnanci_tis": 250.1
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 33743,
+      "mezirocni_index_mzdy_pct": 105.6,
+      "zamestnanci_tis": 244
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 35497,
+      "mezirocni_index_mzdy_pct": 105.2,
+      "zamestnanci_tis": 242.9
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 36933,
+      "mezirocni_index_mzdy_pct": 104,
+      "zamestnanci_tis": 241.9
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 39592,
+      "mezirocni_index_mzdy_pct": 107.2,
+      "zamestnanci_tis": 240.8
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 42129,
+      "mezirocni_index_mzdy_pct": 106.4,
+      "zamestnanci_tis": 244.5
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 44880,
+      "mezirocni_index_mzdy_pct": 106.5,
+      "zamestnanci_tis": 246.1
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 22220,
+      "mezirocni_index_mzdy_pct": 102.2,
+      "zamestnanci_tis": 138.3
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22767,
+      "mezirocni_index_mzdy_pct": 102.5,
+      "zamestnanci_tis": 136.2
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 23183,
+      "mezirocni_index_mzdy_pct": 101.9,
+      "zamestnanci_tis": 135.7
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23857,
+      "mezirocni_index_mzdy_pct": 103,
+      "zamestnanci_tis": 138
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 24641,
+      "mezirocni_index_mzdy_pct": 103.4,
+      "zamestnanci_tis": 140.8
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 25761,
+      "mezirocni_index_mzdy_pct": 104.8,
+      "zamestnanci_tis": 141.3
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 27414,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 145.4
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 29782,
+      "mezirocni_index_mzdy_pct": 108.6,
+      "zamestnanci_tis": 147.8
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 32269,
+      "mezirocni_index_mzdy_pct": 108.4,
+      "zamestnanci_tis": 146.5
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 33180,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 143.1
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 34619,
+      "mezirocni_index_mzdy_pct": 104.3,
+      "zamestnanci_tis": 145.3
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 36055,
+      "mezirocni_index_mzdy_pct": 104.1,
+      "zamestnanci_tis": 143.9
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 38599,
+      "mezirocni_index_mzdy_pct": 107.1,
+      "zamestnanci_tis": 143.3
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 41450,
+      "mezirocni_index_mzdy_pct": 107.4,
+      "zamestnanci_tis": 146.2
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 44006,
+      "mezirocni_index_mzdy_pct": 106.2,
+      "zamestnanci_tis": 148.6
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21965,
+      "mezirocni_index_mzdy_pct": 100.8,
+      "zamestnanci_tis": 184.5
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22631,
+      "mezirocni_index_mzdy_pct": 103,
+      "zamestnanci_tis": 184.3
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22520,
+      "mezirocni_index_mzdy_pct": 99.5,
+      "zamestnanci_tis": 180.9
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23340,
+      "mezirocni_index_mzdy_pct": 103.4,
+      "zamestnanci_tis": 183.3
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 24090,
+      "mezirocni_index_mzdy_pct": 103.2,
+      "zamestnanci_tis": 187.7
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 25513,
+      "mezirocni_index_mzdy_pct": 105.8,
+      "zamestnanci_tis": 196.4
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 27253,
+      "mezirocni_index_mzdy_pct": 107.7,
+      "zamestnanci_tis": 199.9
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 29870,
+      "mezirocni_index_mzdy_pct": 109.6,
+      "zamestnanci_tis": 199.4
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 32441,
+      "mezirocni_index_mzdy_pct": 108.6,
+      "zamestnanci_tis": 200.5
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 34012,
+      "mezirocni_index_mzdy_pct": 104.8,
+      "zamestnanci_tis": 195.3
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 36052,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 200.6
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 37216,
+      "mezirocni_index_mzdy_pct": 103.2,
+      "zamestnanci_tis": 198.4
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 39788,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 197.4
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 42122,
+      "mezirocni_index_mzdy_pct": 105.9,
+      "zamestnanci_tis": 196.7
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 44862,
+      "mezirocni_index_mzdy_pct": 106.5,
+      "zamestnanci_tis": 197.5
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21387,
+      "mezirocni_index_mzdy_pct": 101.4,
+      "zamestnanci_tis": 175.2
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 21963,
+      "mezirocni_index_mzdy_pct": 102.7,
+      "zamestnanci_tis": 172.5
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22077,
+      "mezirocni_index_mzdy_pct": 100.3,
+      "zamestnanci_tis": 169
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 22953,
+      "mezirocni_index_mzdy_pct": 103.9,
+      "zamestnanci_tis": 171.8
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 23755,
+      "mezirocni_index_mzdy_pct": 103.6,
+      "zamestnanci_tis": 176.5
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 24861,
+      "mezirocni_index_mzdy_pct": 104.6,
+      "zamestnanci_tis": 176.3
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 26737,
+      "mezirocni_index_mzdy_pct": 107.5,
+      "zamestnanci_tis": 182.1
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 28871,
+      "mezirocni_index_mzdy_pct": 108,
+      "zamestnanci_tis": 183.2
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 31059,
+      "mezirocni_index_mzdy_pct": 107.6,
+      "zamestnanci_tis": 183.3
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 32554,
+      "mezirocni_index_mzdy_pct": 104.8,
+      "zamestnanci_tis": 181.1
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 34498,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 180.9
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 35588,
+      "mezirocni_index_mzdy_pct": 103.2,
+      "zamestnanci_tis": 183.8
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 38132,
+      "mezirocni_index_mzdy_pct": 107.1,
+      "zamestnanci_tis": 183.1
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 40776,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 184.3
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 43581,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 185.9
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21712,
+      "mezirocni_index_mzdy_pct": 102,
+      "zamestnanci_tis": 167.6
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22254,
+      "mezirocni_index_mzdy_pct": 102.5,
+      "zamestnanci_tis": 170.6
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22482,
+      "mezirocni_index_mzdy_pct": 101.5,
+      "zamestnanci_tis": 168
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23278,
+      "mezirocni_index_mzdy_pct": 103.9,
+      "zamestnanci_tis": 166.1
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 24118,
+      "mezirocni_index_mzdy_pct": 103.6,
+      "zamestnanci_tis": 169
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 25187,
+      "mezirocni_index_mzdy_pct": 105,
+      "zamestnanci_tis": 169.4
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 27136,
+      "mezirocni_index_mzdy_pct": 107.1,
+      "zamestnanci_tis": 175.1
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 29435,
+      "mezirocni_index_mzdy_pct": 108.5,
+      "zamestnanci_tis": 175.9
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 31698,
+      "mezirocni_index_mzdy_pct": 107.7,
+      "zamestnanci_tis": 174.4
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 33111,
+      "mezirocni_index_mzdy_pct": 104.5,
+      "zamestnanci_tis": 171
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 35372,
+      "mezirocni_index_mzdy_pct": 106.8,
+      "zamestnanci_tis": 171.1
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 36372,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 172.1
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 39133,
+      "mezirocni_index_mzdy_pct": 107.6,
+      "zamestnanci_tis": 170.8
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 41419,
+      "mezirocni_index_mzdy_pct": 105.8,
+      "zamestnanci_tis": 173.9
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 44279,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 175.3
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 23306,
+      "mezirocni_index_mzdy_pct": 101.5,
+      "zamestnanci_tis": 430.5
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 23953,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 426.5
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 24211,
+      "mezirocni_index_mzdy_pct": 100.8,
+      "zamestnanci_tis": 423
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 24770,
+      "mezirocni_index_mzdy_pct": 102.4,
+      "zamestnanci_tis": 429.5
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 25625,
+      "mezirocni_index_mzdy_pct": 103.1,
+      "zamestnanci_tis": 439
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 26916,
+      "mezirocni_index_mzdy_pct": 104.6,
+      "zamestnanci_tis": 446.7
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 28677,
+      "mezirocni_index_mzdy_pct": 107,
+      "zamestnanci_tis": 459.7
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 30874,
+      "mezirocni_index_mzdy_pct": 107.7,
+      "zamestnanci_tis": 467
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 33549,
+      "mezirocni_index_mzdy_pct": 108.7,
+      "zamestnanci_tis": 467
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 35401,
+      "mezirocni_index_mzdy_pct": 105.5,
+      "zamestnanci_tis": 461.5
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 37525,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 463.3
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 39127,
+      "mezirocni_index_mzdy_pct": 104.3,
+      "zamestnanci_tis": 470.3
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 41933,
+      "mezirocni_index_mzdy_pct": 107.2,
+      "zamestnanci_tis": 467.8
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 44759,
+      "mezirocni_index_mzdy_pct": 106.7,
+      "zamestnanci_tis": 472.4
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 47831,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 477.1
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21661,
+      "mezirocni_index_mzdy_pct": 102.7,
+      "zamestnanci_tis": 206.6
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22215,
+      "mezirocni_index_mzdy_pct": 102.6,
+      "zamestnanci_tis": 206.3
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 22188,
+      "mezirocni_index_mzdy_pct": 99.6,
+      "zamestnanci_tis": 204.7
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 22958,
+      "mezirocni_index_mzdy_pct": 103.6,
+      "zamestnanci_tis": 204.5
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 23655,
+      "mezirocni_index_mzdy_pct": 103.1,
+      "zamestnanci_tis": 211.7
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 24754,
+      "mezirocni_index_mzdy_pct": 104.8,
+      "zamestnanci_tis": 215.4
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 26402,
+      "mezirocni_index_mzdy_pct": 106.6,
+      "zamestnanci_tis": 223.6
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 28798,
+      "mezirocni_index_mzdy_pct": 109.1,
+      "zamestnanci_tis": 223.4
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 31064,
+      "mezirocni_index_mzdy_pct": 107.9,
+      "zamestnanci_tis": 222
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 32825,
+      "mezirocni_index_mzdy_pct": 105.7,
+      "zamestnanci_tis": 218.2
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 34887,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 219.5
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 36100,
+      "mezirocni_index_mzdy_pct": 103.5,
+      "zamestnanci_tis": 220.2
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 38340,
+      "mezirocni_index_mzdy_pct": 106.2,
+      "zamestnanci_tis": 221
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 40751,
+      "mezirocni_index_mzdy_pct": 106.3,
+      "zamestnanci_tis": 224.8
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 43381,
+      "mezirocni_index_mzdy_pct": 106.5,
+      "zamestnanci_tis": 228.2
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 21409,
+      "mezirocni_index_mzdy_pct": 102.4,
+      "zamestnanci_tis": 192
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 22031,
+      "mezirocni_index_mzdy_pct": 102.9,
+      "zamestnanci_tis": 191.4
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 21784,
+      "mezirocni_index_mzdy_pct": 99.2,
+      "zamestnanci_tis": 193.1
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 22642,
+      "mezirocni_index_mzdy_pct": 104.1,
+      "zamestnanci_tis": 198
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 23341,
+      "mezirocni_index_mzdy_pct": 103.2,
+      "zamestnanci_tis": 201.5
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 24358,
+      "mezirocni_index_mzdy_pct": 104.5,
+      "zamestnanci_tis": 203.5
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 26258,
+      "mezirocni_index_mzdy_pct": 107.5,
+      "zamestnanci_tis": 207.6
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 28577,
+      "mezirocni_index_mzdy_pct": 108.8,
+      "zamestnanci_tis": 208.4
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 30659,
+      "mezirocni_index_mzdy_pct": 107.3,
+      "zamestnanci_tis": 207.8
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 31767,
+      "mezirocni_index_mzdy_pct": 103.6,
+      "zamestnanci_tis": 204.5
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 34374,
+      "mezirocni_index_mzdy_pct": 108.2,
+      "zamestnanci_tis": 203.3
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 35742,
+      "mezirocni_index_mzdy_pct": 104,
+      "zamestnanci_tis": 204.2
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 38592,
+      "mezirocni_index_mzdy_pct": 108,
+      "zamestnanci_tis": 201.6
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 40930,
+      "mezirocni_index_mzdy_pct": 106.1,
+      "zamestnanci_tis": 203.4
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 43091,
+      "mezirocni_index_mzdy_pct": 105.3,
+      "zamestnanci_tis": 205.6
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2011,
+      "prumerna_hruba_mzda_kc": 22593,
+      "mezirocni_index_mzdy_pct": 101.1,
+      "zamestnanci_tis": 424
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2012,
+      "prumerna_hruba_mzda_kc": 23247,
+      "mezirocni_index_mzdy_pct": 102.9,
+      "zamestnanci_tis": 416.8
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2013,
+      "prumerna_hruba_mzda_kc": 23036,
+      "mezirocni_index_mzdy_pct": 99.9,
+      "zamestnanci_tis": 413
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2014,
+      "prumerna_hruba_mzda_kc": 23756,
+      "mezirocni_index_mzdy_pct": 102.8,
+      "zamestnanci_tis": 415.4
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2015,
+      "prumerna_hruba_mzda_kc": 24445,
+      "mezirocni_index_mzdy_pct": 103,
+      "zamestnanci_tis": 423.9
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2016,
+      "prumerna_hruba_mzda_kc": 25258,
+      "mezirocni_index_mzdy_pct": 103.7,
+      "zamestnanci_tis": 426.1
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2017,
+      "prumerna_hruba_mzda_kc": 26875,
+      "mezirocni_index_mzdy_pct": 106.4,
+      "zamestnanci_tis": 434.2
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2018,
+      "prumerna_hruba_mzda_kc": 29007,
+      "mezirocni_index_mzdy_pct": 107.9,
+      "zamestnanci_tis": 439.9
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2019,
+      "prumerna_hruba_mzda_kc": 30970,
+      "mezirocni_index_mzdy_pct": 106.8,
+      "zamestnanci_tis": 435.9
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2020,
+      "prumerna_hruba_mzda_kc": 32538,
+      "mezirocni_index_mzdy_pct": 105.1,
+      "zamestnanci_tis": 424.2
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2021,
+      "prumerna_hruba_mzda_kc": 34783,
+      "mezirocni_index_mzdy_pct": 106.9,
+      "zamestnanci_tis": 418.3
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2022,
+      "prumerna_hruba_mzda_kc": 35982,
+      "mezirocni_index_mzdy_pct": 103.4,
+      "zamestnanci_tis": 418.2
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2023,
+      "prumerna_hruba_mzda_kc": 38793,
+      "mezirocni_index_mzdy_pct": 107.8,
+      "zamestnanci_tis": 415.4
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2024,
+      "prumerna_hruba_mzda_kc": 41011,
+      "mezirocni_index_mzdy_pct": 105.7,
+      "zamestnanci_tis": 420.4
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "rok": 2025,
+      "prumerna_hruba_mzda_kc": 43457,
+      "mezirocni_index_mzdy_pct": 106,
+      "zamestnanci_tis": 423.3
+    }
+  ],
+  "meta": {
+    "title": "Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025) - Free Download",
+    "description": "Průměrná hrubá měsíční mzda (na přepočtené počty zaměstnanců, Kč), její meziroční index a průměrný evidenční počet zaměstnanců v jednotlivých krajích Česka za roky 2011–2025 (pracovištní metoda), podle Českého statistického úřadu. Contains 210 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025) | ListBase",
+    "seo_description": "Download Průměrná hrubá měsíční mzda podle krajů Česka (2011–2025) — 210 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 210 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/MZDR"
+    ]
+  }
+}
