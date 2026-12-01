@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-11-30T02:25:39.522Z",
-  "total_datasets": 605,
-  "total_records": 427762,
+  "generated": "2026-12-01T02:08:58.881Z",
+  "total_datasets": 606,
+  "total_records": 428098,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -8569,6 +8569,33 @@
         "xlsx": {
           "name": "cs-ministri-zdravotnictvi_CS.xlsx",
           "size": 9193
+        }
+      }
+    },
+    {
+      "id": "cs-nadeje-doziti-podle-kraju",
+      "name": "Naděje dožití podle krajů Česka (2001–2025)",
+      "category": "health",
+      "record_count": 336,
+      "columns": [
+        "kraj",
+        "obdobi",
+        "muzi_pri_narozeni",
+        "zeny_pri_narozeni",
+        "muzi_ve_65",
+        "zeny_ve_65"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/OBY04BHVDK",
+      "updated": "2026-12",
+      "size": 68399,
+      "files": {
+        "csv": {
+          "name": "cs-nadeje-doziti-podle-kraju_CS.csv",
+          "size": 21414
+        },
+        "xlsx": {
+          "name": "cs-nadeje-doziti-podle-kraju_CS.xlsx",
+          "size": 18312
         }
       }
     },

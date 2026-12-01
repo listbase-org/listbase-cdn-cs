@@ -1,0 +1,2744 @@
+{
+  "id": "cs-nadeje-doziti-podle-kraju",
+  "name": "Naděje dožití podle krajů Česka (2001–2025)",
+  "title": "Naděje dožití podle krajů Česka (2001–2025)",
+  "description": "Naděje dožití mužů a žen při narození a ve věku 65 let v jednotlivých krajích Česka za dvouletá období 2001–2002 až 2024–2025 (v letech) podle úmrtnostních tabulek Českého statistického úřadu.",
+  "category": "health",
+  "source": "https://data.csu.gov.cz/opendata/sady/OBY04BHVDK",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/OBY04BHVDK",
+  "updated": "2026-12",
+  "record_count": 336,
+  "columns": [
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "obdobi",
+      "label": "Obdobi",
+      "type": "string"
+    },
+    {
+      "key": "muzi_pri_narozeni",
+      "label": "Muzi Pri Narozeni",
+      "type": "number"
+    },
+    {
+      "key": "zeny_pri_narozeni",
+      "label": "Zeny Pri Narozeni",
+      "type": "number"
+    },
+    {
+      "key": "muzi_ve_65",
+      "label": "Muzi Ve 65",
+      "type": "number"
+    },
+    {
+      "key": "zeny_ve_65",
+      "label": "Zeny Ve 65",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 73.66,
+      "zeny_pri_narozeni": 79.23,
+      "muzi_ve_65": 14.92,
+      "zeny_ve_65": 17.83
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 73.71,
+      "zeny_pri_narozeni": 79.28,
+      "muzi_ve_65": 14.9,
+      "zeny_ve_65": 17.83
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 74.08,
+      "zeny_pri_narozeni": 79.71,
+      "muzi_ve_65": 15.06,
+      "zeny_ve_65": 18.02
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 74.71,
+      "zeny_pri_narozeni": 80.15,
+      "muzi_ve_65": 15.44,
+      "zeny_ve_65": 18.38
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 75.2,
+      "zeny_pri_narozeni": 80.52,
+      "muzi_ve_65": 15.77,
+      "zeny_ve_65": 18.68
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 75.55,
+      "zeny_pri_narozeni": 80.79,
+      "muzi_ve_65": 15.97,
+      "zeny_ve_65": 18.94
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 75.91,
+      "zeny_pri_narozeni": 80.96,
+      "muzi_ve_65": 16.16,
+      "zeny_ve_65": 19.17
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 76.24,
+      "zeny_pri_narozeni": 81.09,
+      "muzi_ve_65": 16.29,
+      "zeny_ve_65": 19.27
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 76.31,
+      "zeny_pri_narozeni": 81.38,
+      "muzi_ve_65": 16.26,
+      "zeny_ve_65": 19.42
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 76.52,
+      "zeny_pri_narozeni": 81.75,
+      "muzi_ve_65": 16.47,
+      "zeny_ve_65": 19.61
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 76.88,
+      "zeny_pri_narozeni": 81.87,
+      "muzi_ve_65": 16.61,
+      "zeny_ve_65": 19.64
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 77.2,
+      "zeny_pri_narozeni": 82.02,
+      "muzi_ve_65": 16.68,
+      "zeny_ve_65": 19.72
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 77.44,
+      "zeny_pri_narozeni": 82.28,
+      "muzi_ve_65": 16.88,
+      "zeny_ve_65": 19.93
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 77.53,
+      "zeny_pri_narozeni": 82.4,
+      "muzi_ve_65": 16.99,
+      "zeny_ve_65": 19.93
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 77.69,
+      "zeny_pri_narozeni": 82.49,
+      "muzi_ve_65": 17,
+      "zeny_ve_65": 20.03
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 78.06,
+      "zeny_pri_narozeni": 82.75,
+      "muzi_ve_65": 17.18,
+      "zeny_ve_65": 20.31
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 78.25,
+      "zeny_pri_narozeni": 82.95,
+      "muzi_ve_65": 17.28,
+      "zeny_ve_65": 20.32
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 78.37,
+      "zeny_pri_narozeni": 83.05,
+      "muzi_ve_65": 17.38,
+      "zeny_ve_65": 20.45
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 78.16,
+      "zeny_pri_narozeni": 82.86,
+      "muzi_ve_65": 17.05,
+      "zeny_ve_65": 20.29
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 77.09,
+      "zeny_pri_narozeni": 82.35,
+      "muzi_ve_65": 16.24,
+      "zeny_ve_65": 19.89
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 77.11,
+      "zeny_pri_narozeni": 82.84,
+      "muzi_ve_65": 16.44,
+      "zeny_ve_65": 20.38
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 78.2,
+      "zeny_pri_narozeni": 83.85,
+      "muzi_ve_65": 17.36,
+      "zeny_ve_65": 21.12
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 78.83,
+      "zeny_pri_narozeni": 84.42,
+      "muzi_ve_65": 17.93,
+      "zeny_ve_65": 21.65
+    },
+    {
+      "kraj": "Hlavní město Praha",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 79.22,
+      "zeny_pri_narozeni": 84.56,
+      "muzi_ve_65": 18.29,
+      "zeny_ve_65": 21.75
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.03,
+      "zeny_pri_narozeni": 78.4,
+      "muzi_ve_65": 13.68,
+      "zeny_ve_65": 16.92
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 71.95,
+      "zeny_pri_narozeni": 78.34,
+      "muzi_ve_65": 13.67,
+      "zeny_ve_65": 16.91
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 71.99,
+      "zeny_pri_narozeni": 78.48,
+      "muzi_ve_65": 13.77,
+      "zeny_ve_65": 16.97
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 72.46,
+      "zeny_pri_narozeni": 78.7,
+      "muzi_ve_65": 14.01,
+      "zeny_ve_65": 17.13
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.05,
+      "zeny_pri_narozeni": 79.2,
+      "muzi_ve_65": 14.26,
+      "zeny_ve_65": 17.58
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.5,
+      "zeny_pri_narozeni": 79.78,
+      "muzi_ve_65": 14.58,
+      "zeny_ve_65": 17.93
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 73.75,
+      "zeny_pri_narozeni": 80.01,
+      "muzi_ve_65": 14.77,
+      "zeny_ve_65": 18.08
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.02,
+      "zeny_pri_narozeni": 80.05,
+      "muzi_ve_65": 14.85,
+      "zeny_ve_65": 18.08
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.31,
+      "zeny_pri_narozeni": 80.3,
+      "muzi_ve_65": 14.93,
+      "zeny_ve_65": 18.23
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 74.69,
+      "zeny_pri_narozeni": 80.62,
+      "muzi_ve_65": 15.06,
+      "zeny_ve_65": 18.52
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.94,
+      "zeny_pri_narozeni": 80.68,
+      "muzi_ve_65": 15.23,
+      "zeny_ve_65": 18.58
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.09,
+      "zeny_pri_narozeni": 80.86,
+      "muzi_ve_65": 15.3,
+      "zeny_ve_65": 18.64
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.56,
+      "zeny_pri_narozeni": 81.46,
+      "muzi_ve_65": 15.49,
+      "zeny_ve_65": 19.14
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 75.97,
+      "zeny_pri_narozeni": 81.5,
+      "muzi_ve_65": 15.7,
+      "zeny_ve_65": 19.18
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76.14,
+      "zeny_pri_narozeni": 81.51,
+      "muzi_ve_65": 15.77,
+      "zeny_ve_65": 19.26
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 76.28,
+      "zeny_pri_narozeni": 81.63,
+      "muzi_ve_65": 15.88,
+      "zeny_ve_65": 19.39
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.14,
+      "zeny_pri_narozeni": 81.63,
+      "muzi_ve_65": 15.79,
+      "zeny_ve_65": 19.34
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.32,
+      "zeny_pri_narozeni": 81.88,
+      "muzi_ve_65": 15.98,
+      "zeny_ve_65": 19.55
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.16,
+      "zeny_pri_narozeni": 81.62,
+      "muzi_ve_65": 15.6,
+      "zeny_ve_65": 19.36
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.13,
+      "zeny_pri_narozeni": 80.86,
+      "muzi_ve_65": 14.85,
+      "zeny_ve_65": 18.73
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.4,
+      "zeny_pri_narozeni": 81.42,
+      "muzi_ve_65": 15.2,
+      "zeny_ve_65": 19.09
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.64,
+      "zeny_pri_narozeni": 82.55,
+      "muzi_ve_65": 16.26,
+      "zeny_ve_65": 19.98
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.23,
+      "zeny_pri_narozeni": 82.85,
+      "muzi_ve_65": 16.77,
+      "zeny_ve_65": 20.24
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.76,
+      "zeny_pri_narozeni": 83.17,
+      "muzi_ve_65": 17.02,
+      "zeny_ve_65": 20.44
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.29,
+      "zeny_pri_narozeni": 78.85,
+      "muzi_ve_65": 14.02,
+      "zeny_ve_65": 17.46
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.5,
+      "zeny_pri_narozeni": 79,
+      "muzi_ve_65": 14.14,
+      "zeny_ve_65": 17.48
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.82,
+      "zeny_pri_narozeni": 79.19,
+      "muzi_ve_65": 14.1,
+      "zeny_ve_65": 17.46
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 73.18,
+      "zeny_pri_narozeni": 79.36,
+      "muzi_ve_65": 14.36,
+      "zeny_ve_65": 17.62
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.77,
+      "zeny_pri_narozeni": 79.65,
+      "muzi_ve_65": 14.68,
+      "zeny_ve_65": 17.85
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 74.28,
+      "zeny_pri_narozeni": 80.04,
+      "muzi_ve_65": 15.05,
+      "zeny_ve_65": 18
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 74.25,
+      "zeny_pri_narozeni": 80.19,
+      "muzi_ve_65": 15.2,
+      "zeny_ve_65": 18.29
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.41,
+      "zeny_pri_narozeni": 80.32,
+      "muzi_ve_65": 15.08,
+      "zeny_ve_65": 18.53
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.72,
+      "zeny_pri_narozeni": 80.5,
+      "muzi_ve_65": 15.18,
+      "zeny_ve_65": 18.56
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 74.89,
+      "zeny_pri_narozeni": 80.83,
+      "muzi_ve_65": 15.39,
+      "zeny_ve_65": 18.77
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 75.04,
+      "zeny_pri_narozeni": 81.08,
+      "muzi_ve_65": 15.5,
+      "zeny_ve_65": 18.99
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.29,
+      "zeny_pri_narozeni": 81.02,
+      "muzi_ve_65": 15.61,
+      "zeny_ve_65": 18.94
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.6,
+      "zeny_pri_narozeni": 81.36,
+      "muzi_ve_65": 15.79,
+      "zeny_ve_65": 19.19
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 75.6,
+      "zeny_pri_narozeni": 81.52,
+      "muzi_ve_65": 15.74,
+      "zeny_ve_65": 19.26
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76.02,
+      "zeny_pri_narozeni": 81.6,
+      "muzi_ve_65": 15.87,
+      "zeny_ve_65": 19.36
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 76.39,
+      "zeny_pri_narozeni": 82.08,
+      "muzi_ve_65": 16.09,
+      "zeny_ve_65": 19.68
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.33,
+      "zeny_pri_narozeni": 81.99,
+      "muzi_ve_65": 16.21,
+      "zeny_ve_65": 19.74
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.59,
+      "zeny_pri_narozeni": 82.08,
+      "muzi_ve_65": 16.32,
+      "zeny_ve_65": 19.91
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.18,
+      "zeny_pri_narozeni": 81.94,
+      "muzi_ve_65": 15.81,
+      "zeny_ve_65": 19.53
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.18,
+      "zeny_pri_narozeni": 81.14,
+      "muzi_ve_65": 15.17,
+      "zeny_ve_65": 19.07
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.62,
+      "zeny_pri_narozeni": 81.3,
+      "muzi_ve_65": 15.49,
+      "zeny_ve_65": 19.37
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.92,
+      "zeny_pri_narozeni": 82.32,
+      "muzi_ve_65": 16.36,
+      "zeny_ve_65": 20.18
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.27,
+      "zeny_pri_narozeni": 83.12,
+      "muzi_ve_65": 16.82,
+      "zeny_ve_65": 20.71
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.36,
+      "zeny_pri_narozeni": 83.38,
+      "muzi_ve_65": 17.05,
+      "zeny_ve_65": 20.8
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.44,
+      "zeny_pri_narozeni": 78.6,
+      "muzi_ve_65": 13.71,
+      "zeny_ve_65": 16.98
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.33,
+      "zeny_pri_narozeni": 78.66,
+      "muzi_ve_65": 13.66,
+      "zeny_ve_65": 16.99
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.27,
+      "zeny_pri_narozeni": 78.64,
+      "muzi_ve_65": 13.81,
+      "zeny_ve_65": 17.08
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 72.96,
+      "zeny_pri_narozeni": 79.18,
+      "muzi_ve_65": 14.26,
+      "zeny_ve_65": 17.43
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.51,
+      "zeny_pri_narozeni": 79.32,
+      "muzi_ve_65": 14.61,
+      "zeny_ve_65": 17.53
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 74.04,
+      "zeny_pri_narozeni": 79.7,
+      "muzi_ve_65": 14.83,
+      "zeny_ve_65": 17.77
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 74.37,
+      "zeny_pri_narozeni": 80.07,
+      "muzi_ve_65": 15.03,
+      "zeny_ve_65": 18.08
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.51,
+      "zeny_pri_narozeni": 80.16,
+      "muzi_ve_65": 15.04,
+      "zeny_ve_65": 18.31
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.91,
+      "zeny_pri_narozeni": 80.3,
+      "muzi_ve_65": 15.25,
+      "zeny_ve_65": 18.42
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 75.14,
+      "zeny_pri_narozeni": 80.52,
+      "muzi_ve_65": 15.43,
+      "zeny_ve_65": 18.64
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 75.23,
+      "zeny_pri_narozeni": 80.87,
+      "muzi_ve_65": 15.48,
+      "zeny_ve_65": 18.76
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.59,
+      "zeny_pri_narozeni": 81.06,
+      "muzi_ve_65": 15.59,
+      "zeny_ve_65": 18.81
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 76.08,
+      "zeny_pri_narozeni": 81.37,
+      "muzi_ve_65": 15.97,
+      "zeny_ve_65": 19.1
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 76.14,
+      "zeny_pri_narozeni": 81.39,
+      "muzi_ve_65": 16.07,
+      "zeny_ve_65": 19.09
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76,
+      "zeny_pri_narozeni": 81.37,
+      "muzi_ve_65": 15.85,
+      "zeny_ve_65": 19.12
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 76.15,
+      "zeny_pri_narozeni": 81.66,
+      "muzi_ve_65": 16.01,
+      "zeny_ve_65": 19.38
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.25,
+      "zeny_pri_narozeni": 81.61,
+      "muzi_ve_65": 16.2,
+      "zeny_ve_65": 19.48
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.43,
+      "zeny_pri_narozeni": 81.88,
+      "muzi_ve_65": 16.24,
+      "zeny_ve_65": 19.56
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 75.99,
+      "zeny_pri_narozeni": 81.9,
+      "muzi_ve_65": 15.7,
+      "zeny_ve_65": 19.44
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 74.73,
+      "zeny_pri_narozeni": 81.08,
+      "muzi_ve_65": 14.74,
+      "zeny_ve_65": 18.96
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.23,
+      "zeny_pri_narozeni": 81.09,
+      "muzi_ve_65": 15.18,
+      "zeny_ve_65": 19.01
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 77.03,
+      "zeny_pri_narozeni": 82.25,
+      "muzi_ve_65": 16.66,
+      "zeny_ve_65": 20.05
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.43,
+      "zeny_pri_narozeni": 82.95,
+      "muzi_ve_65": 17.12,
+      "zeny_ve_65": 20.51
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.41,
+      "zeny_pri_narozeni": 82.96,
+      "muzi_ve_65": 17.08,
+      "zeny_ve_65": 20.49
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 71.16,
+      "zeny_pri_narozeni": 77.47,
+      "muzi_ve_65": 13.17,
+      "zeny_ve_65": 16.54
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 71.45,
+      "zeny_pri_narozeni": 77.26,
+      "muzi_ve_65": 13.69,
+      "zeny_ve_65": 16.5
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 71.28,
+      "zeny_pri_narozeni": 77.3,
+      "muzi_ve_65": 13.55,
+      "zeny_ve_65": 16.59
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 71.84,
+      "zeny_pri_narozeni": 78.14,
+      "muzi_ve_65": 13.72,
+      "zeny_ve_65": 17.03
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 72.22,
+      "zeny_pri_narozeni": 78.49,
+      "muzi_ve_65": 13.94,
+      "zeny_ve_65": 17.3
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 72.58,
+      "zeny_pri_narozeni": 78.98,
+      "muzi_ve_65": 14.39,
+      "zeny_ve_65": 17.57
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 72.82,
+      "zeny_pri_narozeni": 79.3,
+      "muzi_ve_65": 14.5,
+      "zeny_ve_65": 17.8
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 72.63,
+      "zeny_pri_narozeni": 79.18,
+      "muzi_ve_65": 14.27,
+      "zeny_ve_65": 17.92
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 72.7,
+      "zeny_pri_narozeni": 79.05,
+      "muzi_ve_65": 14.58,
+      "zeny_ve_65": 17.95
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 73.37,
+      "zeny_pri_narozeni": 79.49,
+      "muzi_ve_65": 15.05,
+      "zeny_ve_65": 18.2
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.14,
+      "zeny_pri_narozeni": 79.67,
+      "muzi_ve_65": 15.23,
+      "zeny_ve_65": 18.33
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 74.26,
+      "zeny_pri_narozeni": 79.9,
+      "muzi_ve_65": 15.26,
+      "zeny_ve_65": 18.34
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 74.16,
+      "zeny_pri_narozeni": 80.17,
+      "muzi_ve_65": 15.23,
+      "zeny_ve_65": 18.42
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 74.4,
+      "zeny_pri_narozeni": 80.17,
+      "muzi_ve_65": 15.42,
+      "zeny_ve_65": 18.42
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 74.57,
+      "zeny_pri_narozeni": 80.51,
+      "muzi_ve_65": 15.44,
+      "zeny_ve_65": 18.73
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 74.4,
+      "zeny_pri_narozeni": 80.45,
+      "muzi_ve_65": 15.45,
+      "zeny_ve_65": 18.85
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 74.45,
+      "zeny_pri_narozeni": 79.86,
+      "muzi_ve_65": 15.49,
+      "zeny_ve_65": 18.55
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 74.91,
+      "zeny_pri_narozeni": 80.16,
+      "muzi_ve_65": 15.62,
+      "zeny_ve_65": 18.67
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 74.51,
+      "zeny_pri_narozeni": 79.97,
+      "muzi_ve_65": 14.93,
+      "zeny_ve_65": 18.35
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 72.8,
+      "zeny_pri_narozeni": 78.83,
+      "muzi_ve_65": 13.71,
+      "zeny_ve_65": 17.44
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 73.21,
+      "zeny_pri_narozeni": 79.22,
+      "muzi_ve_65": 14.13,
+      "zeny_ve_65": 17.98
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 75.22,
+      "zeny_pri_narozeni": 81.06,
+      "muzi_ve_65": 15.55,
+      "zeny_ve_65": 19.53
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 75.75,
+      "zeny_pri_narozeni": 81.72,
+      "muzi_ve_65": 15.9,
+      "zeny_ve_65": 19.86
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 75.97,
+      "zeny_pri_narozeni": 81.72,
+      "muzi_ve_65": 16.25,
+      "zeny_ve_65": 19.91
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 69.96,
+      "zeny_pri_narozeni": 76.63,
+      "muzi_ve_65": 12.64,
+      "zeny_ve_65": 16.05
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 69.74,
+      "zeny_pri_narozeni": 76.94,
+      "muzi_ve_65": 12.5,
+      "zeny_ve_65": 16.09
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 70.18,
+      "zeny_pri_narozeni": 77.21,
+      "muzi_ve_65": 12.71,
+      "zeny_ve_65": 16.28
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 70.76,
+      "zeny_pri_narozeni": 77.31,
+      "muzi_ve_65": 13.09,
+      "zeny_ve_65": 16.51
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 71.21,
+      "zeny_pri_narozeni": 77.61,
+      "muzi_ve_65": 13.38,
+      "zeny_ve_65": 16.77
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 71.45,
+      "zeny_pri_narozeni": 78.22,
+      "muzi_ve_65": 13.71,
+      "zeny_ve_65": 17.2
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 71.81,
+      "zeny_pri_narozeni": 78.45,
+      "muzi_ve_65": 13.87,
+      "zeny_ve_65": 17.27
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 72.08,
+      "zeny_pri_narozeni": 78.64,
+      "muzi_ve_65": 13.87,
+      "zeny_ve_65": 17.42
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 72.23,
+      "zeny_pri_narozeni": 78.72,
+      "muzi_ve_65": 14.04,
+      "zeny_ve_65": 17.56
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 72.72,
+      "zeny_pri_narozeni": 78.86,
+      "muzi_ve_65": 14.51,
+      "zeny_ve_65": 17.66
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 72.96,
+      "zeny_pri_narozeni": 79.11,
+      "muzi_ve_65": 14.65,
+      "zeny_ve_65": 17.77
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 72.95,
+      "zeny_pri_narozeni": 79.16,
+      "muzi_ve_65": 14.48,
+      "zeny_ve_65": 17.84
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 73.4,
+      "zeny_pri_narozeni": 79.42,
+      "muzi_ve_65": 14.57,
+      "zeny_ve_65": 18.04
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 73.79,
+      "zeny_pri_narozeni": 79.69,
+      "muzi_ve_65": 14.76,
+      "zeny_ve_65": 18.17
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 73.8,
+      "zeny_pri_narozeni": 79.66,
+      "muzi_ve_65": 14.8,
+      "zeny_ve_65": 18.22
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 74.1,
+      "zeny_pri_narozeni": 79.81,
+      "muzi_ve_65": 14.95,
+      "zeny_ve_65": 18.46
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 74.19,
+      "zeny_pri_narozeni": 79.99,
+      "muzi_ve_65": 15.05,
+      "zeny_ve_65": 18.5
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 74.38,
+      "zeny_pri_narozeni": 80.18,
+      "muzi_ve_65": 15.19,
+      "zeny_ve_65": 18.57
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 73.93,
+      "zeny_pri_narozeni": 79.88,
+      "muzi_ve_65": 14.68,
+      "zeny_ve_65": 18.21
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 72.7,
+      "zeny_pri_narozeni": 78.98,
+      "muzi_ve_65": 13.7,
+      "zeny_ve_65": 17.6
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 73.1,
+      "zeny_pri_narozeni": 79.19,
+      "muzi_ve_65": 14.1,
+      "zeny_ve_65": 17.93
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 74.55,
+      "zeny_pri_narozeni": 80.38,
+      "muzi_ve_65": 15.25,
+      "zeny_ve_65": 18.71
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 75.01,
+      "zeny_pri_narozeni": 80.91,
+      "muzi_ve_65": 15.51,
+      "zeny_ve_65": 19.07
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 75.39,
+      "zeny_pri_narozeni": 81.01,
+      "muzi_ve_65": 15.71,
+      "zeny_ve_65": 19.34
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 71.43,
+      "zeny_pri_narozeni": 78.26,
+      "muzi_ve_65": 13.46,
+      "zeny_ve_65": 16.97
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 71.61,
+      "zeny_pri_narozeni": 78.2,
+      "muzi_ve_65": 13.59,
+      "zeny_ve_65": 16.97
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.2,
+      "zeny_pri_narozeni": 78.54,
+      "muzi_ve_65": 13.94,
+      "zeny_ve_65": 17.33
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 72.57,
+      "zeny_pri_narozeni": 78.99,
+      "muzi_ve_65": 14.18,
+      "zeny_ve_65": 17.68
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.02,
+      "zeny_pri_narozeni": 79.66,
+      "muzi_ve_65": 14.61,
+      "zeny_ve_65": 18.04
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.13,
+      "zeny_pri_narozeni": 79.76,
+      "muzi_ve_65": 14.69,
+      "zeny_ve_65": 18.36
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 73.19,
+      "zeny_pri_narozeni": 79.91,
+      "muzi_ve_65": 14.8,
+      "zeny_ve_65": 18.55
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 73.72,
+      "zeny_pri_narozeni": 80.16,
+      "muzi_ve_65": 15.01,
+      "zeny_ve_65": 18.37
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.31,
+      "zeny_pri_narozeni": 80.3,
+      "muzi_ve_65": 15.29,
+      "zeny_ve_65": 18.49
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 74.71,
+      "zeny_pri_narozeni": 80.62,
+      "muzi_ve_65": 15.48,
+      "zeny_ve_65": 18.73
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.94,
+      "zeny_pri_narozeni": 80.77,
+      "muzi_ve_65": 15.46,
+      "zeny_ve_65": 18.89
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 74.93,
+      "zeny_pri_narozeni": 81.04,
+      "muzi_ve_65": 15.43,
+      "zeny_ve_65": 19.06
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.19,
+      "zeny_pri_narozeni": 81.45,
+      "muzi_ve_65": 15.75,
+      "zeny_ve_65": 19.3
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 75.44,
+      "zeny_pri_narozeni": 81.4,
+      "muzi_ve_65": 15.81,
+      "zeny_ve_65": 19.2
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 75.71,
+      "zeny_pri_narozeni": 81.5,
+      "muzi_ve_65": 15.81,
+      "zeny_ve_65": 19.35
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 75.67,
+      "zeny_pri_narozeni": 81.69,
+      "muzi_ve_65": 15.86,
+      "zeny_ve_65": 19.5
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 75.45,
+      "zeny_pri_narozeni": 81.66,
+      "muzi_ve_65": 15.79,
+      "zeny_ve_65": 19.41
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.14,
+      "zeny_pri_narozeni": 81.72,
+      "muzi_ve_65": 15.96,
+      "zeny_ve_65": 19.65
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.03,
+      "zeny_pri_narozeni": 81.54,
+      "muzi_ve_65": 15.67,
+      "zeny_ve_65": 19.39
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 74.66,
+      "zeny_pri_narozeni": 80.75,
+      "muzi_ve_65": 14.71,
+      "zeny_ve_65": 18.66
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 74.88,
+      "zeny_pri_narozeni": 81.02,
+      "muzi_ve_65": 14.93,
+      "zeny_ve_65": 18.86
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.19,
+      "zeny_pri_narozeni": 82.29,
+      "muzi_ve_65": 16.08,
+      "zeny_ve_65": 19.95
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 76.67,
+      "zeny_pri_narozeni": 82.75,
+      "muzi_ve_65": 16.48,
+      "zeny_ve_65": 20.31
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.05,
+      "zeny_pri_narozeni": 82.96,
+      "muzi_ve_65": 16.77,
+      "zeny_ve_65": 20.38
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 73.09,
+      "zeny_pri_narozeni": 79.14,
+      "muzi_ve_65": 14.22,
+      "zeny_ve_65": 17.55
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 73.07,
+      "zeny_pri_narozeni": 79.06,
+      "muzi_ve_65": 14.29,
+      "zeny_ve_65": 17.53
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 73.23,
+      "zeny_pri_narozeni": 79.2,
+      "muzi_ve_65": 14.45,
+      "zeny_ve_65": 17.66
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 73.89,
+      "zeny_pri_narozeni": 79.83,
+      "muzi_ve_65": 14.85,
+      "zeny_ve_65": 17.97
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 74.4,
+      "zeny_pri_narozeni": 80.01,
+      "muzi_ve_65": 15.01,
+      "zeny_ve_65": 18.03
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 74.67,
+      "zeny_pri_narozeni": 80.1,
+      "muzi_ve_65": 15.22,
+      "zeny_ve_65": 18.19
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 75.08,
+      "zeny_pri_narozeni": 80.52,
+      "muzi_ve_65": 15.59,
+      "zeny_ve_65": 18.51
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 75.09,
+      "zeny_pri_narozeni": 80.68,
+      "muzi_ve_65": 15.48,
+      "zeny_ve_65": 18.64
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 75.18,
+      "zeny_pri_narozeni": 80.91,
+      "muzi_ve_65": 15.44,
+      "zeny_ve_65": 18.9
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 75.44,
+      "zeny_pri_narozeni": 81.32,
+      "muzi_ve_65": 15.66,
+      "zeny_ve_65": 19.16
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 75.61,
+      "zeny_pri_narozeni": 81.37,
+      "muzi_ve_65": 15.78,
+      "zeny_ve_65": 19.09
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.89,
+      "zeny_pri_narozeni": 81.42,
+      "muzi_ve_65": 15.81,
+      "zeny_ve_65": 19.12
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 76.22,
+      "zeny_pri_narozeni": 81.93,
+      "muzi_ve_65": 16.14,
+      "zeny_ve_65": 19.4
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 76.46,
+      "zeny_pri_narozeni": 82.16,
+      "muzi_ve_65": 16.4,
+      "zeny_ve_65": 19.72
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76.77,
+      "zeny_pri_narozeni": 82.02,
+      "muzi_ve_65": 16.48,
+      "zeny_ve_65": 19.84
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 77.19,
+      "zeny_pri_narozeni": 82.39,
+      "muzi_ve_65": 16.74,
+      "zeny_ve_65": 20.04
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 77.23,
+      "zeny_pri_narozeni": 82.6,
+      "muzi_ve_65": 16.71,
+      "zeny_ve_65": 20.08
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 77.16,
+      "zeny_pri_narozeni": 82.47,
+      "muzi_ve_65": 16.72,
+      "zeny_ve_65": 20.18
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.84,
+      "zeny_pri_narozeni": 82.42,
+      "muzi_ve_65": 16.3,
+      "zeny_ve_65": 20.14
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.47,
+      "zeny_pri_narozeni": 81.53,
+      "muzi_ve_65": 15.22,
+      "zeny_ve_65": 19.36
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.75,
+      "zeny_pri_narozeni": 81.64,
+      "muzi_ve_65": 15.74,
+      "zeny_ve_65": 19.62
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 77.71,
+      "zeny_pri_narozeni": 82.54,
+      "muzi_ve_65": 17,
+      "zeny_ve_65": 20.44
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 78.22,
+      "zeny_pri_narozeni": 83.07,
+      "muzi_ve_65": 17.43,
+      "zeny_ve_65": 20.79
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 78.14,
+      "zeny_pri_narozeni": 83.43,
+      "muzi_ve_65": 17.72,
+      "zeny_ve_65": 21.01
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.9,
+      "zeny_pri_narozeni": 78.91,
+      "muzi_ve_65": 14.26,
+      "zeny_ve_65": 17.35
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.71,
+      "zeny_pri_narozeni": 78.77,
+      "muzi_ve_65": 14.14,
+      "zeny_ve_65": 17.29
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.91,
+      "zeny_pri_narozeni": 79,
+      "muzi_ve_65": 14.32,
+      "zeny_ve_65": 17.48
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 73.11,
+      "zeny_pri_narozeni": 79.72,
+      "muzi_ve_65": 14.48,
+      "zeny_ve_65": 17.91
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.41,
+      "zeny_pri_narozeni": 80.01,
+      "muzi_ve_65": 14.65,
+      "zeny_ve_65": 18.13
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.83,
+      "zeny_pri_narozeni": 79.99,
+      "muzi_ve_65": 14.93,
+      "zeny_ve_65": 18.17
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 74.31,
+      "zeny_pri_narozeni": 80.18,
+      "muzi_ve_65": 15.36,
+      "zeny_ve_65": 18.23
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.74,
+      "zeny_pri_narozeni": 80.67,
+      "muzi_ve_65": 15.64,
+      "zeny_ve_65": 18.61
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.68,
+      "zeny_pri_narozeni": 80.77,
+      "muzi_ve_65": 15.48,
+      "zeny_ve_65": 18.75
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 74.73,
+      "zeny_pri_narozeni": 80.5,
+      "muzi_ve_65": 15.45,
+      "zeny_ve_65": 18.62
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.85,
+      "zeny_pri_narozeni": 80.81,
+      "muzi_ve_65": 15.63,
+      "zeny_ve_65": 18.75
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.17,
+      "zeny_pri_narozeni": 81.12,
+      "muzi_ve_65": 15.8,
+      "zeny_ve_65": 18.91
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.91,
+      "zeny_pri_narozeni": 81.63,
+      "muzi_ve_65": 15.98,
+      "zeny_ve_65": 19.38
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 76.23,
+      "zeny_pri_narozeni": 82.06,
+      "muzi_ve_65": 15.98,
+      "zeny_ve_65": 19.67
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76.33,
+      "zeny_pri_narozeni": 82.12,
+      "muzi_ve_65": 16.06,
+      "zeny_ve_65": 19.65
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 76.6,
+      "zeny_pri_narozeni": 82.23,
+      "muzi_ve_65": 16.39,
+      "zeny_ve_65": 19.86
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.53,
+      "zeny_pri_narozeni": 82.26,
+      "muzi_ve_65": 16.52,
+      "zeny_ve_65": 19.83
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.59,
+      "zeny_pri_narozeni": 82.21,
+      "muzi_ve_65": 16.49,
+      "zeny_ve_65": 19.81
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.07,
+      "zeny_pri_narozeni": 81.89,
+      "muzi_ve_65": 15.88,
+      "zeny_ve_65": 19.53
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.06,
+      "zeny_pri_narozeni": 80.98,
+      "muzi_ve_65": 14.97,
+      "zeny_ve_65": 18.9
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.6,
+      "zeny_pri_narozeni": 81.23,
+      "muzi_ve_65": 15.33,
+      "zeny_ve_65": 19.16
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.88,
+      "zeny_pri_narozeni": 82.75,
+      "muzi_ve_65": 16.54,
+      "zeny_ve_65": 20.12
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.39,
+      "zeny_pri_narozeni": 83.44,
+      "muzi_ve_65": 17.09,
+      "zeny_ve_65": 20.77
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.62,
+      "zeny_pri_narozeni": 83.37,
+      "muzi_ve_65": 17.33,
+      "zeny_ve_65": 21.04
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.92,
+      "zeny_pri_narozeni": 79.15,
+      "muzi_ve_65": 14.3,
+      "zeny_ve_65": 17.44
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.82,
+      "zeny_pri_narozeni": 79.25,
+      "muzi_ve_65": 14.26,
+      "zeny_ve_65": 17.51
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 73.25,
+      "zeny_pri_narozeni": 79.63,
+      "muzi_ve_65": 14.4,
+      "zeny_ve_65": 17.69
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 73.44,
+      "zeny_pri_narozeni": 79.72,
+      "muzi_ve_65": 14.51,
+      "zeny_ve_65": 17.85
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.78,
+      "zeny_pri_narozeni": 80.23,
+      "muzi_ve_65": 14.68,
+      "zeny_ve_65": 18.25
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 74.33,
+      "zeny_pri_narozeni": 81.11,
+      "muzi_ve_65": 15.07,
+      "zeny_ve_65": 18.77
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 74.54,
+      "zeny_pri_narozeni": 81.22,
+      "muzi_ve_65": 15.36,
+      "zeny_ve_65": 18.89
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.9,
+      "zeny_pri_narozeni": 81.14,
+      "muzi_ve_65": 15.54,
+      "zeny_ve_65": 18.9
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 75.07,
+      "zeny_pri_narozeni": 81.21,
+      "muzi_ve_65": 15.44,
+      "zeny_ve_65": 18.85
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 75.39,
+      "zeny_pri_narozeni": 81.43,
+      "muzi_ve_65": 15.73,
+      "zeny_ve_65": 19.17
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 75.49,
+      "zeny_pri_narozeni": 81.41,
+      "muzi_ve_65": 15.75,
+      "zeny_ve_65": 19.26
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.81,
+      "zeny_pri_narozeni": 81.76,
+      "muzi_ve_65": 15.66,
+      "zeny_ve_65": 19.33
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 76.2,
+      "zeny_pri_narozeni": 82.46,
+      "muzi_ve_65": 15.99,
+      "zeny_ve_65": 19.93
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 76.5,
+      "zeny_pri_narozeni": 82.56,
+      "muzi_ve_65": 16.23,
+      "zeny_ve_65": 20.03
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 77.04,
+      "zeny_pri_narozeni": 82.44,
+      "muzi_ve_65": 16.54,
+      "zeny_ve_65": 19.98
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 77,
+      "zeny_pri_narozeni": 82.75,
+      "muzi_ve_65": 16.62,
+      "zeny_ve_65": 20.18
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.91,
+      "zeny_pri_narozeni": 82.96,
+      "muzi_ve_65": 16.49,
+      "zeny_ve_65": 20.32
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.72,
+      "zeny_pri_narozeni": 82.72,
+      "muzi_ve_65": 16.41,
+      "zeny_ve_65": 20.16
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 75.88,
+      "zeny_pri_narozeni": 82.3,
+      "muzi_ve_65": 15.72,
+      "zeny_ve_65": 19.6
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.56,
+      "zeny_pri_narozeni": 81.68,
+      "muzi_ve_65": 15.24,
+      "zeny_ve_65": 19.15
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 76.23,
+      "zeny_pri_narozeni": 81.93,
+      "muzi_ve_65": 15.82,
+      "zeny_ve_65": 19.52
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 77.28,
+      "zeny_pri_narozeni": 82.88,
+      "muzi_ve_65": 16.67,
+      "zeny_ve_65": 20.25
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.84,
+      "zeny_pri_narozeni": 83.34,
+      "muzi_ve_65": 17.16,
+      "zeny_ve_65": 20.74
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.92,
+      "zeny_pri_narozeni": 83.81,
+      "muzi_ve_65": 17.32,
+      "zeny_ve_65": 21.16
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.59,
+      "zeny_pri_narozeni": 79.32,
+      "muzi_ve_65": 14.24,
+      "zeny_ve_65": 17.85
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.57,
+      "zeny_pri_narozeni": 79.4,
+      "muzi_ve_65": 14.21,
+      "zeny_ve_65": 17.86
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.95,
+      "zeny_pri_narozeni": 79.7,
+      "muzi_ve_65": 14.43,
+      "zeny_ve_65": 18.04
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 73.1,
+      "zeny_pri_narozeni": 79.94,
+      "muzi_ve_65": 14.56,
+      "zeny_ve_65": 18.28
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.24,
+      "zeny_pri_narozeni": 80.24,
+      "muzi_ve_65": 14.8,
+      "zeny_ve_65": 18.48
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.57,
+      "zeny_pri_narozeni": 80.54,
+      "muzi_ve_65": 15.12,
+      "zeny_ve_65": 18.63
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 74.18,
+      "zeny_pri_narozeni": 80.84,
+      "muzi_ve_65": 15.41,
+      "zeny_ve_65": 18.88
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 74.55,
+      "zeny_pri_narozeni": 81.13,
+      "muzi_ve_65": 15.57,
+      "zeny_ve_65": 19.12
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 74.8,
+      "zeny_pri_narozeni": 81.15,
+      "muzi_ve_65": 15.72,
+      "zeny_ve_65": 19.11
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 75.15,
+      "zeny_pri_narozeni": 81.52,
+      "muzi_ve_65": 15.87,
+      "zeny_ve_65": 19.4
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 75.34,
+      "zeny_pri_narozeni": 81.83,
+      "muzi_ve_65": 15.91,
+      "zeny_ve_65": 19.63
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 75.5,
+      "zeny_pri_narozeni": 81.96,
+      "muzi_ve_65": 16.03,
+      "zeny_ve_65": 19.76
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.95,
+      "zeny_pri_narozeni": 82.28,
+      "muzi_ve_65": 16.28,
+      "zeny_ve_65": 20.14
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 76.26,
+      "zeny_pri_narozeni": 82.39,
+      "muzi_ve_65": 16.27,
+      "zeny_ve_65": 20.11
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 76.4,
+      "zeny_pri_narozeni": 82.42,
+      "muzi_ve_65": 16.3,
+      "zeny_ve_65": 20.08
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 76.45,
+      "zeny_pri_narozeni": 82.69,
+      "muzi_ve_65": 16.35,
+      "zeny_ve_65": 20.32
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 76.33,
+      "zeny_pri_narozeni": 82.72,
+      "muzi_ve_65": 16.3,
+      "zeny_ve_65": 20.3
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 76.6,
+      "zeny_pri_narozeni": 82.83,
+      "muzi_ve_65": 16.48,
+      "zeny_ve_65": 20.5
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 76.34,
+      "zeny_pri_narozeni": 82.39,
+      "muzi_ve_65": 16.16,
+      "zeny_ve_65": 20.13
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 75.27,
+      "zeny_pri_narozeni": 81.59,
+      "muzi_ve_65": 15.28,
+      "zeny_ve_65": 19.44
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 75.59,
+      "zeny_pri_narozeni": 81.95,
+      "muzi_ve_65": 15.62,
+      "zeny_ve_65": 19.67
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 77.04,
+      "zeny_pri_narozeni": 83.09,
+      "muzi_ve_65": 16.77,
+      "zeny_ve_65": 20.53
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 77.55,
+      "zeny_pri_narozeni": 83.67,
+      "muzi_ve_65": 17.18,
+      "zeny_ve_65": 21.13
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.9,
+      "zeny_pri_narozeni": 83.49,
+      "muzi_ve_65": 17.42,
+      "zeny_ve_65": 21.09
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 71.63,
+      "zeny_pri_narozeni": 78.71,
+      "muzi_ve_65": 13.92,
+      "zeny_ve_65": 17.54
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.11,
+      "zeny_pri_narozeni": 79.01,
+      "muzi_ve_65": 13.98,
+      "zeny_ve_65": 17.66
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 72.65,
+      "zeny_pri_narozeni": 79.35,
+      "muzi_ve_65": 14.42,
+      "zeny_ve_65": 17.82
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 72.98,
+      "zeny_pri_narozeni": 79.55,
+      "muzi_ve_65": 14.7,
+      "zeny_ve_65": 17.97
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 73.25,
+      "zeny_pri_narozeni": 79.83,
+      "muzi_ve_65": 14.91,
+      "zeny_ve_65": 18.32
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.37,
+      "zeny_pri_narozeni": 80.25,
+      "muzi_ve_65": 15.14,
+      "zeny_ve_65": 18.75
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 73.66,
+      "zeny_pri_narozeni": 80.29,
+      "muzi_ve_65": 15.31,
+      "zeny_ve_65": 18.92
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 73.84,
+      "zeny_pri_narozeni": 80.11,
+      "muzi_ve_65": 15.51,
+      "zeny_ve_65": 18.71
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 73.9,
+      "zeny_pri_narozeni": 80.33,
+      "muzi_ve_65": 15.4,
+      "zeny_ve_65": 18.62
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 74.21,
+      "zeny_pri_narozeni": 80.8,
+      "muzi_ve_65": 15.45,
+      "zeny_ve_65": 18.94
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.41,
+      "zeny_pri_narozeni": 81.07,
+      "muzi_ve_65": 15.52,
+      "zeny_ve_65": 19.23
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 74.38,
+      "zeny_pri_narozeni": 81.2,
+      "muzi_ve_65": 15.46,
+      "zeny_ve_65": 19.44
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 74.81,
+      "zeny_pri_narozeni": 81.78,
+      "muzi_ve_65": 15.57,
+      "zeny_ve_65": 19.81
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 75.1,
+      "zeny_pri_narozeni": 81.75,
+      "muzi_ve_65": 15.57,
+      "zeny_ve_65": 19.77
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 75.19,
+      "zeny_pri_narozeni": 81.46,
+      "muzi_ve_65": 15.8,
+      "zeny_ve_65": 19.59
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 75.45,
+      "zeny_pri_narozeni": 81.79,
+      "muzi_ve_65": 16.05,
+      "zeny_ve_65": 19.72
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 75.56,
+      "zeny_pri_narozeni": 81.88,
+      "muzi_ve_65": 16.1,
+      "zeny_ve_65": 19.86
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 75.71,
+      "zeny_pri_narozeni": 82.07,
+      "muzi_ve_65": 16.26,
+      "zeny_ve_65": 20.13
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 75.08,
+      "zeny_pri_narozeni": 81.71,
+      "muzi_ve_65": 15.63,
+      "zeny_ve_65": 19.74
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 74.09,
+      "zeny_pri_narozeni": 81.02,
+      "muzi_ve_65": 14.85,
+      "zeny_ve_65": 19.09
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 74.73,
+      "zeny_pri_narozeni": 81.24,
+      "muzi_ve_65": 15.36,
+      "zeny_ve_65": 19.34
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.09,
+      "zeny_pri_narozeni": 82.35,
+      "muzi_ve_65": 16.29,
+      "zeny_ve_65": 20.3
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 76.52,
+      "zeny_pri_narozeni": 83,
+      "muzi_ve_65": 16.71,
+      "zeny_ve_65": 20.83
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 76.82,
+      "zeny_pri_narozeni": 83.02,
+      "muzi_ve_65": 17.03,
+      "zeny_ve_65": 20.95
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 72.09,
+      "zeny_pri_narozeni": 79.23,
+      "muzi_ve_65": 14.25,
+      "zeny_ve_65": 17.63
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 72.07,
+      "zeny_pri_narozeni": 79.2,
+      "muzi_ve_65": 14.16,
+      "zeny_ve_65": 17.71
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 71.92,
+      "zeny_pri_narozeni": 79.65,
+      "muzi_ve_65": 14.23,
+      "zeny_ve_65": 17.9
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 72.04,
+      "zeny_pri_narozeni": 79.87,
+      "muzi_ve_65": 14.38,
+      "zeny_ve_65": 18.19
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 72.64,
+      "zeny_pri_narozeni": 79.94,
+      "muzi_ve_65": 14.45,
+      "zeny_ve_65": 18.39
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 73.37,
+      "zeny_pri_narozeni": 80.33,
+      "muzi_ve_65": 14.96,
+      "zeny_ve_65": 18.62
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 73.41,
+      "zeny_pri_narozeni": 80.64,
+      "muzi_ve_65": 15.19,
+      "zeny_ve_65": 18.9
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 73.45,
+      "zeny_pri_narozeni": 80.86,
+      "muzi_ve_65": 15.1,
+      "zeny_ve_65": 19.01
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 73.65,
+      "zeny_pri_narozeni": 81.07,
+      "muzi_ve_65": 15.24,
+      "zeny_ve_65": 19.03
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 73.85,
+      "zeny_pri_narozeni": 81.44,
+      "muzi_ve_65": 15.31,
+      "zeny_ve_65": 19.37
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 74.31,
+      "zeny_pri_narozeni": 81.54,
+      "muzi_ve_65": 15.37,
+      "zeny_ve_65": 19.48
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 74.67,
+      "zeny_pri_narozeni": 81.52,
+      "muzi_ve_65": 15.46,
+      "zeny_ve_65": 19.4
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 75.01,
+      "zeny_pri_narozeni": 81.49,
+      "muzi_ve_65": 15.61,
+      "zeny_ve_65": 19.57
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 75.35,
+      "zeny_pri_narozeni": 81.8,
+      "muzi_ve_65": 15.71,
+      "zeny_ve_65": 19.74
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 75.38,
+      "zeny_pri_narozeni": 82.22,
+      "muzi_ve_65": 15.88,
+      "zeny_ve_65": 19.87
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 75.54,
+      "zeny_pri_narozeni": 82.27,
+      "muzi_ve_65": 16.23,
+      "zeny_ve_65": 19.97
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 75.77,
+      "zeny_pri_narozeni": 82.39,
+      "muzi_ve_65": 16.24,
+      "zeny_ve_65": 20.13
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 75.85,
+      "zeny_pri_narozeni": 82.64,
+      "muzi_ve_65": 16.19,
+      "zeny_ve_65": 20.54
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 75.1,
+      "zeny_pri_narozeni": 81.93,
+      "muzi_ve_65": 15.45,
+      "zeny_ve_65": 19.9
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 74.15,
+      "zeny_pri_narozeni": 81.22,
+      "muzi_ve_65": 14.7,
+      "zeny_ve_65": 19.14
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 74.98,
+      "zeny_pri_narozeni": 81.81,
+      "muzi_ve_65": 15.38,
+      "zeny_ve_65": 19.7
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 76.54,
+      "zeny_pri_narozeni": 82.97,
+      "muzi_ve_65": 16.57,
+      "zeny_ve_65": 20.83
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 76.85,
+      "zeny_pri_narozeni": 83.38,
+      "muzi_ve_65": 17.05,
+      "zeny_ve_65": 21.13
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 77.27,
+      "zeny_pri_narozeni": 83.87,
+      "muzi_ve_65": 17.23,
+      "zeny_ve_65": 21.32
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2001-2002",
+      "muzi_pri_narozeni": 70.61,
+      "zeny_pri_narozeni": 78.06,
+      "muzi_ve_65": 13.28,
+      "zeny_ve_65": 17.04
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2002-2003",
+      "muzi_pri_narozeni": 70.66,
+      "zeny_pri_narozeni": 78.16,
+      "muzi_ve_65": 13.26,
+      "zeny_ve_65": 17.18
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2003-2004",
+      "muzi_pri_narozeni": 70.85,
+      "zeny_pri_narozeni": 78.36,
+      "muzi_ve_65": 13.41,
+      "zeny_ve_65": 17.39
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2004-2005",
+      "muzi_pri_narozeni": 71.34,
+      "zeny_pri_narozeni": 78.6,
+      "muzi_ve_65": 13.71,
+      "zeny_ve_65": 17.45
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2005-2006",
+      "muzi_pri_narozeni": 71.87,
+      "zeny_pri_narozeni": 78.92,
+      "muzi_ve_65": 14.05,
+      "zeny_ve_65": 17.75
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2006-2007",
+      "muzi_pri_narozeni": 72.22,
+      "zeny_pri_narozeni": 79.32,
+      "muzi_ve_65": 14.25,
+      "zeny_ve_65": 18.06
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2007-2008",
+      "muzi_pri_narozeni": 72.25,
+      "zeny_pri_narozeni": 79.5,
+      "muzi_ve_65": 14.32,
+      "zeny_ve_65": 18.17
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2008-2009",
+      "muzi_pri_narozeni": 72.47,
+      "zeny_pri_narozeni": 79.52,
+      "muzi_ve_65": 14.38,
+      "zeny_ve_65": 18.2
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2009-2010",
+      "muzi_pri_narozeni": 72.68,
+      "zeny_pri_narozeni": 79.74,
+      "muzi_ve_65": 14.44,
+      "zeny_ve_65": 18.27
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2010-2011",
+      "muzi_pri_narozeni": 72.79,
+      "zeny_pri_narozeni": 79.92,
+      "muzi_ve_65": 14.52,
+      "zeny_ve_65": 18.38
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2011-2012",
+      "muzi_pri_narozeni": 73.27,
+      "zeny_pri_narozeni": 79.95,
+      "muzi_ve_65": 14.76,
+      "zeny_ve_65": 18.51
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2012-2013",
+      "muzi_pri_narozeni": 73.69,
+      "zeny_pri_narozeni": 80.11,
+      "muzi_ve_65": 14.95,
+      "zeny_ve_65": 18.68
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2013-2014",
+      "muzi_pri_narozeni": 73.92,
+      "zeny_pri_narozeni": 80.51,
+      "muzi_ve_65": 15.03,
+      "zeny_ve_65": 18.82
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2014-2015",
+      "muzi_pri_narozeni": 74.07,
+      "zeny_pri_narozeni": 80.83,
+      "muzi_ve_65": 15.11,
+      "zeny_ve_65": 18.94
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2015-2016",
+      "muzi_pri_narozeni": 74.23,
+      "zeny_pri_narozeni": 81.02,
+      "muzi_ve_65": 15.25,
+      "zeny_ve_65": 19.14
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2016-2017",
+      "muzi_pri_narozeni": 74.46,
+      "zeny_pri_narozeni": 81.13,
+      "muzi_ve_65": 15.43,
+      "zeny_ve_65": 19.27
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2017-2018",
+      "muzi_pri_narozeni": 74.53,
+      "zeny_pri_narozeni": 81.05,
+      "muzi_ve_65": 15.45,
+      "zeny_ve_65": 19.19
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2018-2019",
+      "muzi_pri_narozeni": 74.55,
+      "zeny_pri_narozeni": 81.19,
+      "muzi_ve_65": 15.52,
+      "zeny_ve_65": 19.39
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2019-2020",
+      "muzi_pri_narozeni": 73.85,
+      "zeny_pri_narozeni": 80.9,
+      "muzi_ve_65": 14.85,
+      "zeny_ve_65": 19.15
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2020-2021",
+      "muzi_pri_narozeni": 72.76,
+      "zeny_pri_narozeni": 80.07,
+      "muzi_ve_65": 13.98,
+      "zeny_ve_65": 18.38
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2021-2022",
+      "muzi_pri_narozeni": 73.25,
+      "zeny_pri_narozeni": 80.28,
+      "muzi_ve_65": 14.46,
+      "zeny_ve_65": 18.63
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2022-2023",
+      "muzi_pri_narozeni": 74.84,
+      "zeny_pri_narozeni": 81.44,
+      "muzi_ve_65": 15.67,
+      "zeny_ve_65": 19.64
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2023-2024",
+      "muzi_pri_narozeni": 75.41,
+      "zeny_pri_narozeni": 81.86,
+      "muzi_ve_65": 16.25,
+      "zeny_ve_65": 20.02
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "obdobi": "2024-2025",
+      "muzi_pri_narozeni": 75.81,
+      "zeny_pri_narozeni": 82.22,
+      "muzi_ve_65": 16.43,
+      "zeny_ve_65": 20.18
+    }
+  ],
+  "meta": {
+    "title": "Naděje dožití podle krajů Česka (2001–2025) - Free Download",
+    "description": "Naděje dožití mužů a žen při narození a ve věku 65 let v jednotlivých krajích Česka za dvouletá období 2001–2002 až 2024–2025 (v letech) podle úmrtnostních tabulek Českého statistického úřadu. Contains 336 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Naděje dožití podle krajů Česka (2001–2025) | ListBase",
+    "seo_description": "Download Naděje dožití podle krajů Česka (2001–2025) — 336 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 336 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/OBY04BHVDK"
+    ]
+  }
+}
