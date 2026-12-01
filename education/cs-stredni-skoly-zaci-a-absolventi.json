@@ -1,0 +1,1064 @@
+{
+  "id": "cs-stredni-skoly-zaci-a-absolventi",
+  "name": "Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia",
+  "title": "Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia",
+  "description": "Počty škol, žáků, nově přijatých žáků do 1. ročníku a absolventů středních škol (bez konzervatoří) v Česku podle druhu studia (gymnázia, obory s maturitou, s výučním listem, nástavbové studium) za školní roky 2005/2006 až 2025/2026, podle Českého statistického úřadu.",
+  "category": "education",
+  "source": "https://data.csu.gov.cz/opendata/sady/VZD07",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/VZD07",
+  "updated": "2026-12",
+  "record_count": 126,
+  "columns": [
+    {
+      "key": "skolni_rok",
+      "label": "Skolni Rok",
+      "type": "string"
+    },
+    {
+      "key": "druh_studia",
+      "label": "Druh Studia",
+      "type": "string"
+    },
+    {
+      "key": "skoly",
+      "label": "Skoly",
+      "type": "number"
+    },
+    {
+      "key": "zaci",
+      "label": "Zaci",
+      "type": "number"
+    },
+    {
+      "key": "nove_prijati_do_1_rocniku",
+      "label": "Nove Prijati Do 1 Rocniku",
+      "type": "number"
+    },
+    {
+      "key": "absolventi",
+      "label": "Absolventi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Celkem",
+      "skoly": 2004,
+      "zaci": 577605,
+      "nove_prijati_do_1_rocniku": 162804,
+      "absolventi": 132644
+    },
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 124,
+      "zaci": 2381,
+      "nove_prijati_do_1_rocniku": 1290,
+      "absolventi": 741
+    },
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 723,
+      "zaci": 136503,
+      "nove_prijati_do_1_rocniku": 46994,
+      "absolventi": 39003
+    },
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 1066,
+      "zaci": 248659,
+      "nove_prijati_do_1_rocniku": 65336,
+      "absolventi": 54558
+    },
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 354,
+      "zaci": 144605,
+      "nove_prijati_do_1_rocniku": 27538,
+      "absolventi": 24160
+    },
+    {
+      "skolni_rok": "2005/2006",
+      "druh_studia": "Nástavbové studium",
+      "skoly": "",
+      "zaci": "",
+      "nove_prijati_do_1_rocniku": "",
+      "absolventi": 14182
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Celkem",
+      "skoly": 1482,
+      "zaci": 576585,
+      "nove_prijati_do_1_rocniku": 166019,
+      "absolventi": 130282
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 109,
+      "zaci": 1988,
+      "nove_prijati_do_1_rocniku": 982,
+      "absolventi": 676
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 562,
+      "zaci": 130847,
+      "nove_prijati_do_1_rocniku": 46003,
+      "absolventi": 36295
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 923,
+      "zaci": 254156,
+      "nove_prijati_do_1_rocniku": 70339,
+      "absolventi": 54929
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 361,
+      "zaci": 146354,
+      "nove_prijati_do_1_rocniku": 27740,
+      "absolventi": 24351
+    },
+    {
+      "skolni_rok": "2006/2007",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 442,
+      "zaci": 43240,
+      "nove_prijati_do_1_rocniku": 20955,
+      "absolventi": 14031
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Celkem",
+      "skoly": 1447,
+      "zaci": 569267,
+      "nove_prijati_do_1_rocniku": 160978,
+      "absolventi": 125493
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 106,
+      "zaci": 1749,
+      "nove_prijati_do_1_rocniku": 911,
+      "absolventi": 616
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 548,
+      "zaci": 123550,
+      "nove_prijati_do_1_rocniku": 42619,
+      "absolventi": 34003
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 914,
+      "zaci": 254105,
+      "nove_prijati_do_1_rocniku": 68299,
+      "absolventi": 54086
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 373,
+      "zaci": 146370,
+      "nove_prijati_do_1_rocniku": 26738,
+      "absolventi": 24445
+    },
+    {
+      "skolni_rok": "2007/2008",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 438,
+      "zaci": 43493,
+      "nove_prijati_do_1_rocniku": 22411,
+      "absolventi": 12343
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Celkem",
+      "skoly": 1438,
+      "zaci": 564326,
+      "nove_prijati_do_1_rocniku": 158824,
+      "absolventi": 123151
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 111,
+      "zaci": 1795,
+      "nove_prijati_do_1_rocniku": 949,
+      "absolventi": 540
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 541,
+      "zaci": 116401,
+      "nove_prijati_do_1_rocniku": 40429,
+      "absolventi": 31552
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 916,
+      "zaci": 255050,
+      "nove_prijati_do_1_rocniku": 68173,
+      "absolventi": 53619
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 377,
+      "zaci": 146021,
+      "nove_prijati_do_1_rocniku": 26544,
+      "absolventi": 24701
+    },
+    {
+      "skolni_rok": "2008/2009",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 443,
+      "zaci": 45059,
+      "nove_prijati_do_1_rocniku": 22729,
+      "absolventi": 12739
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Celkem",
+      "skoly": 1433,
+      "zaci": 556260,
+      "nove_prijati_do_1_rocniku": 153897,
+      "absolventi": 116446
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 115,
+      "zaci": 1917,
+      "nove_prijati_do_1_rocniku": 1010,
+      "absolventi": 498
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 539,
+      "zaci": 113609,
+      "nove_prijati_do_1_rocniku": 40429,
+      "absolventi": 27881
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 916,
+      "zaci": 252363,
+      "nove_prijati_do_1_rocniku": 65202,
+      "absolventi": 51876
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 379,
+      "zaci": 143851,
+      "nove_prijati_do_1_rocniku": 25256,
+      "absolventi": 24381
+    },
+    {
+      "skolni_rok": "2009/2010",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 430,
+      "zaci": 44520,
+      "nove_prijati_do_1_rocniku": 22000,
+      "absolventi": 11810
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Celkem",
+      "skoly": 1423,
+      "zaci": 532918,
+      "nove_prijati_do_1_rocniku": 138874,
+      "absolventi": 109514
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 123,
+      "zaci": 2107,
+      "nove_prijati_do_1_rocniku": 1097,
+      "absolventi": 576
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 533,
+      "zaci": 108529,
+      "nove_prijati_do_1_rocniku": 35985,
+      "absolventi": 28493
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 909,
+      "zaci": 240009,
+      "nove_prijati_do_1_rocniku": 56995,
+      "absolventi": 47462
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 372,
+      "zaci": 139066,
+      "nove_prijati_do_1_rocniku": 23677,
+      "absolventi": 24010
+    },
+    {
+      "skolni_rok": "2010/2011",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 431,
+      "zaci": 43207,
+      "nove_prijati_do_1_rocniku": 21120,
+      "absolventi": 8973
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Celkem",
+      "skoly": 1393,
+      "zaci": 501220,
+      "nove_prijati_do_1_rocniku": 128453,
+      "absolventi": 106816
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 126,
+      "zaci": 2053,
+      "nove_prijati_do_1_rocniku": 1027,
+      "absolventi": 650
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 525,
+      "zaci": 103685,
+      "nove_prijati_do_1_rocniku": 34926,
+      "absolventi": 27985
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 882,
+      "zaci": 224035,
+      "nove_prijati_do_1_rocniku": 52643,
+      "absolventi": 46478
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 371,
+      "zaci": 134965,
+      "nove_prijati_do_1_rocniku": 23169,
+      "absolventi": 23964
+    },
+    {
+      "skolni_rok": "2011/2012",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 417,
+      "zaci": 36482,
+      "nove_prijati_do_1_rocniku": 16688,
+      "absolventi": 7739
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Celkem",
+      "skoly": 1347,
+      "zaci": 470754,
+      "nove_prijati_do_1_rocniku": 121583,
+      "absolventi": 101055
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 123,
+      "zaci": 1965,
+      "nove_prijati_do_1_rocniku": 987,
+      "absolventi": 578
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 522,
+      "zaci": 100558,
+      "nove_prijati_do_1_rocniku": 34441,
+      "absolventi": 25433
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 848,
+      "zaci": 207052,
+      "nove_prijati_do_1_rocniku": 49276,
+      "absolventi": 45605
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 369,
+      "zaci": 131013,
+      "nove_prijati_do_1_rocniku": 22940,
+      "absolventi": 22776
+    },
+    {
+      "skolni_rok": "2012/2013",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 400,
+      "zaci": 30166,
+      "nove_prijati_do_1_rocniku": 13939,
+      "absolventi": 6663
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Celkem",
+      "skoly": 1331,
+      "zaci": 448792,
+      "nove_prijati_do_1_rocniku": 120053,
+      "absolventi": 90076
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 124,
+      "zaci": 1965,
+      "nove_prijati_do_1_rocniku": 993,
+      "absolventi": 585
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 523,
+      "zaci": 97491,
+      "nove_prijati_do_1_rocniku": 33129,
+      "absolventi": 24689
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 835,
+      "zaci": 194326,
+      "nove_prijati_do_1_rocniku": 49638,
+      "absolventi": 38496
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 366,
+      "zaci": 128527,
+      "nove_prijati_do_1_rocniku": 23250,
+      "absolventi": 21244
+    },
+    {
+      "skolni_rok": "2013/2014",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 381,
+      "zaci": 26483,
+      "nove_prijati_do_1_rocniku": 13043,
+      "absolventi": 5062
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Celkem",
+      "skoly": 1310,
+      "zaci": 435542,
+      "nove_prijati_do_1_rocniku": 117725,
+      "absolventi": 83822
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 127,
+      "zaci": 2040,
+      "nove_prijati_do_1_rocniku": 842,
+      "absolventi": 583
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 517,
+      "zaci": 94759,
+      "nove_prijati_do_1_rocniku": 33029,
+      "absolventi": 23642
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 811,
+      "zaci": 188319,
+      "nove_prijati_do_1_rocniku": 49673,
+      "absolventi": 35468
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 366,
+      "zaci": 127666,
+      "nove_prijati_do_1_rocniku": 23019,
+      "absolventi": 20591
+    },
+    {
+      "skolni_rok": "2014/2015",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 362,
+      "zaci": 22758,
+      "nove_prijati_do_1_rocniku": 11162,
+      "absolventi": 3538
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Celkem",
+      "skoly": 1304,
+      "zaci": 427107,
+      "nove_prijati_do_1_rocniku": 116077,
+      "absolventi": 78385
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 131,
+      "zaci": 2201,
+      "nove_prijati_do_1_rocniku": 943,
+      "absolventi": 645
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 515,
+      "zaci": 91841,
+      "nove_prijati_do_1_rocniku": 32010,
+      "absolventi": 22095
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 797,
+      "zaci": 184583,
+      "nove_prijati_do_1_rocniku": 49341,
+      "absolventi": 32427
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 362,
+      "zaci": 128045,
+      "nove_prijati_do_1_rocniku": 23586,
+      "absolventi": 20279
+    },
+    {
+      "skolni_rok": "2015/2016",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 354,
+      "zaci": 20437,
+      "nove_prijati_do_1_rocniku": 10197,
+      "absolventi": 2939
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Celkem",
+      "skoly": 1307,
+      "zaci": 424849,
+      "nove_prijati_do_1_rocniku": 115617,
+      "absolventi": 78602
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 140,
+      "zaci": 2404,
+      "nove_prijati_do_1_rocniku": 1098,
+      "absolventi": 614
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 519,
+      "zaci": 89467,
+      "nove_prijati_do_1_rocniku": 31112,
+      "absolventi": 22244
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 795,
+      "zaci": 185006,
+      "nove_prijati_do_1_rocniku": 49733,
+      "absolventi": 32554
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 359,
+      "zaci": 128994,
+      "nove_prijati_do_1_rocniku": 23812,
+      "absolventi": 20466
+    },
+    {
+      "skolni_rok": "2016/2017",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 345,
+      "zaci": 18978,
+      "nove_prijati_do_1_rocniku": 9862,
+      "absolventi": 2724
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Celkem",
+      "skoly": 1308,
+      "zaci": 421535,
+      "nove_prijati_do_1_rocniku": 114041,
+      "absolventi": 78056
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 146,
+      "zaci": 2612,
+      "nove_prijati_do_1_rocniku": 1098,
+      "absolventi": 618
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 517,
+      "zaci": 87437,
+      "nove_prijati_do_1_rocniku": 31376,
+      "absolventi": 21917
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 792,
+      "zaci": 185446,
+      "nove_prijati_do_1_rocniku": 49824,
+      "absolventi": 32651
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 358,
+      "zaci": 129554,
+      "nove_prijati_do_1_rocniku": 23683,
+      "absolventi": 20347
+    },
+    {
+      "skolni_rok": "2017/2018",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 337,
+      "zaci": 16486,
+      "nove_prijati_do_1_rocniku": 8060,
+      "absolventi": 2523
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Celkem",
+      "skoly": 1290,
+      "zaci": 420814,
+      "nove_prijati_do_1_rocniku": 113513,
+      "absolventi": 79477
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 147,
+      "zaci": 2723,
+      "nove_prijati_do_1_rocniku": 1010,
+      "absolventi": 646
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 509,
+      "zaci": 86590,
+      "nove_prijati_do_1_rocniku": 31524,
+      "absolventi": 21331
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 782,
+      "zaci": 186565,
+      "nove_prijati_do_1_rocniku": 50043,
+      "absolventi": 33885
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 355,
+      "zaci": 130133,
+      "nove_prijati_do_1_rocniku": 23641,
+      "absolventi": 21038
+    },
+    {
+      "skolni_rok": "2018/2019",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 316,
+      "zaci": 14803,
+      "nove_prijati_do_1_rocniku": 7295,
+      "absolventi": 2577
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Celkem",
+      "skoly": 1284,
+      "zaci": 423838,
+      "nove_prijati_do_1_rocniku": 116183,
+      "absolventi": 84462
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 146,
+      "zaci": 2719,
+      "nove_prijati_do_1_rocniku": 942,
+      "absolventi": 693
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 510,
+      "zaci": 88783,
+      "nove_prijati_do_1_rocniku": 32999,
+      "absolventi": 23240
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 774,
+      "zaci": 188091,
+      "nove_prijati_do_1_rocniku": 51112,
+      "absolventi": 36456
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 355,
+      "zaci": 130725,
+      "nove_prijati_do_1_rocniku": 24120,
+      "absolventi": 21274
+    },
+    {
+      "skolni_rok": "2019/2020",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 286,
+      "zaci": 13520,
+      "nove_prijati_do_1_rocniku": 7010,
+      "absolventi": 2799
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Celkem",
+      "skoly": 1280,
+      "zaci": 432906,
+      "nove_prijati_do_1_rocniku": 118293,
+      "absolventi": 90012
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 140,
+      "zaci": 2720,
+      "nove_prijati_do_1_rocniku": 966,
+      "absolventi": 595
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 510,
+      "zaci": 90641,
+      "nove_prijati_do_1_rocniku": 32739,
+      "absolventi": 24008
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 774,
+      "zaci": 194208,
+      "nove_prijati_do_1_rocniku": 53370,
+      "absolventi": 40699
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 354,
+      "zaci": 131799,
+      "nove_prijati_do_1_rocniku": 24070,
+      "absolventi": 21360
+    },
+    {
+      "skolni_rok": "2020/2021",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 273,
+      "zaci": 13538,
+      "nove_prijati_do_1_rocniku": 7148,
+      "absolventi": 3350
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Celkem",
+      "skoly": 1285,
+      "zaci": 446254,
+      "nove_prijati_do_1_rocniku": 125167,
+      "absolventi": 85492
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 144,
+      "zaci": 2763,
+      "nove_prijati_do_1_rocniku": 926,
+      "absolventi": 710
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 506,
+      "zaci": 91256,
+      "nove_prijati_do_1_rocniku": 32387,
+      "absolventi": 23269
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 780,
+      "zaci": 203962,
+      "nove_prijati_do_1_rocniku": 58760,
+      "absolventi": 37626
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 363,
+      "zaci": 133321,
+      "nove_prijati_do_1_rocniku": 24724,
+      "absolventi": 21024
+    },
+    {
+      "skolni_rok": "2021/2022",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 267,
+      "zaci": 14952,
+      "nove_prijati_do_1_rocniku": 8370,
+      "absolventi": 2863
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Celkem",
+      "skoly": 1294,
+      "zaci": 463200,
+      "nove_prijati_do_1_rocniku": 133416,
+      "absolventi": 89284
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 145,
+      "zaci": 2762,
+      "nove_prijati_do_1_rocniku": 1007,
+      "absolventi": 696
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 505,
+      "zaci": 95054,
+      "nove_prijati_do_1_rocniku": 37567,
+      "absolventi": 23553
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 781,
+      "zaci": 214994,
+      "nove_prijati_do_1_rocniku": 61969,
+      "absolventi": 40028
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 370,
+      "zaci": 135929,
+      "nove_prijati_do_1_rocniku": 25298,
+      "absolventi": 21612
+    },
+    {
+      "skolni_rok": "2022/2023",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 259,
+      "zaci": 14461,
+      "nove_prijati_do_1_rocniku": 7575,
+      "absolventi": 3395
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Celkem",
+      "skoly": 1304,
+      "zaci": 484758,
+      "nove_prijati_do_1_rocniku": 139916,
+      "absolventi": 95791
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 147,
+      "zaci": 2841,
+      "nove_prijati_do_1_rocniku": 1072,
+      "absolventi": 724
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 503,
+      "zaci": 100566,
+      "nove_prijati_do_1_rocniku": 39743,
+      "absolventi": 25501
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 782,
+      "zaci": 228524,
+      "nove_prijati_do_1_rocniku": 65186,
+      "absolventi": 21021
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 380,
+      "zaci": 138483,
+      "nove_prijati_do_1_rocniku": 26254,
+      "absolventi": 22361
+    },
+    {
+      "skolni_rok": "2023/2024",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 257,
+      "zaci": 14344,
+      "nove_prijati_do_1_rocniku": 7661,
+      "absolventi": 3823
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Celkem",
+      "skoly": 1313,
+      "zaci": 503189,
+      "nove_prijati_do_1_rocniku": 140613,
+      "absolventi": 104096
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 148,
+      "zaci": 2959,
+      "nove_prijati_do_1_rocniku": 1100,
+      "absolventi": 822
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 503,
+      "zaci": 104687,
+      "nove_prijati_do_1_rocniku": 38832,
+      "absolventi": 30325
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 785,
+      "zaci": 239925,
+      "nove_prijati_do_1_rocniku": 66038,
+      "absolventi": 46599
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 395,
+      "zaci": 141530,
+      "nove_prijati_do_1_rocniku": 27117,
+      "absolventi": 22825
+    },
+    {
+      "skolni_rok": "2024/2025",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 248,
+      "zaci": 14088,
+      "nove_prijati_do_1_rocniku": 7526,
+      "absolventi": 3525
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Celkem",
+      "skoly": 1328,
+      "zaci": 514881,
+      "nove_prijati_do_1_rocniku": 142157,
+      "absolventi": ""
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Střední odborné vzdělávání bez výučního listu a bez maturity",
+      "skoly": 148,
+      "zaci": 2919,
+      "nove_prijati_do_1_rocniku": 1129,
+      "absolventi": ""
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Střední odborné vzdělávání s výučním listem (vč. zkráceného studia)",
+      "skoly": 501,
+      "zaci": 105816,
+      "nove_prijati_do_1_rocniku": 39289,
+      "absolventi": ""
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Střední odborné vzdělávání s maturitní zkouškou (včetně zkráceného studia)",
+      "skoly": 804,
+      "zaci": 247585,
+      "nove_prijati_do_1_rocniku": 66397,
+      "absolventi": ""
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Střední všeobecné vzdělávání (gymnázia)",
+      "skoly": 404,
+      "zaci": 144110,
+      "nove_prijati_do_1_rocniku": 27562,
+      "absolventi": ""
+    },
+    {
+      "skolni_rok": "2025/2026",
+      "druh_studia": "Nástavbové studium",
+      "skoly": 244,
+      "zaci": 14451,
+      "nove_prijati_do_1_rocniku": 7780,
+      "absolventi": ""
+    }
+  ],
+  "meta": {
+    "title": "Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia - Free Download",
+    "description": "Počty škol, žáků, nově přijatých žáků do 1. ročníku a absolventů středních škol (bez konzervatoří) v Česku podle druhu studia (gymnázia, obory s maturitou, s výučním listem, nástavbové studium) za školní roky 2005/2006 až 2025/2026, podle Českého statistického úřadu. Contains 126 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia | ListBase",
+    "seo_description": "Download Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia — 126 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 126 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/VZD07"
+    ]
+  }
+}

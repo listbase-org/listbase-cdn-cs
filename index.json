@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-01T02:09:16.413Z",
-  "total_datasets": 608,
-  "total_records": 428508,
+  "generated": "2026-12-01T02:09:25.586Z",
+  "total_datasets": 609,
+  "total_records": 428634,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -2145,6 +2145,33 @@
         "xlsx": {
           "name": "cs-skoly_CS.xlsx",
           "size": 125660
+        }
+      }
+    },
+    {
+      "id": "cs-stredni-skoly-zaci-a-absolventi",
+      "name": "Střední školy v Česku – žáci, nově přijatí a absolventi podle druhu studia",
+      "category": "education",
+      "record_count": 126,
+      "columns": [
+        "skolni_rok",
+        "druh_studia",
+        "skoly",
+        "zaci",
+        "nove_prijati_do_1_rocniku",
+        "absolventi"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/VZD07",
+      "updated": "2026-12",
+      "size": 31577,
+      "files": {
+        "csv": {
+          "name": "cs-stredni-skoly-zaci-a-absolventi_CS.csv",
+          "size": 12252
+        },
+        "xlsx": {
+          "name": "cs-stredni-skoly-zaci-a-absolventi_CS.xlsx",
+          "size": 11377
         }
       }
     },
