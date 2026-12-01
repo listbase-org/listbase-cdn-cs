@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-01T02:08:58.881Z",
-  "total_datasets": 606,
-  "total_records": 428098,
+  "generated": "2026-12-01T02:09:07.379Z",
+  "total_datasets": 607,
+  "total_records": 428298,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -8644,6 +8644,31 @@
         "xlsx": {
           "name": "cs-optiky_CS.xlsx",
           "size": 21110
+        }
+      }
+    },
+    {
+      "id": "cs-pracovni-urazy-podle-odvetvi",
+      "name": "Pracovní úrazy v Česku podle odvětví",
+      "category": "health",
+      "record_count": 200,
+      "columns": [
+        "odvetvi",
+        "rok",
+        "urazy_celkem",
+        "urazy_zeny"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/ZDR16",
+      "updated": "2026-12",
+      "size": 30063,
+      "files": {
+        "csv": {
+          "name": "cs-pracovni-urazy-podle-odvetvi_CS.csv",
+          "size": 11917
+        },
+        "xlsx": {
+          "name": "cs-pracovni-urazy-podle-odvetvi_CS.xlsx",
+          "size": 11182
         }
       }
     },

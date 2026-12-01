@@ -1,0 +1,1246 @@
+{
+  "id": "cs-pracovni-urazy-podle-odvetvi",
+  "name": "Pracovní úrazy v Česku podle odvětví",
+  "title": "Pracovní úrazy v Česku podle odvětví",
+  "description": "Počet nově hlášených pracovních úrazů s pracovní neschopností delší než 3 dny v Česku podle odvětví ekonomické činnosti (sekce CZ-NACE) a let, celkem i z toho u žen, podle Českého statistického úřadu.",
+  "category": "health",
+  "source": "https://data.csu.gov.cz/opendata/sady/ZDR16",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/ZDR16",
+  "updated": "2026-12",
+  "record_count": 200,
+  "columns": [
+    {
+      "key": "odvetvi",
+      "label": "Odvetvi",
+      "type": "string"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "urazy_celkem",
+      "label": "Urazy Celkem",
+      "type": "number"
+    },
+    {
+      "key": "urazy_zeny",
+      "label": "Urazy Zeny",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "odvetvi": "Celkem",
+      "rok": 2016,
+      "urazy_celkem": 46713,
+      "urazy_zeny": 14611
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2017,
+      "urazy_celkem": 46870,
+      "urazy_zeny": 14750
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2018,
+      "urazy_celkem": 45666,
+      "urazy_zeny": 14719
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2019,
+      "urazy_celkem": 43959,
+      "urazy_zeny": 14296
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2020,
+      "urazy_celkem": 40569,
+      "urazy_zeny": 12465
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2021,
+      "urazy_celkem": 43980,
+      "urazy_zeny": 13569
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2022,
+      "urazy_celkem": 43561,
+      "urazy_zeny": 14421
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2023,
+      "urazy_celkem": 42500,
+      "urazy_zeny": 14627
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2024,
+      "urazy_celkem": 42756,
+      "urazy_zeny": 14792
+    },
+    {
+      "odvetvi": "Celkem",
+      "rok": 2025,
+      "urazy_celkem": 42541,
+      "urazy_zeny": 15086
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2016,
+      "urazy_celkem": 2566,
+      "urazy_zeny": 782
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2017,
+      "urazy_celkem": 2592,
+      "urazy_zeny": 780
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2018,
+      "urazy_celkem": 2594,
+      "urazy_zeny": 797
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2019,
+      "urazy_celkem": 2455,
+      "urazy_zeny": 731
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2020,
+      "urazy_celkem": 2471,
+      "urazy_zeny": 787
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2021,
+      "urazy_celkem": 2665,
+      "urazy_zeny": 752
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2022,
+      "urazy_celkem": 2541,
+      "urazy_zeny": 801
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2023,
+      "urazy_celkem": 2442,
+      "urazy_zeny": 793
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2024,
+      "urazy_celkem": 2524,
+      "urazy_zeny": 808
+    },
+    {
+      "odvetvi": "Zemědělství, lesnictví a rybářství",
+      "rok": 2025,
+      "urazy_celkem": 2482,
+      "urazy_zeny": 840
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2016,
+      "urazy_celkem": 439,
+      "urazy_zeny": 19
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2017,
+      "urazy_celkem": 388,
+      "urazy_zeny": 15
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2018,
+      "urazy_celkem": 403,
+      "urazy_zeny": 17
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2019,
+      "urazy_celkem": 375,
+      "urazy_zeny": 21
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2020,
+      "urazy_celkem": 373,
+      "urazy_zeny": 20
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2021,
+      "urazy_celkem": 329,
+      "urazy_zeny": 18
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2022,
+      "urazy_celkem": 348,
+      "urazy_zeny": 11
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2023,
+      "urazy_celkem": 337,
+      "urazy_zeny": 19
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2024,
+      "urazy_celkem": 340,
+      "urazy_zeny": 14
+    },
+    {
+      "odvetvi": "Těžba a dobývání",
+      "rok": 2025,
+      "urazy_celkem": 284,
+      "urazy_zeny": 18
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2016,
+      "urazy_celkem": 20446,
+      "urazy_zeny": 4991
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2017,
+      "urazy_celkem": 19995,
+      "urazy_zeny": 4880
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2018,
+      "urazy_celkem": 19515,
+      "urazy_zeny": 5010
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2019,
+      "urazy_celkem": 18044,
+      "urazy_zeny": 4555
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2020,
+      "urazy_celkem": 16409,
+      "urazy_zeny": 3807
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2021,
+      "urazy_celkem": 17446,
+      "urazy_zeny": 4157
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2022,
+      "urazy_celkem": 16848,
+      "urazy_zeny": 4242
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2023,
+      "urazy_celkem": 15650,
+      "urazy_zeny": 3985
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2024,
+      "urazy_celkem": 14990,
+      "urazy_zeny": 3695
+    },
+    {
+      "odvetvi": "Zpracovatelský průmysl",
+      "rok": 2025,
+      "urazy_celkem": 14558,
+      "urazy_zeny": 3689
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2016,
+      "urazy_celkem": 132,
+      "urazy_zeny": 16
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2017,
+      "urazy_celkem": 174,
+      "urazy_zeny": 27
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2018,
+      "urazy_celkem": 145,
+      "urazy_zeny": 30
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2019,
+      "urazy_celkem": 157,
+      "urazy_zeny": 23
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2020,
+      "urazy_celkem": 124,
+      "urazy_zeny": 19
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2021,
+      "urazy_celkem": 180,
+      "urazy_zeny": 21
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2022,
+      "urazy_celkem": 153,
+      "urazy_zeny": 16
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2023,
+      "urazy_celkem": 138,
+      "urazy_zeny": 18
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2024,
+      "urazy_celkem": 169,
+      "urazy_zeny": 20
+    },
+    {
+      "odvetvi": "Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",
+      "rok": 2025,
+      "urazy_celkem": 173,
+      "urazy_zeny": 16
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2016,
+      "urazy_celkem": 958,
+      "urazy_zeny": 85
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2017,
+      "urazy_celkem": 1077,
+      "urazy_zeny": 96
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2018,
+      "urazy_celkem": 1027,
+      "urazy_zeny": 93
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2019,
+      "urazy_celkem": 1061,
+      "urazy_zeny": 92
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2020,
+      "urazy_celkem": 1063,
+      "urazy_zeny": 97
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2021,
+      "urazy_celkem": 1177,
+      "urazy_zeny": 114
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2022,
+      "urazy_celkem": 1145,
+      "urazy_zeny": 105
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2023,
+      "urazy_celkem": 1148,
+      "urazy_zeny": 113
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2024,
+      "urazy_celkem": 1267,
+      "urazy_zeny": 118
+    },
+    {
+      "odvetvi": "Zásobování vodou; činnosti související s odpadními vodami, odpady a sanacemi",
+      "rok": 2025,
+      "urazy_celkem": 1291,
+      "urazy_zeny": 110
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2016,
+      "urazy_celkem": 2945,
+      "urazy_zeny": 83
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2017,
+      "urazy_celkem": 2916,
+      "urazy_zeny": 81
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2018,
+      "urazy_celkem": 2787,
+      "urazy_zeny": 80
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2019,
+      "urazy_celkem": 2784,
+      "urazy_zeny": 87
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2020,
+      "urazy_celkem": 2855,
+      "urazy_zeny": 68
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2021,
+      "urazy_celkem": 3081,
+      "urazy_zeny": 58
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2022,
+      "urazy_celkem": 3118,
+      "urazy_zeny": 86
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2023,
+      "urazy_celkem": 3022,
+      "urazy_zeny": 83
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2024,
+      "urazy_celkem": 3039,
+      "urazy_zeny": 82
+    },
+    {
+      "odvetvi": "Stavebnictví",
+      "rok": 2025,
+      "urazy_celkem": 3065,
+      "urazy_zeny": 89
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2016,
+      "urazy_celkem": 5188,
+      "urazy_zeny": 2330
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2017,
+      "urazy_celkem": 5317,
+      "urazy_zeny": 2360
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2018,
+      "urazy_celkem": 5261,
+      "urazy_zeny": 2286
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2019,
+      "urazy_celkem": 5245,
+      "urazy_zeny": 2349
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2020,
+      "urazy_celkem": 4848,
+      "urazy_zeny": 2106
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2021,
+      "urazy_celkem": 5274,
+      "urazy_zeny": 2326
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2022,
+      "urazy_celkem": 5256,
+      "urazy_zeny": 2400
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2023,
+      "urazy_celkem": 5069,
+      "urazy_zeny": 2291
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2024,
+      "urazy_celkem": 5031,
+      "urazy_zeny": 2275
+    },
+    {
+      "odvetvi": "Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "rok": 2025,
+      "urazy_celkem": 5161,
+      "urazy_zeny": 2419
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2016,
+      "urazy_celkem": 4292,
+      "urazy_zeny": 1062
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2017,
+      "urazy_celkem": 4562,
+      "urazy_zeny": 1140
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2018,
+      "urazy_celkem": 4534,
+      "urazy_zeny": 1088
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2019,
+      "urazy_celkem": 4427,
+      "urazy_zeny": 1098
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2020,
+      "urazy_celkem": 4146,
+      "urazy_zeny": 916
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2021,
+      "urazy_celkem": 4627,
+      "urazy_zeny": 1015
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2022,
+      "urazy_celkem": 4280,
+      "urazy_zeny": 958
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2023,
+      "urazy_celkem": 4119,
+      "urazy_zeny": 864
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2024,
+      "urazy_celkem": 4127,
+      "urazy_zeny": 892
+    },
+    {
+      "odvetvi": "Doprava a skladování",
+      "rok": 2025,
+      "urazy_celkem": 4178,
+      "urazy_zeny": 815
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2016,
+      "urazy_celkem": 943,
+      "urazy_zeny": 544
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2017,
+      "urazy_celkem": 1010,
+      "urazy_zeny": 585
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2018,
+      "urazy_celkem": 973,
+      "urazy_zeny": 608
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2019,
+      "urazy_celkem": 1030,
+      "urazy_zeny": 613
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2020,
+      "urazy_celkem": 684,
+      "urazy_zeny": 399
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2021,
+      "urazy_celkem": 731,
+      "urazy_zeny": 449
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2022,
+      "urazy_celkem": 889,
+      "urazy_zeny": 549
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2023,
+      "urazy_celkem": 983,
+      "urazy_zeny": 603
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2024,
+      "urazy_celkem": 1164,
+      "urazy_zeny": 729
+    },
+    {
+      "odvetvi": "Ubytování, stravování a pohostinství",
+      "rok": 2025,
+      "urazy_celkem": 1199,
+      "urazy_zeny": 780
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2016,
+      "urazy_celkem": 143,
+      "urazy_zeny": 35
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2017,
+      "urazy_celkem": 118,
+      "urazy_zeny": 30
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2018,
+      "urazy_celkem": 128,
+      "urazy_zeny": 37
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2019,
+      "urazy_celkem": 130,
+      "urazy_zeny": 28
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2020,
+      "urazy_celkem": 115,
+      "urazy_zeny": 22
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2021,
+      "urazy_celkem": 122,
+      "urazy_zeny": 14
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2022,
+      "urazy_celkem": 139,
+      "urazy_zeny": 32
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2023,
+      "urazy_celkem": 142,
+      "urazy_zeny": 23
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2024,
+      "urazy_celkem": 141,
+      "urazy_zeny": 31
+    },
+    {
+      "odvetvi": "Informační a komunikační činnosti",
+      "rok": 2025,
+      "urazy_celkem": 150,
+      "urazy_zeny": 25
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2016,
+      "urazy_celkem": 97,
+      "urazy_zeny": 64
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2017,
+      "urazy_celkem": 111,
+      "urazy_zeny": 68
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2018,
+      "urazy_celkem": 98,
+      "urazy_zeny": 72
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2019,
+      "urazy_celkem": 94,
+      "urazy_zeny": 68
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2020,
+      "urazy_celkem": 73,
+      "urazy_zeny": 46
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2021,
+      "urazy_celkem": 58,
+      "urazy_zeny": 44
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2022,
+      "urazy_celkem": 57,
+      "urazy_zeny": 36
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2023,
+      "urazy_celkem": 76,
+      "urazy_zeny": 56
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2024,
+      "urazy_celkem": 75,
+      "urazy_zeny": 53
+    },
+    {
+      "odvetvi": "Peněžnictví a pojišťovnictví",
+      "rok": 2025,
+      "urazy_celkem": 62,
+      "urazy_zeny": 39
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2016,
+      "urazy_celkem": 235,
+      "urazy_zeny": 76
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2017,
+      "urazy_celkem": 223,
+      "urazy_zeny": 64
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2018,
+      "urazy_celkem": 196,
+      "urazy_zeny": 67
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2019,
+      "urazy_celkem": 208,
+      "urazy_zeny": 59
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2020,
+      "urazy_celkem": 197,
+      "urazy_zeny": 48
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2021,
+      "urazy_celkem": 232,
+      "urazy_zeny": 70
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2022,
+      "urazy_celkem": 278,
+      "urazy_zeny": 89
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2023,
+      "urazy_celkem": 235,
+      "urazy_zeny": 80
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2024,
+      "urazy_celkem": 306,
+      "urazy_zeny": 112
+    },
+    {
+      "odvetvi": "Činnosti v oblasti nemovitostí",
+      "rok": 2025,
+      "urazy_celkem": 277,
+      "urazy_zeny": 82
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2016,
+      "urazy_celkem": 446,
+      "urazy_zeny": 125
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2017,
+      "urazy_celkem": 510,
+      "urazy_zeny": 170
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2018,
+      "urazy_celkem": 503,
+      "urazy_zeny": 170
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2019,
+      "urazy_celkem": 484,
+      "urazy_zeny": 146
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2020,
+      "urazy_celkem": 428,
+      "urazy_zeny": 98
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2021,
+      "urazy_celkem": 448,
+      "urazy_zeny": 111
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2022,
+      "urazy_celkem": 448,
+      "urazy_zeny": 144
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2023,
+      "urazy_celkem": 403,
+      "urazy_zeny": 121
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2024,
+      "urazy_celkem": 444,
+      "urazy_zeny": 140
+    },
+    {
+      "odvetvi": "Profesní, vědecké a technické činnosti",
+      "rok": 2025,
+      "urazy_celkem": 366,
+      "urazy_zeny": 132
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2016,
+      "urazy_celkem": 2749,
+      "urazy_zeny": 934
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2017,
+      "urazy_celkem": 2607,
+      "urazy_zeny": 861
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2018,
+      "urazy_celkem": 2372,
+      "urazy_zeny": 814
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2019,
+      "urazy_celkem": 2142,
+      "urazy_zeny": 722
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2020,
+      "urazy_celkem": 2002,
+      "urazy_zeny": 668
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2021,
+      "urazy_celkem": 2202,
+      "urazy_zeny": 765
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2022,
+      "urazy_celkem": 1985,
+      "urazy_zeny": 710
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2023,
+      "urazy_celkem": 1998,
+      "urazy_zeny": 744
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2024,
+      "urazy_celkem": 2027,
+      "urazy_zeny": 745
+    },
+    {
+      "odvetvi": "Administrativní a podpůrné činnosti",
+      "rok": 2025,
+      "urazy_celkem": 2008,
+      "urazy_zeny": 773
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2016,
+      "urazy_celkem": 1092,
+      "urazy_zeny": 467
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2017,
+      "urazy_celkem": 1194,
+      "urazy_zeny": 525
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2018,
+      "urazy_celkem": 1084,
+      "urazy_zeny": 442
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2019,
+      "urazy_celkem": 1117,
+      "urazy_zeny": 476
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2020,
+      "urazy_celkem": 886,
+      "urazy_zeny": 391
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2021,
+      "urazy_celkem": 1055,
+      "urazy_zeny": 419
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2022,
+      "urazy_celkem": 1170,
+      "urazy_zeny": 518
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2023,
+      "urazy_celkem": 1202,
+      "urazy_zeny": 524
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2024,
+      "urazy_celkem": 1159,
+      "urazy_zeny": 511
+    },
+    {
+      "odvetvi": "Veřejná správa a obrana; povinné sociální zabezpečení",
+      "rok": 2025,
+      "urazy_celkem": 1203,
+      "urazy_zeny": 516
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2016,
+      "urazy_celkem": 1315,
+      "urazy_zeny": 1077
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2017,
+      "urazy_celkem": 1393,
+      "urazy_zeny": 1194
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2018,
+      "urazy_celkem": 1339,
+      "urazy_zeny": 1120
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2019,
+      "urazy_celkem": 1443,
+      "urazy_zeny": 1230
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2020,
+      "urazy_celkem": 1013,
+      "urazy_zeny": 874
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2021,
+      "urazy_celkem": 1273,
+      "urazy_zeny": 1051
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2022,
+      "urazy_celkem": 1731,
+      "urazy_zeny": 1475
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2023,
+      "urazy_celkem": 1909,
+      "urazy_zeny": 1653
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2024,
+      "urazy_celkem": 2047,
+      "urazy_zeny": 1748
+    },
+    {
+      "odvetvi": "Vzdělávání",
+      "rok": 2025,
+      "urazy_celkem": 2156,
+      "urazy_zeny": 1876
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2016,
+      "urazy_celkem": 2164,
+      "urazy_zeny": 1630
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2017,
+      "urazy_celkem": 2175,
+      "urazy_zeny": 1633
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2018,
+      "urazy_celkem": 2169,
+      "urazy_zeny": 1686
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2019,
+      "urazy_celkem": 2209,
+      "urazy_zeny": 1704
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2020,
+      "urazy_celkem": 2433,
+      "urazy_zeny": 1860
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2021,
+      "urazy_celkem": 2538,
+      "urazy_zeny": 1922
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2022,
+      "urazy_celkem": 2550,
+      "urazy_zeny": 1921
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2023,
+      "urazy_celkem": 3083,
+      "urazy_zeny": 2384
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2024,
+      "urazy_celkem": 3264,
+      "urazy_zeny": 2502
+    },
+    {
+      "odvetvi": "Zdravotní a sociální péče",
+      "rok": 2025,
+      "urazy_celkem": 3380,
+      "urazy_zeny": 2579
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2016,
+      "urazy_celkem": 353,
+      "urazy_zeny": 169
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2017,
+      "urazy_celkem": 310,
+      "urazy_zeny": 133
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2018,
+      "urazy_celkem": 338,
+      "urazy_zeny": 181
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2019,
+      "urazy_celkem": 315,
+      "urazy_zeny": 150
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2020,
+      "urazy_celkem": 238,
+      "urazy_zeny": 111
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2021,
+      "urazy_celkem": 276,
+      "urazy_zeny": 117
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2022,
+      "urazy_celkem": 354,
+      "urazy_zeny": 161
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2023,
+      "urazy_celkem": 372,
+      "urazy_zeny": 187
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2024,
+      "urazy_celkem": 437,
+      "urazy_zeny": 204
+    },
+    {
+      "odvetvi": "Kulturní, zábavní a rekreační činnosti",
+      "rok": 2025,
+      "urazy_celkem": 361,
+      "urazy_zeny": 183
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2016,
+      "urazy_celkem": 210,
+      "urazy_zeny": 122
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2017,
+      "urazy_celkem": 198,
+      "urazy_zeny": 108
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2018,
+      "urazy_celkem": 200,
+      "urazy_zeny": 121
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2019,
+      "urazy_celkem": 239,
+      "urazy_zeny": 144
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2020,
+      "urazy_celkem": 211,
+      "urazy_zeny": 128
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2021,
+      "urazy_celkem": 266,
+      "urazy_zeny": 146
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2022,
+      "urazy_celkem": 271,
+      "urazy_zeny": 167
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2023,
+      "urazy_celkem": 172,
+      "urazy_zeny": 86
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2024,
+      "urazy_celkem": 205,
+      "urazy_zeny": 113
+    },
+    {
+      "odvetvi": "Ostatní činnosti",
+      "rok": 2025,
+      "urazy_celkem": 187,
+      "urazy_zeny": 105
+    }
+  ],
+  "meta": {
+    "title": "Pracovní úrazy v Česku podle odvětví - Free Download",
+    "description": "Počet nově hlášených pracovních úrazů s pracovní neschopností delší než 3 dny v Česku podle odvětví ekonomické činnosti (sekce CZ-NACE) a let, celkem i z toho u žen, podle Českého statistického úřadu. Contains 200 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pracovní úrazy v Česku podle odvětví | ListBase",
+    "seo_description": "Download Pracovní úrazy v Česku podle odvětví — 200 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 200 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/ZDR16"
+    ]
+  }
+}
