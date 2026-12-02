@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-02T02:16:31.119Z",
-  "total_datasets": 611,
-  "total_records": 428659,
+  "generated": "2026-12-02T02:16:40.030Z",
+  "total_datasets": 612,
+  "total_records": 428680,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -9660,6 +9660,38 @@
         "xlsx": {
           "name": "cs-verejni-ochranci-prav_CS.xlsx",
           "size": 7138
+        }
+      }
+    },
+    {
+      "id": "cs-veznene-osoby-podle-roku",
+      "name": "Vězněné osoby v Česku podle let (2005–2025)",
+      "category": "law",
+      "record_count": 21,
+      "columns": [
+        "rok",
+        "veznene_osoby_celkem",
+        "obvineni_ve_vazbe",
+        "odsouzeni_ve_vykonu_trestu",
+        "chovanci_v_detenci",
+        "muzi",
+        "zeny",
+        "mladistvi_15_17",
+        "vek_65_a_vice",
+        "cizinci",
+        "recidiviste"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/KRI20",
+      "updated": "2026-12",
+      "size": 9342,
+      "files": {
+        "csv": {
+          "name": "cs-veznene-osoby-podle-roku_CS.csv",
+          "size": 1690
+        },
+        "xlsx": {
+          "name": "cs-veznene-osoby-podle-roku_CS.xlsx",
+          "size": 8184
         }
       }
     },

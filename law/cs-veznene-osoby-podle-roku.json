@@ -1,0 +1,354 @@
+{
+  "id": "cs-veznene-osoby-podle-roku",
+  "name": "Vězněné osoby v Česku podle let (2005–2025)",
+  "title": "Vězněné osoby v Česku podle let (2005–2025)",
+  "description": "Počet vězněných osob v Česku k 31. 12. jednotlivých let 2005–2025 celkem a podle statusu (vazba, výkon trestu, zabezpečovací detence), pohlaví, věku, občanství a recidivy, podle Českého statistického úřadu.",
+  "category": "law",
+  "source": "https://data.csu.gov.cz/opendata/sady/KRI20",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/KRI20",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "veznene_osoby_celkem",
+      "label": "Veznene Osoby Celkem",
+      "type": "number"
+    },
+    {
+      "key": "obvineni_ve_vazbe",
+      "label": "Obvineni Ve Vazbe",
+      "type": "number"
+    },
+    {
+      "key": "odsouzeni_ve_vykonu_trestu",
+      "label": "Odsouzeni Ve Vykonu Trestu",
+      "type": "number"
+    },
+    {
+      "key": "chovanci_v_detenci",
+      "label": "Chovanci V Detenci",
+      "type": "number"
+    },
+    {
+      "key": "muzi",
+      "label": "Muzi",
+      "type": "number"
+    },
+    {
+      "key": "zeny",
+      "label": "Zeny",
+      "type": "number"
+    },
+    {
+      "key": "mladistvi_15_17",
+      "label": "Mladistvi 15 17",
+      "type": "number"
+    },
+    {
+      "key": "vek_65_a_vice",
+      "label": "Vek 65 A Vice",
+      "type": "number"
+    },
+    {
+      "key": "cizinci",
+      "label": "Cizinci",
+      "type": "number"
+    },
+    {
+      "key": "recidiviste",
+      "label": "Recidiviste",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2005,
+      "veznene_osoby_celkem": 18937,
+      "obvineni_ve_vazbe": 2860,
+      "odsouzeni_ve_vykonu_trestu": 16077,
+      "chovanci_v_detenci": "",
+      "muzi": 18033,
+      "zeny": 904,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1578,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2006,
+      "veznene_osoby_celkem": 18578,
+      "obvineni_ve_vazbe": 2399,
+      "odsouzeni_ve_vykonu_trestu": 16179,
+      "chovanci_v_detenci": "",
+      "muzi": 17653,
+      "zeny": 925,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1378,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2007,
+      "veznene_osoby_celkem": 18901,
+      "obvineni_ve_vazbe": 2254,
+      "odsouzeni_ve_vykonu_trestu": 16647,
+      "chovanci_v_detenci": "",
+      "muzi": 17902,
+      "zeny": 999,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1392,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2008,
+      "veznene_osoby_celkem": 20502,
+      "obvineni_ve_vazbe": 2402,
+      "odsouzeni_ve_vykonu_trestu": 18100,
+      "chovanci_v_detenci": "",
+      "muzi": 19423,
+      "zeny": 1079,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1449,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2009,
+      "veznene_osoby_celkem": 21734,
+      "obvineni_ve_vazbe": 2360,
+      "odsouzeni_ve_vykonu_trestu": 19374,
+      "chovanci_v_detenci": "",
+      "muzi": 20576,
+      "zeny": 1158,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1636,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2010,
+      "veznene_osoby_celkem": 21900,
+      "obvineni_ve_vazbe": 2443,
+      "odsouzeni_ve_vykonu_trestu": 19449,
+      "chovanci_v_detenci": 8,
+      "muzi": 20607,
+      "zeny": 1293,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1600,
+      "recidiviste": ""
+    },
+    {
+      "rok": 2011,
+      "veznene_osoby_celkem": 23170,
+      "obvineni_ve_vazbe": 2613,
+      "odsouzeni_ve_vykonu_trestu": 20541,
+      "chovanci_v_detenci": 16,
+      "muzi": 21677,
+      "zeny": 1493,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1730,
+      "recidiviste": 12940
+    },
+    {
+      "rok": 2012,
+      "veznene_osoby_celkem": 22644,
+      "obvineni_ve_vazbe": 2183,
+      "odsouzeni_ve_vykonu_trestu": 20429,
+      "chovanci_v_detenci": 32,
+      "muzi": 21187,
+      "zeny": 1457,
+      "mladistvi_15_17": "",
+      "vek_65_a_vice": "",
+      "cizinci": 1715,
+      "recidiviste": 13130
+    },
+    {
+      "rok": 2013,
+      "veznene_osoby_celkem": 16645,
+      "obvineni_ve_vazbe": 2308,
+      "odsouzeni_ve_vykonu_trestu": 14301,
+      "chovanci_v_detenci": 36,
+      "muzi": 15686,
+      "zeny": 959,
+      "mladistvi_15_17": 67,
+      "vek_65_a_vice": 130,
+      "cizinci": 1523,
+      "recidiviste": 10133
+    },
+    {
+      "rok": 2014,
+      "veznene_osoby_celkem": 18658,
+      "obvineni_ve_vazbe": 2185,
+      "odsouzeni_ve_vykonu_trestu": 16433,
+      "chovanci_v_detenci": 40,
+      "muzi": 17488,
+      "zeny": 1170,
+      "mladistvi_15_17": 16,
+      "vek_65_a_vice": 171,
+      "cizinci": 1549,
+      "recidiviste": 11348
+    },
+    {
+      "rok": 2015,
+      "veznene_osoby_celkem": 20866,
+      "obvineni_ve_vazbe": 1960,
+      "odsouzeni_ve_vykonu_trestu": 18850,
+      "chovanci_v_detenci": 56,
+      "muzi": 19433,
+      "zeny": 1433,
+      "mladistvi_15_17": 10,
+      "vek_65_a_vice": 190,
+      "cizinci": 1670,
+      "recidiviste": 12377
+    },
+    {
+      "rok": 2016,
+      "veznene_osoby_celkem": 22481,
+      "obvineni_ve_vazbe": 1907,
+      "odsouzeni_ve_vykonu_trestu": 20501,
+      "chovanci_v_detenci": 73,
+      "muzi": 20838,
+      "zeny": 1643,
+      "mladistvi_15_17": 15,
+      "vek_65_a_vice": 243,
+      "cizinci": 1807,
+      "recidiviste": 12892
+    },
+    {
+      "rok": 2017,
+      "veznene_osoby_celkem": 22159,
+      "obvineni_ve_vazbe": 1809,
+      "odsouzeni_ve_vykonu_trestu": 20271,
+      "chovanci_v_detenci": 79,
+      "muzi": 20514,
+      "zeny": 1645,
+      "mladistvi_15_17": 13,
+      "vek_65_a_vice": 263,
+      "cizinci": 1814,
+      "recidiviste": 12723
+    },
+    {
+      "rok": 2018,
+      "veznene_osoby_celkem": 21577,
+      "obvineni_ve_vazbe": 1816,
+      "odsouzeni_ve_vykonu_trestu": 19677,
+      "chovanci_v_detenci": 84,
+      "muzi": 19933,
+      "zeny": 1644,
+      "mladistvi_15_17": 14,
+      "vek_65_a_vice": 282,
+      "cizinci": 1768,
+      "recidiviste": 12416
+    },
+    {
+      "rok": 2019,
+      "veznene_osoby_celkem": 21048,
+      "obvineni_ve_vazbe": 1798,
+      "odsouzeni_ve_vykonu_trestu": 19155,
+      "chovanci_v_detenci": 95,
+      "muzi": 19302,
+      "zeny": 1746,
+      "mladistvi_15_17": 14,
+      "vek_65_a_vice": 323,
+      "cizinci": 1794,
+      "recidiviste": 12197
+    },
+    {
+      "rok": 2020,
+      "veznene_osoby_celkem": 19286,
+      "obvineni_ve_vazbe": 1570,
+      "odsouzeni_ve_vykonu_trestu": 17612,
+      "chovanci_v_detenci": 104,
+      "muzi": 17712,
+      "zeny": 1574,
+      "mladistvi_15_17": 18,
+      "vek_65_a_vice": 337,
+      "cizinci": 1534,
+      "recidiviste": 11416
+    },
+    {
+      "rok": 2021,
+      "veznene_osoby_celkem": 18748,
+      "obvineni_ve_vazbe": 1392,
+      "odsouzeni_ve_vykonu_trestu": 17243,
+      "chovanci_v_detenci": 113,
+      "muzi": 17229,
+      "zeny": 1519,
+      "mladistvi_15_17": 16,
+      "vek_65_a_vice": 342,
+      "cizinci": 1396,
+      "recidiviste": 11304
+    },
+    {
+      "rok": 2022,
+      "veznene_osoby_celkem": 19052,
+      "obvineni_ve_vazbe": 1438,
+      "odsouzeni_ve_vykonu_trestu": 17498,
+      "chovanci_v_detenci": 116,
+      "muzi": 17439,
+      "zeny": 1613,
+      "mladistvi_15_17": 14,
+      "vek_65_a_vice": 383,
+      "cizinci": 1459,
+      "recidiviste": 11567
+    },
+    {
+      "rok": 2023,
+      "veznene_osoby_celkem": 19569,
+      "obvineni_ve_vazbe": 1566,
+      "odsouzeni_ve_vykonu_trestu": 17889,
+      "chovanci_v_detenci": 114,
+      "muzi": 17854,
+      "zeny": 1715,
+      "mladistvi_15_17": 23,
+      "vek_65_a_vice": 391,
+      "cizinci": 1651,
+      "recidiviste": 11857
+    },
+    {
+      "rok": 2024,
+      "veznene_osoby_celkem": 19430,
+      "obvineni_ve_vazbe": 1596,
+      "odsouzeni_ve_vykonu_trestu": 17719,
+      "chovanci_v_detenci": 115,
+      "muzi": 17769,
+      "zeny": 1661,
+      "mladistvi_15_17": 31,
+      "vek_65_a_vice": 424,
+      "cizinci": 1597,
+      "recidiviste": 11742
+    },
+    {
+      "rok": 2025,
+      "veznene_osoby_celkem": 19359,
+      "obvineni_ve_vazbe": 1651,
+      "odsouzeni_ve_vykonu_trestu": 17590,
+      "chovanci_v_detenci": 118,
+      "muzi": 17557,
+      "zeny": 1802,
+      "mladistvi_15_17": 59,
+      "vek_65_a_vice": 356,
+      "cizinci": 1657,
+      "recidiviste": 11785
+    }
+  ],
+  "meta": {
+    "title": "Vězněné osoby v Česku podle let (2005–2025) - Free Download",
+    "description": "Počet vězněných osob v Česku k 31. 12. jednotlivých let 2005–2025 celkem a podle statusu (vazba, výkon trestu, zabezpečovací detence), pohlaví, věku, občanství a recidivy, podle Českého statistického úřadu. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vězněné osoby v Česku podle let (2005–2025) | ListBase",
+    "seo_description": "Download Vězněné osoby v Česku podle let (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/KRI20"
+    ]
+  }
+}
