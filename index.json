@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-01T02:09:25.586Z",
-  "total_datasets": 609,
-  "total_records": 428634,
+  "generated": "2026-12-02T02:16:22.188Z",
+  "total_datasets": 610,
+  "total_records": 428648,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -9414,6 +9414,36 @@
         "xlsx": {
           "name": "cs-ministri-spravedlnosti_CS.xlsx",
           "size": 9031
+        }
+      }
+    },
+    {
+      "id": "cs-odsouzene-osoby-podle-roku",
+      "name": "Odsouzené osoby v Česku podle let (2012–2025)",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "rok",
+        "odsouzeni_celkem",
+        "muzi",
+        "zeny",
+        "mladistvi_15_17",
+        "vek_18_64",
+        "vek_65_a_vice",
+        "poprve_odsouzeni",
+        "recidiviste"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/KRI24",
+      "updated": "2026-12",
+      "size": 5798,
+      "files": {
+        "csv": {
+          "name": "cs-odsouzene-osoby-podle-roku_CS.csv",
+          "size": 1063
+        },
+        "xlsx": {
+          "name": "cs-odsouzene-osoby-podle-roku_CS.xlsx",
+          "size": 7655
         }
       }
     },

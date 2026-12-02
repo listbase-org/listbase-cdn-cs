@@ -1,0 +1,225 @@
+{
+  "id": "cs-odsouzene-osoby-podle-roku",
+  "name": "Odsouzené osoby v Česku podle let (2012–2025)",
+  "title": "Odsouzené osoby v Česku podle let (2012–2025)",
+  "description": "Počet pravomocně odsouzených osob v Česku v jednotlivých letech 2012–2025 celkem a podle pohlaví, věkových skupin a recidivy (poprvé odsouzení vs. recidivisté), podle Českého statistického úřadu.",
+  "category": "law",
+  "source": "https://data.csu.gov.cz/opendata/sady/KRI24",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/KRI24",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "odsouzeni_celkem",
+      "label": "Odsouzeni Celkem",
+      "type": "number"
+    },
+    {
+      "key": "muzi",
+      "label": "Muzi",
+      "type": "number"
+    },
+    {
+      "key": "zeny",
+      "label": "Zeny",
+      "type": "number"
+    },
+    {
+      "key": "mladistvi_15_17",
+      "label": "Mladistvi 15 17",
+      "type": "number"
+    },
+    {
+      "key": "vek_18_64",
+      "label": "Vek 18 64",
+      "type": "number"
+    },
+    {
+      "key": "vek_65_a_vice",
+      "label": "Vek 65 A Vice",
+      "type": "number"
+    },
+    {
+      "key": "poprve_odsouzeni",
+      "label": "Poprve Odsouzeni",
+      "type": "number"
+    },
+    {
+      "key": "recidiviste",
+      "label": "Recidiviste",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2012,
+      "odsouzeni_celkem": 71471,
+      "muzi": 62046,
+      "zeny": 9425,
+      "mladistvi_15_17": 2168,
+      "vek_18_64": 68674,
+      "vek_65_a_vice": 629,
+      "poprve_odsouzeni": 26289,
+      "recidiviste": 45182
+    },
+    {
+      "rok": 2013,
+      "odsouzeni_celkem": 77967,
+      "muzi": 67010,
+      "zeny": 10957,
+      "mladistvi_15_17": 1990,
+      "vek_18_64": 75294,
+      "vek_65_a_vice": 683,
+      "poprve_odsouzeni": 26559,
+      "recidiviste": 51408
+    },
+    {
+      "rok": 2014,
+      "odsouzeni_celkem": 72822,
+      "muzi": 62380,
+      "zeny": 10442,
+      "mladistvi_15_17": 1595,
+      "vek_18_64": 70560,
+      "vek_65_a_vice": 667,
+      "poprve_odsouzeni": 25308,
+      "recidiviste": 47514
+    },
+    {
+      "rok": 2015,
+      "odsouzeni_celkem": 65565,
+      "muzi": 55683,
+      "zeny": 9882,
+      "mladistvi_15_17": 1416,
+      "vek_18_64": 63440,
+      "vek_65_a_vice": 709,
+      "poprve_odsouzeni": 24074,
+      "recidiviste": 41491
+    },
+    {
+      "rok": 2016,
+      "odsouzeni_celkem": 61418,
+      "muzi": 51459,
+      "zeny": 9959,
+      "mladistvi_15_17": 1320,
+      "vek_18_64": 59329,
+      "vek_65_a_vice": 769,
+      "poprve_odsouzeni": 22978,
+      "recidiviste": 38440
+    },
+    {
+      "rok": 2017,
+      "odsouzeni_celkem": 55704,
+      "muzi": 46357,
+      "zeny": 9347,
+      "mladistvi_15_17": 1238,
+      "vek_18_64": 53664,
+      "vek_65_a_vice": 802,
+      "poprve_odsouzeni": 21134,
+      "recidiviste": 34570
+    },
+    {
+      "rok": 2018,
+      "odsouzeni_celkem": 54446,
+      "muzi": 45336,
+      "zeny": 9110,
+      "mladistvi_15_17": 1292,
+      "vek_18_64": 52316,
+      "vek_65_a_vice": 838,
+      "poprve_odsouzeni": 20546,
+      "recidiviste": 33900
+    },
+    {
+      "rok": 2019,
+      "odsouzeni_celkem": 55594,
+      "muzi": 46146,
+      "zeny": 9448,
+      "mladistvi_15_17": 1341,
+      "vek_18_64": 53284,
+      "vek_65_a_vice": 969,
+      "poprve_odsouzeni": 20587,
+      "recidiviste": 35007
+    },
+    {
+      "rok": 2020,
+      "odsouzeni_celkem": 48556,
+      "muzi": 40622,
+      "zeny": 7934,
+      "mladistvi_15_17": 1119,
+      "vek_18_64": 46503,
+      "vek_65_a_vice": 936,
+      "poprve_odsouzeni": 17613,
+      "recidiviste": 30945
+    },
+    {
+      "rok": 2021,
+      "odsouzeni_celkem": 49647,
+      "muzi": 41760,
+      "zeny": 7887,
+      "mladistvi_15_17": 1144,
+      "vek_18_64": 47640,
+      "vek_65_a_vice": 863,
+      "poprve_odsouzeni": 17597,
+      "recidiviste": 32050
+    },
+    {
+      "rok": 2022,
+      "odsouzeni_celkem": 50227,
+      "muzi": 42058,
+      "zeny": 8169,
+      "mladistvi_15_17": 1037,
+      "vek_18_64": 48258,
+      "vek_65_a_vice": 932,
+      "poprve_odsouzeni": 17522,
+      "recidiviste": 32705
+    },
+    {
+      "rok": 2023,
+      "odsouzeni_celkem": 51399,
+      "muzi": 42947,
+      "zeny": 8452,
+      "mladistvi_15_17": 1164,
+      "vek_18_64": 49224,
+      "vek_65_a_vice": 1011,
+      "poprve_odsouzeni": 17769,
+      "recidiviste": 33630
+    },
+    {
+      "rok": 2024,
+      "odsouzeni_celkem": 46463,
+      "muzi": 38627,
+      "zeny": 7836,
+      "mladistvi_15_17": 1209,
+      "vek_18_64": 44236,
+      "vek_65_a_vice": 1018,
+      "poprve_odsouzeni": 16744,
+      "recidiviste": 29719
+    },
+    {
+      "rok": 2025,
+      "odsouzeni_celkem": 47980,
+      "muzi": 39841,
+      "zeny": 8139,
+      "mladistvi_15_17": 1317,
+      "vek_18_64": 45536,
+      "vek_65_a_vice": 1127,
+      "poprve_odsouzeni": 16979,
+      "recidiviste": 31001
+    }
+  ],
+  "meta": {
+    "title": "Odsouzené osoby v Česku podle let (2012–2025) - Free Download",
+    "description": "Počet pravomocně odsouzených osob v Česku v jednotlivých letech 2012–2025 celkem a podle pohlaví, věkových skupin a recidivy (poprvé odsouzení vs. recidivisté), podle Českého statistického úřadu. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Odsouzené osoby v Česku podle let (2012–2025) | ListBase",
+    "seo_description": "Download Odsouzené osoby v Česku podle let (2012–2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/KRI24"
+    ]
+  }
+}
