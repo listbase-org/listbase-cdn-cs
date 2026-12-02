@@ -1,0 +1,240 @@
+{
+  "id": "cs-tezba-dreva-podle-drevin",
+  "name": "Těžba dřeva v Česku podle dřevin (2015–2025)",
+  "title": "Těžba dřeva v Česku podle dřevin (2015–2025)",
+  "description": "Roční těžba dřeva v Česku v m³ bez kůry celkem a podle hlavních dřevin (smrk, modřín, dub, buk) včetně nahodilé těžby (živelní, exhalační, hmyzová – kůrovcová kalamita) za roky 2015–2025, podle Českého statistického úřadu.",
+  "category": "agriculture",
+  "source": "https://data.csu.gov.cz/opendata/sady/LES0104",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/LES0104",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "tezba_celkem_m3",
+      "label": "Tezba Celkem M3",
+      "type": "number"
+    },
+    {
+      "key": "jehlicnate_celkem_m3",
+      "label": "Jehlicnate Celkem M3",
+      "type": "number"
+    },
+    {
+      "key": "smrk_m3",
+      "label": "Smrk M3",
+      "type": "number"
+    },
+    {
+      "key": "modrin_m3",
+      "label": "Modrin M3",
+      "type": "number"
+    },
+    {
+      "key": "listnate_celkem_m3",
+      "label": "Listnate Celkem M3",
+      "type": "number"
+    },
+    {
+      "key": "dub_m3",
+      "label": "Dub M3",
+      "type": "number"
+    },
+    {
+      "key": "buk_m3",
+      "label": "Buk M3",
+      "type": "number"
+    },
+    {
+      "key": "nahodila_tezba_celkem_m3",
+      "label": "Nahodila Tezba Celkem M3",
+      "type": "number"
+    },
+    {
+      "key": "nahodila_zivelni_m3",
+      "label": "Nahodila Zivelni M3",
+      "type": "number"
+    },
+    {
+      "key": "nahodila_hmyzova_m3",
+      "label": "Nahodila Hmyzova M3",
+      "type": "number"
+    },
+    {
+      "key": "nahodila_exhalacni_m3",
+      "label": "Nahodila Exhalacni M3",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2015,
+      "tezba_celkem_m3": 16162645,
+      "jehlicnate_celkem_m3": 14384593,
+      "smrk_m3": 12230284,
+      "modrin_m3": 461622,
+      "listnate_celkem_m3": 1778052,
+      "dub_m3": 409916,
+      "buk_m3": 763390,
+      "nahodila_tezba_celkem_m3": 8153095,
+      "nahodila_zivelni_m3": 4387506,
+      "nahodila_hmyzova_m3": 2309173,
+      "nahodila_exhalacni_m3": 28249
+    },
+    {
+      "rok": 2016,
+      "tezba_celkem_m3": 17616553,
+      "jehlicnate_celkem_m3": 15923807,
+      "smrk_m3": 13985863,
+      "modrin_m3": 424038,
+      "listnate_celkem_m3": 1692746,
+      "dub_m3": 390544,
+      "buk_m3": 746856,
+      "nahodila_tezba_celkem_m3": 9399229,
+      "nahodila_zivelni_m3": 2635711,
+      "nahodila_hmyzova_m3": 4420065,
+      "nahodila_exhalacni_m3": 29287
+    },
+    {
+      "rok": 2017,
+      "tezba_celkem_m3": 19387109,
+      "jehlicnate_celkem_m3": 17735204,
+      "smrk_m3": 15774831,
+      "modrin_m3": 456929,
+      "listnate_celkem_m3": 1651905,
+      "dub_m3": 352666,
+      "buk_m3": 720888,
+      "nahodila_tezba_celkem_m3": 11742894,
+      "nahodila_zivelni_m3": 4345044,
+      "nahodila_hmyzova_m3": 5852984,
+      "nahodila_exhalacni_m3": 20197
+    },
+    {
+      "rok": 2018,
+      "tezba_celkem_m3": 25688785,
+      "jehlicnate_celkem_m3": 24212510,
+      "smrk_m3": 22411863,
+      "modrin_m3": 521756,
+      "listnate_celkem_m3": 1476275,
+      "dub_m3": 304542,
+      "buk_m3": 653840,
+      "nahodila_tezba_celkem_m3": 23012587,
+      "nahodila_zivelni_m3": 8377841,
+      "nahodila_hmyzova_m3": 13059157,
+      "nahodila_exhalacni_m3": 18557
+    },
+    {
+      "rok": 2019,
+      "tezba_celkem_m3": 32585563,
+      "jehlicnate_celkem_m3": 31312582,
+      "smrk_m3": 29350347,
+      "modrin_m3": 504704,
+      "listnate_celkem_m3": 1272981,
+      "dub_m3": 263593,
+      "buk_m3": 567343,
+      "nahodila_tezba_celkem_m3": 30944758,
+      "nahodila_zivelni_m3": 5878948,
+      "nahodila_hmyzova_m3": 22779865,
+      "nahodila_exhalacni_m3": 19712
+    },
+    {
+      "rok": 2020,
+      "tezba_celkem_m3": 35753599,
+      "jehlicnate_celkem_m3": 34486887,
+      "smrk_m3": 32276551,
+      "modrin_m3": 528738,
+      "listnate_celkem_m3": 1266712,
+      "dub_m3": 253420,
+      "buk_m3": 558413,
+      "nahodila_tezba_celkem_m3": 33912020,
+      "nahodila_zivelni_m3": 4597015,
+      "nahodila_hmyzova_m3": 26243307,
+      "nahodila_exhalacni_m3": 14384
+    },
+    {
+      "rok": 2021,
+      "tezba_celkem_m3": 30256482,
+      "jehlicnate_celkem_m3": 28714361,
+      "smrk_m3": 25733985,
+      "modrin_m3": 679288,
+      "listnate_celkem_m3": 1542121,
+      "dub_m3": 346182,
+      "buk_m3": 669301,
+      "nahodila_tezba_celkem_m3": 26278904,
+      "nahodila_zivelni_m3": 4861654,
+      "nahodila_hmyzova_m3": 18285952,
+      "nahodila_exhalacni_m3": 17211
+    },
+    {
+      "rok": 2022,
+      "tezba_celkem_m3": 25110201,
+      "jehlicnate_celkem_m3": 23050327,
+      "smrk_m3": 19958441,
+      "modrin_m3": 630625,
+      "listnate_celkem_m3": 2059874,
+      "dub_m3": 455483,
+      "buk_m3": 871615,
+      "nahodila_tezba_celkem_m3": 19776372,
+      "nahodila_zivelni_m3": 5862356,
+      "nahodila_hmyzova_m3": 11544685,
+      "nahodila_exhalacni_m3": 4080
+    },
+    {
+      "rok": 2023,
+      "tezba_celkem_m3": 18492856,
+      "jehlicnate_celkem_m3": 16599540,
+      "smrk_m3": 13755546,
+      "modrin_m3": 616710,
+      "listnate_celkem_m3": 1893316,
+      "dub_m3": 414698,
+      "buk_m3": 754180,
+      "nahodila_tezba_celkem_m3": 11033836,
+      "nahodila_zivelni_m3": 3421804,
+      "nahodila_hmyzova_m3": 5579591,
+      "nahodila_exhalacni_m3": 4258
+    },
+    {
+      "rok": 2024,
+      "tezba_celkem_m3": 17806956,
+      "jehlicnate_celkem_m3": 15674286,
+      "smrk_m3": 12201418,
+      "modrin_m3": 789715,
+      "listnate_celkem_m3": 2132670,
+      "dub_m3": 458772,
+      "buk_m3": 841659,
+      "nahodila_tezba_celkem_m3": 8018861,
+      "nahodila_zivelni_m3": 3917451,
+      "nahodila_hmyzova_m3": 2387782,
+      "nahodila_exhalacni_m3": 2599
+    },
+    {
+      "rok": 2025,
+      "tezba_celkem_m3": 16712575,
+      "jehlicnate_celkem_m3": 14376106,
+      "smrk_m3": 10821641,
+      "modrin_m3": 787002,
+      "listnate_celkem_m3": 2336469,
+      "dub_m3": 524401,
+      "buk_m3": 934114,
+      "nahodila_tezba_celkem_m3": 5275965,
+      "nahodila_zivelni_m3": 2576320,
+      "nahodila_hmyzova_m3": 1281103,
+      "nahodila_exhalacni_m3": 563
+    }
+  ],
+  "meta": {
+    "title": "Těžba dřeva v Česku podle dřevin (2015–2025) - Free Download",
+    "description": "Roční těžba dřeva v Česku v m³ bez kůry celkem a podle hlavních dřevin (smrk, modřín, dub, buk) včetně nahodilé těžby (živelní, exhalační, hmyzová – kůrovcová kalamita) za roky 2015–2025, podle Českého statistického úřadu. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Těžba dřeva v Česku podle dřevin (2015–2025) | ListBase",
+    "seo_description": "Download Těžba dřeva v Česku podle dřevin (2015–2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/LES0104"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-12-02T02:16:22.188Z",
-  "total_datasets": 610,
-  "total_records": 428648,
+  "generated": "2026-12-02T02:16:31.119Z",
+  "total_datasets": 611,
+  "total_records": 428659,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -458,6 +458,39 @@
         "xlsx": {
           "name": "cs-sklizen-zemedelskych-plodin_CS.xlsx",
           "size": 25792
+        }
+      }
+    },
+    {
+      "id": "cs-tezba-dreva-podle-drevin",
+      "name": "Těžba dřeva v Česku podle dřevin (2015–2025)",
+      "category": "agriculture",
+      "record_count": 11,
+      "columns": [
+        "rok",
+        "tezba_celkem_m3",
+        "jehlicnate_celkem_m3",
+        "smrk_m3",
+        "modrin_m3",
+        "listnate_celkem_m3",
+        "dub_m3",
+        "buk_m3",
+        "nahodila_tezba_celkem_m3",
+        "nahodila_zivelni_m3",
+        "nahodila_hmyzova_m3",
+        "nahodila_exhalacni_m3"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/LES0104",
+      "updated": "2026-12",
+      "size": 7183,
+      "files": {
+        "csv": {
+          "name": "cs-tezba-dreva-podle-drevin_CS.csv",
+          "size": 1477
+        },
+        "xlsx": {
+          "name": "cs-tezba-dreva-podle-drevin_CS.xlsx",
+          "size": 7910
         }
       }
     },
