@@ -1,0 +1,456 @@
+{
+  "id": "cs-nejsledovanejsi-ceska-hudebni-videa-youtube",
+  "name": "Nejsledovanější česká hudební videa na YouTube",
+  "title": "Nejsledovanější česká hudební videa na YouTube",
+  "description": "Žebříček 50 nejsledovanějších českých hudebních videoklipů na YouTube s interpretem, počtem zhlédnutí v milionech, kanálem a datem zveřejnění.",
+  "category": "music",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_nejsledovanějších_českých_hudebních_videí_na_YouTube",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_nejsledovanějších_českých_hudebních_videí_na_YouTube",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "poradi",
+      "label": "Poradi",
+      "type": "number"
+    },
+    {
+      "key": "nazev_videa",
+      "label": "Nazev Videa",
+      "type": "string"
+    },
+    {
+      "key": "interpret",
+      "label": "Interpret",
+      "type": "string"
+    },
+    {
+      "key": "zhlednuti_mil",
+      "label": "Zhlednuti Mil",
+      "type": "number"
+    },
+    {
+      "key": "youtube_kanal",
+      "label": "Youtube Kanal",
+      "type": "string"
+    },
+    {
+      "key": "datum_zverejneni",
+      "label": "Datum Zverejneni",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "poradi": 1,
+      "nazev_videa": "Katarze",
+      "interpret": "Slza",
+      "zhlednuti_mil": 171.8,
+      "youtube_kanal": "Slza",
+      "datum_zverejneni": "25. října 2015"
+    },
+    {
+      "poradi": 2,
+      "nazev_videa": "POKEMON GO SONG!!! by MISHA",
+      "interpret": "Misha",
+      "zhlednuti_mil": 100,
+      "youtube_kanal": "Misha",
+      "datum_zverejneni": "16. července 2016"
+    },
+    {
+      "poradi": 3,
+      "nazev_videa": "Srdce nehasnou",
+      "interpret": "Karel Gott & Charlotte Ella Gottová",
+      "zhlednuti_mil": 93.6,
+      "youtube_kanal": "SUPRAPHON",
+      "datum_zverejneni": "2. května 2019"
+    },
+    {
+      "poradi": 4,
+      "nazev_videa": "Síla starejch vín",
+      "interpret": "Škwor",
+      "zhlednuti_mil": 88.2,
+      "youtube_kanal": "Škwor",
+      "datum_zverejneni": "24. ledna 2014"
+    },
+    {
+      "poradi": 5,
+      "nazev_videa": "Barbie girl (Kelly Key - Sou a Barbie Girl)",
+      "interpret": "Dominika Myslivcová",
+      "zhlednuti_mil": 84.5,
+      "youtube_kanal": "Dominika Myslivcová Official",
+      "datum_zverejneni": "15. ledna 2011"
+    },
+    {
+      "poradi": 6,
+      "nazev_videa": "Svaz českých bohémů",
+      "interpret": "Wohnout",
+      "zhlednuti_mil": 81.9,
+      "youtube_kanal": "Wohnout",
+      "datum_zverejneni": "29. března 2012"
+    },
+    {
+      "poradi": 7,
+      "nazev_videa": "Jsi můj lék",
+      "interpret": "Adéla Zouharová a Lukáš Veřtát",
+      "zhlednuti_mil": 75.1,
+      "youtube_kanal": "Adéla Zouharová",
+      "datum_zverejneni": "3. června 2018"
+    },
+    {
+      "poradi": 8,
+      "nazev_videa": "Mňam mňam Bobík",
+      "interpret": "Bobíkův svět",
+      "zhlednuti_mil": 69.9,
+      "youtube_kanal": "Bobíkův svět",
+      "datum_zverejneni": "29. února 2008"
+    },
+    {
+      "poradi": 9,
+      "nazev_videa": "Zůstaň tu se mnou (Za sny)",
+      "interpret": "Kryštof",
+      "zhlednuti_mil": 68.6,
+      "youtube_kanal": "KRYŠTOF",
+      "datum_zverejneni": "16. listopadu 2017"
+    },
+    {
+      "poradi": 10,
+      "nazev_videa": "Semafor (Cvičíme s Míšou 5)",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 63.5,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "14. června 2015"
+    },
+    {
+      "poradi": 11,
+      "nazev_videa": "Jojojo, nenene",
+      "interpret": "Štístko a Poupěnka",
+      "zhlednuti_mil": 61.7,
+      "youtube_kanal": "Štístko a Poupěnka",
+      "datum_zverejneni": "16. června 2017"
+    },
+    {
+      "poradi": 12,
+      "nazev_videa": "Sanitka (Cvičíme s Míšou 8)",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 58.7,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "15. prosince 2018"
+    },
+    {
+      "poradi": 13,
+      "nazev_videa": "Cesta",
+      "interpret": "Kryštof feat. Tomáš Klus",
+      "zhlednuti_mil": 57.2,
+      "youtube_kanal": "KRYŠTOF",
+      "datum_zverejneni": "10. září 2013"
+    },
+    {
+      "poradi": 14,
+      "nazev_videa": "Für immer jung",
+      "interpret": "Bushido feat. Karel Gott",
+      "zhlednuti_mil": 55.6,
+      "youtube_kanal": "BUSHIDO",
+      "datum_zverejneni": "24. listopadu 2010"
+    },
+    {
+      "poradi": 15,
+      "nazev_videa": "Echo",
+      "interpret": "Kaen feat. Ewa Farna",
+      "zhlednuti_mil": 55.3,
+      "youtube_kanal": "Altereggo Records",
+      "datum_zverejneni": "27. října 2017"
+    },
+    {
+      "poradi": 16,
+      "nazev_videa": "Nafrněná",
+      "interpret": "Barbora Poláková",
+      "zhlednuti_mil": 55.2,
+      "youtube_kanal": "Barbora Poláková (ofiko)",
+      "datum_zverejneni": "11. srpna 2015"
+    },
+    {
+      "poradi": 17,
+      "nazev_videa": "Ty a já",
+      "interpret": "Kryštof",
+      "zhlednuti_mil": 51.1,
+      "youtube_kanal": "KRYŠTOF",
+      "datum_zverejneni": "22. června 2015"
+    },
+    {
+      "poradi": 18,
+      "nazev_videa": "Schody z nebe",
+      "interpret": "Tereza Kerndlová",
+      "zhlednuti_mil": 49.3,
+      "youtube_kanal": "Tereza Kerndlová Official",
+      "datum_zverejneni": "8. srpna 2010"
+    },
+    {
+      "poradi": 19,
+      "nazev_videa": "Až na měsíc",
+      "interpret": "Viktor Sheen x Calin x Hasan x Nik Tendo",
+      "zhlednuti_mil": 48.8,
+      "youtube_kanal": "Viktor Sheen",
+      "datum_zverejneni": "8. května 2019"
+    },
+    {
+      "poradi": 20,
+      "nazev_videa": "Každý ráno",
+      "interpret": "Chinaski",
+      "zhlednuti_mil": 48.5,
+      "youtube_kanal": "Chinaski",
+      "datum_zverejneni": "8. února 2015"
+    },
+    {
+      "poradi": 21,
+      "nazev_videa": "Chci zas v tobě spát",
+      "interpret": "Lucie",
+      "zhlednuti_mil": 46.2,
+      "youtube_kanal": "LUCIE",
+      "datum_zverejneni": "8. června 2013"
+    },
+    {
+      "poradi": 22,
+      "nazev_videa": "Jede jede mašinka",
+      "interpret": "Maxim Turbulenc",
+      "zhlednuti_mil": 44,
+      "youtube_kanal": "meegoSVK",
+      "datum_zverejneni": "14. prosince 2006"
+    },
+    {
+      "poradi": 23,
+      "nazev_videa": "Vosy",
+      "interpret": "Čiperkové",
+      "zhlednuti_mil": 43.5,
+      "youtube_kanal": "Čiperkové",
+      "datum_zverejneni": "31. března 2014"
+    },
+    {
+      "poradi": 24,
+      "nazev_videa": "Vlk a kůzlátka",
+      "interpret": "Štístko a Poupěnka",
+      "zhlednuti_mil": 43.4,
+      "youtube_kanal": "Štístko a Poupěnka",
+      "datum_zverejneni": "17. června 2017"
+    },
+    {
+      "poradi": 25,
+      "nazev_videa": "Vánoce na míru",
+      "interpret": "Ewa Farna",
+      "zhlednuti_mil": 42.2,
+      "youtube_kanal": "EWA FARNA",
+      "datum_zverejneni": "1. listopadu 2017"
+    },
+    {
+      "poradi": 26,
+      "nazev_videa": "Jsem optimista",
+      "interpret": "Olga Lounová",
+      "zhlednuti_mil": 41.1,
+      "youtube_kanal": "Olga Lounová",
+      "datum_zverejneni": "23. října 2015"
+    },
+    {
+      "poradi": 27,
+      "nazev_videa": "Toulavá",
+      "interpret": "SEBASTIAN",
+      "zhlednuti_mil": 38.5,
+      "youtube_kanal": "SEBASTIAN",
+      "datum_zverejneni": "16. února 2015"
+    },
+    {
+      "poradi": 28,
+      "nazev_videa": "Potkal jsem tě po letech",
+      "interpret": "Chinaski",
+      "zhlednuti_mil": 38.2,
+      "youtube_kanal": "Chinaski",
+      "datum_zverejneni": "6. listopadu 2017"
+    },
+    {
+      "poradi": 29,
+      "nazev_videa": "PADAM",
+      "interpret": "Ben Cristovao feat. Mária Čírová",
+      "zhlednuti_mil": 37.3,
+      "youtube_kanal": "Ben Cristovao",
+      "datum_zverejneni": "22. února 2018"
+    },
+    {
+      "poradi": 30,
+      "nazev_videa": "Cudzinka v tvojej zemi",
+      "interpret": "Xindl X, Mirka Miškechová",
+      "zhlednuti_mil": 37.1,
+      "youtube_kanal": "Xindl X",
+      "datum_zverejneni": "22. června 2015"
+    },
+    {
+      "poradi": 31,
+      "nazev_videa": "Čert a Káča",
+      "interpret": "Štístko a Poupěnka",
+      "zhlednuti_mil": 36.5,
+      "youtube_kanal": "Štístko a Poupěnka",
+      "datum_zverejneni": "5. prosince 2018"
+    },
+    {
+      "poradi": 32,
+      "nazev_videa": "Popeláři (Cvičíme s Míšou 6)",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 36.4,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "8. dubna 2016"
+    },
+    {
+      "poradi": 33,
+      "nazev_videa": "Za 100 let",
+      "interpret": "Za100let",
+      "zhlednuti_mil": 35.9,
+      "youtube_kanal": "SUPRAPHON",
+      "datum_zverejneni": "15. října 2018"
+    },
+    {
+      "poradi": 34,
+      "nazev_videa": "Být stále mlád",
+      "interpret": "Karel Gott & Leoš Mareš",
+      "zhlednuti_mil": 35.7,
+      "youtube_kanal": "SUPRAPHON",
+      "datum_zverejneni": "9. prosince 2018"
+    },
+    {
+      "poradi": 35,
+      "nazev_videa": "Ve Frontě Na Sny",
+      "interpret": "Tereza Kerndlová feat. Kali",
+      "zhlednuti_mil": 35.2,
+      "youtube_kanal": "Tereza Kerndlová Official",
+      "datum_zverejneni": "13. září 2019"
+    },
+    {
+      "poradi": 36,
+      "nazev_videa": "TĚŽKÝ VÁHY",
+      "interpret": "Ben Cristovao & Cavalier",
+      "zhlednuti_mil": 34.6,
+      "youtube_kanal": "Ben Cristovao",
+      "datum_zverejneni": "19. října 2014"
+    },
+    {
+      "poradi": 37,
+      "nazev_videa": "Sloník Toník (Cvičíme s Míšou 4)",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 34,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "13. dubna 2016"
+    },
+    {
+      "poradi": 38,
+      "nazev_videa": "Proč pocit mám",
+      "interpret": "Harlej",
+      "zhlednuti_mil": 33.5,
+      "youtube_kanal": "harlejTV",
+      "datum_zverejneni": "28. listopadu 2008"
+    },
+    {
+      "poradi": 39,
+      "nazev_videa": "Wszystko albo nic",
+      "interpret": "Ewa Farna",
+      "zhlednuti_mil": 32.7,
+      "youtube_kanal": "EWA FARNA",
+      "datum_zverejneni": "2. ledna 2017"
+    },
+    {
+      "poradi": 40,
+      "nazev_videa": "Hasičská (Cvičíme s Míšou 4)",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 32.5,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "21. listopadu 2016"
+    },
+    {
+      "poradi": 41,
+      "nazev_videa": "Starý farmář",
+      "interpret": "Čiperkové",
+      "zhlednuti_mil": 32.2,
+      "youtube_kanal": "Čiperkové",
+      "datum_zverejneni": "23. listopadu 2015"
+    },
+    {
+      "poradi": 42,
+      "nazev_videa": "BOMBY",
+      "interpret": "Ben Cristovao",
+      "zhlednuti_mil": 31.7,
+      "youtube_kanal": "Ben Cristovao",
+      "datum_zverejneni": "20. února 2013"
+    },
+    {
+      "poradi": 43,
+      "nazev_videa": "Půlnoční",
+      "interpret": "Václav Neckář & UMAKART",
+      "zhlednuti_mil": 31.7,
+      "youtube_kanal": "SUPRAPHON",
+      "datum_zverejneni": "24. února 2012"
+    },
+    {
+      "poradi": 44,
+      "nazev_videa": "V blbým věku",
+      "interpret": "Xindl X",
+      "zhlednuti_mil": 30.4,
+      "youtube_kanal": "Xindl X",
+      "datum_zverejneni": "20. května 2014"
+    },
+    {
+      "poradi": 45,
+      "nazev_videa": "Melanž",
+      "interpret": "Yzomandias feat. Nik Tendo",
+      "zhlednuti_mil": 29.4,
+      "youtube_kanal": "Milion Plus",
+      "datum_zverejneni": "13. srpna 2020"
+    },
+    {
+      "poradi": 46,
+      "nazev_videa": "Když nemůžeš, tak přidej",
+      "interpret": "Mirai",
+      "zhlednuti_mil": 28.4,
+      "youtube_kanal": "MIRAI",
+      "datum_zverejneni": "1. února 2017"
+    },
+    {
+      "poradi": 47,
+      "nazev_videa": "Každou vteřinou",
+      "interpret": "Poetika",
+      "zhlednuti_mil": 28,
+      "youtube_kanal": "ATMO Music",
+      "datum_zverejneni": "1. května 2015"
+    },
+    {
+      "poradi": 48,
+      "nazev_videa": "Magdaléna",
+      "interpret": "Jelen",
+      "zhlednuti_mil": 27.7,
+      "youtube_kanal": "Jelen",
+      "datum_zverejneni": "17. září 2014"
+    },
+    {
+      "poradi": 49,
+      "nazev_videa": "Policejní",
+      "interpret": "Míša Růžičková",
+      "zhlednuti_mil": 27.7,
+      "youtube_kanal": "Míša Růžičková",
+      "datum_zverejneni": "24. června 2023"
+    },
+    {
+      "poradi": 50,
+      "nazev_videa": "Chci tančit",
+      "interpret": "Mirai",
+      "zhlednuti_mil": 27.6,
+      "youtube_kanal": "MIRAI",
+      "datum_zverejneni": "4. července 2018"
+    }
+  ],
+  "meta": {
+    "title": "Nejsledovanější česká hudební videa na YouTube - Free Download",
+    "description": "Žebříček 50 nejsledovanějších českých hudebních videoklipů na YouTube s interpretem, počtem zhlédnutí v milionech, kanálem a datem zveřejnění. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nejsledovanější česká hudební videa na YouTube | ListBase",
+    "seo_description": "Download Nejsledovanější česká hudební videa na YouTube — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_nejsledovanějších_českých_hudebních_videí_na_YouTube"
+    ]
+  }
+}

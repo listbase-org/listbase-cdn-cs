@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-02T02:16:40.030Z",
-  "total_datasets": 612,
-  "total_records": 428680,
+  "generated": "2026-12-03T02:14:09.538Z",
+  "total_datasets": 613,
+  "total_records": 428730,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -9926,6 +9926,33 @@
         "xlsx": {
           "name": "cs-festivaly-klasicke-hudby_CS.xlsx",
           "size": 9117
+        }
+      }
+    },
+    {
+      "id": "cs-nejsledovanejsi-ceska-hudebni-videa-youtube",
+      "name": "Nejsledovanější česká hudební videa na YouTube",
+      "category": "music",
+      "record_count": 50,
+      "columns": [
+        "poradi",
+        "nazev_videa",
+        "interpret",
+        "zhlednuti_mil",
+        "youtube_kanal",
+        "datum_zverejneni"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_nejsledovanějších_českých_hudebních_videí_na_YouTube",
+      "updated": "2026-12",
+      "size": 13462,
+      "files": {
+        "csv": {
+          "name": "cs-nejsledovanejsi-ceska-hudebni-videa-youtube_CS.csv",
+          "size": 4346
+        },
+        "xlsx": {
+          "name": "cs-nejsledovanejsi-ceska-hudebni-videa-youtube_CS.xlsx",
+          "size": 9903
         }
       }
     },
