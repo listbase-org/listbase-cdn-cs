@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-03T02:14:18.698Z",
-  "total_datasets": 614,
-  "total_records": 428941,
+  "generated": "2026-12-03T02:14:28.277Z",
+  "total_datasets": 615,
+  "total_records": 428967,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -10403,6 +10403,34 @@
         "xlsx": {
           "name": "cs-vlady-ceske-republiky_CS.xlsx",
           "size": 8515
+        }
+      }
+    },
+    {
+      "id": "cs-volby-do-snemovny-2025-vysledky",
+      "name": "Výsledky voleb do Poslanecké sněmovny 2025",
+      "category": "politics",
+      "record_count": 26,
+      "columns": [
+        "subjekt",
+        "hlasy",
+        "hlasy_procent",
+        "zmena_procent",
+        "mandaty",
+        "zmena_mandatu",
+        "mandaty_procent"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Volby_do_Poslanecké_sněmovny_Parlamentu_České_republiky_2025",
+      "updated": "2026-12",
+      "size": 7658,
+      "files": {
+        "csv": {
+          "name": "cs-volby-do-snemovny-2025-vysledky_CS.csv",
+          "size": 1554
+        },
+        "xlsx": {
+          "name": "cs-volby-do-snemovny-2025-vysledky_CS.xlsx",
+          "size": 8151
         }
       }
     },

@@ -1,0 +1,295 @@
+{
+  "id": "cs-volby-do-snemovny-2025-vysledky",
+  "name": "Výsledky voleb do Poslanecké sněmovny 2025",
+  "title": "Výsledky voleb do Poslanecké sněmovny 2025",
+  "description": "Výsledky voleb do Poslanecké sněmovny Parlamentu ČR konaných 3.–4. října 2025: počet a podíl hlasů všech kandidujících subjektů, změna oproti roku 2021 a získané mandáty.",
+  "category": "politics",
+  "source": "https://cs.wikipedia.org/wiki/Volby_do_Poslanecké_sněmovny_Parlamentu_České_republiky_2025",
+  "source_url": "https://cs.wikipedia.org/wiki/Volby_do_Poslanecké_sněmovny_Parlamentu_České_republiky_2025",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "subjekt",
+      "label": "Subjekt",
+      "type": "string"
+    },
+    {
+      "key": "hlasy",
+      "label": "Hlasy",
+      "type": "number"
+    },
+    {
+      "key": "hlasy_procent",
+      "label": "Hlasy Procent",
+      "type": "number"
+    },
+    {
+      "key": "zmena_procent",
+      "label": "Zmena Procent",
+      "type": "string"
+    },
+    {
+      "key": "mandaty",
+      "label": "Mandaty",
+      "type": "number"
+    },
+    {
+      "key": "zmena_mandatu",
+      "label": "Zmena Mandatu",
+      "type": "string"
+    },
+    {
+      "key": "mandaty_procent",
+      "label": "Mandaty Procent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "subjekt": "ANO 2011",
+      "hlasy": 1940507,
+      "hlasy_procent": 34.51,
+      "zmena_procent": "+7,39",
+      "mandaty": 80,
+      "zmena_mandatu": "+8",
+      "mandaty_procent": 40
+    },
+    {
+      "subjekt": "SPOLU",
+      "hlasy": 1313346,
+      "hlasy_procent": 23.36,
+      "zmena_procent": "-4,43",
+      "mandaty": 52,
+      "zmena_mandatu": "-19",
+      "mandaty_procent": 26
+    },
+    {
+      "subjekt": "Starostové a nezávislí",
+      "hlasy": 631512,
+      "hlasy_procent": 11.23,
+      "zmena_procent": "",
+      "mandaty": 22,
+      "zmena_mandatu": "-11",
+      "mandaty_procent": 11
+    },
+    {
+      "subjekt": "Česká pirátská strana",
+      "hlasy": 504537,
+      "hlasy_procent": 8.97,
+      "zmena_procent": "",
+      "mandaty": 18,
+      "zmena_mandatu": "+14",
+      "mandaty_procent": 9
+    },
+    {
+      "subjekt": "Svoboda a přímá demokracie",
+      "hlasy": 437611,
+      "hlasy_procent": 7.78,
+      "zmena_procent": "-1,78",
+      "mandaty": 15,
+      "zmena_mandatu": "-5",
+      "mandaty_procent": 7.5
+    },
+    {
+      "subjekt": "Motoristé sobě",
+      "hlasy": 380601,
+      "hlasy_procent": 6.77,
+      "zmena_procent": "nová",
+      "mandaty": 13,
+      "zmena_mandatu": "+13",
+      "mandaty_procent": 6.5
+    },
+    {
+      "subjekt": "Stačilo!",
+      "hlasy": 242031,
+      "hlasy_procent": 4.3,
+      "zmena_procent": "-3,95",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Přísaha – občanské hnutí",
+      "hlasy": 60503,
+      "hlasy_procent": 1.07,
+      "zmena_procent": "-3,61",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Hnutí Generace",
+      "hlasy": 25176,
+      "hlasy_procent": 0.44,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Česká republika na 1. místě!",
+      "hlasy": 12455,
+      "hlasy_procent": 0.22,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Švýcarská demokracie",
+      "hlasy": 12097,
+      "hlasy_procent": 0.21,
+      "zmena_procent": "-0,1",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Česká suverenita sociální demokracie",
+      "hlasy": 10263,
+      "hlasy_procent": 0.18,
+      "zmena_procent": "-1,15",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Voluntia",
+      "hlasy": 7375,
+      "hlasy_procent": 0.13,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Koruna Česká",
+      "hlasy": 7313,
+      "hlasy_procent": 0.13,
+      "zmena_procent": "-0,03",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Výzva 2025",
+      "hlasy": 6338,
+      "hlasy_procent": 0.11,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Jasný Signál Nezávislých",
+      "hlasy": 4937,
+      "hlasy_procent": 0.08,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Rebelové",
+      "hlasy": 4185,
+      "hlasy_procent": 0.07,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Moravské zemské hnutí",
+      "hlasy": 3842,
+      "hlasy_procent": 0.06,
+      "zmena_procent": "+0,03",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Hnutí občanů a podnikatelů",
+      "hlasy": 3718,
+      "hlasy_procent": 0.06,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Volt Česko",
+      "hlasy": 3639,
+      "hlasy_procent": 0.06,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Levice",
+      "hlasy": 3318,
+      "hlasy_procent": 0.05,
+      "zmena_procent": "+0,04",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "SMS – Stát Má Sloužit",
+      "hlasy": 2881,
+      "hlasy_procent": 0.05,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Hnutí Kruh",
+      "hlasy": 2209,
+      "hlasy_procent": 0.03,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Balbínova poetická strana",
+      "hlasy": 612,
+      "hlasy_procent": 0.01,
+      "zmena_procent": "nová",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Pravý blok",
+      "hlasy": 429,
+      "hlasy_procent": 0,
+      "zmena_procent": "-0,01",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    },
+    {
+      "subjekt": "Nevolte Urza.cz.",
+      "hlasy": 282,
+      "hlasy_procent": 0,
+      "zmena_procent": "-0,12",
+      "mandaty": 0,
+      "zmena_mandatu": "",
+      "mandaty_procent": 0
+    }
+  ],
+  "meta": {
+    "title": "Výsledky voleb do Poslanecké sněmovny 2025 - Free Download",
+    "description": "Výsledky voleb do Poslanecké sněmovny Parlamentu ČR konaných 3.–4. října 2025: počet a podíl hlasů všech kandidujících subjektů, změna oproti roku 2021 a získané mandáty. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výsledky voleb do Poslanecké sněmovny 2025 | ListBase",
+    "seo_description": "Download Výsledky voleb do Poslanecké sněmovny 2025 — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Volby_do_Poslanecké_sněmovny_Parlamentu_České_republiky_2025"
+    ]
+  }
+}
