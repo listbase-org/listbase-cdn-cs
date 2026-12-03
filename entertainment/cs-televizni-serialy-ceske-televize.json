@@ -1,0 +1,2176 @@
+{
+  "id": "cs-televizni-serialy-ceske-televize",
+  "name": "Televizní seriály České televize",
+  "title": "Televizní seriály České televize",
+  "description": "Přehled hraných a animovaných televizních seriálů vyrobených Českou televizí od roku 1992 s žánrem, roky vysílání, počtem řad a dílů a stavem.",
+  "category": "entertainment",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_televizních_seriálů_České_televize",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_televizních_seriálů_České_televize",
+  "updated": "2026-12",
+  "record_count": 211,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    },
+    {
+      "key": "zanr",
+      "label": "Zanr",
+      "type": "string"
+    },
+    {
+      "key": "od",
+      "label": "Od",
+      "type": "number"
+    },
+    {
+      "key": "do",
+      "label": "Do",
+      "type": "number"
+    },
+    {
+      "key": "rady_a_dily",
+      "label": "Rady A Dily",
+      "type": "string"
+    },
+    {
+      "key": "stav",
+      "label": "Stav",
+      "type": "string"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "Dobrodružství kriminalistiky",
+      "typ": "hraný",
+      "zanr": "kriminální drama / historický",
+      "od": 1992,
+      "do": 1993,
+      "rady_a_dily": "2 řady, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "návaznost na 2 řady od Československé televize"
+    },
+    {
+      "nazev": "Přítelkyně z domu smutku",
+      "typ": "hraný",
+      "zanr": "drama / životopisný",
+      "od": 1992,
+      "do": 1992,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hříchy pro pátera Knoxe",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 1992,
+      "do": 1992,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Náhrdelník",
+      "typ": "hraný",
+      "zanr": "drama / historický",
+      "od": 1992,
+      "do": 1992,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Uctivá poklona, pane Kohn",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1992,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Arabela se vrací aneb Rumburak králem Říše pohádek",
+      "typ": "hraný",
+      "zanr": "pohádka",
+      "od": 1993,
+      "do": 1993,
+      "rady_a_dily": "1 řada, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": "návaznost na seriál Arabela"
+    },
+    {
+      "nazev": "Strašidla a spol.",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1993,
+      "do": 1993,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pomalé šípy",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1993,
+      "do": 1993,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "B City",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1993,
+      "do": 1993,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "O zvířatech a lidech",
+      "typ": "hraný",
+      "zanr": "drama / rodinný",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Laskavý divák promine",
+      "typ": "hraný",
+      "zanr": "drama / historický / životopisný",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Prima sezona",
+      "typ": "hraný",
+      "zanr": "romantický",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Medvědi nic nevědí",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nanebevstoupení L. L.",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Z hříček o královnách",
+      "typ": "hraný",
+      "zanr": "drama / historický",
+      "od": 1994,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Bylo nás pět",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Saturnin",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1994,
+      "do": 1994,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "seriálová podoba stejnojmenného filmu"
+    },
+    {
+      "nazev": "Historky od krbu",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1994,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Detektiv Martin Tomsa",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 1995,
+      "do": 1998,
+      "rady_a_dily": "3 řady, 18 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Život na zámku",
+      "typ": "hraný",
+      "zanr": "drama / rodinný",
+      "od": 1995,
+      "do": 1998,
+      "rady_a_dily": "2 řady, 52 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Cena Týtý pro nejpopulárnější pořad roku 1999"
+    },
+    {
+      "nazev": "Hříchy pro diváky detektivek",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 1995,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "volná návaznost na seriál Hříchy pro pátera Knoxe"
+    },
+    {
+      "nazev": "Když se slunci nedaří",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1995,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Aneta",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1995,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Muž v pozadí",
+      "typ": "hraný",
+      "zanr": "historický / životopisný",
+      "od": 1995,
+      "do": 1995,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Konec velkých prázdnin",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kde padají hvězdy",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Bubu a Filip",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ďábel v Praze",
+      "typ": "hraný",
+      "zanr": "historický / mysteriózní",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Manželská tonutí",
+      "typ": "hraný",
+      "zanr": "drama / komedie",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dům poslední radosti",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lékárníkových holka",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 1996,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Četnické humoresky",
+      "typ": "hraný",
+      "zanr": "kriminální komedie / historický",
+      "od": 1997,
+      "do": 2007,
+      "rady_a_dily": "3 řady, 39 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Cena Týtý pro nejpopulárnější seriál roku 2005 Cena Elsa pro nejlepší hraný pořad"
+    },
+    {
+      "nazev": "Zdivočelá země",
+      "typ": "hraný",
+      "zanr": "drama / dobrodružný / historický",
+      "od": 1997,
+      "do": 2012,
+      "rady_a_dily": "4 řady, 45 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pražský písničkář",
+      "typ": "hraný",
+      "zanr": "drama / hudební / životopisný",
+      "od": 1997,
+      "do": 1997,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Arrowsmith",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1997,
+      "do": 1997,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Motel Anathema",
+      "typ": "hraný",
+      "zanr": "horor / komedie",
+      "od": 1998,
+      "do": 1998,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tři králové",
+      "typ": "hraný",
+      "zanr": "historický / životopisný",
+      "od": 1998,
+      "do": 1998,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ranč U Zelené sedmy",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 1998,
+      "do": 2005,
+      "rady_a_dily": "3 řady, 42 dílů 3 řady, 21 dílů",
+      "stav": "ukončeno",
+      "poznamka": "počet dílů se liší podle vysílání v krátké či dlouhé verzi"
+    },
+    {
+      "nazev": "Na lavici obžalovaných justice",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1999,
+      "do": 1999,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hotel Herbich",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1999,
+      "do": 1999,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Oběti",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 1999,
+      "do": 2008,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hříšní lidé města brněnského",
+      "typ": "hraný",
+      "zanr": "kriminální / historický",
+      "od": 1999,
+      "do": 1999,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nemocnice na pokraji zkázy",
+      "typ": "hraný",
+      "zanr": "komedie / parodie",
+      "od": 1999,
+      "do": 1999,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "plánováno 12 dílů, předčasně ukončeno"
+    },
+    {
+      "nazev": "Případy detektivní kanceláře Ostrozrak",
+      "typ": "hraný",
+      "zanr": "drama / komediální",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Český Robinson",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Přízraky mezi námi",
+      "typ": "hraný",
+      "zanr": "mysteriózní / dobrodružný",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "To jsem z toho jelen",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pra pra pra",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Policejní pohádky strážmistra Zahrádky",
+      "typ": "hraný",
+      "zanr": "kriminální komedie",
+      "od": 2000,
+      "do": 2000,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Šípková Růženka",
+      "typ": "hraný",
+      "zanr": "drama / rodinný",
+      "od": 2001,
+      "do": 2001,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Černí andělé",
+      "typ": "hraný",
+      "zanr": "horor / thriller",
+      "od": 2001,
+      "do": 2001,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Stříbrná paruka",
+      "typ": "hraný",
+      "zanr": "historický / romantický",
+      "od": 2001,
+      "do": 2001,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Duch český",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2001,
+      "do": 2001,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "O ztracené lásce",
+      "typ": "hraný",
+      "zanr": "rodinný / pohádkový",
+      "od": 2002,
+      "do": 2002,
+      "rady_a_dily": "1 řada, 9 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nemocnice na kraji města po dvaceti letech",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2003,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "pokračování Nemocnice na kraji města (1977)"
+    },
+    {
+      "nazev": "Útěk do Budína",
+      "typ": "hraný",
+      "zanr": "drama / romantický",
+      "od": 2003,
+      "do": 2003,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Náměstíčko",
+      "typ": "hraný",
+      "zanr": "komediální drama / povídkový",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hop nebo trop",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 2004,
+      "do": 2008,
+      "rady_a_dily": "2 řady, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Místo nahoře",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Agentura Puzzle",
+      "typ": "hraný",
+      "zanr": "kriminální / drama",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "I ve smrti sami",
+      "typ": "hraný",
+      "zanr": "drama / válečný",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Josef a Ly",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Černí baroni",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2004,
+      "do": 2004,
+      "rady_a_dily": "1 řada, 11 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "3 plus 1 s Miroslavem Donutilem",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2004,
+      "do": 2010,
+      "rady_a_dily": "7 řad, 62 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nadměrné maličkosti",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2004,
+      "do": 2007,
+      "rady_a_dily": "4 řady, 19 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dobrá čtvrť",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2005,
+      "do": 2008,
+      "rady_a_dily": "2 řady, 22 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Cena Elsa v kategorii Nejlepší původní dramatický pořad"
+    },
+    {
+      "nazev": "Strážce duší",
+      "typ": "hraný",
+      "zanr": "kriminální / mysteriózní",
+      "od": 2005,
+      "do": 2009,
+      "rady_a_dily": "2 řady, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Eden",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2005,
+      "do": 2005,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Náves",
+      "typ": "hraný",
+      "zanr": "drama / povídkový",
+      "od": 2006,
+      "do": 2006,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "pokračování seriálu Náměstíčko"
+    },
+    {
+      "nazev": "Poslední sezona",
+      "typ": "hraný",
+      "zanr": "drama / sportovní",
+      "od": 2006,
+      "do": 2006,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Krev zmizelého",
+      "typ": "hraný",
+      "zanr": "drama / válečný",
+      "od": 2006,
+      "do": 2006,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "seriálové verze stejnojmenného filmu"
+    },
+    {
+      "nazev": "Horákovi",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 2006,
+      "do": 2007,
+      "rady_a_dily": "2 řady, 39 dílů",
+      "stav": "ukončeno",
+      "poznamka": "původně plánována 3. řada"
+    },
+    {
+      "nazev": "Škola Na Výsluní",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 2006,
+      "do": 2006,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hraběnky",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2007,
+      "do": 2007,
+      "rady_a_dily": "1 řada, 17 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Příkopy",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2007,
+      "do": 2007,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": "navazuje na seriály Náměstíčko a Náves"
+    },
+    {
+      "nazev": "Maharal – Tajemství talismanu",
+      "typ": "hraný",
+      "zanr": "fantasy / dobrodružný",
+      "od": 2007,
+      "do": 2007,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": "seriálový sestřih filmu Maharal – Tajemství talismanu (2006)"
+    },
+    {
+      "nazev": "Trapasy",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2007,
+      "do": 2012,
+      "rady_a_dily": "5 řad, 66 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Černá sanitka",
+      "typ": "hraný",
+      "zanr": "komediální drama",
+      "od": 2008,
+      "do": 2008,
+      "rady_a_dily": "1 řada, 15 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nemocnice na kraji města - nové osudy",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2008,
+      "do": 2008,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "druhé pokračování Nemocnice na kraji města (1977)"
+    },
+    {
+      "nazev": "Vlna",
+      "typ": "hraný",
+      "zanr": "drama / dobrodružný",
+      "od": 2008,
+      "do": 2008,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ďáblova lest",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2009,
+      "do": 2009,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vyprávěj",
+      "typ": "hraný",
+      "zanr": "komediální drama / rodinný",
+      "od": 2009,
+      "do": 2013,
+      "rady_a_dily": "6 řad, 112 dílů",
+      "stav": "ukončeno",
+      "poznamka": "do řad je započten i speciál Vyprávěj: Osudy (2012) Cena Týtý pro nejpopulárnější seriál roku 2009, 2010, 2011, 2012 a 2013"
+    },
+    {
+      "nazev": "Vetřelci a lovci",
+      "typ": "hraný",
+      "zanr": "kriminální / drama / thriller",
+      "od": 2009,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Škola pro život",
+      "typ": "hraný",
+      "zanr": "rodinný",
+      "od": 2009,
+      "do": 2009,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Proč bychom se netopili",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2009,
+      "do": 2009,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ach, ty vraždy!",
+      "typ": "hraný",
+      "zanr": "kriminální komedie",
+      "od": 2010,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kriminálka Staré Město",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2010,
+      "do": 2013,
+      "rady_a_dily": "2 řady, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce se slovenskou RTVS"
+    },
+    {
+      "nazev": "Cukrárna",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 2010,
+      "do": 2010,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Poste restante",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2010,
+      "do": 2010,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Znamení koně",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2011,
+      "do": 2015,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Okno do hřbitova",
+      "typ": "hraný",
+      "zanr": "drama / mysteriózní",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Setkání s hvězdou",
+      "typ": "hraný",
+      "zanr": "drama / komedie",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "4teens",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Čapkovy kapsy",
+      "typ": "hraný",
+      "zanr": "komedie / povídkový",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ztracená brána",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2012,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "pokračování Ďáblovy lsti (2009)"
+    },
+    {
+      "nazev": "Policajti z centra",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2012,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 14 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ententýky",
+      "typ": "hraný",
+      "zanr": "komedie / drama",
+      "od": 2012,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 15 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Život je ples",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2012,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 16 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Cirkus Bukowsky",
+      "typ": "hraný",
+      "zanr": "kriminální thriller / road movie",
+      "od": 2013,
+      "do": 2014,
+      "rady_a_dily": "2 řady, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "České století",
+      "typ": "hraný",
+      "zanr": "historické drama / válečný",
+      "od": 2013,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 9 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "Nevinné lži",
+      "typ": "hraný",
+      "zanr": "drama / antologický",
+      "od": 2013,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "Sanitka 2",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2013,
+      "do": 2013,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "pokračování Sanitky (1984)"
+    },
+    {
+      "nazev": "Cyril a Metoděj - Apoštolové Slovanů",
+      "typ": "hraný",
+      "zanr": "historický / životopisný",
+      "od": 2013,
+      "do": 2013,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "mezinárodní koprodukce"
+    },
+    {
+      "nazev": "Špačkovi v síti času",
+      "typ": "hraný",
+      "zanr": "fantasy / rodinný",
+      "od": 2013,
+      "do": 2013,
+      "rady_a_dily": "1 řada, 16 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Škoda lásky",
+      "typ": "hraný",
+      "zanr": "komedie / povídkový",
+      "od": 2013,
+      "do": 2014,
+      "rady_a_dily": "2 řady, 22 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Clona",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2014,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 7 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Neviditelní",
+      "typ": "hraný",
+      "zanr": "fantasy / komedie",
+      "od": 2014,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "První republika",
+      "typ": "hraný",
+      "zanr": "historické drama / rodinný",
+      "od": 2014,
+      "do": 2017,
+      "rady_a_dily": "3 řady, 48 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Cena Týtý pro nejpopulárnější seriál roku 2014"
+    },
+    {
+      "nazev": "Případy 1. oddělení",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2014,
+      "do": 2022,
+      "rady_a_dily": "3 řady, 35 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Život a doba soudce A. K.",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2014,
+      "do": 2017,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ať žijí rytíři!",
+      "typ": "hraný",
+      "zanr": "historický / dobrodružný",
+      "od": 2014,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 14 dílů",
+      "stav": "ukončeno",
+      "poznamka": "seriálová podoba stejnojmenného filmu"
+    },
+    {
+      "nazev": "Čtvrtá hvězda",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2014,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kancl",
+      "typ": "hraný",
+      "zanr": "sitcom",
+      "od": 2014,
+      "do": 2014,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Marta a Věra",
+      "typ": "hraný",
+      "zanr": "sitcom",
+      "od": 2014,
+      "do": 2016,
+      "rady_a_dily": "2 řady, 16 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mazalové",
+      "typ": "hraný",
+      "zanr": "rodinná komedie",
+      "od": 2014,
+      "do": 2017,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Labyrint",
+      "typ": "hraný",
+      "zanr": "kriminální drama / mysteriózní / thriller",
+      "od": 2015,
+      "do": 2018,
+      "rady_a_dily": "3 řady, 21 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Místo zločinu Plzeň",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2015,
+      "do": 2015,
+      "rady_a_dily": "1 řada; 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": "první ze série Místo zločinu"
+    },
+    {
+      "nazev": "Případ pro exorcistu",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2015,
+      "do": 2015,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "první část cyklu Detektivové od Nejsvětější Trojice"
+    },
+    {
+      "nazev": "Reportérka",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2015,
+      "do": 2015,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vraždy v kruhu",
+      "typ": "hraný",
+      "zanr": "kriminální drama / mysteriózní / thriller",
+      "od": 2015,
+      "do": 2015,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Doktor Martin",
+      "typ": "hraný",
+      "zanr": "rodinná komedie / drama",
+      "od": 2015,
+      "do": 2018,
+      "rady_a_dily": "2 řady, 32 dílů, 1 film (Doktor Martin: Záhada v Beskydech)",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce se slovenskou RTVS"
+    },
+    {
+      "nazev": "Rudyho má každý rád",
+      "typ": "hraný",
+      "zanr": "sitcom",
+      "od": 2015,
+      "do": 2015,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Já, Mattoni",
+      "typ": "hraný",
+      "zanr": "historické drama / životopisný",
+      "od": 2016,
+      "do": 2016,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Modré stíny",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2016,
+      "do": 2016,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "druhá část cyklu Detektivové od Nejsvětější Trojice"
+    },
+    {
+      "nazev": "Pět mrtvých psů",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2016,
+      "do": 2016,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "třetí část cyklu Detektivové od Nejsvětější Trojice"
+    },
+    {
+      "nazev": "Rapl",
+      "typ": "hraný",
+      "zanr": "kriminální thriller / drama / akční",
+      "od": 2016,
+      "do": 2019,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": "spin-off k seriálu Cirkus Bukowsky (2013)"
+    },
+    {
+      "nazev": "Kosmo",
+      "typ": "hraný",
+      "zanr": "komedie / drama / satira",
+      "od": 2016,
+      "do": 2016,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Trpaslík",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2016,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Bohéma",
+      "typ": "hraný",
+      "zanr": "životopisné drama",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Četníci z Luhačovic",
+      "typ": "hraný",
+      "zanr": "kriminální komedie / historický",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": "inspirováno Četnickými humoreskami (1997)"
+    },
+    {
+      "nazev": "Spravedlnost",
+      "typ": "hraný",
+      "zanr": "psychologické drama / thriller",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní film nebo minisérie"
+    },
+    {
+      "nazev": "Svět pod hlavou",
+      "typ": "hraný",
+      "zanr": "psychologické drama / mysteriózní",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Marie Terezie",
+      "typ": "hraný",
+      "zanr": "historický",
+      "od": 2017,
+      "do": 2021,
+      "rady_a_dily": "3 řady, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": "mezinárodní koprodukce"
+    },
+    {
+      "nazev": "Nádraží",
+      "typ": "hraný",
+      "zanr": "skečová komedie",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Trapný padesátky",
+      "typ": "hraný",
+      "zanr": "romantická komedie / rodinný",
+      "od": 2017,
+      "do": 2017,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vzteklina",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Inspektor Max",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 11 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce se slovenskou RTVS"
+    },
+    {
+      "nazev": "Metanol",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 2 díly",
+      "stav": "ukončeno",
+      "poznamka": "minisérie"
+    },
+    {
+      "nazev": "Lynč",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Rédl",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dabing Street",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2018,
+      "do": 2018,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": "první díl byl zveřejněn VOD již v roce 2017 Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Jak si nepodělat život",
+      "typ": "hraný",
+      "zanr": "psychologické komediální drama",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "televizní cyklus"
+    },
+    {
+      "nazev": "Most!",
+      "typ": "hraný",
+      "zanr": "komediální drama",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Vodník",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "čtvrtá část cyklu Detektivové od Nejsvětější Trojice Český lev v kategorii Nejlepší televizní film nebo minisérie"
+    },
+    {
+      "nazev": "Živé terče",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "poslední pátá část cyklu Detektivové od Nejsvětější Trojice"
+    },
+    {
+      "nazev": "Princip slasti",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "mezinárodní koprodukce"
+    },
+    {
+      "nazev": "Sever",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Strážmistr Topinka",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce se slovenskou RTVS spin-off k seriálu Doktor Martin (2015)"
+    },
+    {
+      "nazev": "Zkáza Dejvického divadla",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kriminálka 5. C",
+      "typ": "hraný",
+      "zanr": "rodinný / krimi",
+      "od": 2019,
+      "do": 2019,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce se slovenskou RTVS"
+    },
+    {
+      "nazev": "Zrádci",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Místo zločinu Ostrava",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "druhý ze série Místo zločinu"
+    },
+    {
+      "nazev": "Vysoká hra",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 2 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Stockholmský syndrom",
+      "typ": "hraný",
+      "zanr": "kriminální thriller",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 2 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Herec",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "minisérie Český lev v kategorii Nejlepší televizní film nebo minisérie"
+    },
+    {
+      "nazev": "Poldové a nemluvně",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2020,
+      "do": 2020,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Božena",
+      "typ": "hraný",
+      "zanr": "historické drama",
+      "od": 2021,
+      "do": 2021,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "minisérie Český lev v kategorii Nejlepší televizní film nebo minisérie"
+    },
+    {
+      "nazev": "Hlava Medúzy",
+      "typ": "hraný",
+      "zanr": "drama, krimi",
+      "od": 2021,
+      "do": 2021,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kukačky",
+      "typ": "hraný",
+      "zanr": "komediální drama",
+      "od": 2021,
+      "do": 2023,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zločiny Velké Prahy",
+      "typ": "hraný",
+      "zanr": "historický, krimi",
+      "od": 2021,
+      "do": 2021,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ochránce",
+      "typ": "hraný",
+      "zanr": "krimi, drama",
+      "od": 2021,
+      "do": 2021,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní seriál Cena české filmové kritiky v kategorii Mimo kino"
+    },
+    {
+      "nazev": "Boží mlýny",
+      "typ": "hraný",
+      "zanr": "krimi komedie",
+      "od": 2021,
+      "do": 2021,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Osada",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2021,
+      "do": 2023,
+      "rady_a_dily": "2 řady, 23 dílů",
+      "stav": "odvysíláno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Stíny v mlze",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2022,
+      "do": 2024,
+      "rady_a_dily": "2 řady, 24 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Devadesátky",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": "Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Ultimátum",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce s TV JOJ"
+    },
+    {
+      "nazev": "Podezření",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": "minisérie Český lev v kategorii Nejlepší televizní film nebo minisérie Cena české filmové kritiky v kategorii Mimo kino"
+    },
+    {
+      "nazev": "Pět let",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "původně vysíláno na iVysílání jako desetidílný seriál; v roce 2023 uvedeno na ČT1 jako dvoudílná minisérie"
+    },
+    {
+      "nazev": "Špunti na cestě",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pozadí událostí",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2022,
+      "do": 2022,
+      "rady_a_dily": "1 řada, 4 díly",
+      "stav": "ukončeno",
+      "poznamka": "minisérie"
+    },
+    {
+      "nazev": "Místo zločinu České Budějovice",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2023,
+      "do": 2023,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "třetí ze série Místo zločinu"
+    },
+    {
+      "nazev": "Docent",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2023,
+      "do": "dosud",
+      "rady_a_dily": "2 řady, 6 dílů",
+      "stav": "3. řada bude odvysílána v září 2026",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Volha",
+      "typ": "hraný",
+      "zanr": "drama, černá komedie",
+      "od": 2023,
+      "do": 2023,
+      "rady_a_dily": "1 řada, 5 dílů",
+      "stav": "ukončeno",
+      "poznamka": "minisérie Český lev v kategorii Nejlepší televizní seriál"
+    },
+    {
+      "nazev": "Oktopus",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2023,
+      "do": "dosud",
+      "rady_a_dily": "2 řady, 25 dílů",
+      "stav": "odvysílána 2. řada",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dobré ráno, Brno!",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2023,
+      "do": 2023,
+      "rady_a_dily": "2 řady, 16 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lovec",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2024,
+      "do": 2024,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": "volně navazuje na seriály Ďáblova lest (2009) a Ztracená brána (2012)"
+    },
+    {
+      "nazev": "Vlastně se nic nestalo",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2024,
+      "do": 2024,
+      "rady_a_dily": "1 řada, 6 dílů",
+      "stav": "ukončeno",
+      "poznamka": "původně vysíláno na iVysílání"
+    },
+    {
+      "nazev": "Smysl pro tumor",
+      "typ": "hraný",
+      "zanr": "drama / komedie",
+      "od": 2024,
+      "do": 2024,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vedlejší produkt",
+      "typ": "hraný",
+      "zanr": "kriminální",
+      "od": 2024,
+      "do": 2024,
+      "rady_a_dily": "1 řada, 3 díly",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "To se vysvětlí, soudruzi!",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2024,
+      "do": 2024,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": "koprodukce s ZDF"
+    },
+    {
+      "nazev": "Děcko",
+      "typ": "hraný",
+      "zanr": "drama, rodinný",
+      "od": 2025,
+      "do": 2025,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "odvysíláno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ratolesti",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2025,
+      "do": 2025,
+      "rady_a_dily": "1 řada, 10 dílů",
+      "stav": "ukončeno",
+      "poznamka": "volně navazuje na seriál Ochránce (2021)"
+    },
+    {
+      "nazev": "Limity",
+      "typ": "hraný",
+      "zanr": "komedie",
+      "od": 2025,
+      "do": 2025,
+      "rady_a_dily": "1 řada, 8 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zločin na dobré cestě",
+      "typ": "hraný",
+      "zanr": "komedie, krimi",
+      "od": 2025,
+      "do": 2025,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Místo zločinu Zlín",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": 2026,
+      "do": 2026,
+      "rady_a_dily": "1 řada, 12 dílů",
+      "stav": "ukončeno",
+      "poznamka": "čtvrtý ze série Místo zločinu"
+    },
+    {
+      "nazev": "Filter",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": 2026,
+      "do": 2026,
+      "rady_a_dily": "6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Na tělo",
+      "typ": "hraný",
+      "zanr": "komedie/drama",
+      "od": 2026,
+      "do": 2026,
+      "rady_a_dily": "9 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hec",
+      "typ": "hraný",
+      "zanr": "krimi",
+      "od": 2026,
+      "do": 2026,
+      "rady_a_dily": "6 dílů",
+      "stav": "ukončeno",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Anežka",
+      "typ": "hraný",
+      "zanr": "historické drama",
+      "od": 2026,
+      "do": 2026,
+      "rady_a_dily": "1 řada, 2 díly",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Komunita",
+      "typ": "hraný",
+      "zanr": "drama / komedie",
+      "od": "leden 2027",
+      "do": "",
+      "rady_a_dily": "8 dílů",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dešťová hůl",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": "leden 2027",
+      "do": "",
+      "rady_a_dily": "3 díly",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kamarád",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": "jaro 2027",
+      "do": "bude oznámeno",
+      "rady_a_dily": "1 řada, 9 dílů",
+      "stav": "",
+      "poznamka": "bude uvedeno v iVysílání"
+    },
+    {
+      "nazev": "G.O.A.T.",
+      "typ": "hraný",
+      "zanr": "komedie/drama",
+      "od": "jaro 2027",
+      "do": "",
+      "rady_a_dily": "6 dílů",
+      "stav": "",
+      "poznamka": "bude uvedeno v iVysílání"
+    },
+    {
+      "nazev": "Jobovka",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": "březen 2027",
+      "do": "",
+      "rady_a_dily": "8 dílů",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "V zájmu dítěte",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": "jaro 2027",
+      "do": "",
+      "rady_a_dily": "8 dílů",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Naši lidé",
+      "typ": "hraný",
+      "zanr": "kriminální drama",
+      "od": "jaro 2027",
+      "do": "",
+      "rady_a_dily": "6 dílů",
+      "stav": "",
+      "poznamka": "koprodukce s HBO, ZDF a Arte"
+    },
+    {
+      "nazev": "Zmizení Sáry Lindertové",
+      "typ": "hraný",
+      "zanr": "mysteriózní drama",
+      "od": "jaro 2027",
+      "do": "",
+      "rady_a_dily": "6 dílů",
+      "stav": "",
+      "poznamka": "koprodukce s Canal+"
+    },
+    {
+      "nazev": "S ledem v srdci",
+      "typ": "hraný",
+      "zanr": "historické drama",
+      "od": "říjen 2027",
+      "do": "",
+      "rady_a_dily": "4 díly",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Žítkovské bohyně",
+      "typ": "hraný",
+      "zanr": "drama",
+      "od": "podzim 2028",
+      "do": "",
+      "rady_a_dily": "6 dílů",
+      "stav": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ahoj, bráško!",
+      "typ": "animovaný",
+      "zanr": "animovaný / pohádka",
+      "od": 1991,
+      "do": 1996,
+      "rady_a_dily": "1 řada, 28 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Pat a Mat",
+      "typ": "animovaný",
+      "zanr": "animovaný / komedie",
+      "od": 1992,
+      "do": 2009,
+      "rady_a_dily": "4 řady, 46 dílů",
+      "stav": "odvysíláno",
+      "poznamka": "návaznost na 3 řady od Československé televize vysíláno v rámci Večerníčku předchůdce filmu Pat a Mat ve filmu do počtu dílů jsou započteny i speciály"
+    },
+    {
+      "nazev": "Bubáci a hastrmani",
+      "typ": "animovaný",
+      "zanr": "animovaný / pohádka",
+      "od": 1999,
+      "do": 2005,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Vydrýsek",
+      "typ": "animovaný",
+      "zanr": "rodinný",
+      "od": 2002,
+      "do": 2003,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Bob a Bobek na cestách",
+      "typ": "animovaný",
+      "zanr": "animovaný / rodinná komedie",
+      "od": 2003,
+      "do": 2005,
+      "rady_a_dily": "4 řady, 52 dílů",
+      "stav": "ukončeno",
+      "poznamka": "návaznost na 3 řady od Československé televize vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Chaloupka na vršku",
+      "typ": "animovaný",
+      "zanr": "loutkový / pohádka",
+      "od": 2006,
+      "do": 2006,
+      "rady_a_dily": "1 řada, 20 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Doktor Animo",
+      "typ": "animovaný",
+      "zanr": "animovaný / pohádka",
+      "od": 2007,
+      "do": 2010,
+      "rady_a_dily": "3 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Krysáci",
+      "typ": "animovaný",
+      "zanr": "animovaný / pohádka",
+      "od": 2008,
+      "do": 2009,
+      "rady_a_dily": "2 řady, 26 dílů",
+      "stav": "ukončeno",
+      "poznamka": "vysíláno v rámci Večerníčku"
+    },
+    {
+      "nazev": "Dějiny udatného českého národa",
+      "typ": "animovaný",
+      "zanr": "animovaný / naučný",
+      "od": 2010,
+      "do": 2012,
+      "rady_a_dily": "1 řada, 111 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "České pexeso",
+      "typ": "animovaný",
+      "zanr": "animovaný / naučný / rodinný",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 14 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "Kočka Linda, poklad rodiny",
+      "typ": "animovaný",
+      "zanr": "animovaný / komedie",
+      "od": 2011,
+      "do": 2011,
+      "rady_a_dily": "1 řada, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    },
+    {
+      "nazev": "Anča a Pepík",
+      "typ": "animovaný",
+      "zanr": "animovaný / dobrodružný",
+      "od": 2017,
+      "do": 2022,
+      "rady_a_dily": "2 řady, 13 dílů",
+      "stav": "ukončeno",
+      "poznamka": "-"
+    }
+  ],
+  "meta": {
+    "title": "Televizní seriály České televize - Free Download",
+    "description": "Přehled hraných a animovaných televizních seriálů vyrobených Českou televizí od roku 1992 s žánrem, roky vysílání, počtem řad a dílů a stavem. Contains 211 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Televizní seriály České televize | ListBase",
+    "seo_description": "Download Televizní seriály České televize — 211 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 211 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_televizních_seriálů_České_televize"
+    ]
+  }
+}
