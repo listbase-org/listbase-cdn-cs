@@ -1,0 +1,546 @@
+{
+  "id": "cs-nejvetsi-hokejove-stadiony",
+  "name": "Největší hokejové stadiony v Česku podle kapacity",
+  "title": "Největší hokejové stadiony v Česku podle kapacity",
+  "description": "Žebříček největších zimních stadionů a hokejových arén v Česku podle celkové kapacity s počtem míst k sezení, domovským týmem, rokem otevření či rekonstrukce a zavedením pružných mantinelů.",
+  "category": "sports",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_největších_hokejových_stadionů_v_Česku_podle_kapacity",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_největších_hokejových_stadionů_v_Česku_podle_kapacity",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "poradi",
+      "label": "Poradi",
+      "type": "number"
+    },
+    {
+      "key": "stadion",
+      "label": "Stadion",
+      "type": "string"
+    },
+    {
+      "key": "mesto",
+      "label": "Mesto",
+      "type": "string"
+    },
+    {
+      "key": "tym",
+      "label": "Tym",
+      "type": "string"
+    },
+    {
+      "key": "kapacita",
+      "label": "Kapacita",
+      "type": "number"
+    },
+    {
+      "key": "k_sezeni",
+      "label": "K Sezeni",
+      "type": "number"
+    },
+    {
+      "key": "otevreni_rekonstrukce",
+      "label": "Otevreni Rekonstrukce",
+      "type": "string"
+    },
+    {
+      "key": "pruzne_mantinely_od",
+      "label": "Pruzne Mantinely Od",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "poradi": 1,
+      "stadion": "O2 arena",
+      "mesto": "Praha",
+      "tym": "HC Sparta Praha",
+      "kapacita": 17360,
+      "k_sezeni": 17360,
+      "otevreni_rekonstrukce": "2004 (2023)",
+      "pruzne_mantinely_od": 2015
+    },
+    {
+      "poradi": 2,
+      "stadion": "Sportovní hala Fortuna",
+      "mesto": "Praha",
+      "tym": "ČZU Farmers Prague",
+      "kapacita": 13238,
+      "k_sezeni": 11544,
+      "otevreni_rekonstrukce": "1962",
+      "pruzne_mantinely_od": 2026
+    },
+    {
+      "poradi": 3,
+      "stadion": "Arena Brno (ve výstavbě)",
+      "mesto": "Brno",
+      "tym": "HC Kometa Brno",
+      "kapacita": 12714,
+      "k_sezeni": "",
+      "otevreni_rekonstrukce": "2027",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 4,
+      "stadion": "Enteria arena Pardubice",
+      "mesto": "Pardubice",
+      "tym": "HC Dynamo Pardubice",
+      "kapacita": 10194,
+      "k_sezeni": 8704,
+      "otevreni_rekonstrukce": "1958 (2001)",
+      "pruzne_mantinely_od": 2019
+    },
+    {
+      "poradi": 5,
+      "stadion": "Mustang Aréna",
+      "mesto": "Ostrava",
+      "tym": "HC Vítkovice Ridera",
+      "kapacita": 9833,
+      "k_sezeni": 9833,
+      "otevreni_rekonstrukce": "1986 (2014)",
+      "pruzne_mantinely_od": 2019
+    },
+    {
+      "poradi": 6,
+      "stadion": "LOGSPEED CZ Aréna",
+      "mesto": "Plzeň",
+      "tym": "HC Škoda Plzeň",
+      "kapacita": 8236,
+      "k_sezeni": 5879,
+      "otevreni_rekonstrukce": "1950",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 7,
+      "stadion": "Winning Group Arena",
+      "mesto": "Brno",
+      "tym": "HC Kometa Brno",
+      "kapacita": 7700,
+      "k_sezeni": 4700,
+      "otevreni_rekonstrukce": "1982 (2015)",
+      "pruzne_mantinely_od": 2019
+    },
+    {
+      "poradi": 8,
+      "stadion": "Zimní stadion Karviná",
+      "mesto": "Karviná",
+      "tym": "HC Falcons Sokol Karviná",
+      "kapacita": 7500,
+      "k_sezeni": 7500,
+      "otevreni_rekonstrukce": "1962 (1971)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 9,
+      "stadion": "Home Credit Arena",
+      "mesto": "Liberec",
+      "tym": "Bílí Tygři Liberec",
+      "kapacita": 7500,
+      "k_sezeni": 7250,
+      "otevreni_rekonstrukce": "2005",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 10,
+      "stadion": "Horácká aréna",
+      "mesto": "Jihlava",
+      "tym": "HC Dukla Jihlava",
+      "kapacita": 7416,
+      "k_sezeni": 5581,
+      "otevreni_rekonstrukce": "2025",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 11,
+      "stadion": "Trinity bank Arena Luďka Čajky",
+      "mesto": "Zlín",
+      "tym": "RI OKNA Berani Zlín",
+      "kapacita": 7000,
+      "k_sezeni": 4525,
+      "otevreni_rekonstrukce": "1957",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 12,
+      "stadion": "ČPP aréna",
+      "mesto": "Hradec Králové",
+      "tym": "Mountfield Hradec Králové",
+      "kapacita": 6890,
+      "k_sezeni": 3655,
+      "otevreni_rekonstrukce": "1957, 2007, (2014)",
+      "pruzne_mantinely_od": 2021
+    },
+    {
+      "poradi": 13,
+      "stadion": "Zimní stadion Ústí nad Labem",
+      "mesto": "Ústí nad Labem",
+      "tym": "HC Slovan Ústí nad Labem",
+      "kapacita": 6500,
+      "k_sezeni": 4750,
+      "otevreni_rekonstrukce": "1956 (1971, 2004, 2010)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 14,
+      "stadion": "Budvar aréna",
+      "mesto": "České Budějovice",
+      "tym": "Banes Motor České Budějovice",
+      "kapacita": 6421,
+      "k_sezeni": 5870,
+      "otevreni_rekonstrukce": "1946 (2002)",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 15,
+      "stadion": "Zimní stadion Ivana Hlinky",
+      "mesto": "Litvínov",
+      "tym": "HC Verva Litvínov",
+      "kapacita": 6211,
+      "k_sezeni": 1911,
+      "otevreni_rekonstrukce": "1955,1965 (2013)",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 16,
+      "stadion": "Mattoni Arena",
+      "mesto": "Karlovy Vary",
+      "tym": "HC Energie Karlovy Vary",
+      "kapacita": 6000,
+      "k_sezeni": 6000,
+      "otevreni_rekonstrukce": "2009",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 17,
+      "stadion": "Zimní stadion Příbram",
+      "mesto": "Příbram",
+      "tym": "HC Příbram",
+      "kapacita": 5700,
+      "k_sezeni": 3500,
+      "otevreni_rekonstrukce": "1933 (2020/2021)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 18,
+      "stadion": "Nevoga Arena",
+      "mesto": "Znojmo",
+      "tym": "HC LERAM Orli Znojmo",
+      "kapacita": 5500,
+      "k_sezeni": 2300,
+      "otevreni_rekonstrukce": "1970 (1998)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 19,
+      "stadion": "Zimní stadion města Kolín",
+      "mesto": "Kolín",
+      "tym": "SC Marimex Kolín",
+      "kapacita": 5500,
+      "k_sezeni": 1500,
+      "otevreni_rekonstrukce": "1932 (2009)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 20,
+      "stadion": "Na Lapači",
+      "mesto": "Vsetín",
+      "tym": "VHK ROBE Vsetín",
+      "kapacita": 5400,
+      "k_sezeni": 1700,
+      "otevreni_rekonstrukce": "1966 (2011)",
+      "pruzne_mantinely_od": 2024
+    },
+    {
+      "poradi": 21,
+      "stadion": "Zimní stadion Olomouc",
+      "mesto": "Olomouc",
+      "tym": "HC Olomouc",
+      "kapacita": 5500,
+      "k_sezeni": 3800,
+      "otevreni_rekonstrukce": "1948",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 22,
+      "stadion": "Werk Arena",
+      "mesto": "Třinec",
+      "tym": "HC Oceláři Třinec",
+      "kapacita": 5400,
+      "k_sezeni": 5000,
+      "otevreni_rekonstrukce": "2014",
+      "pruzne_mantinely_od": 2019
+    },
+    {
+      "poradi": 23,
+      "stadion": "Rocknet aréna",
+      "mesto": "Chomutov",
+      "tym": "Piráti Chomutov",
+      "kapacita": 5250,
+      "k_sezeni": 4020,
+      "otevreni_rekonstrukce": "2011",
+      "pruzne_mantinely_od": 2024
+    },
+    {
+      "poradi": 24,
+      "stadion": "ČEZ stadion",
+      "mesto": "Kladno",
+      "tym": "Rytíři Kladno",
+      "kapacita": 5184,
+      "k_sezeni": 3684,
+      "otevreni_rekonstrukce": "1949 (1959, 2002, 2014, 2022)",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 25,
+      "stadion": "Zimní stadion Eden",
+      "mesto": "Praha",
+      "tym": "HC Slavia Praha",
+      "kapacita": 5138,
+      "k_sezeni": 1116,
+      "otevreni_rekonstrukce": "1975",
+      "pruzne_mantinely_od": 2025
+    },
+    {
+      "poradi": 26,
+      "stadion": "Zimní stadion Prostějov",
+      "mesto": "Prostějov",
+      "tym": "LHK Jestřábi Prostějov",
+      "kapacita": 5125,
+      "k_sezeni": 2000,
+      "otevreni_rekonstrukce": "1957 (2005)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 27,
+      "stadion": "Gascontrol Aréna",
+      "mesto": "Havířov",
+      "tym": "AZ Havířov",
+      "kapacita": 5100,
+      "k_sezeni": 5100,
+      "otevreni_rekonstrukce": "1968",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 28,
+      "stadion": "Zimní stadion Děčín",
+      "mesto": "Děčín",
+      "tym": "HC Děčín",
+      "kapacita": 5100,
+      "k_sezeni": 4930,
+      "otevreni_rekonstrukce": "1969",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 29,
+      "stadion": "Zimní stadion Tábor",
+      "mesto": "Tábor",
+      "tym": "HC Tábor",
+      "kapacita": 5000,
+      "k_sezeni": 3992,
+      "otevreni_rekonstrukce": "1971",
+      "pruzne_mantinely_od": 2024
+    },
+    {
+      "poradi": 30,
+      "stadion": "Zimní stadion Sokolov",
+      "mesto": "Sokolov",
+      "tym": "HC Baník Sokolov",
+      "kapacita": 5000,
+      "k_sezeni": 500,
+      "otevreni_rekonstrukce": "1961 (2010)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 31,
+      "stadion": "Zimní stadion Písek",
+      "mesto": "Písek",
+      "tym": "IHC Králové Písek",
+      "kapacita": 4500,
+      "k_sezeni": "",
+      "otevreni_rekonstrukce": "1965 (1974, 1982)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 32,
+      "stadion": "RT Torax Arena",
+      "mesto": "Ostrava",
+      "tym": "HC RT Torax Poruba 2011",
+      "kapacita": 4200,
+      "k_sezeni": 2603,
+      "otevreni_rekonstrukce": "1998 (2003, 2024)",
+      "pruzne_mantinely_od": 2024
+    },
+    {
+      "poradi": 33,
+      "stadion": "ŠKOENERGO Aréna",
+      "mesto": "Mladá Boleslav",
+      "tym": "BK Mladá Boleslav",
+      "kapacita": 4200,
+      "k_sezeni": 2200,
+      "otevreni_rekonstrukce": "1956, 2007, (2008)",
+      "pruzne_mantinely_od": 2022
+    },
+    {
+      "poradi": 34,
+      "stadion": "Zimní stadion Kotlina",
+      "mesto": "Havlíčkův Brod",
+      "tym": "BK Havlíčkův Brod",
+      "kapacita": 4000,
+      "k_sezeni": 700,
+      "otevreni_rekonstrukce": "1957 (1979)",
+      "pruzne_mantinely_od": 2024
+    },
+    {
+      "poradi": 35,
+      "stadion": "Zimní stadion Studénka",
+      "mesto": "Studénka",
+      "tym": "HC Studénka",
+      "kapacita": 3500,
+      "k_sezeni": 3500,
+      "otevreni_rekonstrukce": "1946 (1999)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 36,
+      "stadion": "Zimní stadion Václava Nedomanského",
+      "mesto": "Hodonín",
+      "tym": "SHKM Baník Hodonín",
+      "kapacita": 3500,
+      "k_sezeni": 780,
+      "otevreni_rekonstrukce": "1958 (1966, 1984, 2001, 2006)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 37,
+      "stadion": "Zimní stadion Klatovy",
+      "mesto": "Klatovy",
+      "tym": "HC Klatovy",
+      "kapacita": 3250,
+      "k_sezeni": 1711,
+      "otevreni_rekonstrukce": "1969",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 38,
+      "stadion": "Zimní stadion Slaný",
+      "mesto": "Slaný",
+      "tym": "HK Lev Slaný",
+      "kapacita": 3200,
+      "k_sezeni": 900,
+      "otevreni_rekonstrukce": "1980",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 39,
+      "stadion": "Emro aréna",
+      "mesto": "Pelhřimov",
+      "tym": "HC Lední Medvědi Pelhřimov",
+      "kapacita": 3100,
+      "k_sezeni": 2600,
+      "otevreni_rekonstrukce": "",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 40,
+      "stadion": "Zimni stadion Benešov",
+      "mesto": "Benešov",
+      "tym": "HC Lev Benešov",
+      "kapacita": 3000,
+      "k_sezeni": 2000,
+      "otevreni_rekonstrukce": "1983 (2017)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 41,
+      "stadion": "Zimní stadion Kadaň",
+      "mesto": "Kadaň",
+      "tym": "SK Kadaň",
+      "kapacita": 3000,
+      "k_sezeni": 438,
+      "otevreni_rekonstrukce": "",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 42,
+      "stadion": "KHNP Arena",
+      "mesto": "Třebíč",
+      "tym": "SK Horácká Slavia Třebíč",
+      "kapacita": 2600,
+      "k_sezeni": 2600,
+      "otevreni_rekonstrukce": "1959 (2010, 2026)",
+      "pruzne_mantinely_od": 2026
+    },
+    {
+      "poradi": 43,
+      "stadion": "Zimní stadion Krystal",
+      "mesto": "Krnov",
+      "tym": "HK Krnov",
+      "kapacita": 2242,
+      "k_sezeni": 1252,
+      "otevreni_rekonstrukce": "1985 (2003, 2008, 2020)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 44,
+      "stadion": "Zimní stadion Rokycany",
+      "mesto": "Rokycany",
+      "tym": "HK Rokycany",
+      "kapacita": 2000,
+      "k_sezeni": "",
+      "otevreni_rekonstrukce": "1974 (2007)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 45,
+      "stadion": "Zimní stadion Opava",
+      "mesto": "Opava",
+      "tym": "HC Slezan Opava",
+      "kapacita": 2000,
+      "k_sezeni": "",
+      "otevreni_rekonstrukce": "1953 (2026)",
+      "pruzne_mantinely_od": 2026
+    },
+    {
+      "poradi": 46,
+      "stadion": "Kalich aréna",
+      "mesto": "Litoměřice",
+      "tym": "HC Stadion Litoměřice",
+      "kapacita": 1740,
+      "k_sezeni": 1740,
+      "otevreni_rekonstrukce": "1972 (2010)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 47,
+      "stadion": "Zimní stadion Cheb",
+      "mesto": "Cheb",
+      "tym": "HC Stadion Cheb",
+      "kapacita": 1670,
+      "k_sezeni": 152,
+      "otevreni_rekonstrukce": "1977 (2004)",
+      "pruzne_mantinely_od": ""
+    },
+    {
+      "poradi": 48,
+      "stadion": "Zimní stadion Benátky nad Jizerou",
+      "mesto": "Benátky nad Jizerou",
+      "tym": "HC Benátky nad Jizerou",
+      "kapacita": 1500,
+      "k_sezeni": 200,
+      "otevreni_rekonstrukce": "1998",
+      "pruzne_mantinely_od": ""
+    }
+  ],
+  "meta": {
+    "title": "Největší hokejové stadiony v Česku podle kapacity - Free Download",
+    "description": "Žebříček největších zimních stadionů a hokejových arén v Česku podle celkové kapacity s počtem míst k sezení, domovským týmem, rokem otevření či rekonstrukce a zavedením pružných mantinelů. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Největší hokejové stadiony v Česku podle kapacity | ListBase",
+    "seo_description": "Download Největší hokejové stadiony v Česku podle kapacity — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_největších_hokejových_stadionů_v_Česku_podle_kapacity"
+    ]
+  }
+}
