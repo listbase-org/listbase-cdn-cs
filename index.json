@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-04T02:09:27.223Z",
-  "total_datasets": 616,
-  "total_records": 429269,
+  "generated": "2026-12-04T02:09:35.944Z",
+  "total_datasets": 617,
+  "total_records": 429529,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -8914,6 +8914,32 @@
         "xlsx": {
           "name": "cs-bitvy-ceskych-dejin_CS.xlsx",
           "size": 32898
+        }
+      }
+    },
+    {
+      "id": "cs-hradiste-v-cesku",
+      "name": "Hradiště v Česku",
+      "category": "history",
+      "record_count": 260,
+      "columns": [
+        "lokalita",
+        "nazev_hradiste",
+        "okres",
+        "kultury",
+        "poznamky"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_hradišť_v_Česku",
+      "updated": "2026-12",
+      "size": 56099,
+      "files": {
+        "csv": {
+          "name": "cs-hradiste-v-cesku_CS.csv",
+          "size": 26159
+        },
+        "xlsx": {
+          "name": "cs-hradiste-v-cesku_CS.xlsx",
+          "size": 19626
         }
       }
     },

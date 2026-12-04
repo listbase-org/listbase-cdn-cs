@@ -1,0 +1,1871 @@
+{
+  "id": "cs-hradiste-v-cesku",
+  "name": "Hradiště v Česku",
+  "title": "Hradiště v Česku",
+  "description": "Seznam pravěkých a raně středověkých hradišť na území Česka s názvem lokality a hradiště, okresem, archeologickými kulturami a poznámkami.",
+  "category": "history",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_hradišť_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_hradišť_v_Česku",
+  "updated": "2026-12",
+  "record_count": 260,
+  "columns": [
+    {
+      "key": "lokalita",
+      "label": "Lokalita",
+      "type": "string"
+    },
+    {
+      "key": "nazev_hradiste",
+      "label": "Nazev Hradiste",
+      "type": "string"
+    },
+    {
+      "key": "okres",
+      "label": "Okres",
+      "type": "string"
+    },
+    {
+      "key": "kultury",
+      "label": "Kultury",
+      "type": "string"
+    },
+    {
+      "key": "poznamky",
+      "label": "Poznamky",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lokalita": "Albrechtice",
+      "nazev_hradiste": "Sedlo",
+      "okres": "Klatovy",
+      "kultury": "halštatská, laténská",
+      "poznamky": "Mylně ztotožňováno s lokalitou Setuakaton na Ptolemaiově mapě."
+    },
+    {
+      "lokalita": "Bánov",
+      "nazev_hradiste": "Hrad",
+      "okres": "Uherské Hradiště",
+      "kultury": "bošácká",
+      "poznamky": "Na konci 13. století zde byl vystavěn hrad."
+    },
+    {
+      "lokalita": "Bedrč",
+      "nazev_hradiste": "Na Hrobcích",
+      "okres": "Benešov",
+      "kultury": "",
+      "poznamky": "Objekt je nejasného stáří i funkce, zpochybňována bývá i vlastní existence hradiště."
+    },
+    {
+      "lokalita": "Bechyně",
+      "nazev_hradiste": "Zámek",
+      "okres": "Tábor",
+      "kultury": "doba bronzová, halštatská, laténská, slovanská",
+      "poznamky": "Místo později zastavěno hradem a městem."
+    },
+    {
+      "lokalita": "Běleč",
+      "nazev_hradiste": "Nad Vůznicí",
+      "okres": "Beroun",
+      "kultury": "halštatská",
+      "poznamky": "Hradiště objeveno teprve v roce 2009."
+    },
+    {
+      "lokalita": "Bělokozly",
+      "nazev_hradiste": "",
+      "okres": "Benešov",
+      "kultury": "",
+      "poznamky": "V lokalitě dosud nebyly objeveny žádné nálezy."
+    },
+    {
+      "lokalita": "Bezkov",
+      "nazev_hradiste": "Skalka",
+      "okres": "Znojmo",
+      "kultury": "moravská malovaná keramika, jevišovická, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bezkov",
+      "nazev_hradiste": "Smoha",
+      "okres": "Znojmo",
+      "kultury": "",
+      "poznamky": "Hradiště dosud nebylo prozkoumáno."
+    },
+    {
+      "lokalita": "Bílavsko",
+      "nazev_hradiste": "Chlum",
+      "okres": "Kroměříž",
+      "kultury": "moravská malovaná keramika, lužická, platěnická",
+      "poznamky": "Zbytky hradiště zničeny výstavbou hradu."
+    },
+    {
+      "lokalita": "Bílenec",
+      "nazev_hradiste": "Vlčí hora",
+      "okres": "Louny",
+      "kultury": "neolit, eneolit, starší a střední doba bronzová, halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bílina",
+      "nazev_hradiste": "Bílina",
+      "okres": "Teplice",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bílovice",
+      "nazev_hradiste": "Hrad",
+      "okres": "Prostějov",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bílovice nad Svitavou",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Brno-venkov",
+      "kultury": "moravská malovaná keramika, jevišovická,",
+      "poznamky": "Místo hradiště dnes zastavěno rodinnými domky."
+    },
+    {
+      "lokalita": "Biskupice",
+      "nazev_hradiste": "Hrubé kolo",
+      "okres": "Svitavy",
+      "kultury": "platěnická, popelnicových polí",
+      "poznamky": "M. Plaček v roce 2001 považoval opevnění za zbytky po středověkém sídlu."
+    },
+    {
+      "lokalita": "Biskupice",
+      "nazev_hradiste": "",
+      "okres": "Svitavy",
+      "kultury": "slovanská",
+      "poznamky": "Hradiště se podařilo datovat teprve v roce 2003."
+    },
+    {
+      "lokalita": "Bítov",
+      "nazev_hradiste": "Bítov",
+      "okres": "Znojmo",
+      "kultury": "slovanská",
+      "poznamky": "Na místě hradiště dnes stojí hrad."
+    },
+    {
+      "lokalita": "Blučina",
+      "nazev_hradiste": "Cezavy",
+      "okres": "Brno-venkov",
+      "kultury": "únětická, věteřovská, středodunajská popelnicová pole, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bohuslavice",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Hodonín",
+      "kultury": "",
+      "poznamky": "Bývá řazeno do kultury lužických popelnicových polí, nicméně dosud se odtud nepodařilo získat žádné nálezy."
+    },
+    {
+      "lokalita": "Bohuslavice nad Vláří",
+      "nazev_hradiste": "Vyšehrad",
+      "okres": "Zlín",
+      "kultury": "lužická",
+      "poznamky": "Ačkoliv je známo už od konce 19. století, datovat se jej podařilo až v roce 1992."
+    },
+    {
+      "lokalita": "Borkovany",
+      "nazev_hradiste": "",
+      "okres": "Břeclav",
+      "kultury": "pozdní doba bronzová",
+      "poznamky": "V minulosti zařazováno i do lužické, slezské či horákovské kultury či doby halštatské."
+    },
+    {
+      "lokalita": "Borkovany",
+      "nazev_hradiste": "",
+      "okres": "Břeclav",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Objeveno teprve v roce 1997 pomocí letecké prospekce."
+    },
+    {
+      "lokalita": "Boršice u Blatnice",
+      "nazev_hradiste": "Hradišťko",
+      "okres": "Uherské Hradiště",
+      "kultury": "halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Bořitov",
+      "nazev_hradiste": "Velký Chlum",
+      "okres": "Blansko",
+      "kultury": "",
+      "poznamky": "Dosud se zde nepodařilo získat žádné nálezy."
+    },
+    {
+      "lokalita": "Boskovice",
+      "nazev_hradiste": "Hradiště Boskovické",
+      "okres": "Blansko",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Nálezy získané J. Kniesem, jenž hradiště pojmenoval, jsou dnes ztracené."
+    },
+    {
+      "lokalita": "Boskovice",
+      "nazev_hradiste": "Bašta",
+      "okres": "Blansko",
+      "kultury": "lužická, horákovská",
+      "poznamky": "Později byl na jeho místě patrně vystavěn hrad, snad předchůdce Boskovického hradu."
+    },
+    {
+      "lokalita": "Boudy",
+      "nazev_hradiste": "Hrad",
+      "okres": "Písek",
+      "kultury": "českofalcká mohylová, halštatská, časný latén",
+      "poznamky": "Označováno také jako Kozí hrad či Hrad u Čimelic."
+    },
+    {
+      "lokalita": "Brankovice",
+      "nazev_hradiste": "Hradištěk",
+      "okres": "Vyškov",
+      "kultury": "lužická",
+      "poznamky": "Od roku 1942 je zde uvažována středověká tvrz."
+    },
+    {
+      "lokalita": "Brno",
+      "nazev_hradiste": "Petrov",
+      "okres": "Brno-město",
+      "kultury": "pozdní doba kamenná, věteřovská, podunajská popelnicová pole",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Brno",
+      "nazev_hradiste": "Staré Brno",
+      "okres": "Brno-město",
+      "kultury": "slovanská (brněnský hrad)",
+      "poznamky": "Dnes je na místě hradiště zástavba mezi ulicemi Václavská a Poříčí"
+    },
+    {
+      "lokalita": "Brno-Bosonohy",
+      "nazev_hradiste": "",
+      "okres": "Brno-město",
+      "kultury": "jevišovická, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Brno-Líšeň",
+      "nazev_hradiste": "Chochola",
+      "okres": "Brno-město",
+      "kultury": "středodunajská popelnicová pole",
+      "poznamky": "V době nálezu v roce 1940 považováno za oppidum."
+    },
+    {
+      "lokalita": "Brno-Líšeň",
+      "nazev_hradiste": "",
+      "okres": "Brno-město",
+      "kultury": "moravská malovaná keramika, jordanovská, středodunajská popelnicová pole, lineární keramika",
+      "poznamky": "Dnes je místo hradiště zastavěno."
+    },
+    {
+      "lokalita": "Brno-Líšeň",
+      "nazev_hradiste": "Staré Zámky",
+      "okres": "Brno-město",
+      "kultury": "moravská malovaná keramika, jevišovická, středodunajská popelnicová pole, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Brno-Maloměřice",
+      "nazev_hradiste": "Hády",
+      "okres": "Brno-město",
+      "kultury": "jevišovická",
+      "poznamky": "Dnes je místo hradiště odtěženo."
+    },
+    {
+      "lokalita": "Brno-Obřany",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Brno-město",
+      "kultury": "středodunajská popelnicová pole, horákovská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Brno-Obřany",
+      "nazev_hradiste": "Skály",
+      "okres": "Brno-město",
+      "kultury": "středodunajská popelnicová pole, horákovská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Brumov",
+      "nazev_hradiste": "Hrad",
+      "okres": "Zlín",
+      "kultury": "laténská",
+      "poznamky": "Místo zastavěno středověkým hradem."
+    },
+    {
+      "lokalita": "Brusné",
+      "nazev_hradiste": "",
+      "okres": "Kroměříž",
+      "kultury": "lužická, platěnická",
+      "poznamky": "Část plochy hradiště zabírá hrad Křídlo."
+    },
+    {
+      "lokalita": "Břeclav",
+      "nazev_hradiste": "",
+      "okres": "Břeclav",
+      "kultury": "slovanská",
+      "poznamky": "Místo je dnes zastavěno budovami břeclavského zámku."
+    },
+    {
+      "lokalita": "Břeclav",
+      "nazev_hradiste": "Pohansko",
+      "okres": "Břeclav",
+      "kultury": "velkomoravská",
+      "poznamky": "Na jižním okraji hradiště byl Lichtenštejny vystavěn lovecký zámeček Pohansko."
+    },
+    {
+      "lokalita": "Budkovice",
+      "nazev_hradiste": "Myslivárna",
+      "okres": "Brno-venkov",
+      "kultury": "věteřovská, středodunajská popelnicová pole, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Budkovice",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "pozdní doba kamenná, mladší doba bronzová, horákovská, slovanská",
+      "poznamky": "Objeveno až v roce 1990."
+    },
+    {
+      "lokalita": "Buchlovice",
+      "nazev_hradiste": "Holý kopec",
+      "okres": "Uherské Hradiště",
+      "kultury": "lužická, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Buchlovice",
+      "nazev_hradiste": "Modla",
+      "okres": "Uherské Hradiště",
+      "kultury": "jevišovická, lužická, laténská",
+      "poznamky": "Část hradiště zastavěna kaplí sv. Barbory."
+    },
+    {
+      "lokalita": "Bulhary",
+      "nazev_hradiste": "Burgstall",
+      "okres": "Břeclav",
+      "kultury": "zvoncovité poháry, věteřovská, středodunajská popelnicová pole, horákovská, slovanská",
+      "poznamky": "První výzkumy z let 1920 a 1933 zasazovaly vznik hradiště do germánské doby či středověku."
+    },
+    {
+      "lokalita": "Bystřice pod Lopeníkem",
+      "nazev_hradiste": "Ordějov",
+      "okres": "Uherské Hradiště",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Lokalita poprvé popsána v roce 1887 jako Ordějovská sopka."
+    },
+    {
+      "lokalita": "Bystřička",
+      "nazev_hradiste": "Klenov",
+      "okres": "Vsetín",
+      "kultury": "lužická, platěnická",
+      "poznamky": "Ve středověku byl na místě hradiště vystavěn hrad."
+    },
+    {
+      "lokalita": "Čechovice",
+      "nazev_hradiste": "Čechovsko",
+      "okres": "Prostějov",
+      "kultury": "nálevkovité poháry",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Čejč",
+      "nazev_hradiste": "Špidlák",
+      "okres": "Hodonín",
+      "kultury": "únětická",
+      "poznamky": "Objeveno leteckou prospekcí teprve v roce 1990."
+    },
+    {
+      "lokalita": "Čejč",
+      "nazev_hradiste": "Špidlák",
+      "okres": "Hodonín",
+      "kultury": "horákovská",
+      "poznamky": "Objeveno v roce 1990 leteckou prospekcí nedaleko prvního čejčského hradiště."
+    },
+    {
+      "lokalita": "Černovice",
+      "nazev_hradiste": "Hradiště",
+      "okres": "Chomutov",
+      "kultury": "mohylová, knovízská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Čekyně",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Přerov",
+      "kultury": "lužická, platěnická, pozdní doba kamenná",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Češov",
+      "nazev_hradiste": "Češovské valy",
+      "okres": "Jičín",
+      "kultury": "laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Čučice",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Diváky",
+      "nazev_hradiste": "Burberk",
+      "okres": "Břeclav",
+      "kultury": "horákovská, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Dlouhá Loučka",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "slovanská",
+      "poznamky": "Místo zničeno výstavbou středověkého hradu."
+    },
+    {
+      "lokalita": "Dneboh",
+      "nazev_hradiste": "Klamorna",
+      "okres": "Mladá Boleslav",
+      "kultury": "řivnáčská, kulovitých amfor, lužická, laténská, slovanská",
+      "poznamky": "V pozdější době pravděpodobně spojeno s hradištěm Hrada v jeden celek."
+    },
+    {
+      "lokalita": "Dneboh",
+      "nazev_hradiste": "Hrada",
+      "okres": "Mladá Boleslav",
+      "kultury": "lineární keramika, vypíchaná keramika, nálevkovité poháry, kanelovaná keramika, halštatská, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Dolní Kounice",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, věteřovská, středodunajská popelnicová pole, horákovská",
+      "poznamky": "Část hradiště je zastavěna kaplí sv. Antonína a křížovou cestou."
+    },
+    {
+      "lokalita": "Dolní Věstonice",
+      "nazev_hradiste": "Vysoká zahrada",
+      "okres": "Břeclav",
+      "kultury": "slovanská",
+      "poznamky": "Dříve zde stávalo hradiště Strachotíngrad."
+    },
+    {
+      "lokalita": "Domoušice",
+      "nazev_hradiste": "Domoušice",
+      "okres": "Louny",
+      "kultury": "halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Drahanovice",
+      "nazev_hradiste": "Dubový kopec",
+      "okres": "Olomouc",
+      "kultury": "",
+      "poznamky": "Dosud se zde nepodařilo získat žádné nálezy."
+    },
+    {
+      "lokalita": "Drahany",
+      "nazev_hradiste": "",
+      "okres": "Prostějov",
+      "kultury": "platěnická",
+      "poznamky": "Na místě hradiště později vystavěn hrad Starý Plumlov."
+    },
+    {
+      "lokalita": "Drnholec",
+      "nazev_hradiste": "Liščí díry",
+      "okres": "Břeclav",
+      "kultury": "slovanská",
+      "poznamky": "Dlouho považováno za středověký hrádek."
+    },
+    {
+      "lokalita": "Drysice",
+      "nazev_hradiste": "",
+      "okres": "Vyškov",
+      "kultury": "lužická",
+      "poznamky": "Ve středověku místo zastavěno hradem Melice."
+    },
+    {
+      "lokalita": "Dyje",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "mladší a pozdní doba kamenná, doba bronzová a halštatská",
+      "poznamky": "Objeveno v roce 1990 a zatím zkoumáno pouze povrchovým sběrem."
+    },
+    {
+      "lokalita": "Grešlové Mýto",
+      "nazev_hradiste": "Nad Mírovcem a Na Valech",
+      "okres": "Znojmo",
+      "kultury": "nálevkovité poháry, kanelovaná keramika, jevišovická, únětická",
+      "poznamky": "Lokalita Na Valech poprvé zkoumána již v letech 1890-1891."
+    },
+    {
+      "lokalita": "Hartvíkovice",
+      "nazev_hradiste": "Wilsonova skála",
+      "okres": "Třebíč",
+      "kultury": "jevišovická",
+      "poznamky": "Na severním okraji vystavěn hrad Kokštejn."
+    },
+    {
+      "lokalita": "Hlinsko",
+      "nazev_hradiste": "Nad Zbružovým",
+      "okres": "Přerov",
+      "kultury": "nálevkovité poháry, kanelovaná keramika",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hnanice",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "mladší neolit, jevišovická, mladší doba bronzová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Holubov",
+      "nazev_hradiste": "Třísov",
+      "okres": "Český Krumlov",
+      "kultury": "laténská",
+      "poznamky": "Naproti oppidu byl vystavěn hrad Dívčí kámen."
+    },
+    {
+      "lokalita": "Horákov",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Horákov",
+      "nazev_hradiste": "Horákovský hrad",
+      "okres": "Brno-venkov",
+      "kultury": "moravská malovaná keramika, pozdní doba kamenná, středodunajská popelnicová pole, horákovská, slovanská",
+      "poznamky": "Část hradiště zabírají terénní zbytky středověkého hradu."
+    },
+    {
+      "lokalita": "Horní Kounice",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Znojmo",
+      "kultury": "",
+      "poznamky": "Dosud se nepodařilo získat žádné nálezy."
+    },
+    {
+      "lokalita": "Hornice",
+      "nazev_hradiste": "Turecký kopec",
+      "okres": "Třebíč",
+      "kultury": "jevišovická, halštatská, doba bronzová, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hostim",
+      "nazev_hradiste": "Za Ovčínem",
+      "okres": "Znojmo",
+      "kultury": "nálevkovité poháry, kanelovaná keramika, jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hradec nad Moravicí",
+      "nazev_hradiste": "",
+      "okres": "Opava",
+      "kultury": "pozdní doba kamenná, lužická, slovanská",
+      "poznamky": "V roce 1985 objeven v areálu tzv. Bílého zámku příkop z pozdní doby bronzové, snad jižní okraj hradiště."
+    },
+    {
+      "lokalita": "Hradec",
+      "nazev_hradiste": "Na Pokladě",
+      "okres": "Chomutov",
+      "kultury": "lineární keramika, nálevkovité poháry, únětická, mohylová, knovízská, štítarská, halštatská, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hradec",
+      "nazev_hradiste": "Hradec u Stoda",
+      "okres": "Plzeň-jih",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hrádek",
+      "nazev_hradiste": "střed obce",
+      "okres": "Znojmo",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Hradiště stávalo ve středu dnešní obce."
+    },
+    {
+      "lokalita": "Hradisko",
+      "nazev_hradiste": "Hradisko u Kroměříže",
+      "okres": "Kroměříž",
+      "kultury": "věteřovská, mohylová, lužická, halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hranice",
+      "nazev_hradiste": "Maleník",
+      "okres": "Přerov",
+      "kultury": "kanelovaná keramika",
+      "poznamky": "V areálu hradiště stojí zbytky hradu Svrčov."
+    },
+    {
+      "lokalita": "Hrazany",
+      "nazev_hradiste": "Na Hrádnici",
+      "okres": "Příbram",
+      "kultury": "laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hřivice",
+      "nazev_hradiste": "Okrouhlík",
+      "okres": "Louny",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Hrušovany nad Jevišovkou",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Objeveno v roce 1992 za pomoci letecké prospekce."
+    },
+    {
+      "lokalita": "Hukvaldy",
+      "nazev_hradiste": "Hukvaldy",
+      "okres": "Frýdek-Místek",
+      "kultury": "slezskoplatěnická, púchovská",
+      "poznamky": "Veškeré stopy po hradišti zničeny při výstavbě hradu Hukvaldy."
+    },
+    {
+      "lokalita": "Chotěbuz",
+      "nazev_hradiste": "Podobora",
+      "okres": "Karviná",
+      "kultury": "lužická, platěnická, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Chvalatice",
+      "nazev_hradiste": "Babka",
+      "okres": "Znojmo",
+      "kultury": "jevišovická, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Chvalatice",
+      "nazev_hradiste": "Skalka",
+      "okres": "Znojmo",
+      "kultury": "jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Chvalčov",
+      "nazev_hradiste": "Hostýn",
+      "okres": "Kroměříž",
+      "kultury": "lužická, slezskoplatěnická, laténská",
+      "poznamky": "Jedná se o jedno ze tří oppid na Jantarové stezce na území Moravy."
+    },
+    {
+      "lokalita": "Ivančice",
+      "nazev_hradiste": "Réna",
+      "okres": "Brno-venkov",
+      "kultury": "středodunajská popelnicová pole, jevišovická, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Jamolice",
+      "nazev_hradiste": "Čertova hráz",
+      "okres": "Znojmo",
+      "kultury": "jevišovická, mohylová, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Jankovice",
+      "nazev_hradiste": "Komínky",
+      "okres": "Uherské Hradiště",
+      "kultury": "platěnická",
+      "poznamky": "Hradiště objeveno teprve v roce 1998."
+    },
+    {
+      "lokalita": "Jaroměřice nad Rokytnou",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Třebíč",
+      "kultury": "halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Jasenice",
+      "nazev_hradiste": "",
+      "okres": "Vsetín",
+      "kultury": "púchovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Javorník",
+      "nazev_hradiste": "",
+      "okres": "Hodonín",
+      "kultury": "pozdní doba bronzová, halštatská",
+      "poznamky": "Hradiště je v literatuře poprvé uváděno v roce 1888."
+    },
+    {
+      "lokalita": "Jestřabice",
+      "nazev_hradiste": "Kamenný stůl",
+      "okres": "Kroměříž",
+      "kultury": "dosud nedatováno",
+      "poznamky": "Hradiště objeveno leteckou prospekcí v roce 1989."
+    },
+    {
+      "lokalita": "Jevišovice",
+      "nazev_hradiste": "Starý Zámek",
+      "okres": "Znojmo",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, jevišovická, zvoncovité poháry, věteřovská, středodunajská popelnicová pole, horákovská, laténská, slovanská",
+      "poznamky": "Část hradiště včetně opevnění zničena výstavbou středověkého hradu."
+    },
+    {
+      "lokalita": "Ježkovice",
+      "nazev_hradiste": "Černov",
+      "okres": "Vyškov",
+      "kultury": "laténská, slovanská",
+      "poznamky": "Hradiště bývá mylně označováno jako oppidum."
+    },
+    {
+      "lokalita": "Ježkovice",
+      "nazev_hradiste": "Na Zbitých",
+      "okres": "Vyškov",
+      "kultury": "laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Jičina",
+      "nazev_hradiste": "Požaha",
+      "okres": "Nový Jičín",
+      "kultury": "púchovská",
+      "poznamky": "Hradiště bývá také uváděno pod katastrálním územím Kojetín."
+    },
+    {
+      "lokalita": "Jívová",
+      "nazev_hradiste": "",
+      "okres": "Olomouc",
+      "kultury": "lužická, platěnická",
+      "poznamky": "Místo je zčásti zničeno kamenolomem a výstavbou hradu Tepenec."
+    },
+    {
+      "lokalita": "Kal",
+      "nazev_hradiste": "Valy",
+      "okres": "Jičín",
+      "kultury": "lužická, slezskoplatěnická, slovanská",
+      "poznamky": "Součástí hradiště byla pravděpodobně i zástavba na sousedním vrchu Hradiště."
+    },
+    {
+      "lokalita": "Kadaň",
+      "nazev_hradiste": "Úhošť",
+      "okres": "Chomutov",
+      "kultury": "vypíchaná keramika, mohylové kultury, knovízská, štítarská, laténská",
+      "poznamky": "nejisté hradiště"
+    },
+    {
+      "lokalita": "Karlovice / Mašov",
+      "nazev_hradiste": "Čertova ruka",
+      "okres": "Semily",
+      "kultury": "lengyelská, lužická, halštatská, laténská",
+      "poznamky": "Na místě hradiště později vystavěn skalní hrad."
+    },
+    {
+      "lokalita": "Katovice",
+      "nazev_hradiste": "Kněží hora",
+      "okres": "Strakonice",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ketkovice",
+      "nazev_hradiste": "Kozí hřbety",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ketkovice",
+      "nazev_hradiste": "Levnov",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická",
+      "poznamky": "Hradiště se nacházelo na ostrožně těsně pod hradem Levnov."
+    },
+    {
+      "lokalita": "Klentnice",
+      "nazev_hradiste": "Tabulová hora",
+      "okres": "Břeclav",
+      "kultury": "mohylová, středodunajská popelnicová pole, pozdní doba kamenná, únětická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kněždub",
+      "nazev_hradiste": "",
+      "okres": "Hodonín",
+      "kultury": "únětická, věteřovská, mohylová, středodunajská popelnicová pole, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kobeřice",
+      "nazev_hradiste": "",
+      "okres": "Opava",
+      "kultury": "lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kobeřice",
+      "nazev_hradiste": "Dřínovec",
+      "okres": "Vyškov",
+      "kultury": "únětická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kobylí",
+      "nazev_hradiste": "Lacary",
+      "okres": "Břeclav",
+      "kultury": "",
+      "poznamky": "Dosud se zde nepodařilo získat žádné nálezy"
+    },
+    {
+      "lokalita": "Kobylí",
+      "nazev_hradiste": "Lumperky",
+      "okres": "Břeclav",
+      "kultury": "zvoncovité poháry, nálevkovité poháry",
+      "poznamky": "Poprvé zveřejněno pod chybným místním názvem Vigrunty."
+    },
+    {
+      "lokalita": "Kokory",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Přerov",
+      "kultury": "platěnická, věteřovská, halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Komňa",
+      "nazev_hradiste": "Bučník",
+      "okres": "Uherské Hradiště",
+      "kultury": "dosud nedatováno",
+      "poznamky": "V roce 1894 poprvé uvedena v literatuře pod názvem Holá stráž."
+    },
+    {
+      "lokalita": "Konecchlumí",
+      "nazev_hradiste": "Hůra",
+      "okres": "Jičín",
+      "kultury": "slezskoplatěnická, halštatská, laténská",
+      "poznamky": "Dlouhou dobu byla u Konecchlumí uváděna dvě hradiště, po podrobným průzkumu zbylo jedno."
+    },
+    {
+      "lokalita": "Kostelec u Holešova",
+      "nazev_hradiste": "Na Hradě",
+      "okres": "Kroměříž",
+      "kultury": "halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Košíky",
+      "nazev_hradiste": "Sklepiska",
+      "okres": "Uherské Hradiště",
+      "kultury": "",
+      "poznamky": "Dosud se zde nepodařilo získat žádné nálezy."
+    },
+    {
+      "lokalita": "Kotojedy",
+      "nazev_hradiste": "Mohylník",
+      "okres": "Kroměříž",
+      "kultury": "lužická, platěnická",
+      "poznamky": "V literatuře bývá také uváděna s názvem obce Jarohněvice."
+    },
+    {
+      "lokalita": "Kozojedy",
+      "nazev_hradiste": "Dřevíč",
+      "okres": "Rakovník",
+      "kultury": "neolit, únětická, knovízská, halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kramolín",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Třebíč",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, jevišovická, středodunajská popelnicová pole, horákovská, laténská, slovanská",
+      "poznamky": "Osídlení z doby únětické kultury, uváděné ve starší literatuře, nebylo dosud prokázáno."
+    },
+    {
+      "lokalita": "Krhov",
+      "nazev_hradiste": "Malý Chlum",
+      "okres": "Blansko",
+      "kultury": "lužická, platěnická, horákovská",
+      "poznamky": "Místo hradiště je částečně zničeno lomem a rozhlednou."
+    },
+    {
+      "lokalita": "Krnov",
+      "nazev_hradiste": "Burgberg",
+      "okres": "Bruntál",
+      "kultury": "nálevkovité poháry, lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Krnov",
+      "nazev_hradiste": "Pfaffenberg",
+      "okres": "Bruntál",
+      "kultury": "platěnická",
+      "poznamky": "Hradiště je také uváděno pod katastrálním územím Kostelec."
+    },
+    {
+      "lokalita": "Krnov",
+      "nazev_hradiste": "Cvilín",
+      "okres": "Bruntál",
+      "kultury": "lužická",
+      "poznamky": "Hradiště, částečně zničené středověkým hradem Cvilín a rozhlednou, některými historiky zpochybňováno."
+    },
+    {
+      "lokalita": "Křenov",
+      "nazev_hradiste": "Hradiště u Mařína",
+      "okres": "Svitavy",
+      "kultury": "slovanská",
+      "poznamky": "Uváděno také jako Křenovské hradisko."
+    },
+    {
+      "lokalita": "Křenovice",
+      "nazev_hradiste": "",
+      "okres": "Přerov",
+      "kultury": "mladší doba bronzová, horákovská",
+      "poznamky": "Dosud zde proběhl pouze povrchový sběr."
+    },
+    {
+      "lokalita": "Křepice",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Znojmo",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, jevišovická, únětická, věteřovská, středodunajská popelnicová pole, horákovská, laténská, doba římská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Křinec",
+      "nazev_hradiste": "Chotuc",
+      "okres": "Nymburk",
+      "kultury": "halštatská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Křižanovice",
+      "nazev_hradiste": "Zámeček",
+      "okres": "Vyškov",
+      "kultury": "únětická, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kunovice",
+      "nazev_hradiste": "Kunovská hůrka",
+      "okres": "Vsetín",
+      "kultury": "lužická",
+      "poznamky": "Dosud zde proběhl pouze povrchový sběr."
+    },
+    {
+      "lokalita": "Kunovice / Loučka",
+      "nazev_hradiste": "Světlíkov",
+      "okres": "Vsetín",
+      "kultury": "lužická, platěnická",
+      "poznamky": "Dosud zde proběhl pouze povrchový sběr."
+    },
+    {
+      "lokalita": "Kuřim",
+      "nazev_hradiste": "Záruba",
+      "okres": "Brno-venkov",
+      "kultury": "pozdní doba kamenná, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Kylešovice",
+      "nazev_hradiste": "",
+      "okres": "Opava",
+      "kultury": "slovanská",
+      "poznamky": "V roce 1928, kdy je hradiště poprvé literárně zmiňováno, je uváděno jako tvrz."
+    },
+    {
+      "lokalita": "Láz",
+      "nazev_hradiste": "Hradec",
+      "okres": "Strakonice",
+      "kultury": "doba halštatská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lažánky",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lechovice",
+      "nazev_hradiste": "Obersko",
+      "okres": "Šumperk",
+      "kultury": "platěnická, lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Letonice",
+      "nazev_hradiste": "Pod Kyhelcem",
+      "okres": "Vyškov",
+      "kultury": "únětická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Levousy",
+      "nazev_hradiste": "Levousy",
+      "okres": "Litoměřice",
+      "kultury": "pozdní doba bronzová, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lhánice",
+      "nazev_hradiste": "Na Hrádku",
+      "okres": "Třebíč",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lhota / Točná",
+      "nazev_hradiste": "Závist",
+      "okres": "Praha-západ",
+      "kultury": "halštatská, laténská",
+      "poznamky": "Jedná se o jedno z největších oppid v Česku."
+    },
+    {
+      "lokalita": "Libochovany",
+      "nazev_hradiste": "Hrádek",
+      "okres": "Litoměřice",
+      "kultury": "doba bronzová, halštatská, slovanská",
+      "poznamky": "přírodní rezervace Kalvárie"
+    },
+    {
+      "lokalita": "Libušín",
+      "nazev_hradiste": "Libušín",
+      "okres": "Kladno",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lidečko",
+      "nazev_hradiste": "Krajčice",
+      "okres": "Vsetín",
+      "kultury": "lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lidečko",
+      "nazev_hradiste": "Kopce",
+      "okres": "Vsetín",
+      "kultury": "platěnická, lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Litostrov",
+      "nazev_hradiste": "Kozí hřbet",
+      "okres": "Brno-venkov",
+      "kultury": "horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Loštice",
+      "nazev_hradiste": "Kozí vrch",
+      "okres": "Šumperk",
+      "kultury": "stěhování národů",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Loučka",
+      "nazev_hradiste": "Hrad",
+      "okres": "Vsetín",
+      "kultury": "púchovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Loučka",
+      "nazev_hradiste": "",
+      "okres": "Zlín",
+      "kultury": "",
+      "poznamky": "bez datovatelných nálezů"
+    },
+    {
+      "lokalita": "Louňovice pod Blaníkem",
+      "nazev_hradiste": "Velký Blaník",
+      "okres": "Benešov",
+      "kultury": "halštatská",
+      "poznamky": "Hradiště bylo silně poškozeno při výstavbě rozhledny."
+    },
+    {
+      "lokalita": "Ludkovice",
+      "nazev_hradiste": "Oberský",
+      "okres": "Zlín",
+      "kultury": "púchovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lukov",
+      "nazev_hradiste": "Ostroh",
+      "okres": "Znojmo",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, jevišovická, bronzová, laténská, hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lukov",
+      "nazev_hradiste": "Velá",
+      "okres": "Zlín",
+      "kultury": "lužická, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Lukov",
+      "nazev_hradiste": "Hrad",
+      "okres": "Zlín",
+      "kultury": "lužická",
+      "poznamky": "Ve 13. století zde byl vystavěn hrad Lukov."
+    },
+    {
+      "lokalita": "Lukoveček",
+      "nazev_hradiste": "Hrádek",
+      "okres": "Zlín",
+      "kultury": "lužická, bošácká",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Luleč",
+      "nazev_hradiste": "Kolovratnice",
+      "okres": "Vyškov",
+      "kultury": "",
+      "poznamky": "bez datovatelných nálezů"
+    },
+    {
+      "lokalita": "Luleč",
+      "nazev_hradiste": "Hradisko Starý zámek u Lulče",
+      "okres": "Vyškov",
+      "kultury": "nálevkovité poháry, kanelovaná keramika, jevišovická, lužická, pozdní latén",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Malé Hradisko",
+      "nazev_hradiste": "Staré Hradisko",
+      "okres": "Prostějov",
+      "kultury": "laténská",
+      "poznamky": "Jedno ze tří oppid na Jantarové stezce na území Moravy."
+    },
+    {
+      "lokalita": "Malhostovice",
+      "nazev_hradiste": "Paní hora",
+      "okres": "Brno-venkov",
+      "kultury": "pozdní doba kamenná, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Marefy",
+      "nazev_hradiste": "Člupy",
+      "okres": "Vyškov",
+      "kultury": "únětická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Měnín",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "únětická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mikulčice",
+      "nazev_hradiste": "Valy",
+      "okres": "Hodonín",
+      "kultury": "střední doba kamenná, moravská malovaná keramika, kanelovaná keramika, jevišovická, zvoncovité poháry, starší doba bronzová, podunajská popelnicová pole, laténská, doba římská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mikulov",
+      "nazev_hradiste": "Zámek",
+      "okres": "Břeclav",
+      "kultury": "slovanská",
+      "poznamky": "Dnes zde stojí mikulovský zámek."
+    },
+    {
+      "lokalita": "Minice",
+      "nazev_hradiste": "Hradiště",
+      "okres": "Mělník",
+      "kultury": "bylanská, halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mladějov",
+      "nazev_hradiste": "Hradečná",
+      "okres": "Svitavy",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mohelno",
+      "nazev_hradiste": "Na Hradiskách (též Skřipina)",
+      "okres": "Třebíč",
+      "kultury": "jevišovická, moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, horákovská, laténská, stěhování národů, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Moravičany",
+      "nazev_hradiste": "",
+      "okres": "Šumperk",
+      "kultury": "",
+      "poznamky": "bez přesnějšího datování"
+    },
+    {
+      "lokalita": "Moravská Třebová",
+      "nazev_hradiste": "Zámek",
+      "okres": "Svitavy",
+      "kultury": "lužická",
+      "poznamky": "Snad ve 12. století na jeho místě vystavěn hrad (dnes zámek)."
+    },
+    {
+      "lokalita": "Moravské Knínice",
+      "nazev_hradiste": "Strážná",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, doba bronzová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Morkůvky",
+      "nazev_hradiste": "Hrádek",
+      "okres": "Břeclav",
+      "kultury": "horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mukov",
+      "nazev_hradiste": "Mukov",
+      "okres": "Teplice",
+      "kultury": "neolit, knovízská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mušov",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Břeclav",
+      "kultury": "pozdní doba kamenná, únětická, laténská, doba římská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Mušov",
+      "nazev_hradiste": "",
+      "okres": "Břeclav",
+      "kultury": "mladší doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Myslejovice",
+      "nazev_hradiste": "Zámčisko",
+      "okres": "Prostějov",
+      "kultury": "",
+      "poznamky": "bez datovatelných nálezů"
+    },
+    {
+      "lokalita": "Myslejovice",
+      "nazev_hradiste": "Spálený kopec",
+      "okres": "Prostějov",
+      "kultury": "lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Myslejovice",
+      "nazev_hradiste": "Křéba",
+      "okres": "Prostějov",
+      "kultury": "nálevkovité poháry",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Náměšť na Hané",
+      "nazev_hradiste": "Rmíz",
+      "okres": "Olomouc",
+      "kultury": "nálevkovité poháry, kanelovaná keramika, platěnická, moravská malovaná keramika, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Nejdek",
+      "nazev_hradiste": "Pohansko",
+      "okres": "Břeclav",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, doba bronzová, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Nemojany",
+      "nazev_hradiste": "Blatice",
+      "okres": "Vyškov",
+      "kultury": "horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Nevojice",
+      "nazev_hradiste": "Strašník",
+      "okres": "Vyškov",
+      "kultury": "halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Němětice",
+      "nazev_hradiste": "Hradec",
+      "okres": "Strakonice",
+      "kultury": "halštatská, slovanská",
+      "poznamky": "Stopy po hradišti byly zničeny zemědělskou činností."
+    },
+    {
+      "lokalita": "Nová Hradečná",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Olomouc",
+      "kultury": "moravská malovaná keramika, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Nová Ves",
+      "nazev_hradiste": "Rovná",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, moravská malovaná keramika, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ohrozim",
+      "nazev_hradiste": "Čubernice",
+      "okres": "Prostějov",
+      "kultury": "nálevkovité poháry",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Olbramovice",
+      "nazev_hradiste": "Leskoun",
+      "okres": "Znojmo",
+      "kultury": "podolská, únětická, věteřovská, horákovská, doba kamenná, podunajská popelnicová pole",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Oleksovice",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Olomouc",
+      "nazev_hradiste": "Václavský pahorek",
+      "okres": "Olomouc",
+      "kultury": "nálevkovité poháry, moravská malovaná keramika, jordanovská, věteřovská, lužická, platěnická, slovanská",
+      "poznamky": "Později zde byl vystavěn Olomoucký hrad."
+    },
+    {
+      "lokalita": "Olomouc",
+      "nazev_hradiste": "Povel",
+      "okres": "Olomouc",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Orlovice",
+      "nazev_hradiste": "Žešov",
+      "okres": "Vyškov",
+      "kultury": "platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ořechov",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Brno-venkov",
+      "kultury": "moravská malovaná keramika",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Oslavany",
+      "nazev_hradiste": "Dvorek (či V Zaražených)",
+      "okres": "Brno-venkov",
+      "kultury": "moravská malovaná keramika",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Oslavany",
+      "nazev_hradiste": "Náporky",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Oslnovice",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ostrava – Koblov",
+      "nazev_hradiste": "Landek",
+      "okres": "Ostrava-město",
+      "kultury": "platěnická, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ostroměř",
+      "nazev_hradiste": "Hradišťko",
+      "okres": "Jičín",
+      "kultury": "slovanská",
+      "poznamky": "Na místě nálezy z doby slezskoplatěnické kultury, existence hradiště v té době však dosud nebyla potvrzena."
+    },
+    {
+      "lokalita": "Osvětimany",
+      "nazev_hradiste": "Nad Spářovy",
+      "okres": "Uherské Hradiště",
+      "kultury": "mladší doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Osvětimany",
+      "nazev_hradiste": "Hradisko svatého Klimenta",
+      "okres": "Uherské Hradiště",
+      "kultury": "doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Otaslavice",
+      "nazev_hradiste": "Kopaniny",
+      "okres": "Prostějov",
+      "kultury": "neolit, lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Otaslavice",
+      "nazev_hradiste": "Obrova noha",
+      "okres": "Prostějov",
+      "kultury": "nálevkovité poháry, pozdní latén",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Paršovice",
+      "nazev_hradiste": "Maleník",
+      "okres": "Přerov",
+      "kultury": "kanelovaná keramika, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pavlov",
+      "nazev_hradiste": "Děvín",
+      "okres": "Břeclav",
+      "kultury": "podunajská popelnicová pole",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pavlov",
+      "nazev_hradiste": "Kotel",
+      "okres": "Břeclav",
+      "kultury": "doba bronzová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pitín",
+      "nazev_hradiste": "Hradišťko",
+      "okres": "Uherské Hradiště",
+      "kultury": "",
+      "poznamky": "bez nálezů"
+    },
+    {
+      "lokalita": "Plaveč",
+      "nazev_hradiste": "Šance",
+      "okres": "Znojmo",
+      "kultury": "nálevkovité poháry, podunajská popelnicová pole",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Podivice",
+      "nazev_hradiste": "Hradisko Na Valech u Podivic",
+      "okres": "Vyškov",
+      "kultury": "halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Podivice",
+      "nazev_hradiste": "Stříbrná",
+      "okres": "Vyškov",
+      "kultury": "",
+      "poznamky": "bez nálezů"
+    },
+    {
+      "lokalita": "Podmolí",
+      "nazev_hradiste": "Šobes",
+      "okres": "Znojmo",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, jevišovická, podolská, doba římská, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Polešovice",
+      "nazev_hradiste": "Torštot",
+      "okres": "Uherské Hradiště",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Postoloprty",
+      "nazev_hradiste": "Drahúš",
+      "okres": "Louny",
+      "kultury": "11. a 12. století",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pozořice",
+      "nazev_hradiste": "Hlásnice",
+      "okres": "Brno-venkov",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, kanelovaná keramika, pozdní doba bronzová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pozořice",
+      "nazev_hradiste": "Hrádek",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, horákovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pozořice",
+      "nazev_hradiste": "Kněží hora",
+      "okres": "Brno-venkov",
+      "kultury": "doba kamenná",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Pozořice",
+      "nazev_hradiste": "Rékoví",
+      "okres": "Brno-venkov",
+      "kultury": "pozdní doba kamenná",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Prasklice",
+      "nazev_hradiste": "Kříby",
+      "okres": "Kromeříž",
+      "kultury": "únětická, lužická, slezská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Provodov",
+      "nazev_hradiste": "Rysov",
+      "okres": "Zlín",
+      "kultury": "lužická, platěnická, laténská, púchovská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Prštice",
+      "nazev_hradiste": "Horka",
+      "okres": "Brno-venkov",
+      "kultury": "jevišovická, horákovská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Přerov",
+      "nazev_hradiste": "Horní náměstí",
+      "okres": "Přerov",
+      "kultury": "věteřovská, laténská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Přítluky",
+      "nazev_hradiste": "Obecní pastviny",
+      "okres": "Břeclav",
+      "kultury": "mohylová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Ptení",
+      "nazev_hradiste": "",
+      "okres": "Prostějov",
+      "kultury": "moravská malovaná keramika",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Racková",
+      "nazev_hradiste": "Kamenica",
+      "okres": "Zlín",
+      "kultury": "",
+      "poznamky": "bez nálezů"
+    },
+    {
+      "lokalita": "Račice",
+      "nazev_hradiste": "U Bílého kříže",
+      "okres": "Vyškov",
+      "kultury": "doba bronzová",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Radošov",
+      "nazev_hradiste": "Stengelberg",
+      "okres": "Karlovy Vary",
+      "kultury": "knovízská, halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Radslavice",
+      "nazev_hradiste": "Hradisko Radslavice",
+      "okres": "Vyškov",
+      "kultury": "nálevkovité poháry, kanelovaná keramika, únětická, podunajská popelnicová pole, halštatská, doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Rajhrad",
+      "nazev_hradiste": "Rajhrad",
+      "okres": "Brno-venkov",
+      "kultury": "doba hradištní",
+      "poznamky": "V 11. století zde byl vystavěn klášter."
+    },
+    {
+      "lokalita": "Rejkovice",
+      "nazev_hradiste": "Plešivec",
+      "okres": "Beroun",
+      "kultury": "knovízská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Rešice",
+      "nazev_hradiste": "",
+      "okres": "Znojmo",
+      "kultury": "kanelovaná keramika",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Rokytná",
+      "nazev_hradiste": "Malé a Velké Hradisko",
+      "okres": "Znojmo",
+      "kultury": "pozdní doba kamenná, podunajská popelnicová pole, doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Roštín",
+      "nazev_hradiste": "Brdo",
+      "okres": "Kroměříž",
+      "kultury": "lužická, doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Roštín",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Kroměříž",
+      "kultury": "lužická, platěnická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Rudka",
+      "nazev_hradiste": "",
+      "okres": "Brno-venkov",
+      "kultury": "",
+      "poznamky": "bez nálezů"
+    },
+    {
+      "lokalita": "Rychtářov",
+      "nazev_hradiste": "Valy u Rychtářova",
+      "okres": "Vyškov",
+      "kultury": "lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Sedlec",
+      "nazev_hradiste": "Hrad",
+      "okres": "Třebíč",
+      "kultury": "moravská malovaná keramika, kanelovaná keramika, mladší doba hradištní",
+      "poznamky": "Později na jeho místě vystavěn hrad."
+    },
+    {
+      "lokalita": "Sedlec u Mšena",
+      "nazev_hradiste": "Hradsko",
+      "okres": "Mělník",
+      "kultury": "knovízská, slovanská",
+      "poznamky": "Hradiště bývá ztotožňováno s hradem Canburg, který roku 805 neúspěšně obléhal Karel Veliký."
+    },
+    {
+      "lokalita": "Senorady",
+      "nazev_hradiste": "Velká skála (či Na Hradiskách)",
+      "okres": "Třebíč",
+      "kultury": "moravská malovaná keramika, kanelovaná keramika, jevišovická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Skalice nad Svitavou",
+      "nazev_hradiste": "",
+      "okres": "Blansko",
+      "kultury": "halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Skočice",
+      "nazev_hradiste": "Hrad",
+      "okres": "Strakonice",
+      "kultury": "únětická, věteřovská, halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Skrbeň",
+      "nazev_hradiste": "Hradisko",
+      "okres": "Olomouc",
+      "kultury": "moravská malovaná keramika, nálevkovité poháry, zvoncovité poháry, platěnická, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Slatinky",
+      "nazev_hradiste": "U Varhan",
+      "okres": "Prostějov",
+      "kultury": "nálevkovité poháry",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Slavkov",
+      "nazev_hradiste": "Kamenný Čupek",
+      "okres": "Uherské Hradiště",
+      "kultury": "bošácká, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Sobůlky",
+      "nazev_hradiste": "Vala",
+      "okres": "Hodonín",
+      "kultury": "horákovská, únětická, věteřovská, lužická",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Sousedovice",
+      "nazev_hradiste": "Libětice",
+      "okres": "Strakonice",
+      "kultury": "halštatská, slovanská",
+      "poznamky": "Hradiště je součástí tzv. Věnecké skupiny, kterou tvoří čtveřice hradišť ve středním Pootaví."
+    },
+    {
+      "lokalita": "Spytihněv",
+      "nazev_hradiste": "",
+      "okres": "Zlín",
+      "kultury": "12. století",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Staré Hobzí",
+      "nazev_hradiste": "",
+      "okres": "Jindřichův Hradec",
+      "kultury": "doba kamenná, střední doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Staré Město",
+      "nazev_hradiste": "Na Valách",
+      "okres": "Uherské Hradiště",
+      "kultury": "doba hradištní",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Stradonice",
+      "nazev_hradiste": "Hradiště",
+      "okres": "Beroun",
+      "kultury": "laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Sudoměř",
+      "nazev_hradiste": "Zadní Hrádek",
+      "okres": "Mladá Boleslav",
+      "kultury": "doba bronzová a halštatská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Štramberk",
+      "nazev_hradiste": "Kotouč",
+      "okres": "Nový Jičín",
+      "kultury": "lengyelská (moravská malovaná keramika), slezskoplatěnická, laténská",
+      "poznamky": "Hradiště, kde byl nalezen nejstarší známý výrobek ze stříbra ve střední Evropě, je dnes z velké části zničeno vápencovým lomem."
+    },
+    {
+      "lokalita": "Tmaň",
+      "nazev_hradiste": "Kotýz",
+      "okres": "Beroun",
+      "kultury": "knovízská, halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Třebohostice",
+      "nazev_hradiste": "Zámek",
+      "okres": "Strakonice",
+      "kultury": "halštatská",
+      "poznamky": "Hradiště tvoří součást tzv. Věnecké skupiny"
+    },
+    {
+      "lokalita": "Třeskonice",
+      "nazev_hradiste": "Výrov",
+      "okres": "Louny",
+      "kultury": "halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Velešice",
+      "nazev_hradiste": "Velešice",
+      "okres": "Jičín",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Velké Hydčice",
+      "nazev_hradiste": "Prácheň",
+      "okres": "Klatovy",
+      "kultury": "halštatská, slovanská",
+      "poznamky": "Akropole hradiště poničeno při výstavbě středověkého hradu"
+    },
+    {
+      "lokalita": "Vesec u Sobotky",
+      "nazev_hradiste": "Poráň",
+      "okres": "Jičín",
+      "kultury": "slezskoplatěnická, halštatská, slovanská",
+      "poznamky": "Hradiště stojí na ostrožně nad údolím Plakánek."
+    },
+    {
+      "lokalita": "Vladořice",
+      "nazev_hradiste": "Vladař",
+      "okres": "Karlovy Vary",
+      "kultury": "mezolit?, halštatská, laténská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Vlastislav",
+      "nazev_hradiste": "Na Šancích",
+      "okres": "Litoměřice",
+      "kultury": "eneolit, mohylové kultury, střední doba bronzová, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Zabrušany",
+      "nazev_hradiste": "Švédské šance",
+      "okres": "Teplice",
+      "kultury": "nálevkovité poháry, halštatská, slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Zálezly",
+      "nazev_hradiste": "Věnec",
+      "okres": "Prachatice",
+      "kultury": "halštatská",
+      "poznamky": "Hradiště tvoří součást tzv. Věnecké skupiny"
+    },
+    {
+      "lokalita": "Zborovy",
+      "nazev_hradiste": "Hrádek",
+      "okres": "Klatovy",
+      "kultury": "slovanská",
+      "poznamky": ""
+    },
+    {
+      "lokalita": "Žinkovy",
+      "nazev_hradiste": "Obrovo hradiště",
+      "okres": "Plzeň-jih",
+      "kultury": "nynická, slovanská",
+      "poznamky": "Hradiště též nazýváno Na Peklích"
+    }
+  ],
+  "meta": {
+    "title": "Hradiště v Česku - Free Download",
+    "description": "Seznam pravěkých a raně středověkých hradišť na území Česka s názvem lokality a hradiště, okresem, archeologickými kulturami a poznámkami. Contains 260 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hradiště v Česku | ListBase",
+    "seo_description": "Download Hradiště v Česku — 260 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 260 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_hradišť_v_Česku"
+    ]
+  }
+}
