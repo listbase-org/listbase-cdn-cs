@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-05T02:12:08.811Z",
-  "total_datasets": 620,
-  "total_records": 429951,
+  "generated": "2026-12-05T02:12:18.061Z",
+  "total_datasets": 621,
+  "total_records": 431003,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -15739,6 +15739,29 @@
         "xlsx": {
           "name": "cs-registrovane-cirkve_CS.xlsx",
           "size": 9367
+        }
+      }
+    },
+    {
+      "id": "cs-sokolske-jednoty",
+      "name": "Sokolské jednoty v Česku",
+      "category": "society",
+      "record_count": 1052,
+      "columns": [
+        "jednota",
+        "zupa"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_sokolských_jednot_v_Česku",
+      "updated": "2026-12",
+      "size": 101619,
+      "files": {
+        "csv": {
+          "name": "cs-sokolske-jednoty_CS.csv",
+          "size": 52995
+        },
+        "xlsx": {
+          "name": "cs-sokolske-jednoty_CS.xlsx",
+          "size": 25361
         }
       }
     },
