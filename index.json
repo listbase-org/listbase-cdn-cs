@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-05T02:11:59.973Z",
-  "total_datasets": 619,
-  "total_records": 429787,
+  "generated": "2026-12-05T02:12:08.811Z",
+  "total_datasets": 620,
+  "total_records": 429951,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1947,6 +1947,34 @@
         "xlsx": {
           "name": "cs-nejvetsi-zamestnavatele_CS.xlsx",
           "size": 8589
+        }
+      }
+    },
+    {
+      "id": "cs-obchodni-retezce",
+      "name": "Obchodní řetězce působící v Česku",
+      "category": "economy",
+      "record_count": 164,
+      "columns": [
+        "nazev",
+        "segment",
+        "format",
+        "pocet_prodejen",
+        "k_datu",
+        "majitel",
+        "puvod"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_obchodních_řetězců_působících_v_Česku",
+      "updated": "2026-12",
+      "size": 38958,
+      "files": {
+        "csv": {
+          "name": "cs-obchodni-retezce_CS.csv",
+          "size": 14112
+        },
+        "xlsx": {
+          "name": "cs-obchodni-retezce_CS.xlsx",
+          "size": 14590
         }
       }
     },

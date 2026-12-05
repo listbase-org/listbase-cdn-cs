@@ -1,0 +1,1537 @@
+{
+  "id": "cs-obchodni-retezce",
+  "name": "Obchodní řetězce působící v Česku",
+  "title": "Obchodní řetězce působící v Česku",
+  "description": "Přehled maloobchodních řetězců v Česku podle segmentu (potraviny, drogerie, lékárny, elektro, móda, nábytek, čerpací stanice aj.) s formátem, počtem prodejen, datem údaje, zemí původu a majitelem.",
+  "category": "economy",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_obchodních_řetězců_působících_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_obchodních_řetězců_působících_v_Česku",
+  "updated": "2026-12",
+  "record_count": 164,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "segment",
+      "label": "Segment",
+      "type": "string"
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    },
+    {
+      "key": "pocet_prodejen",
+      "label": "Pocet Prodejen",
+      "type": "number"
+    },
+    {
+      "key": "k_datu",
+      "label": "K Datu",
+      "type": "string"
+    },
+    {
+      "key": "majitel",
+      "label": "Majitel",
+      "type": "string"
+    },
+    {
+      "key": "puvod",
+      "label": "Puvod",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "Albert",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "hypermarket",
+      "pocet_prodejen": "90",
+      "k_datu": "05/2026",
+      "majitel": "Ahold Delhaize",
+      "puvod": ""
+    },
+    {
+      "nazev": "Albert",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "supermarket",
+      "pocet_prodejen": "258",
+      "k_datu": "05/2026",
+      "majitel": "Ahold Delhaize",
+      "puvod": ""
+    },
+    {
+      "nazev": "Billa",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "supermarket",
+      "pocet_prodejen": "292",
+      "k_datu": "06/2026",
+      "majitel": "REWE Group",
+      "puvod": ""
+    },
+    {
+      "nazev": "Delmart",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "supermarket",
+      "pocet_prodejen": "15",
+      "k_datu": "08/2026",
+      "majitel": "Delmart",
+      "puvod": ""
+    },
+    {
+      "nazev": "Globus",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "hypermarket",
+      "pocet_prodejen": "16",
+      "k_datu": "01/2025",
+      "majitel": "Globus Hypermarket Holding",
+      "puvod": ""
+    },
+    {
+      "nazev": "Kaufland",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "hypermarket",
+      "pocet_prodejen": "146",
+      "k_datu": "06/2026",
+      "majitel": "Schwarz-Gruppe",
+      "puvod": ""
+    },
+    {
+      "nazev": "Lidl",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "diskont",
+      "pocet_prodejen": "329",
+      "k_datu": "06/2026",
+      "majitel": "Schwarz-Gruppe",
+      "puvod": ""
+    },
+    {
+      "nazev": "Norma",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "diskont",
+      "pocet_prodejen": "54",
+      "k_datu": "01/2025",
+      "majitel": "Norma",
+      "puvod": ""
+    },
+    {
+      "nazev": "Penny",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "diskont",
+      "pocet_prodejen": "430",
+      "k_datu": "06/2026",
+      "majitel": "REWE Group",
+      "puvod": ""
+    },
+    {
+      "nazev": "Terno",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "supermarket",
+      "pocet_prodejen": "13",
+      "k_datu": "01/2025",
+      "majitel": "Jednota",
+      "puvod": ""
+    },
+    {
+      "nazev": "Tesco",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "hypermarket",
+      "pocet_prodejen": "81",
+      "k_datu": "01/2025",
+      "majitel": "Tesco",
+      "puvod": ""
+    },
+    {
+      "nazev": "Tesco",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "supermarket",
+      "pocet_prodejen": "60",
+      "k_datu": "01/2025",
+      "majitel": "Tesco",
+      "puvod": ""
+    },
+    {
+      "nazev": "Celkem",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "Celkem",
+      "pocet_prodejen": "1 796",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Action",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "100",
+      "k_datu": "12/2025",
+      "majitel": "3i Group",
+      "puvod": ""
+    },
+    {
+      "nazev": "KiK",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "230+",
+      "k_datu": "5/2026",
+      "majitel": "Tengelmann",
+      "puvod": ""
+    },
+    {
+      "nazev": "Kitos",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "7",
+      "k_datu": "",
+      "majitel": "LASTARIA HOLDING s.r.o.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Normal",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "3",
+      "k_datu": "",
+      "majitel": "Normal A/S",
+      "puvod": ""
+    },
+    {
+      "nazev": "Orion",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "128",
+      "k_datu": "",
+      "majitel": "VELKOOBCHOD ORION",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pepco",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "280",
+      "k_datu": "2023",
+      "majitel": "Pepkor",
+      "puvod": ""
+    },
+    {
+      "nazev": "Primark",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "3",
+      "k_datu": "7/2026",
+      "majitel": "ABF",
+      "puvod": ""
+    },
+    {
+      "nazev": "Prior",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "12",
+      "k_datu": "08/2026",
+      "majitel": "Prior",
+      "puvod": ""
+    },
+    {
+      "nazev": "TEDi",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "90+",
+      "k_datu": "",
+      "majitel": "Tengelmann",
+      "puvod": ""
+    },
+    {
+      "nazev": "Woolworth",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "20",
+      "k_datu": "6/2026",
+      "majitel": "Tengelmann",
+      "puvod": ""
+    },
+    {
+      "nazev": "Bala",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "1 222",
+      "k_datu": "02/2023",
+      "majitel": "Bala",
+      "puvod": ""
+    },
+    {
+      "nazev": "BIO Point",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "2",
+      "k_datu": "11/2026",
+      "majitel": "JPServis",
+      "puvod": ""
+    },
+    {
+      "nazev": "Bonveno",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "9",
+      "k_datu": "01/2025",
+      "majitel": "Makro",
+      "puvod": ""
+    },
+    {
+      "nazev": "Brněnka",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "236",
+      "k_datu": "02/2023",
+      "majitel": "Brněnka",
+      "puvod": ""
+    },
+    {
+      "nazev": "CBA",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "380",
+      "k_datu": "01/2025",
+      "majitel": "CBA International, master frančízu pro ČR drží",
+      "puvod": ""
+    },
+    {
+      "nazev": "COOP",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "2 380",
+      "k_datu": "04/2025",
+      "majitel": "Jednota",
+      "puvod": ""
+    },
+    {
+      "nazev": "Delmart",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "13",
+      "k_datu": "01/2025",
+      "majitel": "Delmart",
+      "puvod": ""
+    },
+    {
+      "nazev": "Enapo",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "352",
+      "k_datu": "01/2025",
+      "majitel": "COOP, Oriens",
+      "puvod": ""
+    },
+    {
+      "nazev": "Eso",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "295",
+      "k_datu": "02/2023",
+      "majitel": "ESO MARKET",
+      "puvod": ""
+    },
+    {
+      "nazev": "Flosman",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "148",
+      "k_datu": "01/2025",
+      "majitel": "FF Holding",
+      "puvod": ""
+    },
+    {
+      "nazev": "Globus Fresh",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "5",
+      "k_datu": "11/2026",
+      "majitel": "Globus Hypermarket Holding",
+      "puvod": ""
+    },
+    {
+      "nazev": "Hruška",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "538",
+      "k_datu": "02/2023",
+      "majitel": "Hruška",
+      "puvod": ""
+    },
+    {
+      "nazev": "Kubík",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "16",
+      "k_datu": "02/2023",
+      "majitel": "Kubík",
+      "puvod": ""
+    },
+    {
+      "nazev": "Můj obchod",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "629",
+      "k_datu": "02/2023",
+      "majitel": "Makro",
+      "puvod": ""
+    },
+    {
+      "nazev": "Plus JIP",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "140",
+      "k_datu": "04/2025",
+      "majitel": "JIP východočeská",
+      "puvod": ""
+    },
+    {
+      "nazev": "PONT to go",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "37",
+      "k_datu": "11/2026",
+      "majitel": "JPServis",
+      "puvod": ""
+    },
+    {
+      "nazev": "Potraviny JIP",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "29",
+      "k_datu": "02/2023",
+      "majitel": "JIP východočeská",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pramen",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "37",
+      "k_datu": "01/2025",
+      "majitel": "Oriens",
+      "puvod": ""
+    },
+    {
+      "nazev": "Qanto",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "31",
+      "k_datu": "02/2023",
+      "majitel": "Qanto",
+      "puvod": ""
+    },
+    {
+      "nazev": "Sklizeno",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "19",
+      "k_datu": "02/2023",
+      "majitel": "Sklizeno Foods",
+      "puvod": ""
+    },
+    {
+      "nazev": "Tesco Expres",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "35",
+      "k_datu": "01/2025",
+      "majitel": "Tesco",
+      "puvod": ""
+    },
+    {
+      "nazev": "Žabka",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "125",
+      "k_datu": "02/2023",
+      "majitel": "Tesco",
+      "puvod": ""
+    },
+    {
+      "nazev": "Celkem",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "6 584",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "JIP",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "14",
+      "k_datu": "02/2023",
+      "majitel": "JIP východočeská",
+      "puvod": ""
+    },
+    {
+      "nazev": "Makro",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "13",
+      "k_datu": "02/2023",
+      "majitel": "Metro",
+      "puvod": ""
+    },
+    {
+      "nazev": "VRTAL",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "20",
+      "k_datu": "02/2023",
+      "majitel": "VRTAL s.r.o.",
+      "puvod": ""
+    },
+    {
+      "nazev": "dm",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "261",
+      "k_datu": "06/2026",
+      "majitel": "dm-drogerie markt",
+      "puvod": ""
+    },
+    {
+      "nazev": "Rossmann",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "205",
+      "k_datu": "04/2025",
+      "majitel": "Rossmann GmbH",
+      "puvod": ""
+    },
+    {
+      "nazev": "Teta drogerie",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "505",
+      "k_datu": "04/2025",
+      "majitel": "Solvent ČR",
+      "puvod": ""
+    },
+    {
+      "nazev": "Libeřské lahůdky",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "23",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Ječmínek",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "~12",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pekařství a cukrářství Jana Šubrtová",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "25",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pekařství Hello!",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "41",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pekárna Kabát",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "30",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Rabbit",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "93",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Novák maso-uzeniny",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "59",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Zeman maso-uzeniny",
+      "segment": "Řetězce s rychloobrátkovým zbožím",
+      "format": "",
+      "pocet_prodejen": "98",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Bauhaus",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "9",
+      "k_datu": "05/2024",
+      "majitel": "Bauhaus",
+      "puvod": ""
+    },
+    {
+      "nazev": "bauMax",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "23",
+      "k_datu": "05/2023",
+      "majitel": "Merkury Market",
+      "puvod": ""
+    },
+    {
+      "nazev": "DEK",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "143",
+      "k_datu": "",
+      "majitel": "DEK",
+      "puvod": ""
+    },
+    {
+      "nazev": "Hornbach",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "10",
+      "k_datu": "05/2023",
+      "majitel": "Hornbach",
+      "puvod": ""
+    },
+    {
+      "nazev": "Mountfield",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "58",
+      "k_datu": "05/2023",
+      "majitel": "Mountfield",
+      "puvod": ""
+    },
+    {
+      "nazev": "MPL",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "10",
+      "k_datu": "11/2026",
+      "majitel": "MPL TRADING",
+      "puvod": ""
+    },
+    {
+      "nazev": "OBI",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "32",
+      "k_datu": "05/2023",
+      "majitel": "Tengelmann",
+      "puvod": ""
+    },
+    {
+      "nazev": "PRO-DOMA",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "161",
+      "k_datu": "11/2026",
+      "majitel": "PRO-DOMA, SE",
+      "puvod": ""
+    },
+    {
+      "nazev": "Ptáček",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "123",
+      "k_datu": "11/2026",
+      "majitel": "ZJZ holding",
+      "puvod": ""
+    },
+    {
+      "nazev": "SIKO",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "38",
+      "k_datu": "11/2024",
+      "majitel": "SIKO KOUPELNY",
+      "puvod": ""
+    },
+    {
+      "nazev": "UNI HOBBY",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "10",
+      "k_datu": "05/2023",
+      "majitel": "Unimex Group",
+      "puvod": ""
+    },
+    {
+      "nazev": "Celkem",
+      "segment": "Hobbymarkety a prodejny stavebnin",
+      "format": "",
+      "pocet_prodejen": "141",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Bambule",
+      "segment": "Hračkářské řetězce",
+      "format": "",
+      "pocet_prodejen": "65",
+      "k_datu": "",
+      "majitel": "ALLTOYS, spol. s r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Dráčik",
+      "segment": "Hračkářské řetězce",
+      "format": "",
+      "pocet_prodejen": "70",
+      "k_datu": "",
+      "majitel": "Dráčik DUVI s.r.o.",
+      "puvod": "Slovensko"
+    },
+    {
+      "nazev": "Pompo",
+      "segment": "Hračkářské řetězce",
+      "format": "",
+      "pocet_prodejen": "56",
+      "k_datu": "",
+      "majitel": "Pompo spol. s r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Sparkys",
+      "segment": "Hračkářské řetězce",
+      "format": "",
+      "pocet_prodejen": "37",
+      "k_datu": "",
+      "majitel": "SPARKYS s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Academia",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "3",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Kanzelsberger",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "61",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Karmelitánské knihkupectví",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "11",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Knihcentrum",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "13",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Knihkupectví Beta Dobrovský",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "7",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Knihy Dobrovský",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "51",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Kosmas",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "35",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Luxor",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "39",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Martinus",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "1",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Slovensko"
+    },
+    {
+      "nazev": "Megaknihy",
+      "segment": "Knihkupecké řetězce",
+      "format": "",
+      "pocet_prodejen": "12",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Alphega lékárny",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "300+",
+      "k_datu": "08/2026",
+      "majitel": "Alliance Healthcare s.r.o.",
+      "puvod": ""
+    },
+    {
+      "nazev": "BENU",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "273",
+      "k_datu": "01/2025",
+      "majitel": "PHOENIX lékárenský velkoobchod",
+      "puvod": ""
+    },
+    {
+      "nazev": "Bonate lékárny",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "17",
+      "k_datu": "08/2026",
+      "majitel": "LÉKÁRNÍCI 95 s.r.o.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Dr. Max",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "529",
+      "k_datu": "05/2025",
+      "majitel": "ČESKÁ LÉKÁRNA HOLDING, a.s. (Penta)",
+      "puvod": ""
+    },
+    {
+      "nazev": "Magistra lékárny",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "200+",
+      "k_datu": "08/2026",
+      "majitel": "MAGISTRA a.s.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Moje lékárna",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "340+",
+      "k_datu": "08/2026",
+      "majitel": "Sanovia a.s.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Lékárny Devětsil",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "21",
+      "k_datu": "08/2026",
+      "majitel": "DEVĚTSIL JST, s.r.o.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Lemon Lékárny",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "84",
+      "k_datu": "08/2026",
+      "majitel": "Lemon pharmacy a.s.",
+      "puvod": ""
+    },
+    {
+      "nazev": "Pilulka Lékárny",
+      "segment": "Lékárenské řetězce",
+      "format": "",
+      "pocet_prodejen": "146",
+      "k_datu": "rok 2020",
+      "majitel": "TCF Capital (Tomáš Čupr)",
+      "puvod": ""
+    },
+    {
+      "nazev": "McPen",
+      "segment": "Papírnické řetězce",
+      "format": "",
+      "pocet_prodejen": "42",
+      "k_datu": "",
+      "majitel": "VersaCo s. r. o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Papírnictví AKM",
+      "segment": "Papírnické řetězce",
+      "format": "",
+      "pocet_prodejen": "17",
+      "k_datu": "",
+      "majitel": "KOH-I-NOOR HARDTMUTH Trade a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Papírnictví Pelikán",
+      "segment": "Papírnické řetězce",
+      "format": "",
+      "pocet_prodejen": "4",
+      "k_datu": "",
+      "majitel": "PAPE-kancelářské potřeby s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Poprokan",
+      "segment": "Papírnické řetězce",
+      "format": "",
+      "pocet_prodejen": "30",
+      "k_datu": "",
+      "majitel": "POPROKAN s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "EuroOil",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "211",
+      "k_datu": "",
+      "majitel": "ČEPRO, a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "MOL",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "303",
+      "k_datu": "",
+      "majitel": "MOL",
+      "puvod": "Maďarsko"
+    },
+    {
+      "nazev": "OMV",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "135",
+      "k_datu": "",
+      "majitel": "OMV Aktiengesellschaft",
+      "puvod": "Rakousko"
+    },
+    {
+      "nazev": "ORLEN",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "449",
+      "k_datu": "",
+      "majitel": "ORLEN S.A.",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Robin Oil",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "73",
+      "k_datu": "",
+      "majitel": "ČEPRO, a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Shell",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "142",
+      "k_datu": "",
+      "majitel": "Shell plc",
+      "puvod": "Spojené království"
+    },
+    {
+      "nazev": "Tank ONO",
+      "segment": "Řetězce čerpacích stanic",
+      "format": "",
+      "pocet_prodejen": "46",
+      "k_datu": "",
+      "majitel": "Tank ONO, s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Douglas",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "33",
+      "k_datu": "",
+      "majitel": "Douglas Group",
+      "puvod": "Německo"
+    },
+    {
+      "nazev": "FAnn",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "40",
+      "k_datu": "",
+      "majitel": "Good Value Investments SICAV, a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "KIKO Milano",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "2",
+      "k_datu": "",
+      "majitel": "L Catterton",
+      "puvod": "USA"
+    },
+    {
+      "nazev": "Lush",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "3",
+      "k_datu": "",
+      "majitel": "Lush Ltd.",
+      "puvod": "Spojené království"
+    },
+    {
+      "nazev": "Marionnaud",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "19",
+      "k_datu": "",
+      "majitel": "CK Hutchison Holdings",
+      "puvod": "Kajmanské ostrovy"
+    },
+    {
+      "nazev": "Sephora",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "23",
+      "k_datu": "",
+      "majitel": "Moët Hennessy Louis Vuitton",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Yves Rocher",
+      "segment": "Řetězce parfumérií a prodejen kosmetiky",
+      "format": "",
+      "pocet_prodejen": "53",
+      "k_datu": "",
+      "majitel": "Groupe Rocher",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Pet Center",
+      "segment": "Řetězce prodejen chovatelských potřeb",
+      "format": "",
+      "pocet_prodejen": "37",
+      "k_datu": "",
+      "majitel": "MVM Invest a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "PetPlanet",
+      "segment": "Řetězce prodejen chovatelských potřeb",
+      "format": "",
+      "pocet_prodejen": "3",
+      "k_datu": "",
+      "majitel": "Pet Planet s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Super zoo",
+      "segment": "Řetězce prodejen chovatelských potřeb",
+      "format": "",
+      "pocet_prodejen": "206",
+      "k_datu": "",
+      "majitel": "Plaček Group",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "ASKO",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "14",
+      "k_datu": "09/2023",
+      "majitel": "Porta Möbel",
+      "puvod": ""
+    },
+    {
+      "nazev": "IKEA",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "4",
+      "k_datu": "09/2023",
+      "majitel": "Inter IKEA Systems",
+      "puvod": ""
+    },
+    {
+      "nazev": "Jamall",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "16",
+      "k_datu": "09/2023",
+      "majitel": "JAMALL-CZ",
+      "puvod": ""
+    },
+    {
+      "nazev": "JYSK",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "107",
+      "k_datu": "04/2025",
+      "majitel": "Lars Larsen Group",
+      "puvod": ""
+    },
+    {
+      "nazev": "Möbelix",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "20",
+      "k_datu": "04/2025",
+      "majitel": "XXXLutz",
+      "puvod": ""
+    },
+    {
+      "nazev": "SCONTO",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "9",
+      "k_datu": "09/2023",
+      "majitel": "Krieger",
+      "puvod": ""
+    },
+    {
+      "nazev": "XXXLutz",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "12",
+      "k_datu": "09/2023",
+      "majitel": "XXXLutz",
+      "puvod": ""
+    },
+    {
+      "nazev": "Celkem",
+      "segment": "Řetězce prodejen nábytku a bytových doplňků",
+      "format": "",
+      "pocet_prodejen": "182",
+      "k_datu": "",
+      "majitel": "",
+      "puvod": ""
+    },
+    {
+      "nazev": "Baťa",
+      "segment": "Řetězce prodejen obuvy",
+      "format": "",
+      "pocet_prodejen": "70+",
+      "k_datu": "",
+      "majitel": "BAŤA a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "CCC",
+      "segment": "Řetězce prodejen obuvy",
+      "format": "",
+      "pocet_prodejen": "30+",
+      "k_datu": "",
+      "majitel": "CCC Czech s.r.o.",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Deichmann",
+      "segment": "Řetězce prodejen obuvy",
+      "format": "",
+      "pocet_prodejen": "100+",
+      "k_datu": "",
+      "majitel": "Deichmann-Obuv s.r.o.",
+      "puvod": "Německo"
+    },
+    {
+      "nazev": "Vasky",
+      "segment": "Řetězce prodejen obuvy",
+      "format": "",
+      "pocet_prodejen": "10",
+      "k_datu": "",
+      "majitel": "Vasky trade s.r.o",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "C&A",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "38",
+      "k_datu": "",
+      "majitel": "Cofra Holding",
+      "puvod": "Švýcarsko"
+    },
+    {
+      "nazev": "Cropp",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "31",
+      "k_datu": "",
+      "majitel": "LPP",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Gate",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "49",
+      "k_datu": "",
+      "majitel": "GATE SHOP, s.r.o.",
+      "puvod": "Slovensko"
+    },
+    {
+      "nazev": "H&M",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "50",
+      "k_datu": "",
+      "majitel": "H & M Hennes & Mauritz AB",
+      "puvod": "Švédsko"
+    },
+    {
+      "nazev": "House",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "?",
+      "k_datu": "",
+      "majitel": "LPP",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Lindex",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "26",
+      "k_datu": "",
+      "majitel": "Lindex Group plc",
+      "puvod": "Finsko"
+    },
+    {
+      "nazev": "Mohito",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "15",
+      "k_datu": "",
+      "majitel": "LPP",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "New Yorker",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "7+",
+      "k_datu": "",
+      "majitel": "FGK Vermögensverwaltungsgesellschaft mbH",
+      "puvod": "Rakousko"
+    },
+    {
+      "nazev": "Primark",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "4",
+      "k_datu": "",
+      "majitel": "Primark Limited",
+      "puvod": "Irsko"
+    },
+    {
+      "nazev": "Reserved",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "10+",
+      "k_datu": "",
+      "majitel": "LPP",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Sinsay",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "~100",
+      "k_datu": "",
+      "majitel": "LPP",
+      "puvod": "Polsko"
+    },
+    {
+      "nazev": "Takko",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "20",
+      "k_datu": "",
+      "majitel": "Takko Holding GmbH",
+      "puvod": "Německo"
+    },
+    {
+      "nazev": "Tchibo",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "40+",
+      "k_datu": "",
+      "majitel": "Tchibo GmbH",
+      "puvod": "Německo"
+    },
+    {
+      "nazev": "Tommy Jeans",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "20+",
+      "k_datu": "",
+      "majitel": "Tommy Hilfiger Corporation",
+      "puvod": "USA"
+    },
+    {
+      "nazev": "Zara",
+      "segment": "Řetězce prodejen oděvů",
+      "format": "",
+      "pocet_prodejen": "30+",
+      "k_datu": "",
+      "majitel": "Inditex",
+      "puvod": "Španělsko"
+    },
+    {
+      "nazev": "Alensa",
+      "segment": "Řetězce prodejen optiky",
+      "format": "",
+      "pocet_prodejen": "10",
+      "k_datu": "",
+      "majitel": "ALENSA, s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "FOKUS",
+      "segment": "Řetězce prodejen optiky",
+      "format": "",
+      "pocet_prodejen": "75",
+      "k_datu": "",
+      "majitel": "MiddleCap Group S.A.",
+      "puvod": "Slovensko"
+    },
+    {
+      "nazev": "GrandOptical",
+      "segment": "Řetězce prodejen optiky",
+      "format": "",
+      "pocet_prodejen": "62",
+      "k_datu": "",
+      "majitel": "EssilorLuxottica",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Alza",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "42",
+      "k_datu": "",
+      "majitel": "Alza.cz",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Datart",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "152",
+      "k_datu": "",
+      "majitel": "HP TRONIC Zlín, spol. s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Expert Elektro",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "27",
+      "k_datu": "",
+      "majitel": "expert ČR, s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Planeo",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "95",
+      "k_datu": "",
+      "majitel": "FAST ČR a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Proton",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "650",
+      "k_datu": "",
+      "majitel": "HP TRONIC Zlín, spol. s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "T.S. Bohemia",
+      "segment": "Řetězce prodejen spotřební elektroniky",
+      "format": "",
+      "pocet_prodejen": "21",
+      "k_datu": "",
+      "majitel": "T.S. Bohemia a.s., Olomouc",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "A3 Sport",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "40+",
+      "k_datu": "",
+      "majitel": "A3 Sport s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Alpine Pro",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "40",
+      "k_datu": "",
+      "majitel": "ALPINE PRO, a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Cyklo World",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "14",
+      "k_datu": "",
+      "majitel": "CYKLO WORLD a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Decathlon",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "25",
+      "k_datu": "",
+      "majitel": "DECATHLON Česká republika s.r.o.",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Intersport",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "38",
+      "k_datu": "",
+      "majitel": "INTERSPORT ČR s.r.o.",
+      "puvod": "Švýcarsko"
+    },
+    {
+      "nazev": "Sportisimo",
+      "segment": "Řetězce prodejen zboží pro sport a volný čas",
+      "format": "",
+      "pocet_prodejen": "112",
+      "k_datu": "",
+      "majitel": "SPORTISIMO s.r.o.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "1minute",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "5",
+      "k_datu": "",
+      "majitel": "Lagardère Group",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "GECO",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "101",
+      "k_datu": "",
+      "majitel": "GECO, a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Inmedio",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "?",
+      "k_datu": "",
+      "majitel": "Lagardère Group",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Relay",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "160+",
+      "k_datu": "",
+      "majitel": "Lagardère Group",
+      "puvod": "Francie"
+    },
+    {
+      "nazev": "Traficon",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "260",
+      "k_datu": "",
+      "majitel": "DT Group a.s.",
+      "puvod": "Česko"
+    },
+    {
+      "nazev": "Valmont",
+      "segment": "Řetězce trafik a prodejen tisku",
+      "format": "",
+      "pocet_prodejen": "188",
+      "k_datu": "",
+      "majitel": "VALMONT CR, spol. s r. o.",
+      "puvod": "Česko"
+    }
+  ],
+  "meta": {
+    "title": "Obchodní řetězce působící v Česku - Free Download",
+    "description": "Přehled maloobchodních řetězců v Česku podle segmentu (potraviny, drogerie, lékárny, elektro, móda, nábytek, čerpací stanice aj.) s formátem, počtem prodejen, datem údaje, zemí původu a majitelem. Contains 164 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Obchodní řetězce působící v Česku | ListBase",
+    "seo_description": "Download Obchodní řetězce působící v Česku — 164 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 164 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_obchodních_řetězců_působících_v_Česku"
+    ]
+  }
+}
