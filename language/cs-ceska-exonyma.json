@@ -1,0 +1,1306 @@
+{
+  "id": "cs-ceska-exonyma",
+  "name": "Česká exonyma zeměpisných názvů",
+  "title": "Česká exonyma zeměpisných názvů",
+  "description": "Seznam českých exonym – zavedených českých podob zahraničních zeměpisných názvů (měst, regionů, řek, hor) s původním místním názvem a poznámkou o zastaralosti.",
+  "category": "language",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_českých_exonym",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_českých_exonym",
+  "updated": "2026-12",
+  "record_count": 210,
+  "columns": [
+    {
+      "key": "ceske_exonymum",
+      "label": "Ceske Exonymum",
+      "type": "string"
+    },
+    {
+      "key": "puvodni_nazev",
+      "label": "Puvodni Nazev",
+      "type": "string"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    },
+    {
+      "key": "pismeno",
+      "label": "Pismeno",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ceske_exonymum": "Adiže",
+      "puvodni_nazev": "Adige",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Akvitánie",
+      "puvodni_nazev": "Aquitaine",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Albánský Bělehrad",
+      "puvodni_nazev": "Berat",
+      "poznamka": "zastaralé",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Alexandrie",
+      "puvodni_nazev": "al-Iskandaríja (الإسكندرية ‎)",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Aljaška",
+      "puvodni_nazev": "Alaska",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Alsasko",
+      "puvodni_nazev": "fr. Alsace, něm. Elsaß",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Alžír",
+      "puvodni_nazev": "ar. al-Džazá'ir (الجزائر ‎), franc. Alger",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Amsterodam",
+      "puvodni_nazev": "Amsterdam",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Antiochie",
+      "puvodni_nazev": "Antakya",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Antverpy",
+      "puvodni_nazev": "niz. Antwerpen, franc. Anvers",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Apulie",
+      "puvodni_nazev": "Puglia",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Asturie",
+      "puvodni_nazev": "šp. Asturias, ast. Asturies",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Atény, Athény",
+      "puvodni_nazev": "Athina (Αθήνα)",
+      "poznamka": "",
+      "pismeno": "A"
+    },
+    {
+      "ceske_exonymum": "Baskicko",
+      "puvodni_nazev": "šp. Vasconia, bask. Euskal Herria",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Basilej",
+      "puvodni_nazev": "něm. Basel, fr. Bâle",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bělá",
+      "puvodni_nazev": "Fella",
+      "poznamka": "zastaralé",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bělehrad",
+      "puvodni_nazev": "Beograd",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Benátky",
+      "puvodni_nazev": "Venezia",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Betlém",
+      "puvodni_nazev": "ar. Bajt Lahm (بيت لحم ‎), hebr. Bejt Lechem (בית לחם ‎)",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bílá Cerekev",
+      "puvodni_nazev": "Bila Cerkva",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Biskajský záliv",
+      "puvodni_nazev": "špan. Mar Cantábrico, Golfo de Vizcaya, fr Golfe de Gascogne, bask. Bizkaiko Golkoa",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Blatenské jezero",
+      "puvodni_nazev": "Balaton",
+      "poznamka": "zastaralé",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Blatnohrad",
+      "puvodni_nazev": "maď. Mocsárvár, něm. Mosaburg",
+      "poznamka": "historické",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Blatný Potok",
+      "puvodni_nazev": "Sárospatak",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bombaj",
+      "puvodni_nazev": "Mumbaí (मुंबई)",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bořutín",
+      "puvodni_nazev": "Borucin",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bretaň",
+      "puvodni_nazev": "franc. Bretagne, bret. Breizh",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Brugy",
+      "puvodni_nazev": "Brugge",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Brusel",
+      "puvodni_nazev": "franc. Bruxelles, niz. Brussel",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Budapešť",
+      "puvodni_nazev": "Budapest",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Budín",
+      "puvodni_nazev": "Buda – historické, dnes jedna z částí Budapešti",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Budyšín",
+      "puvodni_nazev": "něm. Bautzen, hornolužickosrbsky Budyšin",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Bukurešť",
+      "puvodni_nazev": "Bucureşti",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Burgundsko",
+      "puvodni_nazev": "Bourgogne",
+      "poznamka": "",
+      "pismeno": "B"
+    },
+    {
+      "ceske_exonymum": "Cáchy",
+      "puvodni_nazev": "Aachen",
+      "poznamka": "",
+      "pismeno": "C"
+    },
+    {
+      "ceske_exonymum": "Cařihrad",
+      "puvodni_nazev": "İstanbul",
+      "poznamka": "historické (též Konstantinopol)",
+      "pismeno": "C"
+    },
+    {
+      "ceske_exonymum": "Krajova",
+      "puvodni_nazev": "rumun. – Craiova",
+      "poznamka": "",
+      "pismeno": "C"
+    },
+    {
+      "ceske_exonymum": "Damašek",
+      "puvodni_nazev": "Dimašk (دمشق ‎)",
+      "poznamka": "",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Debrecín",
+      "puvodni_nazev": "Debrecen",
+      "poznamka": "",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Dedeagač",
+      "puvodni_nazev": "Alexandrupoli (Αλεξανδρούπολη)",
+      "poznamka": "historické",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Dillí",
+      "puvodni_nazev": "Delhi",
+      "poznamka": "",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Dobrudža",
+      "puvodni_nazev": "Dobrogea",
+      "poznamka": "",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Drač",
+      "puvodni_nazev": "Durrës",
+      "poznamka": "",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Drinopol",
+      "puvodni_nazev": "Edirne",
+      "poznamka": "zastaralé",
+      "pismeno": "D"
+    },
+    {
+      "ceske_exonymum": "Eufrat",
+      "puvodni_nazev": "tur. Fırat, ar. al-Furát (الفرات ‎)",
+      "poznamka": "",
+      "pismeno": "E"
+    },
+    {
+      "ceske_exonymum": "Eibentál/Tisové Údolí/Jeventál",
+      "puvodni_nazev": "Rumun. \"Eibenthal\"",
+      "poznamka": "",
+      "pismeno": "E"
+    },
+    {
+      "ceske_exonymum": "Filadelfie",
+      "puvodni_nazev": "Philadelphia",
+      "poznamka": "",
+      "pismeno": "F"
+    },
+    {
+      "ceske_exonymum": "Florencie",
+      "puvodni_nazev": "Firenze",
+      "poznamka": "",
+      "pismeno": "F"
+    },
+    {
+      "ceske_exonymum": "Frísko",
+      "puvodni_nazev": "niz. Friesland, frís. Fryslân",
+      "poznamka": "",
+      "pismeno": "F"
+    },
+    {
+      "ceske_exonymum": "Gardské jezero",
+      "puvodni_nazev": "Lago di Garda",
+      "poznamka": "",
+      "pismeno": "G"
+    },
+    {
+      "ceske_exonymum": "Gorice",
+      "puvodni_nazev": "it. Gorizia, slovin. Gorica, něm. Görz",
+      "poznamka": "",
+      "pismeno": "G"
+    },
+    {
+      "ceske_exonymum": "Groninky",
+      "puvodni_nazev": "Groningen",
+      "poznamka": "zastaralé",
+      "pismeno": "G"
+    },
+    {
+      "ceske_exonymum": "Halič",
+      "puvodni_nazev": "ukr. Halyčyna (Галичина), pol. Galicja",
+      "poznamka": "",
+      "pismeno": "H"
+    },
+    {
+      "ceske_exonymum": "Holštýnsko",
+      "puvodni_nazev": "něm. Holstein, dán. Holsten",
+      "poznamka": "",
+      "pismeno": "H"
+    },
+    {
+      "ceske_exonymum": "Ho Či Minovo Město",
+      "puvodni_nazev": "Ho Chi Minh City, dříve Saigon",
+      "poznamka": "",
+      "pismeno": "H"
+    },
+    {
+      "ceske_exonymum": "Hořejší jezero",
+      "puvodni_nazev": "Lake Superior",
+      "poznamka": "",
+      "pismeno": "H"
+    },
+    {
+      "ceske_exonymum": "Huronské jezero",
+      "puvodni_nazev": "Lake Huron",
+      "poznamka": "",
+      "pismeno": "H"
+    },
+    {
+      "ceske_exonymum": "Istanbul",
+      "puvodni_nazev": "İstanbul",
+      "poznamka": "",
+      "pismeno": "I"
+    },
+    {
+      "ceske_exonymum": "Irbíl /Erbíl",
+      "puvodni_nazev": "ar. Arbīl (اربيل ‎), kurd. Hewlêr (ھەولێر)",
+      "poznamka": "",
+      "pismeno": "I"
+    },
+    {
+      "ceske_exonymum": "Jager",
+      "puvodni_nazev": "Eger",
+      "poznamka": "zastaralé",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Janina",
+      "puvodni_nazev": "Ioánnina (Ιωάννινα)",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Janov",
+      "puvodni_nazev": "Genova",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Jarkand",
+      "puvodni_nazev": "čín. Ša-čche (莎车, Shāchē), ujgur. Yəkən (يەكەن ‎)",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Jasy",
+      "puvodni_nazev": "Iaşi",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Jeruzalém",
+      "puvodni_nazev": "hebr. Jerušalajim (ירושלים ‎), ar. al-Kuds (القُدس ‎)",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Jutsko",
+      "puvodni_nazev": "Jylland",
+      "poznamka": "",
+      "pismeno": "J"
+    },
+    {
+      "ceske_exonymum": "Káhira",
+      "puvodni_nazev": "al-Qáhira (القاهرة ‎)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kamenec",
+      "puvodni_nazev": "Szombathely",
+      "poznamka": "zastaralé",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kanton",
+      "puvodni_nazev": "Kuang-čou (廣州, Guangzhou)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kaledonské hory",
+      "puvodni_nazev": "North West Highlands",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kapské Město",
+      "puvodni_nazev": "angl. Cape Town, afrik. Kaapstad",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kapsko",
+      "puvodni_nazev": "angl. Cape Province, afrik. Kaapprovinsie",
+      "poznamka": "historické",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Karélie",
+      "puvodni_nazev": "fin. Karjala, rus. Karelija (Карелия)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Karlovský Bělehrad",
+      "puvodni_nazev": "Alba Iulia",
+      "poznamka": "zastaralé",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kastilie",
+      "puvodni_nazev": "Castilla",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kašgar",
+      "puvodni_nazev": "čín. Kcha-š' (喀什, Kāshí), ujgur. Qäshqär (قەشقەر ‎)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Katalánsko",
+      "puvodni_nazev": "šp. Cataluña, kat. Catalunya",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kišiněv",
+      "puvodni_nazev": "Chişinău",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kluž",
+      "puvodni_nazev": "rumun. Cluj-Napoca, maď. Koloszvár",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kovno",
+      "puvodni_nazev": "Kaunas",
+      "poznamka": "zastaralé",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kodaň",
+      "puvodni_nazev": "København",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Komské (Comské) jezero",
+      "puvodni_nazev": "Lago di Como",
+      "poznamka": "zastaralé",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Korint",
+      "puvodni_nazev": "Korinthos (Κόρινθος)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Korutany",
+      "puvodni_nazev": "něm. Kärnten, slovin. Koroška",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kouba",
+      "puvodni_nazev": "Cham",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Královec",
+      "puvodni_nazev": "Kaliningrad (Калининград)",
+      "poznamka": "historické",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kresčak",
+      "puvodni_nazev": "Crécy-en-Ponthieu",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Kréta",
+      "puvodni_nazev": "Kriti (Κρήτη)",
+      "poznamka": "",
+      "pismeno": "K"
+    },
+    {
+      "ceske_exonymum": "Libava",
+      "puvodni_nazev": "Liepāja",
+      "poznamka": "zastaralé",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lisabon",
+      "puvodni_nazev": "Lisboa",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Londýn",
+      "puvodni_nazev": "London",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lotrinsko",
+      "puvodni_nazev": "franc. Lorraine, něm. Lothringen",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lovaň",
+      "puvodni_nazev": "Leuven",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lublaň",
+      "puvodni_nazev": "Ljubljana",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lucemburk",
+      "puvodni_nazev": "Luxembourg",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lurdy",
+      "puvodni_nazev": "Lourdes",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lutych",
+      "puvodni_nazev": "franc. Liège, niz. Luik",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Luxor",
+      "puvodni_nazev": "al-Uqsur (الأقصر ‎)",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Lvov",
+      "puvodni_nazev": "ukr. Lviv (Львів), pol. Lwów",
+      "poznamka": "",
+      "pismeno": "L"
+    },
+    {
+      "ceske_exonymum": "Malý Varadín",
+      "puvodni_nazev": "Kisvárda",
+      "poznamka": "zastaralé",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Marmarošská Sihoť",
+      "puvodni_nazev": "Sighetu Marmaţiei",
+      "poznamka": "zastaralé",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mekka",
+      "puvodni_nazev": "Makka al-Mukarrama (مكة المكرمة ‎)",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mety",
+      "puvodni_nazev": "Metz",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Milán",
+      "puvodni_nazev": "Milano",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Miškovec",
+      "puvodni_nazev": "Miskolc",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mitava",
+      "puvodni_nazev": "Jelgava",
+      "poznamka": "zastaralé",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mosul",
+      "puvodni_nazev": "al-Mawsíl (الموصل ‎)",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mylhúzy",
+      "puvodni_nazev": "Mulhouse",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Mys Dobré naděje",
+      "puvodni_nazev": "Cape of Good Hope",
+      "poznamka": "",
+      "pismeno": "M"
+    },
+    {
+      "ceske_exonymum": "Nanking",
+      "puvodni_nazev": "čín. Nan-ťing' (南京, Nánjīng)",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nasavsko, Nasava",
+      "puvodni_nazev": "Nassau",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Neapol",
+      "puvodni_nazev": "Napoli",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Němen",
+      "puvodni_nazev": "běl. Ňoman (Нёман), lit. Nemunas, rus. Něman (Неман), pol. Niemen",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Neziderské jezero",
+      "puvodni_nazev": "něm. Neusiedler See, maď. Fertő",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nová země",
+      "puvodni_nazev": "Novaja Zemlja",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nové Skotsko",
+      "puvodni_nazev": "Nova Scotia",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nový Amsterdam /Nový York",
+      "puvodni_nazev": "New York, New York City",
+      "poznamka": "historické",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nový Brunšvik",
+      "puvodni_nazev": "New Brunswick",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nový Jižní Wales",
+      "puvodni_nazev": "New South Wales",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Nový Zéland",
+      "puvodni_nazev": "New Zealand",
+      "poznamka": "",
+      "pismeno": "N"
+    },
+    {
+      "ceske_exonymum": "Oravice",
+      "puvodni_nazev": "rumun. Oraviţa",
+      "poznamka": "",
+      "pismeno": "O"
+    },
+    {
+      "ceske_exonymum": "Oranžsko",
+      "puvodni_nazev": "Oranje",
+      "poznamka": "vychází z užívání",
+      "pismeno": "O"
+    },
+    {
+      "ceske_exonymum": "Ostřihom",
+      "puvodni_nazev": "Esztergom",
+      "poznamka": "",
+      "pismeno": "O"
+    },
+    {
+      "ceske_exonymum": "Pád",
+      "puvodni_nazev": "Po",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Pernov nebo Pernava",
+      "puvodni_nazev": "Pärnu",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Paříž",
+      "puvodni_nazev": "Paris",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Peking",
+      "puvodni_nazev": "Pej-ťing (北京, Beijing)",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Pětikostelí",
+      "puvodni_nazev": "Pécs",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Petrohrad",
+      "puvodni_nazev": "Sankt-Petěrburg (Санкт-Петербург)",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Píšťany",
+      "puvodni_nazev": "Piešťany",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Plavá",
+      "puvodni_nazev": "Piave",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Plavno",
+      "puvodni_nazev": "Plauen",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Plevno",
+      "puvodni_nazev": "Pleven (Плевен)",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Pobřeží slonoviny",
+      "puvodni_nazev": "Côte d'Ivoire",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Podolí",
+      "puvodni_nazev": "Podillja (Поділля)",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Pompeje",
+      "puvodni_nazev": "lat. Pompeii",
+      "poznamka": "historické",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Provensálsko",
+      "puvodni_nazev": "franc. Provence, okcit. Provença",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Ponevjež",
+      "puvodni_nazev": "Panevežys",
+      "poznamka": "zastaralé",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Porýní-Falc",
+      "puvodni_nazev": "Rheinland-Pfalz",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Prešpurk",
+      "puvodni_nazev": "Prešporok",
+      "poznamka": "historické, dnes Bratislava",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Prudník",
+      "puvodni_nazev": "Prudnik",
+      "poznamka": "",
+      "pismeno": "P"
+    },
+    {
+      "ceske_exonymum": "Ráb",
+      "puvodni_nazev": "Győr",
+      "poznamka": "vychází z užívání",
+      "pismeno": "R"
+    },
+    {
+      "ceske_exonymum": "Remeš",
+      "puvodni_nazev": "Reims",
+      "poznamka": "",
+      "pismeno": "R"
+    },
+    {
+      "ceske_exonymum": "Reval",
+      "puvodni_nazev": "Tallinn",
+      "poznamka": "historické",
+      "pismeno": "R"
+    },
+    {
+      "ceske_exonymum": "Rýn",
+      "puvodni_nazev": "něm. Rhein, franc. Rhin, niz. Rijn",
+      "poznamka": "",
+      "pismeno": "R"
+    },
+    {
+      "ceske_exonymum": "řeka svatého Vavřince",
+      "puvodni_nazev": "St. Lawrence River",
+      "poznamka": "",
+      "pismeno": "Ř"
+    },
+    {
+      "ceske_exonymum": "Řezno",
+      "puvodni_nazev": "Regensburg",
+      "poznamka": "",
+      "pismeno": "Ř"
+    },
+    {
+      "ceske_exonymum": "Řím",
+      "puvodni_nazev": "Roma",
+      "poznamka": "",
+      "pismeno": "Ř"
+    },
+    {
+      "ceske_exonymum": "Sardinie",
+      "puvodni_nazev": "it. Sardegna, sard. Sardìgna",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Savojsko",
+      "puvodni_nazev": "it. Savoia, franc. Savoie",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Sedmihradsko /Transylvánie",
+      "puvodni_nazev": "rumun. Transilvania, maď. Erdély, něm. Siebenbürgen",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Segedín",
+      "puvodni_nazev": "Szeged",
+      "poznamka": "vychází z užívání",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Sibiř",
+      "puvodni_nazev": "Sibir (Сибирь)",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Sibiň",
+      "puvodni_nazev": "rumun. Sibiu, maď. Nagyszeben, něm. Hermannstadt",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Skadar",
+      "puvodni_nazev": "Shkodër",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Skalisté hory",
+      "puvodni_nazev": "Rocky Mountains",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Slovinský Hradec",
+      "puvodni_nazev": "slovin. Slovenj Gradec, něm. Windischgrätz",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Smyrna",
+      "puvodni_nazev": "İzmir",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Soluň",
+      "puvodni_nazev": "Thessaloniki (Θεσσαλονίκη)",
+      "poznamka": "vychází z užívání",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Stanislav",
+      "puvodni_nazev": "pol. Stanislawów, dnes ukr. Ivano-Frankivsk",
+      "poznamka": "historické",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Starý Budín",
+      "puvodni_nazev": "Óbuda – historické, dnes jedna z částí Budapešti",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Stoličný Bělehrad",
+      "puvodni_nazev": "Székesféhervár",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Stoličný Vyšehrad",
+      "puvodni_nazev": "Visegrád",
+      "poznamka": "zastaralé",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Střelkový mys, Jehlový mys",
+      "puvodni_nazev": "Cape Agulhas",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Sučava",
+      "puvodni_nazev": "Suceava",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Svatá Helena",
+      "puvodni_nazev": "\"Sfânta Elena\"",
+      "poznamka": "",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Svatý Ondřej",
+      "puvodni_nazev": "Szentendre",
+      "poznamka": "zastaralé",
+      "pismeno": "S"
+    },
+    {
+      "ceske_exonymum": "Šanghaj",
+      "puvodni_nazev": "Šang-chaj (上海, Shànghǎi)",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Šarišský Potok",
+      "puvodni_nazev": "maď Sárospatak",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Šelda",
+      "puvodni_nazev": "fr. Escaut, niz. Schelda",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Šopava",
+      "puvodni_nazev": "Zschopau (řeka)",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Šopava",
+      "puvodni_nazev": "Zschopau (město)",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Šoproň",
+      "puvodni_nazev": "Sopron",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Špicberky",
+      "puvodni_nazev": "Svalbard",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Štrasburk",
+      "puvodni_nazev": "Strasbourg",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Štýrský Hradec",
+      "puvodni_nazev": "Graz",
+      "poznamka": "",
+      "pismeno": "Š"
+    },
+    {
+      "ceske_exonymum": "Stolová hora",
+      "puvodni_nazev": "Table Mountain",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tarent",
+      "puvodni_nazev": "Taranto",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tarvisio",
+      "puvodni_nazev": "Trbíž",
+      "poznamka": "zastaralé",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Temeš",
+      "puvodni_nazev": "Tamiš",
+      "poznamka": "vychází z užívání",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Temešvár",
+      "puvodni_nazev": "Timişoara",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Temže",
+      "puvodni_nazev": "Thames",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Terst",
+      "puvodni_nazev": "Trieste",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tibera",
+      "puvodni_nazev": "Tevere",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tigris",
+      "puvodni_nazev": "tur. Dicle, kurd. Dîjle (دیجلە), ar. Didžla (دجلة ‎)",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tirana",
+      "puvodni_nazev": "Tiranë",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Trident",
+      "puvodni_nazev": "Trento",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tripolis",
+      "puvodni_nazev": "Tarábulus (طرابلس ‎)",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Turín",
+      "puvodni_nazev": "Torino",
+      "poznamka": "",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Tylže",
+      "puvodni_nazev": "Sovětsk (Советск)",
+      "poznamka": "historické",
+      "pismeno": "T"
+    },
+    {
+      "ceske_exonymum": "Urumči",
+      "puvodni_nazev": "čín. Wu-lu-mu-čchi (乌鲁木齐, Wūlǔmùqí), ujgur. Urumči (ئۈرۈمچی ‎)",
+      "poznamka": "",
+      "pismeno": "U"
+    },
+    {
+      "ceske_exonymum": "Vacov",
+      "puvodni_nazev": "Vác",
+      "poznamka": "zastaralé",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Velká jezera",
+      "puvodni_nazev": "the Great Lakes",
+      "poznamka": "",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Velký Varadín",
+      "puvodni_nazev": "Oradea",
+      "poznamka": "",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Videm",
+      "puvodni_nazev": "Udine",
+      "poznamka": "zastaralé",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Vilno",
+      "puvodni_nazev": "Vilnius",
+      "poznamka": "zastaralé",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Vindava",
+      "puvodni_nazev": "Ventspils",
+      "poznamka": "zastaralé",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Vitoraz",
+      "puvodni_nazev": "Weitra",
+      "poznamka": "",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Vlára (Vlora)",
+      "puvodni_nazev": "Vlorë",
+      "poznamka": "zastaralé",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Vogézy",
+      "puvodni_nazev": "Vosges",
+      "poznamka": "",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Volha",
+      "puvodni_nazev": "Volga (Волга)",
+      "poznamka": "",
+      "pismeno": "V"
+    },
+    {
+      "ceske_exonymum": "Záhřeb",
+      "puvodni_nazev": "Zagreb",
+      "poznamka": "",
+      "pismeno": "Z"
+    },
+    {
+      "ceske_exonymum": "Zámuří",
+      "puvodni_nazev": "slovin. Prekmurje, maď. Muravidék",
+      "poznamka": "",
+      "pismeno": "Z"
+    },
+    {
+      "ceske_exonymum": "Západní Dvina",
+      "puvodni_nazev": "rus. Zapadnaja Dvina (Западная Двина), běl. Zachodňaja Dzvina (Заходняя Дзвіна), lot. Daugava",
+      "poznamka": "",
+      "pismeno": "Z"
+    },
+    {
+      "ceske_exonymum": "Zelený mys",
+      "puvodni_nazev": "port. Cabo Verde, franc. Cap-Vert",
+      "poznamka": "",
+      "pismeno": "Z"
+    },
+    {
+      "ceske_exonymum": "Ženeva",
+      "puvodni_nazev": "franc. Genève, něm. Genf, it. Ginevra",
+      "poznamka": "",
+      "pismeno": "Ž"
+    },
+    {
+      "ceske_exonymum": "Ženevské jezero",
+      "puvodni_nazev": "franc. Lac Léman nebo Lac de Genève, něm. Genfersee, it. Lago di Ginevra",
+      "poznamka": "",
+      "pismeno": "Ž"
+    },
+    {
+      "ceske_exonymum": "Žitava",
+      "puvodni_nazev": "Zittau",
+      "poznamka": "",
+      "pismeno": "Ž"
+    },
+    {
+      "ceske_exonymum": "Žlutá řeka",
+      "puvodni_nazev": "Chuang-che (黃河, Huáng Hé)",
+      "poznamka": "",
+      "pismeno": "Ž"
+    },
+    {
+      "ceske_exonymum": "Žmuď",
+      "puvodni_nazev": "Žemaitija",
+      "poznamka": "vychází z užívání",
+      "pismeno": "Ž"
+    }
+  ],
+  "meta": {
+    "title": "Česká exonyma zeměpisných názvů - Free Download",
+    "description": "Seznam českých exonym – zavedených českých podob zahraničních zeměpisných názvů (měst, regionů, řek, hor) s původním místním názvem a poznámkou o zastaralosti. Contains 210 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Česká exonyma zeměpisných názvů | ListBase",
+    "seo_description": "Download Česká exonyma zeměpisných názvů — 210 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 210 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_českých_exonym"
+    ]
+  }
+}

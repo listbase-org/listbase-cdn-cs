@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-04T02:09:45.262Z",
-  "total_datasets": 618,
-  "total_records": 429577,
+  "generated": "2026-12-05T02:11:59.973Z",
+  "total_datasets": 619,
+  "total_records": 429787,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -9201,6 +9201,31 @@
         "xlsx": {
           "name": "cs-ceska-abeceda_CS.xlsx",
           "size": 8313
+        }
+      }
+    },
+    {
+      "id": "cs-ceska-exonyma",
+      "name": "Česká exonyma zeměpisných názvů",
+      "category": "language",
+      "record_count": 210,
+      "columns": [
+        "ceske_exonymum",
+        "puvodni_nazev",
+        "poznamka",
+        "pismeno"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_českých_exonym",
+      "updated": "2026-12",
+      "size": 31891,
+      "files": {
+        "csv": {
+          "name": "cs-ceska-exonyma_CS.csv",
+          "size": 9644
+        },
+        "xlsx": {
+          "name": "cs-ceska-exonyma_CS.xlsx",
+          "size": 15231
         }
       }
     },
