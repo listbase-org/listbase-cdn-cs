@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-05T02:12:18.061Z",
-  "total_datasets": 621,
-  "total_records": 431003,
+  "generated": "2026-12-06T02:16:48.041Z",
+  "total_datasets": 622,
+  "total_records": 431321,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -2025,6 +2025,30 @@
         "xlsx": {
           "name": "cs-fakulty-vysokych-skol_CS.xlsx",
           "size": 10662
+        }
+      }
+    },
+    {
+      "id": "cs-gymnazia",
+      "name": "Gymnázia v Česku",
+      "category": "education",
+      "record_count": 318,
+      "columns": [
+        "nazev",
+        "adresa",
+        "kraj"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_gymnázií_v_Česku",
+      "updated": "2026-12",
+      "size": 48876,
+      "files": {
+        "csv": {
+          "name": "cs-gymnazia_CS.csv",
+          "size": 28529
+        },
+        "xlsx": {
+          "name": "cs-gymnazia_CS.xlsx",
+          "size": 19428
         }
       }
     },
