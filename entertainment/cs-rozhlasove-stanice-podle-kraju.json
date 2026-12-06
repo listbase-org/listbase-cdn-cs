@@ -1,0 +1,5777 @@
+{
+  "id": "cs-rozhlasove-stanice-podle-kraju",
+  "name": "Rozhlasové stanice v Česku podle krajů",
+  "title": "Rozhlasové stanice v Česku podle krajů",
+  "description": "Přehled rozhlasových stanic přijímaných v jednotlivých krajích Česka se sídlem stanice, analogovými FM frekvencemi a multiplexy/kanály DAB+.",
+  "category": "entertainment",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_rozhlasových_stanic_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_rozhlasových_stanic_v_Česku",
+  "updated": "2026-12",
+  "record_count": 818,
+  "columns": [
+    {
+      "key": "stanice",
+      "label": "Stanice",
+      "type": "string"
+    },
+    {
+      "key": "sidlo",
+      "label": "Sidlo",
+      "type": "string"
+    },
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "fm_frekvence",
+      "label": "Fm Frekvence",
+      "type": "string"
+    },
+    {
+      "key": "dab",
+      "label": "Dab",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "stanice": "Americana radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 98,7 MHz",
+      "dab": "DAB-reg.síť 1 (PLAY.CZ DAB+) Praha-Žižkov 8B"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 90,7 MHz",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 89,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 91,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 92,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 107,1 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 94,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 105,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Praha-Žižkov 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Dance Rádio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha-Zelený Pruh 89,0 MHz, Praha-Jinonice 102,9 MHz",
+      "dab": "DAB-reg.síť 15 (CRA DAB+ REGION) Praha-Žižkov 6B"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 13 (Fiera) Praha-Děvín 5C"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 88,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 90,3 MHz",
+      "dab": "DAB-reg.síť 1 (PLAY.CZ DAB+) Praha-Žižkov 8B"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha-Michle 94,1 MHz, Praha-Ládví 97,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 102,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Praha-Ládví 8C"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 101,6 MHz",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Hitrádio City",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 93,7 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Musiconly",
+      "sidlo": "Vídeň",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Pigy Rádio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 15 (CRA DAB+ REGION) Praha-Žižkov 6B"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 91,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 95,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 87,8 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 99,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Praha-Ládví 8C"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 15 (CRA DAB+ REGION) Praha-Žižkov 6B"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 96,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 98,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 101,1 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 1 (PLAY.CZ DAB+) Praha-Žižkov 8B"
+    },
+    {
+      "stanice": "Rádio Sázava",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 14 (COLOR DAB+) Praha-Strahov 6A"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 96,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 103,7 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Praha-City Tower 8D, Praha-Ládví 8D, Praha-Strahov 8D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 105,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "SeeJay Radio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 13 (Fiera) Praha-Děvín 5C"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "FM Praha 95,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Praha-Žižkov 11D"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 1 (PLAY.CZ DAB+) Praha-Žižkov 8B"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Praha-Ládví 8C"
+    },
+    {
+      "stanice": "WorldRadio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 13 (Fiera) Praha-Děvín 5C"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Praha",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 13 (Fiera) Praha-Děvín 5C"
+    },
+    {
+      "stanice": "Americana radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 11 (PLAY.CZ DAB+) České Budějovice 11C"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Český Krumlov 92,5 MHz, České Budějovice 104,8 MHz",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Jindřichův Hradec 92,0 MHz, Strakonice 94,6 MHz, České Budějovice 94,7 MHz, Písek 101,5 MHz, Český Krumlov 101,6 MHz, Dačice 101,8 MHz, Tábor 101,8 MHz, Prachatice 88,2 MHz; AM České Budějovice 954 kHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Slavonice 88,2 MHz, Tábor 103,9 MHz, České Budějovice 106,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Jindřichův Hradec 89,6 MHz, Písek 98,9 MHz, Nové Hrady 102,2 MHz, Slavonice 103,3 MHz, České Budějovice 103,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Strakonice 95,7 MHz, České Budějovice 98,0 MHz, Prachatice 98,0 MHz, Český Krumlov 98,2 MHz, Jindřichův Hradec 99,5 MHz, Písek 106,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 91,1 MHz, Písek 97,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 96,1 MHz, Písek 105,2 MHz, Kaplice 105,9 MHz, Kašperské Hory 107,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) České Budějovice 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Prachatice 89,3 MHz, České Budějovice 90,5 MHz, Strakonice 95,3 MHz, Český Krumlov 102,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 107,8 MHz",
+      "dab": "DAB-reg.síť 11 (PLAY.CZ DAB+) České Budějovice 11C"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Tábor 87,6 MHz, Písek 87,9 MHz, Tábor-ubytovna 97,2 MHz, České Budějovice 101,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 94,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 91,6 MHz, Dačice 92,9 MHz, Tábor 99,9 MHz, Český Krumlov 100,0 MHz, Jindřichův Hradec 103,6 MHz",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Hitrádio Faktor",
+      "sidlo": "České Budějovice",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Kaplice 87,6 MHz, Tábor 88,0 MHz, Český Krumlov 88,0 MHz, Strakonice 90,1 MHz, Písek 93,6 MHz, Jindřichův Hradec 94,6 MHz, České Budějovice 104,3 MHz",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Hitrádio FM Plus",
+      "sidlo": "Plzeň",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Sedlec-Prčice 92,4 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Musiconly",
+      "sidlo": "Vídeň",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Netro Life Radio",
+      "sidlo": "České Budějovice",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 100,8 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 100,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Český Krumlov 92,9 MHz, Písek 96,6 MHz, Tábor 98,6 MHz, Dačice 100,8 MHz, Jindřichův Hradec 101,0 MHz, České Budějovice 101,2 MHz, Strakonice 107,7 MHz, Prachatice 107,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 88,4 MHz, Prachatice 92,8 MHz, Písek 100,2 MHz, Český Krumlov 104,7 MHz, Strakonice 104,8 MHz, Jindřichův Hradec 105,1 MHz",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Sezimovo Ústí 91,7 MHz, České Budějovice 98,7 MHz, Strakonice 100,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Sezimovo Ústí 94,5 MHz, České Budějovice 95,5 MHz, Chlum u Třeboně 96,8 MHz, Písek 99,4 MHz, Strakonice 101,1 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Kašperské Hory 98,4 MHz, České Budějovice 102,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 87,8 MHz, Dačice 89,0 MHz, Písek 92,6 MHz, Jindřichův Hradec 99,1 MHz, Český Krumlov 99,3 MHz, Prachatice 101,4 MHz, Strakonice 102,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Rádio Krokodýl",
+      "sidlo": "Brno",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Dačice 98,5 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Otava",
+      "sidlo": "Blatná",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Strakonice 88,3 MHz, Blatná 89,7 MHz, Písek 92,2 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM České Budějovice 89,8 MHz",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 11 (PLAY.CZ DAB+) České Budějovice 11C"
+    },
+    {
+      "stanice": "Rádio Sázava",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 12 (COLOR DAB+ JC) České Budějovice-město 9C, Voděrady 9C"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Jindřichův Hradec 90,0 MHz, České Budějovice 106,8 MHz, Tábor 107,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "FM Písek 89,0 MHz, Jindřichův Hradec 89,2 MHz, Český Krumlov 89,3 MHz, Kašperské Hory 91,8 MHz, Tábor 92,1 a 106,8 MHz, České Budějovice-Teplárna 97,3 MHz, České Budějovice-Včelná 99,7 MHz",
+      "dab": "DAB-síť C (RTI cz JC) České Budějovice-Kleť 9B, České Budějovice-Kluk 9B, Kašperské Hory 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "SeeJay Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) České Budějovice 10C"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 11 (PLAY.CZ DAB+) České Budějovice 11C"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "WorldRadio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Jihočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 20 (Fiera) České Budějovice-město 9A, Tábor 9A"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 17 (DAB+ BS4) Brno-Hády 10A"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Znojmo 92,4 MHz, Brno 99,4 MHz",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 92,2 MHz, Břeclav 92,4 MHz, Vyškov 94,4 MHz, Znojmo 95,6 MHz, Brno 96,8 MHz, Blansko 97,2 MHz, Boskovice 101,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Český rozhlas Brno",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 93,1 MHz, Hodonín 93,6 MHz, Znojmo 97,3 MHz, Brno-Kojál 106,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Znojmo 89,6 MHz, Brno-Kojál 102,0 MHz, Hodonín 107,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Olomouc",
+      "sidlo": "Olomouc",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Ostrava",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Velké Opatovice 93,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Blansko 91,5 MHz, FM Brno 92,6 MHz, Velké Opatovice 101,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 95,1 MHz, Znojmo 101,2 MHz, Hodonín 106,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 90,4 MHz, Břeclav 96,3 MHz, Znojmo 99,2 MHz, Hodonín 100,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "Český rozhlas Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Brno-Hády 12D, Brno-Kojál 12D, Hodonín 12D, Mikulov 12D, Rosice 12D, Znojmo 12D"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 17 (DAB+ BS4) Brno-Hády 10A"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 90,2 MHz, Blansko 94,6 MHz, Brno 105,5 MHz, Znojmo 106,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 102,4 MHz",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 96,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Free Radio",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno-Kohoutovice 107,0 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Znojmo 94,9 MHz, Brno-Kojál 104,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 17 (DAB+ BS4) Brno-Hády 10A"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Znojmo 88,0 MHz, Brno 97,6 MHz, Blansko 101,6 MHz",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Hitrádio City Brno",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Újezd u Brna 89,2 MHz, Brno-Královo Pole 99,0 MHz, Brno-Barvičova 100,8 MHz, Blansko 100,6 MHz, Znojmo 102,7 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Blansko 90,0 MHz, Brno 91,0 MHz, Vyškov 91,1 MHz, Rosice 91,4 MHz, Znojmo 93,8 MHz, Břeclav 94,6 MHz, Boskovice 96,6 MHz, Hodonín 105,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 92,8 MHz, Znojmo 92,8 + 104,2 MHz, Boskovice 94,2 + 95,6 MHz, Vyškov 96,4 + 98,4 MHz, Břeclav 97,4 MHz, Brno 103,4 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hustopeče 91,7 MHz, Rosice 92,2 MHz, Brno 95,5 MHz, Vyškov 95,8 MHz, Oslavany 94,6 MHz, Blansko 97,7 MHz, Moravský Krumlov 97,7 MHz, Znojmo 100,6 MHz, Veselí nad Moravou 103,6 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 17 (DAB+ BS4) Brno-Hády 10A"
+    },
+    {
+      "stanice": "Radio Haná",
+      "sidlo": "Olomouc",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Boskovice 96,2 MHz, Vyškov 97,8 MHz, Blansko 98,6 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná SkyRock",
+      "sidlo": "Olomouc",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Blansko 88,7 MHz, Vyškov 101,1 MHz, Boskovice 104,9 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno-Kojál 87,6 MHz, Znojmo 90,2 MHz, Hodonín 97,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Rádio Jih",
+      "sidlo": "Hodonín",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 88,9 MHz, Břeclav 101,4 MHz, Brno 105,1 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Jih Cimbálka",
+      "sidlo": "Hodonín",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 91,4 MHz, Kyjov 91,8 MHz, Břeclav 93,2 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 88,3 MHz, Boskovice 89,4 MHz, Znojmo 90,9 MHz, Hodonín 101,1 MHz, Blansko 104,1 MHz, Vyškov 104,1 MHz, Břeclav 107,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Rádio Krokodýl",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Boskovice 91,9 MHz, Hodonín 95,4 MHz, Znojmo 96,2 MHz, Břeclav 99,1 MHz, Vyškov 102,6 MHz, Brno 103,0 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 107,5 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 101,3 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Hodonín 101,6 MHz, Znojmo 104,9 MHz, Břeclav 99,4 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Brno 9B, Znojmo 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "FM Brno 98,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Brno-Hády 7C, Brno-Kojál 7C, Mikulov 7C, Pozořice 7C, Rosice 7C"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 8 (PLAY.CZ DAB+) Brno-Kojál 7A"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 17 (DAB+ BS4) Brno-Hády 10A"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Jihomoravský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Brno 10D, Znojmo 10D"
+    },
+    {
+      "stanice": "Americana radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 98,6 MHz",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Sokolov 96,9 MHz, Karlovy Vary 97,2 MHz, Mariánské Lázně 97,2 MHz, Cheb 98,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Cheb 88,2 MHz, Aš 96,3 MHz, Sokolov 101,3 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Karlovy Vary",
+      "sidlo": "Karlovy Vary",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Cheb 89,5 MHz, Karlovy Vary 91,0 MHz, Aš 96,7 MHz, Sokolov 98,2 MHz, Mariánské Lázně 100,8 MHz, Jáchymov 103,4 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Sokolov 88,6 MHz, Mariánské Lázně 89,7 MHz, Cheb 94,1 MHz, Karlovy Vary 97,8 MHz, Aš 100,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Sokolov 94,3 MHz, Mariánské Lázně 97,6 MHz, Karlovy Vary 102,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Sever",
+      "sidlo": "Ústí nad Labem",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 105,7 MHz, Cheb 106,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jáchymov 12C, Aš 12C, Cheb 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Sokolov 90,5 MHz, Mariánské Lázně 91,0 MHz, Karlovy Vary 93,8 MHz, Cheb 94,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 93,4 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 92,2 MHz, Cheb 97,1 MHz, Sokolov 99,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 89,5 MHz, Sokolov 102,1 MHz, Cheb 104,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 95,1 MHz",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Hitrádio FM Plus",
+      "sidlo": "Plzeň",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Aš 90,0 MHz, Cheb 90,0 MHz, Mariánské Lázně 96,6 a 102,8 MHz, Karlovy Vary 99,7 MHz, Sokolov 102,9 MHz, Jáchymov 107,4 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Musiconly",
+      "sidlo": "Vídeň",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Mariánské Lázně 98,8 MHz, Sokolov 100,5 MHz, Cheb 106,6 MHz, Karlovy Vary 106,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 88,3 a 90,3 MHz, Mariánské Lázně-Dyleň 92,5 MHz, Cheb 93,2 MHz, Sokolov 100,1 a 103,7 MHz, Aš 107,9 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 93,0 MHz, Sokolov 96,5 MHz, Aš 99,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Sokolov 87,6 MHz, Mariánské Lázně 90,5 MHz, Cheb 93,6 MHz, Karlovy Vary 101,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 94,7 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Rádio Sázava",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 27 (COLOR DAB+) Jáchymov 6A"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Karlovy Vary 87,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "FM Cheb-Dvořákova 91,8 MHz, Karlovy Vary 91,8 a 107,9 MHz, Sokolov-sídliště Michal 105,2 MHz, Cheb-Špitálský vrch 105,8 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Jáchymov 9D, Toužim 9D, Karlovy Vary 9D, Mariánské Lázně 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "SeeJay Radio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jáchymov 11B"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "WorldRadio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Karlovarský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Jáchymov 7D"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov-město 94,5 MHz, Hradec Králové 95,7 MHz, Jičín 96,4 MHz, Náchod 103,6 MHz, Trutnov-Pilníkov 104,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 93,4 MHz, Jičín 106,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Hradec Králové",
+      "sidlo": "Hradec Králové",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 90,5 MHz, Hradec Králové 95,3 MHz, Rychnov nad Kněžnou 96,5 MHz",
+      "dab": "DAB-reg.síť 6 (TELEKO DAB2) Hradec Králové 7C, Trutnov 7C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 101,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 88,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Hradec Králové 12C, Trutnov 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Špindlerův Mlýn 99,3 MHz, Vrchlabí 106,4 MHz, Trutnov 107,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Broumov 87,6 MHz, Hradec Králové 89,1 MHz, Jičín 87,6 MHz, Náchod 87,6 MHz, Trutnov 87,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 98,4 MHz, Náchod 103,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Hitrádio Černá Hora",
+      "sidlo": "Hradec Králové",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Pec pod Sněžkou 87,6 MHz, Špindlerův Mlýn 87,6 MHz, Náchod 92,8 MHz, Rychnov nad Kněžnou 94,7 MHz, Broumov 94,7 MHz, Dvůr Králové nad Labem 95,1 MHz, Hradec Králové 96,2 MHz, Trutnov-Šibeník 97,0 MHz, Trutnov-Černá hora 105,3 MHz, Jičín 107,3 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 91,4 MHz, Hradec Králové 94,9 MHz, Jičín 98,9 MHz, Náchod 101,2 MHz, Rychnov nad Kněžnou 107,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Pec pod Sněžkou 96,1 MHz, Hradec Králové 103,4 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "AM Hradec Králové 792 kHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 92,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Trutnov 89,4 MHz, Náchod 107,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Rádio Orlicko",
+      "sidlo": "Ústí nad Orlicí",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Hradec Králové 105,1 MHz, Vamberk 92,4 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Rádio Sázava",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Hradec Králové 104,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Dvůr Králové nad Labem 89,0 MHz, Trutnov 96,3 MHz, Pec pod Sněžkou 99,6 MHz, Jičín 107,7 MHz, Náchod 99,7 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Hradec Králové 9B, Trutnov 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "SeeJay Radio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "FM Jičín 94,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Trutnov 11D"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 21 (PLAY.CZ DAB+) Trutnov 10B"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "WorldRadio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Královéhradecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 3 (Fiera) Trutnov 7D"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 95,1 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec-Javorník 95,5 MHz, Liberec-Výšina 97,1 MHz, Česká Lípa 103,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 89,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Hradec Králové",
+      "sidlo": "Hradec Králové",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 6 (TELEKO DAB2) Liberec 7C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Frýdlant 97,4 MHz, Liberec 97,9 MHz, Semily 103,4 MHz, Harrachov 107,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 91,3 MHz, Nový Bor 96,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 95,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 103,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Liberec 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Dance Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Liberec 7B"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 88,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 103,3 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 87,6 MHz, Jablonec nad Nisou 92,7 MHz, Česká Lípa 107,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 96,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Česká Lípa 92,7 MHz, Jablonec nad Nisou 97,5 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Hitrádio Contact",
+      "sidlo": "Liberec",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 93,3 + 100,6 + 106,1 MHz, Turnov 97,0 + 98,8 MHz, Železný Brod 99,6 MHz, Jablonec nad Nisou 99,7 + 105,1 MHz, Česká Lípa 99,9 MHz, Hodkovice nad Mohelkou 106,6 MHz",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Hitrádio Černá Hora",
+      "sidlo": "Hradec Králové",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Harrachov 87,6 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Pigy Rádio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Liberec 7B"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 98,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Jablonec nad Nisou 94,5 MHz, Turnov 103,0 MHz, Česká Lípa 107,8 MHz, Liberec 107,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 101,4 + 107,4 MHz",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Česká Lípa 96,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Liberec 7B"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 92,1 MHz, Jablonec nad Nisou 104,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 90,7 MHz, Česká Lípa 102,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 94,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 99,2 MHz",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "FM Liberec 90,3 MHz, Česká Lípa 99,1 MHz",
+      "dab": "DAB-síť C (RTI cz LI) Liberec 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Liberec 11B"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Liberecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Liberec 10C"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 9 (DAB+ BS5) Frenštát pod Radhoštěm 9C, Ostrava-Lanová 9C"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Opava 90,1 MHz",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava-Slezská 87,6 MHz, Ostrava-Dobroslavice 94,7 MHz, Opava 94,9 MHz, Třinec 97,4 MHz, Havířov 102,7 MHz, Nový Jičín 107,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Český rozhlas Brno",
+      "sidlo": "Brno",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Rýmařov 90,8 MHz, Opava 101,7 MHz, Ostrava 101,9 MHz, Bruntál 102,1 MHz, Vrbno pod Pradědem 103,6 MHz, Třinec 107,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Olomouc",
+      "sidlo": "Olomouc",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Ostrava",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Hradec nad Moravicí 91,9 MHz, Vrbno pod Pradědem 95,5 MHz, Opava 102,6 MHz, Třinec 105,3 MHz, Ostrava 107,3 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 91,8 MHz, Opava 103,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Třinec 92,1 MHz, Ostrava 101,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 104,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Krnov 12D, Nový Jičín 12D, Ostrava-Hošťálkovice 12D, Třinec 12D, Valašské Meziříčí 12D"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 9 (DAB+ BS5) Frenštát pod Radhoštěm 9C, Ostrava-Lanová 9C"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM (Evropa 2 – Morava) Frýdek-Místek 95,4 MHz, Ostrava 97,7 MHz, Třinec 104,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 91,0 MHz, Jablunkov 93,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Klimkovice 88,6 MHz, Ostrava 103,6 MHz, Třinec 106,5 MHz",
+      "dab": "DAB-reg.síť 9 (DAB+ BS5) Frenštát pod Radhoštěm 9C, Ostrava-Lanová 9C"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Frýdek-Místek 90,7 MHz, Opava 96,0 MHz, Třinec 99,4 MHz, Ostrava 99,5 MHz",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Hitrádio Orion",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Opava 88,6 MHz, Nový Jičín 95,9 MHz, Ostrava 96,4 MHz, Třinec 98,7 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 90,4 MHz, Třinec 96,0 MHz, Nový Jičín 105,5 MHz, Opava 106,0 MHz, Bruntál 107,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 93,7 MHz, Nový Jičín 102,8 MHz, Vrbno pod Pradědem 105,4 MHz (verze Morava)",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Opava 90,6 MHz, Ostrava 92,8 MHz, Bruntál 95,9 MHz, Třinec 98,3 MHz, Frýdek-Místek 102,4 MHz, Frenštát pod Radhoštěm 105,9 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Bruntál 88,9 MHz, Třinec 89,5 MHz, Opava 89,7 MHz, Nový Jičín 91,6 MHz, Ostrava 99,9 MHz",
+      "dab": "DAB-reg.síť 9 (DAB+ BS5) Frenštát pod Radhoštěm 9C, Ostrava-Lanová 9C"
+    },
+    {
+      "stanice": "Radio Haná",
+      "sidlo": "Olomouc",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Rýmařov 96,2 MHz, Bruntál 102,9 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná SkyRock",
+      "sidlo": "Olomouc",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Rýmařov 90,2 MHz, Bruntál 91,8 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 89,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 89,8 MHz, Bruntál 89,9 MHz, Opava 100,0 MHz, Frýdek-Místek 101,1 MHz, Třinec 106,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Ostrava 106,3 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "FM Opava 97,3 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Frýdek-Místek 9D, Ostrava-Lanová 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Nový Jičín 11D, Ostrava-Hošťálkovice 11D, Valašské Meziříčí 11D"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 10 (PLAY.CZ DAB+) Ostrava-Hošťálkovice 5A"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 9 (DAB+ BS5) Frenštát pod Radhoštěm 9C, Ostrava-Lanová 9C"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Moravskoslezský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Frýdek-Místek 10D"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Olomouc 88,8 MHz, Šumperk 89,1 MHz, Hranice 94,6 MHz, Jeseník 99,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Český rozhlas Brno",
+      "sidlo": "Brno",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník-město 88,7 MHz, Javorník 94,2 MHz, Šumperk 98,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Olomouc",
+      "sidlo": "Olomouc",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Hranice 88,7 MHz, Olomouc 92,8 MHz, Přerov 101,6 MHz, Jeseník 106,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Ostrava",
+      "sidlo": "Ostrava",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 93,3 MHz, Olomouc 107,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník-Praděd 91,3 MHz, Jeseník-město 95,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 98,2 MHz, Hranice 107,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "Český rozhlas Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jeseník 12D, Olomouc 12D"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 99,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 87,6 MHz, Šumperk 89,5 MHz, Libina 94,4 MHz, Olomouc 96,0 MHz, Prostějov 102,8 MHz, Přerov 105,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 104,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Hitrádio Orion",
+      "sidlo": "Ostrava",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 88,1 MHz, Olomouc 95,6 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Olomouc 93,8 MHz, Hranice 96,1 MHz, Šumperk 107,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Prostějov 90,0 MHz, Šumperk 90,0 MHz, Přerov 95,4 MHz, Olomouc 97,1 MHz, Hranice 102,5 MHz, Zábřeh 105,4 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Zábřeh 88,6 MHz, Jeseník-město 91,7 MHz, Šumperk 95,8 MHz, Olomouc 101,3 MHz, Mohelnice 103,1 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Radio Haná",
+      "sidlo": "Olomouc",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Hranice 91,9 MHz, Zábřeh 91,9 MHz, Olomouc 92,3 MHz, Přerov 98,6 MHz, Šumperk 103,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná SkyRock",
+      "sidlo": "Olomouc",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Mohelnice 99,7 MHz, Olomouc 100,0 MHz, Šumperk 100,0 MHz, Prostějov 100,2 MHz, Hranice 103,1 MHz, Zábřeh 103,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Jeseník 100,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Šumperk 96,5 MHz, Hranice 97,3 MHz, Mohelnice 97,8 MHz, Olomouc 106,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Radio Metropole",
+      "sidlo": "Olomouc",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Olomouc 92,0 MHz, Šumperk 102,9 MHz, Mohelnice 103,7 MHz, Zábřeh 105,8 MHz, Hranice 107,0 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "FM Olomouc 103,4 MHz",
+      "dab": "DAB-síť C (RTI cz SM) Olomouc 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jeseník 11B, Olomouc 11B"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Olomoucký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Olomouc 10D"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 22 (DAB+ BS3) Pardubice 9A, Svitavy 9A"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Svitavy 91,8 MHz, Pardubice 96,9 MHz, Litomyšl 103,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 100,1 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Vysoké Mýto 88,9 MHz, Ústí nad Orlicí 98,6 MHz, Pardubice-město 101,0 MHz, Svitavy 102,4 MHz, Žamberk 103,3 MHz, Pardubice-Krásné 104,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 89,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 102,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Pardubice 12C, Svitavy 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 22 (DAB+ BS3) Pardubice 9A, Svitavy 9A"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 99,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 94,5 MHz, Chvaletice 106,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 97,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 22 (DAB+ BS3) Pardubice 9A, Svitavy 9A"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 88,0 MHz, Ústí nad Orlicí 101,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Hitrádio Černá Hora",
+      "sidlo": "Hradec Králové",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Králíky 87,8 MHz, Pardubice 92,6 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Litomyšl 93,5 MHz, Pardubice 107,8 MHz, Svitavy 107,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Svitavy 92,9 MHz, Pardubice 93,9 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 22 (DAB+ BS3) Pardubice 9A, Svitavy 9A"
+    },
+    {
+      "stanice": "Radio Haná",
+      "sidlo": "Olomouc",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Svitavy 90,1 MHz, Moravská Třebová 105,1 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná SkyRock",
+      "sidlo": "Olomouc",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Moravská Třebová 88,7 MHz, Svitavy 99,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 106,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Svitavy 90,8 MHz, Hradec Králové-Hoděšovice 91,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Rádio Krokodýl",
+      "sidlo": "Brno",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Svitavy 96,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Orlicko",
+      "sidlo": "Ústí nad Orlicí",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Ústí nad Orlicí 95,5 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 99,1 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "FM Pardubice 91,6 MHz",
+      "dab": "DAB-síť C (RTI cz HK+PAR) Králíky 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Pardubice 11A"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 22 (DAB+ BS3) Pardubice 9A, Svitavy 9A"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Pardubický kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Králíky 10D"
+    },
+    {
+      "stanice": "Americana Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 100,5 MHz",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Tachov 87,9 MHz, Domažlice 90,8 MHz, Rokycany 92,7 MHz, Plzeň 102,1 MHz, Klatovy 107,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Sušice 89,7 MHz, Klatovy 90,3 MHz, Plzeň-Krašov 101,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Karlovy Vary",
+      "sidlo": "Karlovy Vary",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň-Radeč 93,3 MHz, Klatovy 93,5 MHz, Sušice 97,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 91,0 MHz, Železná Ruda 95,8 MHz, Klatovy 102,4 MHz, Domažlice 105,3 MHz, Tachov 106,3 MHz, Plzeň-Radeč 106,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň-Krašov 89,1 MHz, Sušice 90,6 MHz, Domažlice 98,0 MHz, Plzeň-Radeč 99,2 MHz, Klatovy 99,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Sever",
+      "sidlo": "Ústí nad Labem",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Klatovy 88,6 MHz, Plzeň-Krašov 95,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Domažlice 12C, Klatovy 12C, Plzeň 12C, Plzeň-Radeč 12C, Sušice 12C, Tachov 12C, Železná Ruda 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Dance Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 23 (CRA DAB+ REGION) Plzeň 6B"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM (Evropa 2 – Západ) Plzeň 92,2 MHz, Plzeň-Radeč 101,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 94,5 MHz",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 97,1 MHz, Klatovy 100,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 89,6 MHz, Sušice 93,8 MHz, Klatovy 103,8 MHz, Plzeň-Krašov 104,1 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň-Černice 87,8 MHz",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Hitrádio FM Plus",
+      "sidlo": "Plzeň",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Rokycany 88,0 MHz, Sušice 88,1 MHz, Železná Ruda 97,2 MHz, Tachov 98,3 MHz, Klatovy 105,8 MHz, Plzeň 106,1 MHz, Domažlice 107,8 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Musiconly",
+      "sidlo": "Vídeň",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Pigy Rádio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 23 (CRA DAB+ REGION) Plzeň 6B"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 97,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Tachov 96,2 MHz, Domažlice 99,0 MHz, Klatovy 103,3 MHz, Plzeň 107,3 MHz, Rokycany 107,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 96,3 MHz, Tachov 100,0 MHz, Domažlice 101,0 MHz, Plzeň-Radeč 104,7 MHz, Klatovy 104,9 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 23 (CRA DAB+ REGION) Plzeň 6B"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň-Krašov 91,4 MHz, Klatovy 94,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň-Radeč 90,0 MHz, Klatovy 92,9 MHz, Domažlice 97,4 MHz, Plzeň 98,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Rádio Otava",
+      "sidlo": "Blatná",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Horažďovice 92,2 MHz, Sušice 106,2 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 94,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Plzeň 98,6 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Rádio Sázava",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 24 (COLOR DAB+ PLZ) Plzeň 12B"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "FM Domažlice 87,6 MHz, Plzeň 91,8 MHz, Kašperské Hory 91,8 MHz, Klatovy 95,2 MHz",
+      "dab": "DAB-síť C (RTI cz ZC) Domažlice 9D, Klatovy 9D, Plzeň 9D, Železná Ruda 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Plzeňský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Klatovy 11B, Plzeň-Radeč 11B, Tachov 11B"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Kutná Hora 87,7 MHz, Příbram 92,2 MHz, Loket 92,7 MHz, Beroun 98,3 MHz, Benešov 101,8 MHz, Mladá Boleslav 106,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "AM Líbeznice 981 kHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mělník 87,6 MHz, Beroun 88,4 MHz, Příbram 90,4 MHz, Kutná Hora 102,2 MHz, Votice 103,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Vlašim 91,0 MHz, Příbram 103,6 MHz, Benešov 104,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Praha 107,1 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Votice 93,1 MHz, Příbram 102,2 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Benešov 99,0 MHz, Příbram 100,0 MHz, Mladá Boleslav 100,3 MHz, Rakovník 100,4 MHz, Kladno 100,5 MHz, Kutná Hora 100,5 MHz, Praha-Cukrák 100,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Příbram 107,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Beroun 12C, Čtyřkoly 12C, Kácov 12C, Měchnov 12C, Mochov 12C, Příbram 12C, Rakovník 12C, Votice 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Votice 105,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mladá Boleslav 87,6 MHz, Beroun 90,6 MHz, Rakovník 91,8 MHz, Příbram 94,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Beroun 102,7 MHz, Příbram 104,1 MHz, Benešov 106,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Benešov 89,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Hitrádio City",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Hitrádio North music",
+      "sidlo": "Ústí nad Labem",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mělník 91,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio Černá Hora",
+      "sidlo": "Hradec Králové",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mladá Boleslav 91,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio FM Plus",
+      "sidlo": "Plzeň",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Příbram 87,6 MHz, Beroun 100,2 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mladá Boleslav 94,4 MHz, Benešov 96,9 MHz, Loket 101,6 MHz, Rakovník 105,7 MHz, Příbram 107,4 MHz, Kladno 107,5 MHz, Kutná Hora 107,5 MHz, Beroun 107,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Votice 95,0 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Benešov 91,7 MHz, Mladá Boleslav 94,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Úvaly",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "AM Líbeznice 1260 kHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Psáře 90,1 MHz, Příbram 96,4 MHz, Benešov 99,6 MHz, Beroun 101,5 MHz, Ostředek 106,8 MHz, Střechov nad Sázavou 107,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Kutná Hora 90,2 MHz, Mladá Boleslav 92,9 MHz, Votice 97,7 MHz, Beroun 106,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Rádio Otava",
+      "sidlo": "Blatná",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Příbram 97,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Kladno 92,3 MHz, Rakovník 97,4 MHz, Beroun 97,5 MHz, Kralupy nad Vltavou 103,4 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Křivsoudov 96,3 MHz, Beroun 97,0 MHz, Benešov 98,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Kolín 91,4 MHz, Kutná Hora 92,5 MHz, Benešov 95,8 MHz, Příbram 99,5 MHz, Mladá Boleslav 103,5 MHz",
+      "dab": "DAB-síť C (RTI cz STC) Benešov 8D, Beroun 8D, Kutná Hora 8D, Příbram 8D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "FM Mnichovo Hradiště 89,2 MHz, Mělník 99,9 MHz, Mladá Boleslav 105,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Beroun 11D, Čtyřkoly 11D, Kácov 11D, Měchnov 11D, Votice 10C"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Středočeský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 2 (DAB+ BS1) Benešov 8C"
+    },
+    {
+      "stanice": "Classic Praha",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Děčín 87,6 MHz, Teplice 87,6 MHz, Lovosice 97,0 MHz, Chomutov 100,1 MHz, Most 102,6 MHz, Ústí nad Labem 106,8 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Český rozhlas České Budějovice",
+      "sidlo": "České Budějovice",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Chomutov 94,2 MHz, Ústí nad Labem 98,6 MHz, Litoměřice 100,0 MHz, Děčín 105,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Karlovy Vary",
+      "sidlo": "Karlovy Vary",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Český rozhlas Liberec",
+      "sidlo": "Liberec",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pardubice",
+      "sidlo": "Pardubice",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Litoměřice 92,8 MHz, Ústí nad Labem 93,9 MHz, Děčín 100,8 MHz, Teplice 103,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Plzeň",
+      "sidlo": "Plzeň",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 90,9 MHz, Chomutov 98,9 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Sever",
+      "sidlo": "Ústí nad Labem",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 88,8 MHz, Varnsdorf 98,5 MHz, Chomutov 103,1 MHz",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Český rozhlas Střední Čechy",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Varnsdorf 88,4 MHz, Chomutov 96,3 MHz, Ústí nad Labem 104,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jiřetín pod Jedlovou 12C, Most 12C, Ústí nad Labem 12C, Ústí nad Labem - Buková hora 12C"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Dance Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Ústí nad Labem 7B"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Teplice 88,0 MHz, Děčín 92,7 MHz, Ústí nad Labem 107,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 107,6 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Děčín 89,3 MHz, Teplice 89,3 MHz, Most 92,0 MHz, Ústí nad Labem 95,2 MHz, Chomutov 98,1 MHz, Litoměřice 98,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 93,5 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Děčín 96,7 MHz, Ústí nad Labem 100,2 MHz, Rumburk 102,6 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Hitrádio Contact",
+      "sidlo": "Liberec",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Varnsdorf 90,4 MHz, Děčín 97,6 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio North Music",
+      "sidlo": "Ústí nad Labem",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Terezín 90,5 MHz, Chomutov 90,6 MHz, Most-Hněvín 95,8 MHz, Teplice 96,5 MHz, Louny 96,8 MHz, Litoměřice 99,5 MHz, Most-SHD 99,6 MHz, Ústí nad Labem-Stříbrníky 102,8 MHz, Ústí nad Labem-Svádov 106,2 MHz",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Pigy Rádio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Ústí nad Labem 7B"
+    },
+    {
+      "stanice": "Ráádio Presstón",
+      "sidlo": "Orlík nad Vltavou",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Chomutov 88,5 MHz, Most 93,0 MHz, Děčín 99,3 MHz, Ústí nad Labem 104,9 MHz, Teplice 105,3 MHz, Lovosice 107,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Děčín-Děčínský Sněžník 91,6 MHz, Ústí nad Labem 94,5 MHz, Děčín-město 94,8 MHz, Teplice 100,6 MHz, Varnsdorf 105,0 MHz, Chomutov 106,5 MHz",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 96,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Radio Dechovka",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 4 (CRA DAB+ REGION) Ústí nad Labem 7B"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 102,0 MHz, Děčín 102,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Rumburk 92,4 MHz, Děčín 97,1 MHz, Chomutov 97,1 MHz, Teplice 97,4 MHz, Lovosice 97,5 MHz, Ústí nad Labem 99,8 MHz, Most 105,1 MHz, Louny 107,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Radio Relax",
+      "sidlo": "Kladno",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Louny 94,8 MHz",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Ústí nad Labem 105,8 MHz",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "FM Chomutov 89,7 MHz, Ústí nad Labem-Svádov 90,2 MHz, Děčín 92,0 MHz, Teplice 92,4 MHz, Ústí nad Labem-Stříbrníky 99,3 MHz, Žatec 101,0 MHz, Roudnice nad Labem 106,1 MHz, Most 107,9 MHz",
+      "dab": "DAB-síť C (RTI cz UL) Ústí nad Labem 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Ústí nad Labem 11B"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Ústecký kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 5 (PLAY.CZ DAB+) Ústí nad Labem 10C"
+    },
+    {
+      "stanice": "Astra radio",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 26 (DAB+ BS2) Jihlava-Větrný Jeníkov 6C"
+    },
+    {
+      "stanice": "Color Music Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 91,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 90,3 MHz, Velké Meziříčí 91,6 MHz, Třebíč 91,8 MHz, Žďár nad Sázavou 91,9 MHz, Pelhřimov 92,2 MHz, Chotěboř 103,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Český rozhlas Brno",
+      "sidlo": "Brno",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Třebíč 102,3 MHz, Jihlava 107,1 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Olomouc",
+      "sidlo": "Olomouc",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Ostrava",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 95,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 90,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 88,4 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 87,9 MHz, Třebíč 90,1 MHz, Bystřice nad Pernštejnem 96,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "Český rozhlas Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Jihlava-Javořice 12D, Jihlava-Strážník 12D, Tasov 12D, Velká Bíteš 12D, Velké Meziříčí 12D"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "EDU Rádio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 25 (Fiera) Jihlava-Hosov 6B, Jemnice 6B, Třebíč 6B|-"
+    },
+    {
+      "stanice": "Energic",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 25 (Fiera) Jihlava-Hosov 6B, Jemnice 6B, Třebíč 6B"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Velké Meziříčí 92,9 MHz, Velká Bíteš 99,7 MHz, Žďár nad Sázavou 101,5 MHz, Jihlava 105,1 MHz, Třebíč 106,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 106,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 99,0 MHz, Havlíčkův Brod 99,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 93,4 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Fresh radio",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 26 (DAB+ BS2) Jihlava-Větrný Jeníkov 6C"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Pelhřimov 88,3 MHz, Třebíč 97,6 MHz, Velké Meziříčí 97,8 MHz, Jihlava 98,5 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Hitrádio Faktor",
+      "sidlo": "České Budějovice",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Pelhřimov 98,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Velké Meziříčí 91,2 MHz, Jihlava 94,3 MHz, Třebíč 95,8 MHz",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Havlíčkův Brod 91,4 MHz, Jihlava 92,5 MHz, Žďár nad Sázavou 98,7 MHz, Velké Meziříčí 99,1 MHz, Třebíč 99,5 MHz, Pelhřimov 99,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 98,0 MHz, Žďár nad Sázavou 98,0 MHz, Moravské Budějovice 98,3 MHz, Třebíč 98,6 + 104,8 MHz, Velké Meziříčí 105,7 MHz",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Velké Meziříčí 92,2 MHz, FM Měřín 94,7 MHz, FM Jihlava 99,4 MHz, FM Velká Bíteš 101,0 MHz",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 26 (DAB+ BS2) Jihlava-Větrný Jeníkov 6C"
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 100,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Rádio Jihlava",
+      "sidlo": "Jihlava",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 101,1 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Velké Meziříčí 88,7 MHz, Třebíč 92,4 MHz, Žďár nad Sázavou 94,8 MHz, Pelhřimov 101,2 MHz, Havlíčkův Brod 101,3 MHz, Jihlava 107,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Rádio Krokodýl",
+      "sidlo": "Brno",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Velké Meziříčí 89,1 MHz, Žďár nad Sázavou 96,0 MHz, Třebíč 101,7 MHz, Jihlava 102,3 MHz, Moravské Budějovice 107,9 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 96,7 MHz",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Chotěboř 89,0 MHz, Jihlava 96,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "FM Jihlava 88,9 MHz, Třebíč 103,7 MHz",
+      "dab": "DAB-síť C (RTI cz VYS) Jihlava-Strážník 9D, Třebíč-Čechtín 9D"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "SeeJay Radio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 25 (Fiera) Jihlava-Hosov 6B, Jemnice 6B, Třebíč 6B"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Jihlava-Javořice 7B, Jihlava-Rudný 7B, Tasov 7B, Velká Bíteš 7B, Velké meziříčí 7B"
+    },
+    {
+      "stanice": "Slow Down Rádijo",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 25 (Fiera) Jihlava-Hosov 6B, Jemnice 6B, Třebíč 6B"
+    },
+    {
+      "stanice": "Šlágr rádio",
+      "sidlo": "Dubné",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 26 (DAB+ BS2) Jihlava-Větrný Jeníkov 6C"
+    },
+    {
+      "stanice": "WorldRadio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 25 (Fiera) Jihlava-Hosov 6B, Jemnice 6B, Třebíč 6B"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Kraj Vysočina",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Jihlava-Strážník 10D, Třebíč-Čechtín 10D"
+    },
+    {
+      "stanice": "Country Radio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 92,7 MHz, Uherský Brod 95,6 MHz, Uherské Hradiště 98,3 MHz, Vsetín 105,7 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Český Blaník",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Český Impuls",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Český rozhlas Brno",
+      "sidlo": "Brno",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas D-dur",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Dvojka",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 96,8 MHz, Vsetín 102,9 MHz, Zlín 107,7 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Jazz",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Olomouc",
+      "sidlo": "Olomouc",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Hulín 101,6 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Ostrava",
+      "sidlo": "Ostrava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 99,0 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Plus",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Vsetín 93,1 MHz, Zlín 101,8 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Pohoda",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Praha",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Rádio Junior",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radio Wave",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Vsetín 92,1 MHz, Valašské Meziříčí 92,5 MHz, Uherský Brod 93,0 MHz, Zlín 99,5 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Radiožurnál Sport",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vltava",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 89,9 MHz, Zlín 94,8 MHz, Vsetín 98,3 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Vysočina",
+      "sidlo": "Jihlava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "Český rozhlas Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Vsetín 89,5 MHz, Zlín 97,5 MHz, Uherské Hradiště 99,1 MHz, Uherský Brod 107,3 MHz",
+      "dab": "DAB-síť A (ČRo DAB+) Valašské klobouky 12D, Vsetín 12D, Zlín-Tlustá hora 12D"
+    },
+    {
+      "stanice": "DAB Plus Top 40",
+      "sidlo": "Plzeň",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Evropa 2",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Uherský Brod 88,5 MHz, Zlín 95,5 MHz, Uherské Hradiště 95,8 MHz, Vsetín 96,6 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Expres FM",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 87,9 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Fajn Radio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 102,9 MHz, Vsetín 104,7 MHz, Valašské Meziříčí 105,2 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Frekvence 1",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 94,1 MHz, Zlín 105,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Gold Impuls",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Helax",
+      "sidlo": "Ostrava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Hey Radio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 105,8 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio 90",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Hitrádio City Brno",
+      "sidlo": "Brno",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Hitrádio Orion",
+      "sidlo": "Ostrava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 88,6 MHz, Bystřice pod Hostýnem 89,3 MHz, Valašské Meziříčí-Strážka 99,8 MHz, Vsetín 101,7 MHz, Valašské Meziříčí-Radhošť 103,9 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Hitrádio Zlín",
+      "sidlo": "Zlín",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 91,7 MHz, Uherský Brod 96,2 MHz, Uherské Hradiště 101,0 MHz, Vsetín 102,5 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Oldies radio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Radio 1",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Radio 7",
+      "sidlo": "Brno",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Radio Beat",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Vsetín 93,5 MHz, Uherský Brod 94,2 MHz, Zlín 98,8 MHz, Uherské Hradiště 100,0 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Rádio Blaník",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Kroměříž 93,1 MHz, Zlín 94,3 MHz + 105,4 MHz, Valašské Meziříčí 95,3 MHz, Uherský Brod 96,7 MHz, Uherské Hradiště 101,4 MHz, Rožnov pod Radhoštěm 107,1 MHz, Vsetín 107,1 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Rádio Bonton",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Radio Čas",
+      "sidlo": "Ostrava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Klobouky 91,1 MHz, Uherský Brod 92,1 MHz, Luhačovice 93,8 MHz, Vsetín 96,1 MHz, Valašské Meziříčí 96,3 MHz, Kroměříž 96,4 MHz, Uherské Hradiště 102,7 MHz, Zlín 103,7 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Radio Čas Rock",
+      "sidlo": "Ostrava",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 87,9 MHz, Vsetín 106,7 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná",
+      "sidlo": "Olomouc",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Kroměříž 88,4 MHz, Valašské Meziříčí 103,3 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Haná SkyRock",
+      "sidlo": "Olomouc",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Kroměříž 99,9 MHz, Zlín 101,2 MHz, Valašské Meziříčí 107,5 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Rádio Impuls",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 100,5 MHz, Zlín 102,3 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Rádio Jih",
+      "sidlo": "Hodonín",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Uherské Hradiště 96,9 MHz, Zlín 98,0 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Kiss",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Valašské Meziříčí 88,5 MHz, Vsetín 88,5 MHz, Zlín 90,3 MHz, Uherské Hradiště 96,5 MHz, Uherský Brod 98,9 MHz",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Radio Kroměříž",
+      "sidlo": "Kroměříž",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Uherské Hradiště 88,2 MHz, Kroměříž 103,3 MHz, Zlín 107,0 MHz",
+      "dab": ""
+    },
+    {
+      "stanice": "Radio Proglas",
+      "sidlo": "Brno",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Bystřice pod Hostýnem 90,6 MHz, Valašské Klobouky 104,2 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Rádio Prostor",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 93,9 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Radio Spin",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Rock Radio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "FM Zlín 89,6 MHz, Uherské Hradiště 91,2 MHz, Valašské Meziříčí 92,9 MHz, Vsetín 95,6 MHz, Luhačovice 98,1 MHz, Uherský Brod 104,1 MHz",
+      "dab": "DAB-síť C (RTI cz JM) Uherský Brod 9B, Zlín 9B"
+    },
+    {
+      "stanice": "Rock Radio Stage",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "RockZone",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "Signál rádio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-síť B (CRA DAB+ CZ) Zlín-Tlustá hora 7C"
+    },
+    {
+      "stanice": "ZUN rádio",
+      "sidlo": "Praha",
+      "kraj": "Zlínský kraj",
+      "fm_frekvence": "",
+      "dab": "DAB-reg.síť 7 (TELEKO DAB1) Uherský Brod 10D, Zlín 10D"
+    }
+  ],
+  "meta": {
+    "title": "Rozhlasové stanice v Česku podle krajů - Free Download",
+    "description": "Přehled rozhlasových stanic přijímaných v jednotlivých krajích Česka se sídlem stanice, analogovými FM frekvencemi a multiplexy/kanály DAB+. Contains 818 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rozhlasové stanice v Česku podle krajů | ListBase",
+    "seo_description": "Download Rozhlasové stanice v Česku podle krajů — 818 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 818 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_rozhlasových_stanic_v_Česku"
+    ]
+  }
+}
