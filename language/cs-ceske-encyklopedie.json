@@ -1,0 +1,440 @@
+{
+  "id": "cs-ceske-encyklopedie",
+  "name": "České encyklopedie a slovníky naučné",
+  "title": "České encyklopedie a slovníky naučné",
+  "description": "Přehled českých encyklopedií a naučných slovníků – všeobecných i oborových – s rokem vydání, rozsahem, počtem hesel a poznámkou o vydavateli či redakci.",
+  "category": "language",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_českých_encyklopedií",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_českých_encyklopedií",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    },
+    {
+      "key": "rok_vydani",
+      "label": "Rok Vydani",
+      "type": "string"
+    },
+    {
+      "key": "rozsah",
+      "label": "Rozsah",
+      "type": "string"
+    },
+    {
+      "key": "pocet_hesel",
+      "label": "Pocet Hesel",
+      "type": "string"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "Riegerův slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1860–1874,1890",
+      "rozsah": "11+1 svazků",
+      "pocet_hesel": "80 000",
+      "poznamka": "První česká encyklopedie."
+    },
+    {
+      "nazev": "Stručný všeobecný slovník věcný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1874–1885",
+      "rozsah": "9 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Hojně čerpal z Riegerova slovníku. Díly 2-9 online"
+    },
+    {
+      "nazev": "Příruční slovník všeobecných vědomostí",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1882–1887",
+      "rozsah": "2 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Hlavní redaktor Josef Rank. První svazek online."
+    },
+    {
+      "nazev": "Ottův slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1888–1909",
+      "rozsah": "28 svazků",
+      "pocet_hesel": "140 000 až 186 000",
+      "poznamka": "Online Wikizdroje"
+    },
+    {
+      "nazev": "Malý Ottův slovník naučný dvoudílný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1905–1906",
+      "rozsah": "2 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Zkrácená verze Ottova slovníku. Online"
+    },
+    {
+      "nazev": "Velký lidový slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1907",
+      "rozsah": "2 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Sestavil Karel Ladislav Kukla, vydal Bedřich Kočí. První polovina (na stránky) slovníku obsahuje jen hesla A-Dia. Heslář je inspirován Ottovým slovníkem."
+    },
+    {
+      "nazev": "Ottův kapesní slovník naučný jednodílný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1908",
+      "rozsah": "1 svazek, 1608 stran",
+      "pocet_hesel": "",
+      "poznamka": "Zkrácená verze Ottova slovníku."
+    },
+    {
+      "nazev": "B. Kočího Malý slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1925–1930",
+      "rozsah": "2 svazky",
+      "pocet_hesel": "100 000",
+      "poznamka": "Online (volně k dispozici)"
+    },
+    {
+      "nazev": "Masarykův slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1925–1933",
+      "rozsah": "7 svazků",
+      "pocet_hesel": "100 000",
+      "poznamka": "Wikizdroje"
+    },
+    {
+      "nazev": "Nový velký ilustrovaný slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1929–1934",
+      "rozsah": "22 svazků",
+      "pocet_hesel": "100 000",
+      "poznamka": "Online"
+    },
+    {
+      "nazev": "Ottův slovník naučný nové doby – dodatky",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1930–1943",
+      "rozsah": "12 svazků",
+      "pocet_hesel": "60 000",
+      "poznamka": "Poslední dva svazky nevyšly."
+    },
+    {
+      "nazev": "Lidová praktická encyklopedie",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1930",
+      "rozsah": "1 svazek",
+      "pocet_hesel": "",
+      "poznamka": "Redaktor Alois Hoch. Není klasickou encyklopedií, ale obsahuje abecedně seřazené články o praktických tématech (stavba knihovny, patentování vynálezů, statistiky o Praze, pravidla slušného chování)."
+    },
+    {
+      "nazev": "Komenského slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1937–1938",
+      "rozsah": "10 svazků",
+      "pocet_hesel": "50 000",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Encyklopedie československé mládeže pro školu a dům",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1929–1939",
+      "rozsah": "10 svazků (8 dílů + 2 svazky rejstříků (1935: rejstřík šesti a 1939: všech osmi dílů))",
+      "pocet_hesel": "",
+      "poznamka": "Není abecedně řazená, ale podle témat. Online (po přihlášení)."
+    },
+    {
+      "nazev": "Příruční slovník naučný",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1962–1967",
+      "rozsah": "4 svazky",
+      "pocet_hesel": "42 472",
+      "poznamka": "První poválečná encyklopedie"
+    },
+    {
+      "nazev": "Malý encyklopedický slovník A-Ž",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1972",
+      "rozsah": "1 svazek, 1456 stran",
+      "pocet_hesel": "35 000",
+      "poznamka": "Vychází z Příručního slovníku naučného"
+    },
+    {
+      "nazev": "Ilustrovaný encyklopedický slovník",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1980–1982",
+      "rozsah": "3 svazky",
+      "pocet_hesel": "65 000",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Malá československá encyklopedie",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1984–1987",
+      "rozsah": "6 svazků",
+      "pocet_hesel": "110 000",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Encyklopedický slovník",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1993",
+      "rozsah": "1 svazek, 1456 stran",
+      "pocet_hesel": "30, 35 a 45 tisíc",
+      "poznamka": "Připravil Encyklopedický ústav Československé akademie věd. Vydal Encyklopedický dům a Odeon. Další vydání: Třísvazková Ilustrovaná encyklopedie (1995), Česká multimediální encyklopedie (1995, na CD-ROM). Malá ilustrovaná encyklopedie (1999, Levné knihy 2006)"
+    },
+    {
+      "nazev": "Všeobecná encyklopedie v osmi svazcích",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1999",
+      "rozsah": "8 svazků",
+      "pocet_hesel": "100 000",
+      "poznamka": "Též zkráceně ve čtyřsvazkové verzi"
+    },
+    {
+      "nazev": "Universum",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "1999–2001",
+      "rozsah": "10 svazků",
+      "pocet_hesel": "150 000",
+      "poznamka": ""
+    },
+    {
+      "nazev": "CoJeCo.cz",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "2000–",
+      "rozsah": "",
+      "pocet_hesel": "107 000 v r. 2007",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Svět poznání",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "ca. 2002",
+      "rozsah": "9 šanonů",
+      "pocet_hesel": "",
+      "poznamka": "Vydáno časopisecky. Rozděleno podle témat, nikoli abecedně."
+    },
+    {
+      "nazev": "Česká Wikipedie",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "2003–",
+      "rozsah": "",
+      "pocet_hesel": "602 959",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ottova encyklopedie A-Ž",
+      "typ": "Všeobecné encyklopedie",
+      "rok_vydani": "2004, 2007, 2010, 2019",
+      "rozsah": "Jedno i dvou svazkové vydání",
+      "pocet_hesel": "10 000 v prvním vydání 36 ve dvousvazkovém",
+      "poznamka": "Vydalo Ottovo nakladatelství"
+    },
+    {
+      "nazev": "Vlastenský slovník historický",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "1877",
+      "rozsah": "jeden svazek, 2286 hesel",
+      "pocet_hesel": "",
+      "poznamka": "Autor Jakub Malý. Wikizdroje"
+    },
+    {
+      "nazev": "Československá vlastivěda",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "1929–1936",
+      "rozsah": "13 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Vydalo Sfinx / Bohumil Janda. Vedoucí redakce Václav Dědina"
+    },
+    {
+      "nazev": "Československá vlastivěda",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "1963–1971",
+      "rozsah": "6 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Vydalo Orbis"
+    },
+    {
+      "nazev": "Český biografický slovník XX. století",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "1999",
+      "rozsah": "3 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Autor Josef Tomeš"
+    },
+    {
+      "nazev": "Biografický slovník českých zemí",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "2004–",
+      "rozsah": "25 sešitů (A-Hol, 2022)",
+      "pocet_hesel": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ottova encyklopedie Česká republika",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "2006",
+      "rozsah": "5 svazků",
+      "pocet_hesel": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Akademická encyklopedie českých dějin",
+      "typ": "Encyklopedie biografické, historické a vlastivědné",
+      "rok_vydani": "2009–",
+      "rozsah": "7 svazků (A-L, 2021), plánováno celkem 15",
+      "pocet_hesel": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Encyklopedie nauk přírodních",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1895, 1896",
+      "rozsah": "2 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Vedl Bohuslav Raýman, vydalo Ottovo nakladatelství"
+    },
+    {
+      "nazev": "Hospodářský slovník naučný",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1905, 1909, 1914, 1924",
+      "rozsah": "4 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Redaktor František Sitenský, vydalo nakladatelství F. Šimáček (online na ndk.cz)"
+    },
+    {
+      "nazev": "Technický slovník naučný",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1927–1949",
+      "rozsah": "17 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Zpracovali Václav Kotyška a Vladimír Teyssler, vydalo nakladatelství Borský a Šulc"
+    },
+    {
+      "nazev": "Encyklopedie výkonnosti",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1932–1934",
+      "rozsah": "3 svazky",
+      "pocet_hesel": "",
+      "poznamka": "Vydalo nakladatelství Sfinx / Bohumil Janda"
+    },
+    {
+      "nazev": "Naučná encyklopedie: slovník přírodních věd",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1940–1946",
+      "rozsah": "8 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Vedl Karel Kavina, vydal Josef Elstner. Nedokončeno. Knižně vydaná část končí heslem Otlukové zkoušky. Několik následných částí vyšlo jen časopisecky. Vyšlo též v čtyřech svazcích pod názvem Naučný slovník přírodních věd."
+    },
+    {
+      "nazev": "Technický slovník naučný",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1962, 1981",
+      "rozsah": "4 a 7 svazků",
+      "pocet_hesel": "",
+      "poznamka": "vydalo nakladatelství SNTL"
+    },
+    {
+      "nazev": "Naučný slovník zemědělský",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "1966–1992",
+      "rozsah": "13 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Vydalo Státní zemědělské nakladatelství, poslední díl jeho nástupce Brázda"
+    },
+    {
+      "nazev": "Technický slovník naučný",
+      "typ": "Encyklopedie přírodovědné a technické",
+      "rok_vydani": "2001",
+      "rozsah": "8 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Vydal Encyklopedický dům. Dostupné i na CD"
+    },
+    {
+      "nazev": "Kapesní Slovníček novinářský a konversační",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1850, 1851",
+      "rozsah": "2 sv",
+      "pocet_hesel": "",
+      "poznamka": "Sestavil Ludvík Ritter z Rittersbergu, neobsahuje např. přírodní vědy či dějiny. Poslední svazek končí písmenem M. (Dostupné online)."
+    },
+    {
+      "nazev": "Kapesní Slovník novinářský",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1862",
+      "rozsah": "368 stran",
+      "pocet_hesel": "",
+      "poznamka": "Sestavil Josef Rank. Dostupné v digitální knihovně"
+    },
+    {
+      "nazev": "Kapesní Slovník světový",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1891",
+      "rozsah": "631 stran",
+      "pocet_hesel": "",
+      "poznamka": "Sestavil Josef Rank. Dostupné v digitální knihovně."
+    },
+    {
+      "nazev": "Politický slovníček novinářský: příruční knížka pro čtenáře novin",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "ca 1900",
+      "rozsah": "70 stran",
+      "pocet_hesel": "",
+      "poznamka": "Sestavil Jan J. Langner. Náklad A. Neuberta v Jilemnici."
+    },
+    {
+      "nazev": "Český slovník bohovědný",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1912–1931",
+      "rozsah": "151 sešitů, v 5 svazcích",
+      "pocet_hesel": "",
+      "poznamka": "Sestavili Josef Tumpach a Antonín Podlaha, přestalo vycházet se smrtí Podlahy, poslední heslo je Itálie, vydal Václav Kotrba, dostupné online."
+    },
+    {
+      "nazev": "Naučný slovník aktualit 1938 a 1939",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1938, 1939",
+      "rozsah": "1 svazek pro každý rok",
+      "pocet_hesel": "",
+      "poznamka": "Nakladatelství L. Mazáč, vrchní redaktor Zdeněk Tobolka, dostupné v digitální knihovně: (1938, 1939)"
+    },
+    {
+      "nazev": "Geografický místopisný slovník",
+      "typ": "Slovníky o současnosti a sociální",
+      "rok_vydani": "1993",
+      "rozsah": "1 sv",
+      "pocet_hesel": "",
+      "poznamka": "Připravil Encyklopedický ústav ČSAV"
+    },
+    {
+      "nazev": "Encyklopedie praktického lékaře",
+      "typ": "Encyklopedie zdravotnické",
+      "rok_vydani": "1939–1962",
+      "rozsah": "17 svazků",
+      "pocet_hesel": "",
+      "poznamka": "Nakladatelství Borský a Šulc. Od 14. svazku SZN. Vedoucí Miloš Netoušek"
+    }
+  ],
+  "meta": {
+    "title": "České encyklopedie a slovníky naučné - Free Download",
+    "description": "Přehled českých encyklopedií a naučných slovníků – všeobecných i oborových – s rokem vydání, rozsahem, počtem hesel a poznámkou o vydavateli či redakci. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České encyklopedie a slovníky naučné | ListBase",
+    "seo_description": "Download České encyklopedie a slovníky naučné — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_českých_encyklopedií"
+    ]
+  }
+}

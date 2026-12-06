@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-06T02:16:57.859Z",
-  "total_datasets": 623,
-  "total_records": 432139,
+  "generated": "2026-12-06T02:17:06.038Z",
+  "total_datasets": 624,
+  "total_records": 432187,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -9304,6 +9304,33 @@
         "xlsx": {
           "name": "cs-ceska-exonyma_CS.xlsx",
           "size": 15231
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-encyklopedie",
+      "name": "České encyklopedie a slovníky naučné",
+      "category": "language",
+      "record_count": 48,
+      "columns": [
+        "nazev",
+        "typ",
+        "rok_vydani",
+        "rozsah",
+        "pocet_hesel",
+        "poznamka"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_českých_encyklopedií",
+      "updated": "2026-12",
+      "size": 15788,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-encyklopedie_CS.csv",
+          "size": 8150
+        },
+        "xlsx": {
+          "name": "cs-ceske-encyklopedie_CS.xlsx",
+          "size": 10742
         }
       }
     },
