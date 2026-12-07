@@ -1,0 +1,830 @@
+{
+  "id": "cs-ceske-knezny-a-kralovny",
+  "name": "České kněžny a královny",
+  "title": "České kněžny a královny",
+  "description": "Seznam manželek českých knížat a králů od svaté Ludmily po poslední habsburské královny s otcem, daty narození, sňatku, vlády a úmrtí a jménem manžela.",
+  "category": "history",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_českých_kněžen_a_královen",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_českých_kněžen_a_královen",
+  "updated": "2026-12",
+  "record_count": 69,
+  "columns": [
+    {
+      "key": "jmeno",
+      "label": "Jmeno",
+      "type": "string"
+    },
+    {
+      "key": "titul",
+      "label": "Titul",
+      "type": "string"
+    },
+    {
+      "key": "otec",
+      "label": "Otec",
+      "type": "string"
+    },
+    {
+      "key": "narozeni",
+      "label": "Narozeni",
+      "type": "string"
+    },
+    {
+      "key": "snatek",
+      "label": "Snatek",
+      "type": "string"
+    },
+    {
+      "key": "od",
+      "label": "Od",
+      "type": "string"
+    },
+    {
+      "key": "do",
+      "label": "Do",
+      "type": "string"
+    },
+    {
+      "key": "umrti",
+      "label": "Umrti",
+      "type": "string"
+    },
+    {
+      "key": "manzel",
+      "label": "Manzel",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jmeno": "svatá Ludmila",
+      "titul": "kněžna",
+      "otec": "Slavibor?",
+      "narozeni": "cca 860",
+      "snatek": "asi 874",
+      "od": "asi 874",
+      "do": "888/891",
+      "umrti": "15. září 921",
+      "manzel": "Bořivoj I."
+    },
+    {
+      "jmeno": "Drahomíra ze Stodor",
+      "titul": "kněžna",
+      "otec": "",
+      "narozeni": "",
+      "snatek": "asi 906",
+      "od": "asi 906",
+      "do": "921",
+      "umrti": "po 935",
+      "manzel": "Vratislav I."
+    },
+    {
+      "jmeno": "Biagota",
+      "titul": "kněžna",
+      "otec": "",
+      "narozeni": "",
+      "snatek": "",
+      "od": "",
+      "do": "",
+      "umrti": "",
+      "manzel": "Zřejmě manželka Boleslava I."
+    },
+    {
+      "jmeno": "Adivea",
+      "titul": "kněžna",
+      "otec": "Eduard I. Starší?",
+      "narozeni": "",
+      "snatek": "",
+      "od": "",
+      "do": "",
+      "umrti": "",
+      "manzel": "První (?) manželka Boleslava II."
+    },
+    {
+      "jmeno": "Emma Regina alias (Emma Italská)",
+      "titul": "kněžna",
+      "otec": "Lothar II. Italský",
+      "narozeni": "948?",
+      "snatek": "988/9?",
+      "od": "988/9?",
+      "do": "999",
+      "umrti": "2. listopadu asi 1006 (1005)",
+      "manzel": "Zřejmě třetí manželka Boleslava II."
+    },
+    {
+      "jmeno": "Božena (Křesinova)?",
+      "titul": "kněžna",
+      "otec": "",
+      "narozeni": "",
+      "snatek": "",
+      "od": "",
+      "do": "",
+      "umrti": "po 1052",
+      "manzel": "Zřejmě druhá žena knížete Oldřicha"
+    },
+    {
+      "jmeno": "Jitka ze Svinibrodu",
+      "titul": "kněžna",
+      "otec": "Jindřich Nordgavský",
+      "narozeni": "před 1003",
+      "snatek": "1021 nebo 1021",
+      "od": "1034",
+      "do": "1055",
+      "umrti": "2. srpen 1058",
+      "manzel": "Břetislav I."
+    },
+    {
+      "jmeno": "Ida Wettinská",
+      "titul": "kněžna",
+      "otec": "Dietrich z Wettinu",
+      "narozeni": "",
+      "snatek": "",
+      "od": "1055",
+      "do": "1061",
+      "umrti": "po 1061",
+      "manzel": "Spytihněv II."
+    },
+    {
+      "jmeno": "Adléta Uherská",
+      "titul": "kněžna",
+      "otec": "Ondřej I.",
+      "narozeni": "asi 1040",
+      "snatek": "asi 1057",
+      "od": "1061",
+      "do": "27. leden 1062",
+      "umrti": "27. leden 1062",
+      "manzel": "Vratislav II."
+    },
+    {
+      "jmeno": "Svatava Polská",
+      "titul": "kněžna",
+      "otec": "Kazimír I. Obnovitel",
+      "narozeni": "asi 1046–1048",
+      "snatek": "asi 1062, od roku 1085 královna",
+      "od": "asi 1062, od roku 1085 královna",
+      "do": "1092",
+      "umrti": "1. září 1126",
+      "manzel": "Vratislav II."
+    },
+    {
+      "jmeno": "Virpirka z Tenglingu",
+      "titul": "kněžna",
+      "otec": "Fridrich I. z Tenglingu",
+      "narozeni": "",
+      "snatek": "",
+      "od": "1092",
+      "do": "1092",
+      "umrti": "",
+      "manzel": "Konrád I. Brněnský"
+    },
+    {
+      "jmeno": "Lukarta z Bogenu",
+      "titul": "kněžna",
+      "otec": "Aschwin z Windberg-Bogenu",
+      "narozeni": "asi 1075",
+      "snatek": "1094",
+      "od": "1094",
+      "do": "1100",
+      "umrti": "31. prosinec neznámého roku",
+      "manzel": "Břetislav II."
+    },
+    {
+      "jmeno": "Helbirga Babenberská",
+      "titul": "kněžna",
+      "otec": "Leopold II. Babenberský",
+      "narozeni": "",
+      "snatek": "1100",
+      "od": "1100–1007 a 1117–1120",
+      "do": "1092",
+      "umrti": "13. červenec 1142",
+      "manzel": "Bořivoj II."
+    },
+    {
+      "jmeno": "Richenza z Bergu",
+      "titul": "kněžna",
+      "otec": "Jindřich z Bergu",
+      "narozeni": "",
+      "snatek": "před 1111",
+      "od": "asi 1111–1117 a 1120–1125",
+      "do": "12. duben 1125",
+      "umrti": "27. září 1125",
+      "manzel": "Vladislav I."
+    },
+    {
+      "jmeno": "Adleyta Arpádovna",
+      "titul": "kněžna",
+      "otec": "Almuš Uherský",
+      "narozeni": "1105-7",
+      "snatek": "1123",
+      "od": "1125",
+      "do": "14. února 1140",
+      "umrti": "15. září 1140",
+      "manzel": "Soběslav I."
+    },
+    {
+      "jmeno": "Gertruda Babenberská",
+      "titul": "kněžna",
+      "otec": "Leopold III. Babenberský",
+      "narozeni": "asi 1118",
+      "snatek": "1140",
+      "od": "1140",
+      "do": "8. duben 1150",
+      "umrti": "8. duben 1150",
+      "manzel": "Vladislav II."
+    },
+    {
+      "jmeno": "Judita Durynská",
+      "titul": "kněžna",
+      "otec": "Ludvík I. Durynský",
+      "narozeni": "po 1135",
+      "snatek": "1153, od roku 1158 královna",
+      "od": "1153, od roku 1158 královna",
+      "do": "1172",
+      "umrti": "9. září po 1174",
+      "manzel": "Vladislav II."
+    },
+    {
+      "jmeno": "Alžběta Uherská",
+      "titul": "kněžna",
+      "otec": "Gejza II.",
+      "narozeni": "",
+      "snatek": "1157",
+      "od": "1172–1173 a 1178–1189",
+      "do": "25. březen 1189",
+      "umrti": "12. leden po 1189",
+      "manzel": "Bedřich"
+    },
+    {
+      "jmeno": "Eliška Polská",
+      "titul": "kněžna",
+      "otec": "Měšek III. Starý",
+      "narozeni": "asi 1152",
+      "snatek": "1173 nebo 1177",
+      "od": "1173 nebo 1177",
+      "do": "1178",
+      "umrti": "2. duben 1209",
+      "manzel": "Soběslav II."
+    },
+    {
+      "jmeno": "Hellicha z Wittelsbachu",
+      "titul": "kněžna",
+      "otec": "Ota III. Wittelsbach",
+      "narozeni": "asi 1160",
+      "snatek": "před 1176",
+      "od": "1189",
+      "do": "1191",
+      "umrti": "13. srpen po 1198",
+      "manzel": "Konrád II. Ota"
+    },
+    {
+      "jmeno": "Adléta Míšeňská",
+      "titul": "královna",
+      "otec": "Ota Míšeňský",
+      "narozeni": "1160+",
+      "snatek": "1178",
+      "od": "1198",
+      "do": "1199",
+      "umrti": "2. únor 1211",
+      "manzel": "Přemysl Otakar I."
+    },
+    {
+      "jmeno": "Konstancie Uherská",
+      "titul": "královna",
+      "otec": "Béla III.",
+      "narozeni": "1181",
+      "snatek": "1199",
+      "od": "1199",
+      "do": "1230",
+      "umrti": "6. prosinec 1240",
+      "manzel": "Přemysl Otakar I."
+    },
+    {
+      "jmeno": "Kunhuta Štaufská",
+      "titul": "královna",
+      "otec": "Filip Švábský",
+      "narozeni": "1200",
+      "snatek": "1228",
+      "od": "1230",
+      "do": "13. září 1248",
+      "umrti": "13. září 1248",
+      "manzel": "Václav I."
+    },
+    {
+      "jmeno": "Markéta Babenberská",
+      "titul": "královna",
+      "otec": "Leopold VI. Babenberský",
+      "narozeni": "1204",
+      "snatek": "únor 1252",
+      "od": "1253",
+      "do": "1261 rozvod",
+      "umrti": "29. říjen 1266",
+      "manzel": "Přemysl Otakar II."
+    },
+    {
+      "jmeno": "Kunhuta Uherská",
+      "titul": "královna",
+      "otec": "Rostislav Haličský",
+      "narozeni": "1245/6",
+      "snatek": "25. říjen 1261",
+      "od": "25. říjen 1261",
+      "do": "1278",
+      "umrti": "9. září 1285",
+      "manzel": "Přemysl Otakar II."
+    },
+    {
+      "jmeno": "Guta Habsburská",
+      "titul": "královna",
+      "otec": "Rudolf I. Habsburský",
+      "narozeni": "13. březen 1271",
+      "snatek": "24. leden 1285",
+      "od": "24. leden 1285",
+      "do": "18. červen 1297",
+      "umrti": "18. červen 1297",
+      "manzel": "Václav II."
+    },
+    {
+      "jmeno": "Eliška Rejčka",
+      "titul": "královna",
+      "otec": "Přemysl II. Velkopolský",
+      "narozeni": "1. září 1286",
+      "snatek": "1300",
+      "od": "1300",
+      "do": "1305",
+      "umrti": "18. říjen 1335",
+      "manzel": "Václav II."
+    },
+    {
+      "jmeno": "Viola Těšínská",
+      "titul": "královna",
+      "otec": "Měšek Těšínský",
+      "narozeni": "1290",
+      "snatek": "5. říjen 1305",
+      "od": "5. říjen 1305",
+      "do": "1306",
+      "umrti": "21. září 1317",
+      "manzel": "Václav III."
+    },
+    {
+      "jmeno": "Eliška Rejčka",
+      "titul": "královna",
+      "otec": "Přemysl II. Velkopolský",
+      "narozeni": "1. září 1286",
+      "snatek": "1306",
+      "od": "1306",
+      "do": "1307",
+      "umrti": "18. říjen 1335",
+      "manzel": "Rudolf Habsburský"
+    },
+    {
+      "jmeno": "Anna Přemyslovna",
+      "titul": "královna",
+      "otec": "Václav II.",
+      "narozeni": "10. říjen 1290",
+      "snatek": "1306",
+      "od": "1307",
+      "do": "1310",
+      "umrti": "3. září 1313",
+      "manzel": "Jindřich Korutanský"
+    },
+    {
+      "jmeno": "Adléta Brunšvická",
+      "titul": "královna",
+      "otec": "Jindřich I. Brunšvický",
+      "narozeni": "1300",
+      "snatek": "1313, titulární královna",
+      "od": "1313, titulární královna",
+      "do": "18. srpen 1320",
+      "umrti": "18. srpen 1320",
+      "manzel": "Jindřich Korutanský"
+    },
+    {
+      "jmeno": "Beatrix Savojská",
+      "titul": "královna",
+      "otec": "Amadeus V. Savojský",
+      "narozeni": "",
+      "snatek": "1328, titulární královna",
+      "od": "1328, titulární královna",
+      "do": "19. říjen 1331",
+      "umrti": "19. říjen 1331",
+      "manzel": "Jindřich Korutanský"
+    },
+    {
+      "jmeno": "Eliška Přemyslovna",
+      "titul": "královna",
+      "otec": "Václav II.",
+      "narozeni": "20. leden 1292",
+      "snatek": "1. září 1310",
+      "od": "1. září 1310",
+      "do": "28. září 1330",
+      "umrti": "28. září 1330",
+      "manzel": "Jan Lucemburský"
+    },
+    {
+      "jmeno": "Beatrix Bourbonská",
+      "titul": "královna",
+      "otec": "Ludvík I. Bourbonský",
+      "narozeni": "asi 1318",
+      "snatek": "1334",
+      "od": "1334",
+      "do": "26. srpen 1346",
+      "umrti": "23. prosinec 1383",
+      "manzel": "Jan Lucemburský"
+    },
+    {
+      "jmeno": "Blanka z Valois",
+      "titul": "královna",
+      "otec": "Karel z Valois",
+      "narozeni": "1316",
+      "snatek": "květen 1329",
+      "od": "26. srpen 1346",
+      "do": "1. srpen 1348",
+      "umrti": "1. srpen 1348",
+      "manzel": "Karel IV."
+    },
+    {
+      "jmeno": "Anna Falcká",
+      "titul": "královna",
+      "otec": "Rudolf II. Rýnský",
+      "narozeni": "26. září 1329",
+      "snatek": "4. březen 1349",
+      "od": "4. březen 1349",
+      "do": "2. únor 1353",
+      "umrti": "2. únor 1353",
+      "manzel": "Karel IV."
+    },
+    {
+      "jmeno": "Anna Svídnická",
+      "titul": "královna",
+      "otec": "Jindřich II. Svídnický",
+      "narozeni": "asi 1339",
+      "snatek": "27. květen 1353",
+      "od": "27. květen 1353",
+      "do": "11. červenec 1362",
+      "umrti": "11. červenec 1362",
+      "manzel": "Karel IV."
+    },
+    {
+      "jmeno": "Alžběta Pomořanská",
+      "titul": "královna",
+      "otec": "Bogislav V. Pomoranský",
+      "narozeni": "1347",
+      "snatek": "21. květen 1363",
+      "od": "21. květen 1363",
+      "do": "29. listopad 1378",
+      "umrti": "14. únor 1393",
+      "manzel": "Karel IV."
+    },
+    {
+      "jmeno": "Johanna Bavorská",
+      "titul": "královna",
+      "otec": "Albrecht I. Bavorský",
+      "narozeni": "asi 1356",
+      "snatek": "29. září 1370",
+      "od": "10. červenec 1376",
+      "do": "31. prosinec 1386",
+      "umrti": "31. prosinec 1386",
+      "manzel": "Václav IV."
+    },
+    {
+      "jmeno": "Žofie Bavorská",
+      "titul": "královna",
+      "otec": "Jan II. Wittelsbach",
+      "narozeni": "1376",
+      "snatek": "2. květen 1389",
+      "od": "2. květen 1389",
+      "do": "16. srpen 1419",
+      "umrti": "26. září 1425",
+      "manzel": "Václav IV."
+    },
+    {
+      "jmeno": "Barbora Celjská",
+      "titul": "královna",
+      "otec": "Heřman II. Celjský",
+      "narozeni": "1390 až 1395",
+      "snatek": "1408",
+      "od": "16. srpen 1419",
+      "do": "9. prosinec 1437",
+      "umrti": "11. červenec 1451",
+      "manzel": "Zikmund Lucemburský"
+    },
+    {
+      "jmeno": "Alžběta Lucemburská",
+      "titul": "královna",
+      "otec": "Zikmund Lucemburský",
+      "narozeni": "1409",
+      "snatek": "1422",
+      "od": "1438 korunovace manžela",
+      "do": "27. říjen 1439",
+      "umrti": "25. prosinec 1442",
+      "manzel": "Albrecht II. Habsburský"
+    },
+    {
+      "jmeno": "Johana z Rožmitálu",
+      "titul": "královna",
+      "otec": "Jan z Rožmitálu",
+      "narozeni": "asi 1430",
+      "snatek": "1450",
+      "od": "7. květen 1457 zvolení manžela králem",
+      "do": "22. březen 1471",
+      "umrti": "12. listopad 1475",
+      "manzel": "Jiří z Poděbrad"
+    },
+    {
+      "jmeno": "Beatrix Neapolská",
+      "titul": "královna",
+      "otec": "Ferdinand I. Neapolský",
+      "narozeni": "1457",
+      "snatek": "22. prosince 1476",
+      "od": "22. prosince 1476",
+      "do": "6. dubna 1490",
+      "umrti": "23. září 1508",
+      "manzel": "Matyáš Korvín"
+    },
+    {
+      "jmeno": "Barbora Braniborská",
+      "titul": "královna",
+      "otec": "Albrecht III. Achilles",
+      "narozeni": "30. květen 1464",
+      "snatek": "20. srpen 1476",
+      "od": "20. srpen 1476",
+      "do": "4. září 1515 (respektive královnou do r. 1500)",
+      "umrti": "4. září 1515 (respektive královnou do r. 1500)",
+      "manzel": "Vladislav Jagellonský"
+    },
+    {
+      "jmeno": "Beatrix Neapolská",
+      "titul": "královna",
+      "otec": "Ferdinand I. Neapolský",
+      "narozeni": "1457",
+      "snatek": "1491",
+      "od": "1500",
+      "do": "23. září 1508",
+      "umrti": "23. září 1508",
+      "manzel": "Vladislav Jagellonský"
+    },
+    {
+      "jmeno": "Anna z Foix a Candale",
+      "titul": "královna",
+      "otec": "Gaston II. z Foix-Candale",
+      "narozeni": "1484",
+      "snatek": "6. říjen 1502",
+      "od": "6. říjen 1502",
+      "do": "26. červenec 1506",
+      "umrti": "26. červenec 1506",
+      "manzel": "Vladislav Jagellonský"
+    },
+    {
+      "jmeno": "Marie Habsburská",
+      "titul": "královna",
+      "otec": "Filip I. Sličný",
+      "narozeni": "18. září 1505",
+      "snatek": "13. leden 1522",
+      "od": "13. leden 1522",
+      "do": "29. srpen 1526",
+      "umrti": "18. říjen 1558",
+      "manzel": "Ludvík Jagellonský"
+    },
+    {
+      "jmeno": "Anna Jagellonská",
+      "titul": "královna",
+      "otec": "Vladislav Jagellonský",
+      "narozeni": "23. červenec 1503",
+      "snatek": "25. květen 1521",
+      "od": "1526",
+      "do": "27. leden 1547",
+      "umrti": "27. leden 1547",
+      "manzel": "Ferdinand I. Habsburský"
+    },
+    {
+      "jmeno": "Marie Španělská",
+      "titul": "královna",
+      "otec": "Karel V.",
+      "narozeni": "21. červen 1528",
+      "snatek": "13. září 1548",
+      "od": "25. červenec 1564",
+      "do": "12. říjen 1576",
+      "umrti": "26. únor 1603",
+      "manzel": "Maxmilián II. Habsburský"
+    },
+    {
+      "jmeno": "Anna Tyrolská",
+      "titul": "královna",
+      "otec": "Ferdinand II. Tyrolský",
+      "narozeni": "4. říjen 1585",
+      "snatek": "4. prosinec 1611",
+      "od": "4. prosinec 1611",
+      "do": "14. prosinec 1618",
+      "umrti": "14. prosinec 1618",
+      "manzel": "Matyáš Habsburský"
+    },
+    {
+      "jmeno": "Alžběta Stuartovna",
+      "titul": "královna",
+      "otec": "Jakub I. Stuart",
+      "narozeni": "19. srpen 1596",
+      "snatek": "14. únor 1613",
+      "od": "26. srpen 1619 zvolení manžela králem",
+      "do": "9. listopad 1620 útěk z Čech",
+      "umrti": "13. únor 1662",
+      "manzel": "Fridrich Falcký"
+    },
+    {
+      "jmeno": "Eleonora Gonzagová",
+      "titul": "královna",
+      "otec": "Vincenzo I. Gonzaga",
+      "narozeni": "23. září (únor?) 1598",
+      "snatek": "2. únor 1622",
+      "od": "2. únor 1622",
+      "do": "15. únor 1637",
+      "umrti": "27. červen 1655",
+      "manzel": "Ferdinand II."
+    },
+    {
+      "jmeno": "Marie Anna Španělská",
+      "titul": "královna",
+      "otec": "Filip III. Španělský",
+      "narozeni": "18. srpen 1606",
+      "snatek": "20. únor 1631",
+      "od": "20. únor 1631",
+      "do": "13. květen 1646",
+      "umrti": "13. květen 1646",
+      "manzel": "Ferdinand III. Habsburský"
+    },
+    {
+      "jmeno": "Marie Leopoldina Tyrolská",
+      "titul": "královna",
+      "otec": "Leopold V. Tyrolský",
+      "narozeni": "6. duben 1632",
+      "snatek": "2. červenec 1648",
+      "od": "2. červenec 1648",
+      "do": "7. srpen 1649",
+      "umrti": "7. srpen 1649",
+      "manzel": "Ferdinand III. Habsburský"
+    },
+    {
+      "jmeno": "Eleonora Magdalena Gonzagová",
+      "titul": "královna",
+      "otec": "Karel II. Gonzaga",
+      "narozeni": "18. listopad 1630",
+      "snatek": "30. duben 1651",
+      "od": "30. duben 1651",
+      "do": "2. duben 1657",
+      "umrti": "6. prosinec 1686",
+      "manzel": "Ferdinand III. Habsburský"
+    },
+    {
+      "jmeno": "Markéta Tereza Habsburská",
+      "titul": "královna",
+      "otec": "Filip IV. Španělský",
+      "narozeni": "12. červenec 1651",
+      "snatek": "12. prosinec 1666",
+      "od": "12. prosinec 1666",
+      "do": "12. březen 1673",
+      "umrti": "12. březen 1673",
+      "manzel": "Leopold I."
+    },
+    {
+      "jmeno": "Klaudie Felicitas Tyrolská",
+      "titul": "královna",
+      "otec": "Ferdinand Karel Tyrolský",
+      "narozeni": "30. květen 1653",
+      "snatek": "15. říjen 1673",
+      "od": "15. říjen 1673",
+      "do": "8. duben 1676",
+      "umrti": "8. duben 1676",
+      "manzel": "Leopold I."
+    },
+    {
+      "jmeno": "Eleonora Magdalena Falcko-Neuburská",
+      "titul": "královna",
+      "otec": "Filip Vilém Falcký",
+      "narozeni": "6. leden 1655",
+      "snatek": "14. prosinec 1676",
+      "od": "14. prosinec 1676",
+      "do": "5. květen 1705",
+      "umrti": "19. leden 1720",
+      "manzel": "Leopold I."
+    },
+    {
+      "jmeno": "Amálie Vilemína Brunšvická",
+      "titul": "královna",
+      "otec": "Jan Brunšvický",
+      "narozeni": "21. duben 1673",
+      "snatek": "24. únor 1699",
+      "od": "5. květen 1705",
+      "do": "17. duben 1711",
+      "umrti": "10. duben 1742",
+      "manzel": "Josef I."
+    },
+    {
+      "jmeno": "Alžběta Kristýna Brunšvická",
+      "titul": "královna",
+      "otec": "Ludvík Rudolf Brunšvicko-Wolfenbüttelský",
+      "narozeni": "28. srpen 1691",
+      "snatek": "1. srpen 1708",
+      "od": "17. duben 1711",
+      "do": "20. říjen 1740",
+      "umrti": "21. prosinec 1750",
+      "manzel": "Karel VI."
+    },
+    {
+      "jmeno": "Marie Amálie Habsburská",
+      "titul": "královna",
+      "otec": "Josef I.",
+      "narozeni": "22. říjen 1701",
+      "snatek": "5. říjen 1722",
+      "od": "9. prosinec 1741 korunovace",
+      "do": "1745",
+      "umrti": "11. prosinec 1756",
+      "manzel": "Karel VII. Bavorský"
+    },
+    {
+      "jmeno": "Marie Ludovika Španělská",
+      "titul": "královna",
+      "otec": "Karel III. Španělský",
+      "narozeni": "24. listopad 1745",
+      "snatek": "16. únor 1764",
+      "od": "20. únor 1790",
+      "do": "1. březen 1792",
+      "umrti": "15. květen 1792",
+      "manzel": "Leopold II."
+    },
+    {
+      "jmeno": "Marie Tereza Neapolsko-Sicilská",
+      "titul": "královna",
+      "otec": "Ferdinand I. Neapolsko-Sicilský",
+      "narozeni": "6. červen 1772",
+      "snatek": "15. srpen 1790",
+      "od": "1. březen 1792",
+      "do": "13. duben 1807",
+      "umrti": "13. duben 1807",
+      "manzel": "František I."
+    },
+    {
+      "jmeno": "Marie Ludovika Beatrix z Modeny",
+      "titul": "královna",
+      "otec": "Ferdinand Karel Habsbursko-Lotrinský",
+      "narozeni": "14. prosinec 1787",
+      "snatek": "6. leden 1808",
+      "od": "6. leden 1808",
+      "do": "7. duben 1816",
+      "umrti": "7. duben 1816",
+      "manzel": "František I."
+    },
+    {
+      "jmeno": "Karolína Augusta Bavorská",
+      "titul": "královna",
+      "otec": "Maxmilián I. Josef Bavorský",
+      "narozeni": "8. únor 1792",
+      "snatek": "29. říjen 1816",
+      "od": "29. říjen 1816",
+      "do": "2. březen 1835",
+      "umrti": "9. únor 1873",
+      "manzel": "František I."
+    },
+    {
+      "jmeno": "Marie Anna Savojská",
+      "titul": "královna",
+      "otec": "Viktor Emanuel I.",
+      "narozeni": "19. září 1803",
+      "snatek": "12. únor? 1831",
+      "od": "2. březen 1835",
+      "do": "2. prosinec 1848 manželova abdikace",
+      "umrti": "4. květen 1884",
+      "manzel": "Ferdinand I. Dobrotivý"
+    },
+    {
+      "jmeno": "Alžběta Bavorská",
+      "titul": "královna",
+      "otec": "Max Josef Bavorský",
+      "narozeni": "24. prosinec 1837",
+      "snatek": "24. duben 1854",
+      "od": "24. duben 1854",
+      "do": "10. září 1898",
+      "umrti": "10. září 1898",
+      "manzel": "František Josef I."
+    },
+    {
+      "jmeno": "Zita Bourbonsko-Parmská",
+      "titul": "královna",
+      "otec": "Robert I. z Parmy",
+      "narozeni": "9. květen 1892",
+      "snatek": "13. červen 1911",
+      "od": "21. listopad 1916",
+      "do": "28. říjen 1918",
+      "umrti": "14. březen 1989",
+      "manzel": "Karel I."
+    }
+  ],
+  "meta": {
+    "title": "České kněžny a královny - Free Download",
+    "description": "Seznam manželek českých knížat a králů od svaté Ludmily po poslední habsburské královny s otcem, daty narození, sňatku, vlády a úmrtí a jménem manžela. Contains 69 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České kněžny a královny | ListBase",
+    "seo_description": "Download České kněžny a královny — 69 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 69 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_českých_kněžen_a_královen"
+    ]
+  }
+}

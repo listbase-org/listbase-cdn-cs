@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-07T02:13:38.639Z",
-  "total_datasets": 625,
-  "total_records": 432508,
+  "generated": "2026-12-07T02:13:47.167Z",
+  "total_datasets": 626,
+  "total_records": 432577,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -8992,6 +8992,36 @@
         "xlsx": {
           "name": "cs-bitvy-ceskych-dejin_CS.xlsx",
           "size": 32898
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-knezny-a-kralovny",
+      "name": "České kněžny a královny",
+      "category": "history",
+      "record_count": 69,
+      "columns": [
+        "jmeno",
+        "titul",
+        "otec",
+        "narozeni",
+        "snatek",
+        "od",
+        "do",
+        "umrti",
+        "manzel"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_českých_kněžen_a_královen",
+      "updated": "2026-12",
+      "size": 23267,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-knezny-a-kralovny_CS.csv",
+          "size": 10650
+        },
+        "xlsx": {
+          "name": "cs-ceske-knezny-a-kralovny_CS.xlsx",
+          "size": 12497
         }
       }
     },
