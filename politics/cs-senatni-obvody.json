@@ -1,0 +1,790 @@
+{
+  "id": "cs-senatni-obvody",
+  "name": "Senátní obvody v Česku",
+  "title": "Senátní obvody v Česku",
+  "description": "Seznam všech 81 senátních obvodů Česka s počtem obyvatel (2024), krajem, současným senátorem, jeho volební stranou a volebním obdobím.",
+  "category": "politics",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_senátních_obvodů_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_senátních_obvodů_v_Česku",
+  "updated": "2026-12",
+  "record_count": 81,
+  "columns": [
+    {
+      "key": "cislo_obvodu",
+      "label": "Cislo Obvodu",
+      "type": "number"
+    },
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "pocet_obyvatel",
+      "label": "Pocet Obyvatel",
+      "type": "number"
+    },
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "senator",
+      "label": "Senator",
+      "type": "string"
+    },
+    {
+      "key": "volebni_strana",
+      "label": "Volebni Strana",
+      "type": "string"
+    },
+    {
+      "key": "volebni_obdobi",
+      "label": "Volebni Obdobi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "cislo_obvodu": 1,
+      "nazev": "Karlovy Vary",
+      "pocet_obyvatel": 111245,
+      "kraj": "Karlovarský",
+      "senator": "Věra Procházková",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 2,
+      "nazev": "Sokolov",
+      "pocet_obyvatel": 107998,
+      "kraj": "Karlovarský",
+      "senator": "Jana Mračková Vildumetzová",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 3,
+      "nazev": "Cheb",
+      "pocet_obyvatel": 134019,
+      "kraj": "Karlovarský, Plzeňský",
+      "senator": "Miroslav Plevný",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 4,
+      "nazev": "Most",
+      "pocet_obyvatel": 107952,
+      "kraj": "Ústecký",
+      "senator": "Jan Paparega",
+      "volebni_strana": "ProMost",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 5,
+      "nazev": "Chomutov",
+      "pocet_obyvatel": 123947,
+      "kraj": "Ústecký",
+      "senator": "Přemysl Rabas",
+      "volebni_strana": "SEN 21",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 6,
+      "nazev": "Louny",
+      "pocet_obyvatel": 148638,
+      "kraj": "Ústecký, Středočeský",
+      "senator": "Ivo Trešl",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 7,
+      "nazev": "Plzeň-město",
+      "pocet_obyvatel": 135939,
+      "kraj": "Plzeňský",
+      "senator": "Daniela Kovářová",
+      "volebni_strana": "nezávislá kandidátka",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 8,
+      "nazev": "Rokycany",
+      "pocet_obyvatel": 151186,
+      "kraj": "Plzeňský, Středočeský",
+      "senator": "Miroslav Kroc",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 9,
+      "nazev": "Plzeň-město",
+      "pocet_obyvatel": 122400,
+      "kraj": "Plzeňský",
+      "senator": "Karel Řehka",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 10,
+      "nazev": "Český Krumlov",
+      "pocet_obyvatel": 153466,
+      "kraj": "Jihočeský",
+      "senator": "Tomáš Jirsa",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 11,
+      "nazev": "Domažlice",
+      "pocet_obyvatel": 125674,
+      "kraj": "Plzeňský",
+      "senator": "Jan Látka",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 12,
+      "nazev": "Strakonice",
+      "pocet_obyvatel": 141994,
+      "kraj": "Jihočeský",
+      "senator": "Tomáš Fiala",
+      "volebni_strana": "NČ",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 13,
+      "nazev": "Tábor",
+      "pocet_obyvatel": 141560,
+      "kraj": "Jihočeský, Středočeský",
+      "senator": "Marek Slabý",
+      "volebni_strana": "KDU-ČSL, ODS, T2020, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 14,
+      "nazev": "České Budějovice",
+      "pocet_obyvatel": 148302,
+      "kraj": "Jihočeský",
+      "senator": "Zbyněk Sýkora",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 15,
+      "nazev": "Pelhřimov",
+      "pocet_obyvatel": 137273,
+      "kraj": "Vysočina, Jihočeský",
+      "senator": "Ladislav Med",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, TOP 09, STO",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 16,
+      "nazev": "Beroun",
+      "pocet_obyvatel": 174588,
+      "kraj": "Středočeský",
+      "senator": "Jiří Oberfalzer",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 17,
+      "nazev": "Praha 12",
+      "pocet_obyvatel": 133702,
+      "kraj": "Praha",
+      "senator": "Pavel Fischer",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, TOP 09",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 18,
+      "nazev": "Příbram",
+      "pocet_obyvatel": 156251,
+      "kraj": "Středočeský",
+      "senator": "Petr Štěpánek",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 19,
+      "nazev": "Praha 11",
+      "pocet_obyvatel": 140580,
+      "kraj": "Praha",
+      "senator": "Hana Kordová Marvanová",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 20,
+      "nazev": "Praha 4",
+      "pocet_obyvatel": 125724,
+      "kraj": "Praha",
+      "senator": "Jiří Drahoš",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, Piráti, TOP 09",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 21,
+      "nazev": "Praha 5",
+      "pocet_obyvatel": 165275,
+      "kraj": "Praha",
+      "senator": "Václav Láska",
+      "volebni_strana": "SEN 21",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 22,
+      "nazev": "Praha 10",
+      "pocet_obyvatel": 120317,
+      "kraj": "Praha",
+      "senator": "Jan Pirk",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 23,
+      "nazev": "Praha 8",
+      "pocet_obyvatel": 158612,
+      "kraj": "Praha",
+      "senator": "Vladimíra Ludková",
+      "volebni_strana": "KDU-ČSL, ODS, Patrioti ČR",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 24,
+      "nazev": "Praha 9",
+      "pocet_obyvatel": 166326,
+      "kraj": "Praha",
+      "senator": "David Smoljak",
+      "volebni_strana": "KDU-ČSL, Zelení, STAN, Piráti, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 25,
+      "nazev": "Praha 6",
+      "pocet_obyvatel": 120346,
+      "kraj": "Praha",
+      "senator": "Jiří Růžička",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 26,
+      "nazev": "Praha 2",
+      "pocet_obyvatel": 128917,
+      "kraj": "Praha",
+      "senator": "Miroslav Bárta",
+      "volebni_strana": "TOP 09, STAN",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 27,
+      "nazev": "Praha 1",
+      "pocet_obyvatel": 124933,
+      "kraj": "Praha",
+      "senator": "Jiří Padevět",
+      "volebni_strana": "ODS, STAN, Piráti, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 28,
+      "nazev": "Mělník",
+      "pocet_obyvatel": 171479,
+      "kraj": "Středočeský",
+      "senator": "Jarmila Smotlachová",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 29,
+      "nazev": "Litoměřice",
+      "pocet_obyvatel": 151125,
+      "kraj": "Ústecký, Středočeský",
+      "senator": "Ondřej Štěrba",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 30,
+      "nazev": "Kladno",
+      "pocet_obyvatel": 159528,
+      "kraj": "Středočeský",
+      "senator": "Petr Paták",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 31,
+      "nazev": "Ústí nad Labem",
+      "pocet_obyvatel": 121046,
+      "kraj": "Ústecký",
+      "senator": "Martin Krsek",
+      "volebni_strana": "SEN 21",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 32,
+      "nazev": "Teplice",
+      "pocet_obyvatel": 127918,
+      "kraj": "Ústecký",
+      "senator": "Jan Schiller",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 33,
+      "nazev": "Děčín",
+      "pocet_obyvatel": 126534,
+      "kraj": "Ústecký",
+      "senator": "Zbyněk Linhart",
+      "volebni_strana": "STAN, SLK",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 34,
+      "nazev": "Liberec",
+      "pocet_obyvatel": 153875,
+      "kraj": "Liberecký",
+      "senator": "Michael Canov",
+      "volebni_strana": "SLK",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 35,
+      "nazev": "Jablonec nad Nisou",
+      "pocet_obyvatel": 143694,
+      "kraj": "Liberecký",
+      "senator": "Lena Mlejnková",
+      "volebni_strana": "SLK",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 36,
+      "nazev": "Česká Lípa",
+      "pocet_obyvatel": 149309,
+      "kraj": "Liberecký, Středočeský",
+      "senator": "Martin Půta",
+      "volebni_strana": "SLK",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 37,
+      "nazev": "Jičín",
+      "pocet_obyvatel": 154022,
+      "kraj": "Královéhradecký, Středočeský",
+      "senator": "Tomáš Czernin",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 38,
+      "nazev": "Mladá Boleslav",
+      "pocet_obyvatel": 159195,
+      "kraj": "Středočeský, Liberecký",
+      "senator": "Ondřej Lochman",
+      "volebni_strana": "STAN, SLK",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 39,
+      "nazev": "Trutnov",
+      "pocet_obyvatel": 122446,
+      "kraj": "Královéhradecký",
+      "senator": "Jan Sobotka",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 40,
+      "nazev": "Kutná Hora",
+      "pocet_obyvatel": 145911,
+      "kraj": "Středočeský, Vysočina",
+      "senator": "Bohuslav Procházka",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 41,
+      "nazev": "Benešov",
+      "pocet_obyvatel": 175418,
+      "kraj": "Středočeský",
+      "senator": "Zdeněk Hraba",
+      "volebni_strana": "KONS, ODS, Monarchiste.cz, Svobodní",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 42,
+      "nazev": "Kolín",
+      "pocet_obyvatel": 164908,
+      "kraj": "Středočeský",
+      "senator": "Michael Kašpar",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 43,
+      "nazev": "Pardubice",
+      "pocet_obyvatel": 145567,
+      "kraj": "Pardubický, Královéhradecký",
+      "senator": "Miluše Horská",
+      "volebni_strana": "KDU-ČSL, NK",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 44,
+      "nazev": "Chrudim",
+      "pocet_obyvatel": 144571,
+      "kraj": "Pardubický, Vysočina",
+      "senator": "Jan Tecl",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, TOP 09, STO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 45,
+      "nazev": "Hradec Králové",
+      "pocet_obyvatel": 137541,
+      "kraj": "Královéhradecký",
+      "senator": "Zuzana Ceralová Petrofová",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 46,
+      "nazev": "Ústí nad Orlicí",
+      "pocet_obyvatel": 128120,
+      "kraj": "Pardubický",
+      "senator": "Petr Fiala",
+      "volebni_strana": "KDU-ČSL, SproK",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 47,
+      "nazev": "Náchod",
+      "pocet_obyvatel": 125814,
+      "kraj": "Královéhradecký",
+      "senator": "Martin Červíček",
+      "volebni_strana": "ODS",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 48,
+      "nazev": "Rychnov nad Kněžnou",
+      "pocet_obyvatel": 137615,
+      "kraj": "Královéhradecký, Pardubický",
+      "senator": "Jan Grulich",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, Piráti, TOP 09, LES",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 49,
+      "nazev": "Blansko",
+      "pocet_obyvatel": 140421,
+      "kraj": "Jihomoravský",
+      "senator": "Jaromíra Vítková",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 50,
+      "nazev": "Svitavy",
+      "pocet_obyvatel": 123785,
+      "kraj": "Pardubický",
+      "senator": "David Šimek",
+      "volebni_strana": "KDU-ČSL, NK",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 51,
+      "nazev": "Žďár nad Sázavou",
+      "pocet_obyvatel": 119296,
+      "kraj": "Vysočina",
+      "senator": "Josef Klement",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 52,
+      "nazev": "Jihlava",
+      "pocet_obyvatel": 132660,
+      "kraj": "Vysočina, Jihočeský",
+      "senator": "Miloš Vystrčil",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 53,
+      "nazev": "Třebíč",
+      "pocet_obyvatel": 110503,
+      "kraj": "Vysočina",
+      "senator": "Hana Žáková",
+      "volebni_strana": "STAN",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 54,
+      "nazev": "Znojmo",
+      "pocet_obyvatel": 118377,
+      "kraj": "Jihomoravský",
+      "senator": "Tomáš Třetina",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, Piráti, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 55,
+      "nazev": "Brno-město",
+      "pocet_obyvatel": 152706,
+      "kraj": "Jihomoravský",
+      "senator": "Tomáš Töpfer",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 56,
+      "nazev": "Břeclav",
+      "pocet_obyvatel": 131631,
+      "kraj": "Jihomoravský",
+      "senator": "Róbert Šlachta",
+      "volebni_strana": "PŘÍSAHA",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 57,
+      "nazev": "Vyškov",
+      "pocet_obyvatel": 151638,
+      "kraj": "Jihomoravský",
+      "senator": "Jan Grolich",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 58,
+      "nazev": "Brno-město",
+      "pocet_obyvatel": 104167,
+      "kraj": "Jihomoravský",
+      "senator": "Jiří Dušek",
+      "volebni_strana": "ČSSD, ODS, Vas, Fakt Brno",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 59,
+      "nazev": "Brno-město",
+      "pocet_obyvatel": 120932,
+      "kraj": "Jihomoravský",
+      "senator": "Břetislav Rychlík",
+      "volebni_strana": "Zelení, ODS, Piráti, TOP 09",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 60,
+      "nazev": "Brno-město",
+      "pocet_obyvatel": 120097,
+      "kraj": "Jihomoravský",
+      "senator": "Zdeněk Papoušek",
+      "volebni_strana": "KDU-ČSL, ODS, Piráti, TOP 09, Fakt Brno",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 61,
+      "nazev": "Olomouc",
+      "pocet_obyvatel": 141671,
+      "kraj": "Olomoucký",
+      "senator": "Lumír Kantor",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 62,
+      "nazev": "Prostějov",
+      "pocet_obyvatel": 126998,
+      "kraj": "Olomoucký",
+      "senator": "František Jura",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 63,
+      "nazev": "Přerov",
+      "pocet_obyvatel": 129244,
+      "kraj": "Olomoucký, Moravskoslezský",
+      "senator": "Jakub Navařík",
+      "volebni_strana": "KDU-ČSL, ODS? STAN, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 64,
+      "nazev": "Bruntál",
+      "pocet_obyvatel": 105333,
+      "kraj": "Moravskoslezský",
+      "senator": "Ladislav Václavec",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 65,
+      "nazev": "Šumperk",
+      "pocet_obyvatel": 115928,
+      "kraj": "Olomoucký",
+      "senator": "Stanislav Balík",
+      "volebni_strana": "nezávislý kandidát",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 66,
+      "nazev": "Litovel",
+      "pocet_obyvatel": 138031,
+      "kraj": "Olomoucký",
+      "senator": "Marek Ošťádal",
+      "volebni_strana": "24/7",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 67,
+      "nazev": "Nový Jičín",
+      "pocet_obyvatel": 141526,
+      "kraj": "Moravskoslezský",
+      "senator": "Ivana Váňová",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 68,
+      "nazev": "Opava",
+      "pocet_obyvatel": 127799,
+      "kraj": "Moravskoslezský",
+      "senator": "Tomáš Navrátil",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 69,
+      "nazev": "Frýdek-Místek",
+      "pocet_obyvatel": 127329,
+      "kraj": "Moravskoslezský",
+      "senator": "Petr Korč",
+      "volebni_strana": "NMFM",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 70,
+      "nazev": "Ostrava-město",
+      "pocet_obyvatel": 121523,
+      "kraj": "Moravskoslezský",
+      "senator": "Zdeněk Nytra",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 71,
+      "nazev": "Ostrava-město",
+      "pocet_obyvatel": 101063,
+      "kraj": "Moravskoslezský",
+      "senator": "Martin Bednář",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 72,
+      "nazev": "Ostrava-město",
+      "pocet_obyvatel": 108527,
+      "kraj": "Moravskoslezský",
+      "senator": "Ondřej Šimetka",
+      "volebni_strana": "KDU-ČSL, ODS, STAN, Piráti, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 73,
+      "nazev": "Frýdek-Místek",
+      "pocet_obyvatel": 114538,
+      "kraj": "Moravskoslezský",
+      "senator": "Zdeněk Matušek",
+      "volebni_strana": "ČSSD, ANO",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 74,
+      "nazev": "Karviná",
+      "pocet_obyvatel": 110718,
+      "kraj": "Moravskoslezský",
+      "senator": "Petr Vícha",
+      "volebni_strana": "SOCDEM, ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 75,
+      "nazev": "Karviná",
+      "pocet_obyvatel": 102845,
+      "kraj": "Moravskoslezský",
+      "senator": "Petr Kazík",
+      "volebni_strana": "OK",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 76,
+      "nazev": "Kroměříž",
+      "pocet_obyvatel": 113637,
+      "kraj": "Zlínský, Jihomoravský",
+      "senator": "Jana Zwyrtek Hamplová",
+      "volebni_strana": "NEZ",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 77,
+      "nazev": "Vsetín",
+      "pocet_obyvatel": 129780,
+      "kraj": "Zlínský",
+      "senator": "Jiří Čunek",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 78,
+      "nazev": "Zlín",
+      "pocet_obyvatel": 132595,
+      "kraj": "Zlínský",
+      "senator": "Tomáš Goláň",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2026–2032"
+    },
+    {
+      "cislo_obvodu": 79,
+      "nazev": "Hodonín",
+      "pocet_obyvatel": 126062,
+      "kraj": "Jihomoravský",
+      "senator": "Eva Rajchmanová",
+      "volebni_strana": "KDU-ČSL, ODS, TOP 09",
+      "volebni_obdobi": "2022–2028"
+    },
+    {
+      "cislo_obvodu": 80,
+      "nazev": "Zlín",
+      "pocet_obyvatel": 118963,
+      "kraj": "Zlínský",
+      "senator": "Oldřich Hájek",
+      "volebni_strana": "ANO",
+      "volebni_obdobi": "2024–2030"
+    },
+    {
+      "cislo_obvodu": 81,
+      "nazev": "Uherské Hradiště",
+      "pocet_obyvatel": 120548,
+      "kraj": "Zlínský, Jihomoravský",
+      "senator": "Josef Bazala",
+      "volebni_strana": "KDU-ČSL",
+      "volebni_obdobi": "2026–2032"
+    }
+  ],
+  "meta": {
+    "title": "Senátní obvody v Česku - Free Download",
+    "description": "Seznam všech 81 senátních obvodů Česka s počtem obyvatel (2024), krajem, současným senátorem, jeho volební stranou a volebním obdobím. Contains 81 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Senátní obvody v Česku | ListBase",
+    "seo_description": "Download Senátní obvody v Česku — 81 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 81 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_senátních_obvodů_v_Česku"
+    ]
+  }
+}

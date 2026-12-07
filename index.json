@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-07T02:13:47.167Z",
-  "total_datasets": 626,
-  "total_records": 432577,
+  "generated": "2026-12-07T02:13:55.492Z",
+  "total_datasets": 627,
+  "total_records": 432658,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -10561,6 +10561,34 @@
         "xlsx": {
           "name": "cs-registrovane-politicke-strany_CS.xlsx",
           "size": 20301
+        }
+      }
+    },
+    {
+      "id": "cs-senatni-obvody",
+      "name": "Senátní obvody v Česku",
+      "category": "politics",
+      "record_count": 81,
+      "columns": [
+        "cislo_obvodu",
+        "nazev",
+        "pocet_obyvatel",
+        "kraj",
+        "senator",
+        "volebni_strana",
+        "volebni_obdobi"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_senátních_obvodů_v_Česku",
+      "updated": "2026-12",
+      "size": 21930,
+      "files": {
+        "csv": {
+          "name": "cs-senatni-obvody_CS.csv",
+          "size": 7570
+        },
+        "xlsx": {
+          "name": "cs-senatni-obvody_CS.xlsx",
+          "size": 11553
         }
       }
     },
