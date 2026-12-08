@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-08T02:08:12.638Z",
-  "total_datasets": 628,
-  "total_records": 432938,
+  "generated": "2026-12-08T02:08:22.556Z",
+  "total_datasets": 629,
+  "total_records": 433122,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15774,6 +15774,39 @@
         "xlsx": {
           "name": "cs-narodnostni-slozeni-scitani_CS.xlsx",
           "size": 9653
+        }
+      }
+    },
+    {
+      "id": "cs-nejcastejsi-jmena-novorozencu-podle-roku",
+      "name": "Deset nejčastějších jmen novorozenců v Česku podle let (1925–2016)",
+      "category": "society",
+      "record_count": 184,
+      "columns": [
+        "rok",
+        "pohlavi",
+        "misto_1",
+        "misto_2",
+        "misto_3",
+        "misto_4",
+        "misto_5",
+        "misto_6",
+        "misto_7",
+        "misto_8",
+        "misto_9",
+        "misto_10"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_nejčastějších_jmen_mezi_novorozenci_v_Česku",
+      "updated": "2026-12",
+      "size": 63192,
+      "files": {
+        "csv": {
+          "name": "cs-nejcastejsi-jmena-novorozencu-podle-roku_CS.csv",
+          "size": 19580
+        },
+        "xlsx": {
+          "name": "cs-nejcastejsi-jmena-novorozencu-podle-roku_CS.xlsx",
+          "size": 15846
         }
       }
     },
