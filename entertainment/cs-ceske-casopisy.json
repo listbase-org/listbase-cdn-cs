@@ -1,0 +1,2011 @@
+{
+  "id": "cs-ceske-casopisy",
+  "name": "České časopisy",
+  "title": "České časopisy",
+  "description": "Seznam českých časopisů s vydavatelem, rokem založení, periodicitou vydávání a poznámkami o historii titulu.",
+  "category": "entertainment",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_českých_časopisů",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_českých_časopisů",
+  "updated": "2026-12",
+  "record_count": 280,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "vydavatel",
+      "label": "Vydavatel",
+      "type": "string"
+    },
+    {
+      "key": "rok_zalozeni",
+      "label": "Rok Zalozeni",
+      "type": "number"
+    },
+    {
+      "key": "periodicita",
+      "label": "Periodicita",
+      "type": "string"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "100+1 zahraniční zajímavost",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 1964,
+      "periodicita": "čtrnáctideník",
+      "poznamka": "nevycházel od léta 2010 do listopadu 2011"
+    },
+    {
+      "nazev": "21. století",
+      "vydavatel": "RF Hobby, s. r. o.",
+      "rok_zalozeni": 2003,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "A2",
+      "vydavatel": "A2, o.p.s.",
+      "rok_zalozeni": 2005,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "do roku 2008 vycházel jako týdeník"
+    },
+    {
+      "nazev": "Aargh!",
+      "vydavatel": "Analphabet Books",
+      "rok_zalozeni": 2000,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "ABC",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 1957,
+      "periodicita": "čtrnáctideník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Acta Entomologica Musei Nationalis Pragae",
+      "vydavatel": "Národní muzeum",
+      "rok_zalozeni": 1967,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Acta onomastica",
+      "vydavatel": "Ústav pro jazyk český AV ČR",
+      "rok_zalozeni": 1995,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Acta Universitatis Carolinae. Theologica",
+      "vydavatel": "Katolická teologická fakulta Univerzity Karlovy",
+      "rok_zalozeni": 2011,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Acta Veterinaria Brno",
+      "vydavatel": "Veterinární a farmaceutická univerzita Brno",
+      "rok_zalozeni": 1969,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ad notam",
+      "vydavatel": "Notářská komora České republiky",
+      "rok_zalozeni": 1994,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "AeroHobby",
+      "vydavatel": "Aeromedia, a.s.",
+      "rok_zalozeni": 2003,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Agrospoj",
+      "vydavatel": "Agrospoj, s.r.o.",
+      "rok_zalozeni": 1990,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Aktuality-Setkání",
+      "vydavatel": "Diecéze českobudějovická",
+      "rok_zalozeni": 1990,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Analogon",
+      "vydavatel": "Sdružení Analogonu",
+      "rok_zalozeni": 1990,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Applications of Mathematics",
+      "vydavatel": "Matematický ústav AV ČR",
+      "rok_zalozeni": 1956,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Archeologické rozhledy",
+      "vydavatel": "Archeologický ústav AV ČR, Praha",
+      "rok_zalozeni": 1949,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Archiv orientální",
+      "vydavatel": "Orientální ústav AV ČR",
+      "rok_zalozeni": 1929,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Archivní časopis",
+      "vydavatel": "Archivní správa MV ČR",
+      "rok_zalozeni": 1951,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Astropis",
+      "vydavatel": "Společnost Astropis",
+      "rok_zalozeni": 1995,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "ATM",
+      "vydavatel": "Aeromedia, a.s.",
+      "rok_zalozeni": 2001,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Auspicia",
+      "vydavatel": "Vysoká škola evropských a regionálních studií",
+      "rok_zalozeni": 2004,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Automa",
+      "vydavatel": "Automa-časopis pro automatizační techniku, s.r.o.",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Babylon",
+      "vydavatel": "Studentský spolek BABYLON",
+      "rok_zalozeni": 1993,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Bezděz",
+      "vydavatel": "Okresní archiv, Vlastivědné muzeum a galerie v České Lípě a Vlastivědný spolek Českolipska",
+      "rok_zalozeni": 1930,
+      "periodicita": "jednou ročně",
+      "poznamka": "nevycházel mezi lety 1938–1945, 1948–1989"
+    },
+    {
+      "nazev": "Biomedical Papers",
+      "vydavatel": "Univerzita Palackého v Olomouci",
+      "rok_zalozeni": 2001,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Blesk HOBBY",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 2005,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Blesk magazín",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 1992,
+      "periodicita": "týdeník",
+      "poznamka": "příloha deníku Blesk"
+    },
+    {
+      "nazev": "Blesk pro ženy",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 2003,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Blesk zdraví",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 2007,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Bobří stopa",
+      "vydavatel": "Sdružení přátel Jaroslava Foglara",
+      "rok_zalozeni": 1993,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Brána",
+      "vydavatel": "Církev bratrská",
+      "rok_zalozeni": 1925,
+      "periodicita": "měsíčník",
+      "poznamka": "Českobratrská rodina (1925–1951), Bratrská rodina (1969–2001), CB 2000 (2001–2005)"
+    },
+    {
+      "nazev": "Bulletin of Geoscience",
+      "vydavatel": "Český geologický ústav",
+      "rok_zalozeni": 1925,
+      "periodicita": "čtvrtletník",
+      "poznamka": "český název Věstník Českého geologického ústavu"
+    },
+    {
+      "nazev": "Cinepur",
+      "vydavatel": "Sdružení přátel Cinepuru",
+      "rok_zalozeni": 1991,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "dřívější název Cinemapur (do roku 1997)"
+    },
+    {
+      "nazev": "Cornova",
+      "vydavatel": "Ústav pro českou literaturu Akademie věd ČR",
+      "rok_zalozeni": 2011,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Cosmopolitan",
+      "vydavatel": "MAFRA",
+      "rok_zalozeni": 1997,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Čas",
+      "vydavatel": "Masarykovo demokratické hnutí",
+      "rok_zalozeni": 1886,
+      "periodicita": "čtvrtletník",
+      "poznamka": "obnoven v roce 1993"
+    },
+    {
+      "nazev": "Časopis FOTO",
+      "vydavatel": "Spolek přátel časopisu FOTO z.s.",
+      "rok_zalozeni": 2002,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Časopis Matice moravské",
+      "vydavatel": "Matice moravská",
+      "rok_zalozeni": 1969,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Časopis Národního muzea. Řada historická",
+      "vydavatel": "Národní muzeum",
+      "rok_zalozeni": 1827,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Časopis Společnosti přátel starožitností",
+      "vydavatel": "Společnosti přátel starožitností",
+      "rok_zalozeni": 1893,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "ČD pro Vás",
+      "vydavatel": "České dráhy",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Česká a slovenská neurologie a neurochirurgie",
+      "vydavatel": "Ambit Media, a.s.",
+      "rok_zalozeni": 1938,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Československý časopis pro fyziku",
+      "vydavatel": "Fyzikální ústav AV ČR",
+      "rok_zalozeni": 1951,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "vznikl roku 1951 rozdělením Časopisu pro pěstování mathematiky a fysiky"
+    },
+    {
+      "nazev": "Československý šach",
+      "vydavatel": "Přibylová Růžena",
+      "rok_zalozeni": 1906,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Český bratr",
+      "vydavatel": "Českobratrská církev evangelická",
+      "rok_zalozeni": 1924,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Český časopis historický",
+      "vydavatel": "Historický ústav AV ČR",
+      "rok_zalozeni": 1895,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Český lid",
+      "vydavatel": "Etnologický ústav AV ČR",
+      "rok_zalozeni": 1891,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Český zápas",
+      "vydavatel": "Ústřední rada Církve československé husitské",
+      "rok_zalozeni": 1920,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Čigoligo",
+      "vydavatel": "Pražská Dvojka",
+      "rok_zalozeni": 1929,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Čtenář",
+      "vydavatel": "Středočeská vědecká knihovna v Kladně",
+      "rok_zalozeni": 1948,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Čtyřlístek",
+      "vydavatel": "Čtyřlístek s.r.o.",
+      "rok_zalozeni": 1969,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dějiny a současnost",
+      "vydavatel": "Nadace pro podporu časopisu Dějiny a současnost",
+      "rok_zalozeni": 1959,
+      "periodicita": "měsíčník",
+      "poznamka": "1959–1969, obnoven 1990"
+    },
+    {
+      "nazev": "Dějiny - teorie - kritika",
+      "vydavatel": "Univerzita Karlova",
+      "rok_zalozeni": 2004,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dingir",
+      "vydavatel": "DINGIR s.r.o.",
+      "rok_zalozeni": 1998,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Divadelní revue",
+      "vydavatel": "Institut umění - Divadelní ústav",
+      "rok_zalozeni": 1990,
+      "periodicita": "pololetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dopravní noviny",
+      "vydavatel": "České dopravní vydavatelství s.r.o.",
+      "rok_zalozeni": 1992,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "DP kontakt",
+      "vydavatel": "Dopravní podnik hl. m. Prahy",
+      "rok_zalozeni": 1999,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "dTest",
+      "vydavatel": "Občanské sdružení spotřebitelů TEST",
+      "rok_zalozeni": 1992,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Dvacáté století",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2004,
+      "periodicita": "půlročník",
+      "poznamka": "liché číslo vychází vždy v českém jazyce, sudé číslo vždy v anglickém jazyce"
+    },
+    {
+      "nazev": "Ekonom",
+      "vydavatel": "Economia",
+      "rok_zalozeni": 1957,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Ekonomika Management Inovace (EMI)",
+      "vydavatel": "Moravská vysoká škola Olomouc",
+      "rok_zalozeni": 2009,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Elektro",
+      "vydavatel": "FCC Public s.r.o.",
+      "rok_zalozeni": 1991,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Elle",
+      "vydavatel": "Burda Praha",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Enigma",
+      "vydavatel": "RF Hobby, s. r. o.",
+      "rok_zalozeni": 2007,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Epocha",
+      "vydavatel": "RF Hobby, s. r. o.",
+      "rok_zalozeni": 2005,
+      "periodicita": "čtrnáctideník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Euro",
+      "vydavatel": "Mladá fronta",
+      "rok_zalozeni": 1998,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Extra historie: kauzy",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2011,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Extra PC",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2006,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Filosofický časopis",
+      "vydavatel": "Filozofický ústav AV ČR",
+      "rok_zalozeni": 1953,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Finmag",
+      "vydavatel": "Partners media",
+      "rok_zalozeni": 2008,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "mezi lety 2010 a 2015 nevycházel tištěně"
+    },
+    {
+      "nazev": "Fórum sociální práce",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2010,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Fotograf",
+      "vydavatel": "Fotograf 07 o.s.",
+      "rok_zalozeni": 2002,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Gender a výzkum / Gender and Research",
+      "vydavatel": "Sociologický ústav AV ČR",
+      "rok_zalozeni": 2000,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Getsemany",
+      "vydavatel": "SÍŤ, spol. s.r.o., ekumenické nakl. a vydav.",
+      "rok_zalozeni": 1992,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "H aluze",
+      "vydavatel": "H_aluze, o. s.",
+      "rok_zalozeni": 2007,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hanák",
+      "vydavatel": "Hanácká tisková agentura s.r.o.",
+      "rok_zalozeni": 2024,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Harper's Bazaar",
+      "vydavatel": "MAFRA",
+      "rok_zalozeni": 1996,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Heroine",
+      "vydavatel": "Partners media",
+      "rok_zalozeni": 2019,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Historické války",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2014,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Historie - Otázky - Problémy",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2009,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "History revue",
+      "vydavatel": "RF Hobby, s. r. o.",
+      "rok_zalozeni": 2008,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hlas pravoslaví",
+      "vydavatel": "Pravoslavná církev v českých zemích",
+      "rok_zalozeni": 1945,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hláska",
+      "vydavatel": "Klub Augusta Sedláčka",
+      "rok_zalozeni": 1990,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Homér",
+      "vydavatel": "Media Info System a.s.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Host",
+      "vydavatel": "Spolek přátel vydávání časopisu HOST",
+      "rok_zalozeni": 1921,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hranický týden",
+      "vydavatel": "Vltava Labe Media, a.s",
+      "rok_zalozeni": 1995,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Hrot",
+      "vydavatel": "Hrot Media, a.s.",
+      "rok_zalozeni": 2020,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Husita",
+      "vydavatel": "Pražská diecéze Církve československé husitské",
+      "rok_zalozeni": 1996,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Chemické listy",
+      "vydavatel": "Česká společnost chemická",
+      "rok_zalozeni": 1876,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Chip",
+      "vydavatel": "Burda Praha",
+      "rok_zalozeni": 1991,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Chvilka pro tebe",
+      "vydavatel": "MAFRA",
+      "rok_zalozeni": 1996,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Immaculata",
+      "vydavatel": "Konvent minoritů v Brně",
+      "rok_zalozeni": 1992,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "In!",
+      "vydavatel": "In s.r.o.",
+      "rok_zalozeni": 2005,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Instinkt",
+      "vydavatel": "Empresa Media",
+      "rok_zalozeni": 2002,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Jalovec",
+      "vydavatel": "Jalovec s.r.o.",
+      "rok_zalozeni": 2004,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Journal of The National Museum. Natural History Series",
+      "vydavatel": "Národní muzeum",
+      "rok_zalozeni": 1827,
+      "periodicita": "čtvrtletník",
+      "poznamka": "přírodovědná řada se osamostatnila v roce 1914"
+    },
+    {
+      "nazev": "Judaica Bohemiae",
+      "vydavatel": "Židovské muzeum v Praze",
+      "rok_zalozeni": 1965,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Junior 21. století",
+      "vydavatel": "RF Hobby, s. r. o.",
+      "rok_zalozeni": 2007,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kamarádi",
+      "vydavatel": "Spolek Zaedno",
+      "rok_zalozeni": 2012,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Katolický týdeník",
+      "vydavatel": "Katolický týdeník, s. r. o.",
+      "rok_zalozeni": 1990,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Komenský",
+      "vydavatel": "Masarykova univerzita",
+      "rok_zalozeni": 1873,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kontexty",
+      "vydavatel": "Centrum pro studium demokracie a kultury",
+      "rok_zalozeni": 2009,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kreativ – Praktická žena",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 1949,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "dříve Praktická žena"
+    },
+    {
+      "nazev": "Krkonoše – Jizerské hory",
+      "vydavatel": "Správa Krkonošského národního parku",
+      "rok_zalozeni": 1968,
+      "periodicita": "měsíčník",
+      "poznamka": "do března 2002 jako Krkonoše"
+    },
+    {
+      "nazev": "KROK – Kulturní revue Olomouckého kraje",
+      "vydavatel": "Vědecká knihovna v Olomouci",
+      "rok_zalozeni": 2004,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Kulturní studia",
+      "vydavatel": "z.s. Kulturní studia",
+      "rok_zalozeni": 2013,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Květy",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 1951,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Legalizace",
+      "vydavatel": "Legal Publishing",
+      "rok_zalozeni": 2010,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lesnická práce",
+      "vydavatel": "Lesnická práce, s.r.o.",
+      "rok_zalozeni": 1922,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Letectví a kosmonautika",
+      "vydavatel": "Aeromedia, a.s.",
+      "rok_zalozeni": 1921,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Level",
+      "vydavatel": "Naked Dog, s.r.o.",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lidé a Země",
+      "vydavatel": "CN Invest a.s.",
+      "rok_zalozeni": 1952,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Listy",
+      "vydavatel": "Burian a Tichák, s.r.o.",
+      "rok_zalozeni": 1971,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Listy Ašska",
+      "vydavatel": "Ašské služby, s.r.o.",
+      "rok_zalozeni": 2000,
+      "periodicita": "čtrnáctideník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Listy svatohostýnské",
+      "vydavatel": "Matice svatohostýnská",
+      "rok_zalozeni": 1997,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lógr magazín",
+      "vydavatel": "",
+      "rok_zalozeni": 2010,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Lounský Press",
+      "vydavatel": "Ohře Media s.r.o.",
+      "rok_zalozeni": 2002,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Loutkář",
+      "vydavatel": "Sdružení pro vydávání časopisu LOUTKÁŘ",
+      "rok_zalozeni": 1912,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Magazín Práva",
+      "vydavatel": "Borgis",
+      "rok_zalozeni": 1993,
+      "periodicita": "týdeník",
+      "poznamka": "sobotní příloha deníku Právo"
+    },
+    {
+      "nazev": "Marketing & Media",
+      "vydavatel": "Economia",
+      "rok_zalozeni": 2000,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Maskil",
+      "vydavatel": "Bejt Simcha",
+      "rok_zalozeni": 2001,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mateřídouška",
+      "vydavatel": "CN Invest a.s.",
+      "rok_zalozeni": 1945,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mediaevalia Historica Bohemica",
+      "vydavatel": "Historický ústav Akademie věd ČR",
+      "rok_zalozeni": 1990,
+      "periodicita": "pololetník",
+      "poznamka": "vyčleněn ze staršího periodika Folia Historica Bohemica"
+    },
+    {
+      "nazev": "Milevské noviny",
+      "vydavatel": "Jihočeské týdeníky s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Milujte se!",
+      "vydavatel": "Milujte se!, z.s.",
+      "rok_zalozeni": 2007,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mladá pravda",
+      "vydavatel": "Krajča Milan",
+      "rok_zalozeni": 1995,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mladý svět",
+      "vydavatel": "A 11 s.r.o.",
+      "rok_zalozeni": 1959,
+      "periodicita": "měsíčník",
+      "poznamka": "nevycházel mezi lety 2005-2021"
+    },
+    {
+      "nazev": "Moje chvilka pohody",
+      "vydavatel": "RF Hobby",
+      "rok_zalozeni": 2016,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Moje šťastná hvězda",
+      "vydavatel": "RF Hobby",
+      "rok_zalozeni": 2013,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Mozaika, toulky časem a krajinou Kájovska",
+      "vydavatel": "Obec Kájov",
+      "rok_zalozeni": 2019,
+      "periodicita": "3x ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Můj čas na kafíčko",
+      "vydavatel": "RF Hobby",
+      "rok_zalozeni": 2014,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Můj kousek štěstí",
+      "vydavatel": "RF Hobby",
+      "rok_zalozeni": 2015,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Muni",
+      "vydavatel": "Masarykova univerzita",
+      "rok_zalozeni": 2005,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Museologica Brunensia",
+      "vydavatel": "Filozofická fakulta Masarykovy univerzity",
+      "rok_zalozeni": 2012,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "NaCestu",
+      "vydavatel": "Vlastivědný ústav, z.ú.",
+      "rok_zalozeni": 2017,
+      "periodicita": "měsíčník",
+      "poznamka": "První číslo 1/2017 vyšlo 21. 12. 2016"
+    },
+    {
+      "nazev": "Nástup",
+      "vydavatel": "Ohře média s.r.o.",
+      "rok_zalozeni": 1960,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Náš region",
+      "vydavatel": "A 11, s.r.o.",
+      "rok_zalozeni": 2006,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Naše příroda",
+      "vydavatel": "Naše příroda o.s.",
+      "rok_zalozeni": 2007,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Naše řeč",
+      "vydavatel": "Ústav pro jazyk český AV ČR",
+      "rok_zalozeni": 1916,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "National Geographic",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 2002,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Notitiae",
+      "vydavatel": "Kongregace pro bohoslužbu a svátosti",
+      "rok_zalozeni": 1965,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nová čeština doma a ve světě",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 1993,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nový Orient",
+      "vydavatel": "Orientální ústav AV ČR",
+      "rok_zalozeni": 1945,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Nový Prostor",
+      "vydavatel": "Nový Prostor, občanské sdružení",
+      "rok_zalozeni": 1999,
+      "periodicita": "čtrnáctideník",
+      "poznamka": "dřívější název Patron (do roku 2001)"
+    },
+    {
+      "nazev": "Obecní noviny",
+      "vydavatel": "Židovská obec v Praze",
+      "rok_zalozeni": 2004,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Od Ještěda k Troskám",
+      "vydavatel": "Paměť Českého ráje a Podještědí",
+      "rok_zalozeni": 1922,
+      "periodicita": "čtvrtletník",
+      "poznamka": "nevycházel po roce 1938, v roce 1994 obnovený"
+    },
+    {
+      "nazev": "Ochrana přírody",
+      "vydavatel": "Agentura ochrany přírody a krajiny ČR",
+      "rok_zalozeni": 1946,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Okruh a střed",
+      "vydavatel": "Obec křesťanů",
+      "rok_zalozeni": 1998,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Opus musicum",
+      "vydavatel": "OPUS MUSICUM, o.p.s.",
+      "rok_zalozeni": 1969,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Orer",
+      "vydavatel": "Informační Centrum Kavkaz – Východní Evropa",
+      "rok_zalozeni": 1999,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Oriens Aliter",
+      "vydavatel": "Filozofická fakulta Univerzity Karlovy",
+      "rok_zalozeni": 2014,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Památky archeologické",
+      "vydavatel": "Archeologický ústav AV ČR, Praha",
+      "rok_zalozeni": 1854,
+      "periodicita": "jednou ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Památky středních Čech",
+      "vydavatel": "Národní památkový ústav",
+      "rok_zalozeni": 1985,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Paměť a dějiny",
+      "vydavatel": "Ústav pro studium totalitních režimů",
+      "rok_zalozeni": 2007,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pandora",
+      "vydavatel": "Nad Labem o.s.",
+      "rok_zalozeni": 1998,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Parrésia",
+      "vydavatel": "Pavel Mervart",
+      "rok_zalozeni": 2007,
+      "periodicita": "jednou ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pařát",
+      "vydavatel": "Říha Petr",
+      "rok_zalozeni": 2000,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pestrý svět",
+      "vydavatel": "Mafra",
+      "rok_zalozeni": 2004,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pevnost",
+      "vydavatel": "Kristina Nowakowska",
+      "rok_zalozeni": 2002,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Písecké postřehy",
+      "vydavatel": "Jihočeské týdeníky s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Plav",
+      "vydavatel": "Občanské sdružení Splav!",
+      "rok_zalozeni": 2005,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Playboy",
+      "vydavatel": "Playpress",
+      "rok_zalozeni": 1990,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Počítač pro každého",
+      "vydavatel": "Burda Praha",
+      "rok_zalozeni": 1998,
+      "periodicita": "čtrnáctideník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pojistný obzor",
+      "vydavatel": "Česká asociace pojišťoven",
+      "rok_zalozeni": 1922,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Porohy",
+      "vydavatel": "Ukrajinská iniciativa v České republice",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Porta Balkanica",
+      "vydavatel": "Porta Balkanica, o.s.",
+      "rok_zalozeni": 2009,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Prague Economic and Social History Papers",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 1994,
+      "periodicita": "půlročník",
+      "poznamka": "do roku 2008 jako sborník"
+    },
+    {
+      "nazev": "Prague Papers on the History of International Relations",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 1997,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Praktická elektronika - Amatérské rádio",
+      "vydavatel": "Amaro s.r.o.",
+      "rok_zalozeni": 1952,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Právník – teoretický časopis pro otázky státu a práva",
+      "vydavatel": "Ústav státu a práva AV ČR",
+      "rok_zalozeni": 1861,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Právo a bezpečnost",
+      "vydavatel": "AMBIS vysoká škola, a. s.",
+      "rok_zalozeni": 2017,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Pražské egyptologické studie",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2002,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Probuďte se!",
+      "vydavatel": "",
+      "rok_zalozeni": "",
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Prostějovský večerník",
+      "vydavatel": "Haná Press s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Průzkumy památek",
+      "vydavatel": "Národní památkový ústav",
+      "rok_zalozeni": 1994,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Překvapení",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 1996,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Příroda",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2008,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Přítomnost",
+      "vydavatel": "MUDr. Bc. Martin Jan Stránský",
+      "rok_zalozeni": 1924,
+      "periodicita": "týdeník",
+      "poznamka": "Časopis nevycházel v době 1939 - 1945 a 1948 - 1989 Od roku 2019-20 již pouze online"
+    },
+    {
+      "nazev": "Přítel – Przyjaciel",
+      "vydavatel": "SCEAV",
+      "rok_zalozeni": 1948,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Psychologie dnes",
+      "vydavatel": "Portál",
+      "rok_zalozeni": 1995,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Radnice",
+      "vydavatel": "Statutární město Hradec Králové",
+      "rok_zalozeni": 2002,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Raport",
+      "vydavatel": "Rakovník",
+      "rok_zalozeni": 1991,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Reflex",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 1990,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Reflexe. Časopis pro filosofii a teologii",
+      "vydavatel": "ΟΙΚΟΥΜΕΝΗ",
+      "rok_zalozeni": 1985,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Regenerace",
+      "vydavatel": "",
+      "rok_zalozeni": 1992,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Region Opavsko",
+      "vydavatel": "Vydavatelství STISK, s.r.o.",
+      "rok_zalozeni": 2007,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Region Podbořanska",
+      "vydavatel": "Ohře Media s.r.o.",
+      "rok_zalozeni": 2001,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Religio: Revue pro religionistiku",
+      "vydavatel": "Česká společnost pro religionistiku",
+      "rok_zalozeni": 1993,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Reportér",
+      "vydavatel": "Reportér magazín, s.r.o.",
+      "rok_zalozeni": 2014,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Respekt",
+      "vydavatel": "Economia",
+      "rok_zalozeni": 1989,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Revolver revue",
+      "vydavatel": "Společnost pro Revolver Revue",
+      "rok_zalozeni": 1992,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Rock & All",
+      "vydavatel": "ROCK & all s.r.o.",
+      "rok_zalozeni": 2015,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Rock & Pop",
+      "vydavatel": "One & One Company, s. r. o.",
+      "rok_zalozeni": 1990,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Roverský Kmen",
+      "vydavatel": "Tiskové a distribuční centrum Junáka",
+      "rok_zalozeni": 2000,
+      "periodicita": "5× ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Rytmus života",
+      "vydavatel": "MAFRA",
+      "rok_zalozeni": 1996,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Salve: Revue pro teologii, duchovní život a kulturu",
+      "vydavatel": "Krystal OP, spol. s r. o.",
+      "rok_zalozeni": 1991,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sborník archivních prací",
+      "vydavatel": "Odbor archivní správy a spisové služby MV ČR",
+      "rok_zalozeni": 1951,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Score",
+      "vydavatel": "Omega Publishing Group, s. r. o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sedmá generace",
+      "vydavatel": "Hnutí DUHA – Sedmá generace",
+      "rok_zalozeni": 1991,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sedmička",
+      "vydavatel": "Empresa Media",
+      "rok_zalozeni": 2012,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Silva Gabreta",
+      "vydavatel": "Správa Národního parku a CHKO Šumava",
+      "rok_zalozeni": 2014,
+      "periodicita": "jednou ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Skaut",
+      "vydavatel": "Tiskové a distribuční centrum Junáka",
+      "rok_zalozeni": 1990,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Slezský sborník",
+      "vydavatel": "Slezské zemské muzeum",
+      "rok_zalozeni": 1878,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Slovanský přehled",
+      "vydavatel": "Historický ústav AV ČR",
+      "rok_zalozeni": 1898,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Slovo a slovesnost",
+      "vydavatel": "Ústav pro jazyk český AV ČR",
+      "rok_zalozeni": 1935,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sluníčko",
+      "vydavatel": "CN Invest a.s.",
+      "rok_zalozeni": 1968,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sociální studia",
+      "vydavatel": "Masarykova univerzita",
+      "rok_zalozeni": 1996,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sokol",
+      "vydavatel": "Česká obec sokolská",
+      "rok_zalozeni": 1871,
+      "periodicita": "čtvrtletník",
+      "poznamka": "časopis nevycházel mezi lety 1915–1990"
+    },
+    {
+      "nazev": "Sokolovsko: časopis obyvatel a přátel Sokolovska",
+      "vydavatel": "MAS Sokolovsko",
+      "rok_zalozeni": 2010,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sorry",
+      "vydavatel": "A 11 s.r.o.",
+      "rok_zalozeni": 1992,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Soudobé dějiny",
+      "vydavatel": "Ústav pro soudobé dějiny AV ČR",
+      "rok_zalozeni": 1993,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Souvislosti",
+      "vydavatel": "Sdružení pro Souvislosti",
+      "rok_zalozeni": 1993,
+      "periodicita": "čtvrtetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Spark",
+      "vydavatel": "SPARK Rock s.r.o.",
+      "rok_zalozeni": 1992,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Spirit",
+      "vydavatel": "Victory Media a.s.",
+      "rok_zalozeni": 1990,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sport magazín",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 2008,
+      "periodicita": "týdeník",
+      "poznamka": "příloha deníku Sport"
+    },
+    {
+      "nazev": "Staletá Praha",
+      "vydavatel": "Národní památkový ústav",
+      "rok_zalozeni": 1965,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Statistika: Statistics and Economy Journal",
+      "vydavatel": "Český statistický úřad",
+      "rok_zalozeni": 1964,
+      "periodicita": "čtvrtetník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Strážná věž",
+      "vydavatel": "",
+      "rok_zalozeni": "",
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Strakonicko",
+      "vydavatel": "Jihočeské týdeníky s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Střední Morava",
+      "vydavatel": "Nakladatelství a vydavatelství Memoria Olomouc",
+      "rok_zalozeni": 1995,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Studia Ethnologica Pragensia",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2009,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Studia Hercynia",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 1997,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Studia Mediaevalia Bohemica",
+      "vydavatel": "Filozofický ústav AV ČR",
+      "rok_zalozeni": 2009,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Studia theologica",
+      "vydavatel": "Univerzita Palackého v Olomouci",
+      "rok_zalozeni": 1999,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Studie z aplikované lingvistiky",
+      "vydavatel": "Vydavatelství FFUK",
+      "rok_zalozeni": 2009,
+      "periodicita": "půlročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Svět a divadlo",
+      "vydavatel": "spolek Svět a divadlo",
+      "rok_zalozeni": 1990,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Svět motorů",
+      "vydavatel": "Czech News Center",
+      "rok_zalozeni": 1947,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Světlo (katolický týdeník)",
+      "vydavatel": "Matice cyrilometodějská",
+      "rok_zalozeni": 1993,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Světlo (technický časopis)",
+      "vydavatel": "FCC Public s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Sylvia",
+      "vydavatel": "Česká společnost ornitologická",
+      "rok_zalozeni": 1936,
+      "periodicita": "jednou ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Táborsko",
+      "vydavatel": "Jihočeské týdeníky s.r.o.",
+      "rok_zalozeni": 1997,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tajemství české minulosti",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2010,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Taneční zóna",
+      "vydavatel": "Sdružení pro podporu revue současného tance",
+      "rok_zalozeni": 1997,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tarsicius",
+      "vydavatel": "Občanské sdružení Tarsicius",
+      "rok_zalozeni": 1997,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Te Deum",
+      "vydavatel": "AMDG, s.r.o.",
+      "rok_zalozeni": 2006,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tempus Medicorum",
+      "vydavatel": "Česká lékařská komora",
+      "rok_zalozeni": "",
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Terezínské listy",
+      "vydavatel": "Památník Terezín",
+      "rok_zalozeni": 1970,
+      "periodicita": "ročenka",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Téma",
+      "vydavatel": "Mafra",
+      "rok_zalozeni": 2014,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Těšínsko",
+      "vydavatel": "Muzeum Těšínska",
+      "rok_zalozeni": 1957,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Texty",
+      "vydavatel": "Knihkupectví Malina, Vsetín",
+      "rok_zalozeni": 1999,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tina",
+      "vydavatel": "MAFRA",
+      "rok_zalozeni": 1992,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "To",
+      "vydavatel": "LRC media s.r.o.",
+      "rok_zalozeni": 2023,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "ToP (tlumočení-překlad)",
+      "vydavatel": "Jednota tlumočníků a překladatelů",
+      "rok_zalozeni": 1990,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Travel Digest",
+      "vydavatel": "1. Distribuční společnost, s.r.o.",
+      "rok_zalozeni": 1996,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Trestní právo",
+      "vydavatel": "různí",
+      "rok_zalozeni": 1996,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Třinecký hutník",
+      "vydavatel": "Třinecké železárny",
+      "rok_zalozeni": 1949,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Turista",
+      "vydavatel": "Lidé&Hory, s. r. o.",
+      "rok_zalozeni": 1889,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "TV magazín",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 1992,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "TV pohoda",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 2005,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tvar",
+      "vydavatel": "Klub přátel Tvaru",
+      "rok_zalozeni": 1988,
+      "periodicita": "dvoutýdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Tvořivá dramatika",
+      "vydavatel": "Národní informační a poradenské středisko pro kulturu",
+      "rok_zalozeni": 1990,
+      "periodicita": "třikrát ročně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týden",
+      "vydavatel": "Empresa Media",
+      "rok_zalozeni": 1994,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týdeník Echo",
+      "vydavatel": "Echo Media a.s.",
+      "rok_zalozeni": 2014,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týdeník Pernštejn",
+      "vydavatel": "Pernštejn media",
+      "rok_zalozeni": 2008,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týdeník Kroměřížska",
+      "vydavatel": "Prompt Servis, s.r.o.",
+      "rok_zalozeni": 2003,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týdeník školství",
+      "vydavatel": "Dictum s.r.o.",
+      "rok_zalozeni": 1993,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Týdeník televize",
+      "vydavatel": "Mafra Print",
+      "rok_zalozeni": 1994,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Učitelské noviny",
+      "vydavatel": "Vydavatelství Gnosis, spol. s r.o.",
+      "rok_zalozeni": 1883,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Universum",
+      "vydavatel": "Česká křesťanská akademie",
+      "rok_zalozeni": 1989,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Válka Revue",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2009,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vesmír",
+      "vydavatel": "Vesmír, spol. s r. o.",
+      "rok_zalozeni": 1871,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vexilologie",
+      "vydavatel": "Česká vexilologická společnost",
+      "rok_zalozeni": 1972,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vlasta",
+      "vydavatel": "Vltava Labe Media",
+      "rok_zalozeni": 1947,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vlastivědný věstník moravský",
+      "vydavatel": "Muzejní a vlastivědná společnost v Brně, o.s.",
+      "rok_zalozeni": 1946,
+      "periodicita": "čtvrtletník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Vnitřní lékařství",
+      "vydavatel": "Česká lékařská společnost Jana Evangelisty Purkyně",
+      "rok_zalozeni": 1955,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Záhorská kronika",
+      "vydavatel": "Středomoravská agentura rozvoje venkova",
+      "rok_zalozeni": 1891,
+      "periodicita": "",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zákupský zpravodaj",
+      "vydavatel": "Zákupy",
+      "rok_zalozeni": 1974,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zdislava",
+      "vydavatel": "Biskupství litoměřické",
+      "rok_zalozeni": 1995,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zemědělec",
+      "vydavatel": "Profi Press s.r.o.",
+      "rok_zalozeni": 1993,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Země světa",
+      "vydavatel": "GeoBohemia",
+      "rok_zalozeni": 2002,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zlatá stezka",
+      "vydavatel": "Prachatické muzeum",
+      "rok_zalozeni": 1994,
+      "periodicita": "ročenka",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Znojemsko",
+      "vydavatel": "Neson s.r.o.",
+      "rok_zalozeni": 1991,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zora",
+      "vydavatel": "Sjednocená organizace nevidomých a slabozrakých ČR",
+      "rok_zalozeni": 1917,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zprávy památkové péče",
+      "vydavatel": "Národní památkový ústav",
+      "rok_zalozeni": 1991,
+      "periodicita": "dvouměsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "ZVUK Zlínského Kraje",
+      "vydavatel": "Krajská knihovna Františka Bartoše",
+      "rok_zalozeni": 1990,
+      "periodicita": "půročník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Zwrot",
+      "vydavatel": "Polský kulturně-osvětový svaz v České republice",
+      "rok_zalozeni": 1949,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Žatecké noviny",
+      "vydavatel": "Ohře Media s.r.o.",
+      "rok_zalozeni": 1990,
+      "periodicita": "týdeník",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Živa – Časopis pro biologickou práci",
+      "vydavatel": "Academia",
+      "rok_zalozeni": 1853,
+      "periodicita": "dvouměsíčník",
+      "poznamka": "nevycházel mezi lety 1868–1891 a 1915–1953"
+    },
+    {
+      "nazev": "Živá historie",
+      "vydavatel": "Extra Publishing, s. r. o.",
+      "rok_zalozeni": 2008,
+      "periodicita": "nepravidelně",
+      "poznamka": ""
+    },
+    {
+      "nazev": "Život víry",
+      "vydavatel": "Křesťanská misijní společnost",
+      "rok_zalozeni": 1990,
+      "periodicita": "měsíčník",
+      "poznamka": ""
+    }
+  ],
+  "meta": {
+    "title": "České časopisy - Free Download",
+    "description": "Seznam českých časopisů s vydavatelem, rokem založení, periodicitou vydávání a poznámkami o historii titulu. Contains 280 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České časopisy | ListBase",
+    "seo_description": "Download České časopisy — 280 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 280 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_českých_časopisů"
+    ]
+  }
+}
