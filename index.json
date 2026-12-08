@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-08T02:08:22.556Z",
-  "total_datasets": 629,
-  "total_records": 433122,
+  "generated": "2026-12-08T02:08:32.230Z",
+  "total_datasets": 630,
+  "total_records": 433155,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -2001,6 +2001,37 @@
         "xlsx": {
           "name": "cs-prumerna-mzda-podle-kraju_CS.xlsx",
           "size": 12576
+        }
+      }
+    },
+    {
+      "id": "cs-statni-dluh-a-saldo-rozpoctu",
+      "name": "Státní dluh a saldo státního rozpočtu Česka (1993–2025)",
+      "category": "economy",
+      "record_count": 33,
+      "columns": [
+        "rok",
+        "statni_dluh_mld_kc",
+        "dluh_podil_hdp_pct",
+        "zmena_podilu_dluhu_pb",
+        "vydaje_na_obsluhu_dluhu_mld_kc",
+        "saldo_rozpoctu_mld_kc",
+        "saldo_podil_hdp_pct",
+        "hdp_mld_kc",
+        "premier_vlada",
+        "ministr_financi"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Státní_dluh_Česka",
+      "updated": "2026-12",
+      "size": 15561,
+      "files": {
+        "csv": {
+          "name": "cs-statni-dluh-a-saldo-rozpoctu_CS.csv",
+          "size": 4122
+        },
+        "xlsx": {
+          "name": "cs-statni-dluh-a-saldo-rozpoctu_CS.xlsx",
+          "size": 9156
         }
       }
     },

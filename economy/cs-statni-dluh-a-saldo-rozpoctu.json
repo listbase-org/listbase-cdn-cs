@@ -1,0 +1,472 @@
+{
+  "id": "cs-statni-dluh-a-saldo-rozpoctu",
+  "name": "Státní dluh a saldo státního rozpočtu Česka (1993–2025)",
+  "title": "Státní dluh a saldo státního rozpočtu Česka (1993–2025)",
+  "description": "Vývoj státního dluhu České republiky v mld. Kč a v % HDP, výdaje na jeho obsluhu, saldo státního rozpočtu, HDP a vláda a ministr financí odpovědní za rozpočet v jednotlivých letech 1993–2025.",
+  "category": "economy",
+  "source": "https://cs.wikipedia.org/wiki/Státní_dluh_Česka",
+  "source_url": "https://cs.wikipedia.org/wiki/Státní_dluh_Česka",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "statni_dluh_mld_kc",
+      "label": "Statni Dluh Mld Kc",
+      "type": "number"
+    },
+    {
+      "key": "dluh_podil_hdp_pct",
+      "label": "Dluh Podil Hdp Pct",
+      "type": "number"
+    },
+    {
+      "key": "zmena_podilu_dluhu_pb",
+      "label": "Zmena Podilu Dluhu Pb",
+      "type": "number"
+    },
+    {
+      "key": "vydaje_na_obsluhu_dluhu_mld_kc",
+      "label": "Vydaje Na Obsluhu Dluhu Mld Kc",
+      "type": "number"
+    },
+    {
+      "key": "saldo_rozpoctu_mld_kc",
+      "label": "Saldo Rozpoctu Mld Kc",
+      "type": "number"
+    },
+    {
+      "key": "saldo_podil_hdp_pct",
+      "label": "Saldo Podil Hdp Pct",
+      "type": "number"
+    },
+    {
+      "key": "hdp_mld_kc",
+      "label": "Hdp Mld Kc",
+      "type": "number"
+    },
+    {
+      "key": "premier_vlada",
+      "label": "Premier Vlada",
+      "type": "string"
+    },
+    {
+      "key": "ministr_financi",
+      "label": "Ministr Financi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1993,
+      "statni_dluh_mld_kc": 158.8,
+      "dluh_podil_hdp_pct": 13.2,
+      "zmena_podilu_dluhu_pb": "",
+      "vydaje_na_obsluhu_dluhu_mld_kc": 14.34,
+      "saldo_rozpoctu_mld_kc": 1.1,
+      "saldo_podil_hdp_pct": 0.1,
+      "hdp_mld_kc": 1205,
+      "premier_vlada": "Václav Klaus I (ODS, KDU-ČSL, KDS, ODA)",
+      "ministr_financi": "Ivan Kočárník (ODS)"
+    },
+    {
+      "rok": 1994,
+      "statni_dluh_mld_kc": 157.3,
+      "dluh_podil_hdp_pct": 11.4,
+      "zmena_podilu_dluhu_pb": -1.7,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 13.68,
+      "saldo_rozpoctu_mld_kc": 10.4,
+      "saldo_podil_hdp_pct": 0.8,
+      "hdp_mld_kc": 1376,
+      "premier_vlada": "Václav Klaus I (ODS, KDU-ČSL, KDS, ODA)",
+      "ministr_financi": "Ivan Kočárník (ODS)"
+    },
+    {
+      "rok": 1995,
+      "statni_dluh_mld_kc": 154.4,
+      "dluh_podil_hdp_pct": 9.7,
+      "zmena_podilu_dluhu_pb": -1.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 13.27,
+      "saldo_rozpoctu_mld_kc": 7.2,
+      "saldo_podil_hdp_pct": 0.5,
+      "hdp_mld_kc": 1596,
+      "premier_vlada": "Václav Klaus I (ODS, KDU-ČSL, KDS, ODA)",
+      "ministr_financi": "Ivan Kočárník (ODS)"
+    },
+    {
+      "rok": 1996,
+      "statni_dluh_mld_kc": 155.2,
+      "dluh_podil_hdp_pct": 8.5,
+      "zmena_podilu_dluhu_pb": -1.2,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 14.04,
+      "saldo_rozpoctu_mld_kc": -1.6,
+      "saldo_podil_hdp_pct": -0.1,
+      "hdp_mld_kc": 1829,
+      "premier_vlada": "Václav Klaus I (ODS, KDU-ČSL, KDS, ODA)",
+      "ministr_financi": "Ivan Kočárník (ODS)"
+    },
+    {
+      "rok": 1997,
+      "statni_dluh_mld_kc": 173.1,
+      "dluh_podil_hdp_pct": 8.8,
+      "zmena_podilu_dluhu_pb": 0.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 17.59,
+      "saldo_rozpoctu_mld_kc": -15.7,
+      "saldo_podil_hdp_pct": -0.8,
+      "hdp_mld_kc": 1971,
+      "premier_vlada": "Václav Klaus II (ODS, KDU-ČSL, ODA)",
+      "ministr_financi": "Ivan Kočárník (ODS), Ivan Pilip (ODS)"
+    },
+    {
+      "rok": 1998,
+      "statni_dluh_mld_kc": 194.7,
+      "dluh_podil_hdp_pct": 9,
+      "zmena_podilu_dluhu_pb": 0.2,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 18.54,
+      "saldo_rozpoctu_mld_kc": -29.3,
+      "saldo_podil_hdp_pct": -1.4,
+      "hdp_mld_kc": 2157,
+      "premier_vlada": "Josef Tošovský (poloúřednická)",
+      "ministr_financi": "Ivan Pilip (ODS / US)"
+    },
+    {
+      "rok": 1999,
+      "statni_dluh_mld_kc": 228.4,
+      "dluh_podil_hdp_pct": 10.1,
+      "zmena_podilu_dluhu_pb": 1.1,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 16.1,
+      "saldo_rozpoctu_mld_kc": -29.6,
+      "saldo_podil_hdp_pct": -1.3,
+      "hdp_mld_kc": 2253,
+      "premier_vlada": "Miloš Zeman (ČSSD)",
+      "ministr_financi": "Ivo Svoboda (ČSSD)"
+    },
+    {
+      "rok": 2000,
+      "statni_dluh_mld_kc": 289.3,
+      "dluh_podil_hdp_pct": 12.1,
+      "zmena_podilu_dluhu_pb": 2,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 17.38,
+      "saldo_rozpoctu_mld_kc": -46.1,
+      "saldo_podil_hdp_pct": -1.9,
+      "hdp_mld_kc": 2386,
+      "premier_vlada": "Miloš Zeman (ČSSD)",
+      "ministr_financi": "Pavel Mertlík (ČSSD)"
+    },
+    {
+      "rok": 2001,
+      "statni_dluh_mld_kc": 345,
+      "dluh_podil_hdp_pct": 13.4,
+      "zmena_podilu_dluhu_pb": 1.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 17.61,
+      "saldo_rozpoctu_mld_kc": -67.7,
+      "saldo_podil_hdp_pct": -2.6,
+      "hdp_mld_kc": 2579,
+      "premier_vlada": "Miloš Zeman (ČSSD)",
+      "ministr_financi": "Jiří Rusnok (ČSSD)"
+    },
+    {
+      "rok": 2002,
+      "statni_dluh_mld_kc": 395.9,
+      "dluh_podil_hdp_pct": 14.7,
+      "zmena_podilu_dluhu_pb": 1.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 18.9,
+      "saldo_rozpoctu_mld_kc": -45.7,
+      "saldo_podil_hdp_pct": -1.7,
+      "hdp_mld_kc": 2691,
+      "premier_vlada": "Miloš Zeman (ČSSD)",
+      "ministr_financi": "Jiří Rusnok (ČSSD)"
+    },
+    {
+      "rok": 2003,
+      "statni_dluh_mld_kc": 493.2,
+      "dluh_podil_hdp_pct": 17.5,
+      "zmena_podilu_dluhu_pb": 2.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 21.54,
+      "saldo_rozpoctu_mld_kc": -109.1,
+      "saldo_podil_hdp_pct": -3.9,
+      "hdp_mld_kc": 2823,
+      "premier_vlada": "Vladimír Špidla (ČSSD, KDU-ČSL, US-DEU)",
+      "ministr_financi": "Bohuslav Sobotka (ČSSD)"
+    },
+    {
+      "rok": 2004,
+      "statni_dluh_mld_kc": 592.9,
+      "dluh_podil_hdp_pct": 19.3,
+      "zmena_podilu_dluhu_pb": 1.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 26.77,
+      "saldo_rozpoctu_mld_kc": -93.7,
+      "saldo_podil_hdp_pct": -3,
+      "hdp_mld_kc": 3079,
+      "premier_vlada": "Vladimír Špidla (ČSSD, KDU-ČSL, US-DEU)",
+      "ministr_financi": "Bohuslav Sobotka (ČSSD)"
+    },
+    {
+      "rok": 2005,
+      "statni_dluh_mld_kc": 691.2,
+      "dluh_podil_hdp_pct": 21,
+      "zmena_podilu_dluhu_pb": 1.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 25.33,
+      "saldo_rozpoctu_mld_kc": -56.3,
+      "saldo_podil_hdp_pct": -1.7,
+      "hdp_mld_kc": 3286,
+      "premier_vlada": "Stanislav Gross (ČSSD, KDU-ČSL, US-DEU)",
+      "ministr_financi": "Bohuslav Sobotka (ČSSD)"
+    },
+    {
+      "rok": 2006,
+      "statni_dluh_mld_kc": 802.5,
+      "dluh_podil_hdp_pct": 22.7,
+      "zmena_podilu_dluhu_pb": 1.7,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 31.51,
+      "saldo_rozpoctu_mld_kc": -97.6,
+      "saldo_podil_hdp_pct": -2.8,
+      "hdp_mld_kc": 3531,
+      "premier_vlada": "Jiří Paroubek (ČSSD, KDU-ČSL, US-DEU)",
+      "ministr_financi": "Bohuslav Sobotka (ČSSD)"
+    },
+    {
+      "rok": 2007,
+      "statni_dluh_mld_kc": 892.3,
+      "dluh_podil_hdp_pct": 23.1,
+      "zmena_podilu_dluhu_pb": 0.4,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 33.98,
+      "saldo_rozpoctu_mld_kc": -66.4,
+      "saldo_podil_hdp_pct": -1.7,
+      "hdp_mld_kc": 3860,
+      "premier_vlada": "Mirek Topolánek (ODS)",
+      "ministr_financi": "Vlastimil Tlustý (ODS)"
+    },
+    {
+      "rok": 2008,
+      "statni_dluh_mld_kc": 999.8,
+      "dluh_podil_hdp_pct": 24.7,
+      "zmena_podilu_dluhu_pb": 1.6,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 37.53,
+      "saldo_rozpoctu_mld_kc": -20,
+      "saldo_podil_hdp_pct": -0.5,
+      "hdp_mld_kc": 4043,
+      "premier_vlada": "Mirek Topolánek (ODS, KDU-ČSL, SZ)",
+      "ministr_financi": "Miroslav Kalousek (KDU-ČSL)"
+    },
+    {
+      "rok": 2009,
+      "statni_dluh_mld_kc": 1178.2,
+      "dluh_podil_hdp_pct": 29.8,
+      "zmena_podilu_dluhu_pb": 5.1,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 44.13,
+      "saldo_rozpoctu_mld_kc": -192.4,
+      "saldo_podil_hdp_pct": -4.9,
+      "hdp_mld_kc": 3954,
+      "premier_vlada": "Mirek Topolánek (ODS, KDU-ČSL, SZ)",
+      "ministr_financi": "Miroslav Kalousek (KDU-ČSL)"
+    },
+    {
+      "rok": 2010,
+      "statni_dluh_mld_kc": 1344.1,
+      "dluh_podil_hdp_pct": 33.7,
+      "zmena_podilu_dluhu_pb": 3.9,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 35.62,
+      "saldo_rozpoctu_mld_kc": -156.4,
+      "saldo_podil_hdp_pct": -3.9,
+      "hdp_mld_kc": 3993,
+      "premier_vlada": "Jan Fischer (úřednická)",
+      "ministr_financi": "Eduard Janota (nestr.)"
+    },
+    {
+      "rok": 2011,
+      "statni_dluh_mld_kc": 1499.4,
+      "dluh_podil_hdp_pct": 36.9,
+      "zmena_podilu_dluhu_pb": 3.2,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 44.97,
+      "saldo_rozpoctu_mld_kc": -142.8,
+      "saldo_podil_hdp_pct": -3.5,
+      "hdp_mld_kc": 4062,
+      "premier_vlada": "Petr Nečas (ODS, TOP 09, VV/LIDEM)",
+      "ministr_financi": "Miroslav Kalousek (TOP 09)"
+    },
+    {
+      "rok": 2012,
+      "statni_dluh_mld_kc": 1667.6,
+      "dluh_podil_hdp_pct": 40.8,
+      "zmena_podilu_dluhu_pb": 3.9,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 41.06,
+      "saldo_rozpoctu_mld_kc": -101,
+      "saldo_podil_hdp_pct": -2.5,
+      "hdp_mld_kc": 4089,
+      "premier_vlada": "Petr Nečas (ODS, TOP 09, VV/LIDEM)",
+      "ministr_financi": "Miroslav Kalousek (TOP 09)"
+    },
+    {
+      "rok": 2013,
+      "statni_dluh_mld_kc": 1683.3,
+      "dluh_podil_hdp_pct": 40.6,
+      "zmena_podilu_dluhu_pb": -0.2,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 50.56,
+      "saldo_rozpoctu_mld_kc": -81.3,
+      "saldo_podil_hdp_pct": -2,
+      "hdp_mld_kc": 4143,
+      "premier_vlada": "Petr Nečas (ODS, TOP 09, VV/LIDEM)",
+      "ministr_financi": "Miroslav Kalousek (TOP 09)"
+    },
+    {
+      "rok": 2014,
+      "statni_dluh_mld_kc": 1663.7,
+      "dluh_podil_hdp_pct": 38.3,
+      "zmena_podilu_dluhu_pb": -2.4,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 48.29,
+      "saldo_rozpoctu_mld_kc": -77.8,
+      "saldo_podil_hdp_pct": -1.8,
+      "hdp_mld_kc": 4346,
+      "premier_vlada": "Jiří Rusnok (úřednická)",
+      "ministr_financi": "Jan Fischer (nestr.)"
+    },
+    {
+      "rok": 2015,
+      "statni_dluh_mld_kc": 1673,
+      "dluh_podil_hdp_pct": 36.2,
+      "zmena_podilu_dluhu_pb": -2.1,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 45.08,
+      "saldo_rozpoctu_mld_kc": -62.8,
+      "saldo_podil_hdp_pct": -1.4,
+      "hdp_mld_kc": 4625,
+      "premier_vlada": "Bohuslav Sobotka (ČSSD, ANO, KDU-ČSL)",
+      "ministr_financi": "Andrej Babiš (ANO)"
+    },
+    {
+      "rok": 2016,
+      "statni_dluh_mld_kc": 1613.4,
+      "dluh_podil_hdp_pct": 33.6,
+      "zmena_podilu_dluhu_pb": -2.5,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 40.38,
+      "saldo_rozpoctu_mld_kc": 61.8,
+      "saldo_podil_hdp_pct": 1.3,
+      "hdp_mld_kc": 4797,
+      "premier_vlada": "Bohuslav Sobotka (ČSSD, ANO, KDU-ČSL)",
+      "ministr_financi": "Andrej Babiš (ANO)"
+    },
+    {
+      "rok": 2017,
+      "statni_dluh_mld_kc": 1624.7,
+      "dluh_podil_hdp_pct": 31.8,
+      "zmena_podilu_dluhu_pb": -1.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 39.43,
+      "saldo_rozpoctu_mld_kc": -6.2,
+      "saldo_podil_hdp_pct": -0.1,
+      "hdp_mld_kc": 5111,
+      "premier_vlada": "Bohuslav Sobotka (ČSSD, ANO, KDU-ČSL)",
+      "ministr_financi": "Andrej Babiš (ANO)"
+    },
+    {
+      "rok": 2018,
+      "statni_dluh_mld_kc": 1622,
+      "dluh_podil_hdp_pct": 30,
+      "zmena_podilu_dluhu_pb": -1.8,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 40.62,
+      "saldo_rozpoctu_mld_kc": 2.9,
+      "saldo_podil_hdp_pct": 0.1,
+      "hdp_mld_kc": 5411,
+      "premier_vlada": "Andrej Babiš (ANO)",
+      "ministr_financi": "Alena Schillerová (ANO)"
+    },
+    {
+      "rok": 2019,
+      "statni_dluh_mld_kc": 1640.2,
+      "dluh_podil_hdp_pct": 28.3,
+      "zmena_podilu_dluhu_pb": -1.7,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 39.4,
+      "saldo_rozpoctu_mld_kc": -28.5,
+      "saldo_podil_hdp_pct": -0.5,
+      "hdp_mld_kc": 5791,
+      "premier_vlada": "Andrej Babiš (ANO, ČSSD)",
+      "ministr_financi": "Alena Schillerová (ANO)"
+    },
+    {
+      "rok": 2020,
+      "statni_dluh_mld_kc": 2049.7,
+      "dluh_podil_hdp_pct": 35.9,
+      "zmena_podilu_dluhu_pb": 7.6,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 39.97,
+      "saldo_rozpoctu_mld_kc": -367.4,
+      "saldo_podil_hdp_pct": -6.4,
+      "hdp_mld_kc": 5709,
+      "premier_vlada": "Andrej Babiš (ANO, ČSSD)",
+      "ministr_financi": "Alena Schillerová (ANO)"
+    },
+    {
+      "rok": 2021,
+      "statni_dluh_mld_kc": 2465.7,
+      "dluh_podil_hdp_pct": 40.4,
+      "zmena_podilu_dluhu_pb": 4.5,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 42,
+      "saldo_rozpoctu_mld_kc": -419.7,
+      "saldo_podil_hdp_pct": -6.9,
+      "hdp_mld_kc": 6109,
+      "premier_vlada": "Andrej Babiš (ANO, ČSSD)",
+      "ministr_financi": "Alena Schillerová (ANO)"
+    },
+    {
+      "rok": 2022,
+      "statni_dluh_mld_kc": 2894.8,
+      "dluh_podil_hdp_pct": 42.7,
+      "zmena_podilu_dluhu_pb": 2.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 49.7,
+      "saldo_rozpoctu_mld_kc": -360.4,
+      "saldo_podil_hdp_pct": -5.3,
+      "hdp_mld_kc": 6786,
+      "premier_vlada": "Petr Fiala (SPOLU, PirStan)",
+      "ministr_financi": "Zbyněk Stanjura (ODS)"
+    },
+    {
+      "rok": 2023,
+      "statni_dluh_mld_kc": 3110.9,
+      "dluh_podil_hdp_pct": 42.4,
+      "zmena_podilu_dluhu_pb": -0.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 68.3,
+      "saldo_rozpoctu_mld_kc": -288.5,
+      "saldo_podil_hdp_pct": -3.8,
+      "hdp_mld_kc": 7619,
+      "premier_vlada": "Petr Fiala (SPOLU, PirStan)",
+      "ministr_financi": "Zbyněk Stanjura (ODS)"
+    },
+    {
+      "rok": 2024,
+      "statni_dluh_mld_kc": 3365,
+      "dluh_podil_hdp_pct": 42.8,
+      "zmena_podilu_dluhu_pb": 0.4,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 88.5,
+      "saldo_rozpoctu_mld_kc": -271.4,
+      "saldo_podil_hdp_pct": -3.2,
+      "hdp_mld_kc": 8010,
+      "premier_vlada": "Petr Fiala (SPOLU, PirStan)",
+      "ministr_financi": "Zbyněk Stanjura (ODS)"
+    },
+    {
+      "rok": 2025,
+      "statni_dluh_mld_kc": 3677.6,
+      "dluh_podil_hdp_pct": 43.1,
+      "zmena_podilu_dluhu_pb": 0.3,
+      "vydaje_na_obsluhu_dluhu_mld_kc": 98.1,
+      "saldo_rozpoctu_mld_kc": -312.3,
+      "saldo_podil_hdp_pct": -3.4,
+      "hdp_mld_kc": 8510,
+      "premier_vlada": "Petr Fiala (SPOLU, PirStan)",
+      "ministr_financi": "Zbyněk Stanjura (ODS)"
+    }
+  ],
+  "meta": {
+    "title": "Státní dluh a saldo státního rozpočtu Česka (1993–2025) - Free Download",
+    "description": "Vývoj státního dluhu České republiky v mld. Kč a v % HDP, výdaje na jeho obsluhu, saldo státního rozpočtu, HDP a vláda a ministr financí odpovědní za rozpočet v jednotlivých letech 1993–2025. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Státní dluh a saldo státního rozpočtu Česka (1993–2025) | ListBase",
+    "seo_description": "Download Státní dluh a saldo státního rozpočtu Česka (1993–2025) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Státní_dluh_Česka"
+    ]
+  }
+}
