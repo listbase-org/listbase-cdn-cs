@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-09T02:16:02.158Z",
-  "total_datasets": 632,
-  "total_records": 433251,
+  "generated": "2026-12-09T02:16:11.020Z",
+  "total_datasets": 633,
+  "total_records": 433359,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -9160,6 +9160,34 @@
         "xlsx": {
           "name": "cs-korunovace-ceskych-panovniku_CS.xlsx",
           "size": 11973
+        }
+      }
+    },
+    {
+      "id": "cs-kostely-zanikle-za-komunismu",
+      "name": "Kostely v Česku zaniklé za komunistického režimu",
+      "category": "history",
+      "record_count": 108,
+      "columns": [
+        "nazev",
+        "misto",
+        "okres",
+        "zboren",
+        "poznamka",
+        "lat",
+        "lon"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_kostelů_v_Česku_zaniklých_za_komunistického_režimu",
+      "updated": "2026-12",
+      "size": 26832,
+      "files": {
+        "csv": {
+          "name": "cs-kostely-zanikle-za-komunismu_CS.csv",
+          "size": 11549
+        },
+        "xlsx": {
+          "name": "cs-kostely-zanikle-za-komunismu_CS.xlsx",
+          "size": 13316
         }
       }
     },

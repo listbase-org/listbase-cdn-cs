@@ -1,0 +1,1033 @@
+{
+  "id": "cs-kostely-zanikle-za-komunismu",
+  "name": "Kostely v Česku zaniklé za komunistického režimu",
+  "title": "Kostely v Česku zaniklé za komunistického režimu",
+  "description": "Seznam kostelů zbořených či zaniklých v Česku v letech 1948–1989 (např. kvůli těžbě uhlí, přehradám či vojenským újezdům) s obcí, okresem, rokem zboření, poznámkou a souřadnicemi.",
+  "category": "history",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_kostelů_v_Česku_zaniklých_za_komunistického_režimu",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_kostelů_v_Česku_zaniklých_za_komunistického_režimu",
+  "updated": "2026-12",
+  "record_count": 108,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "misto",
+      "label": "Misto",
+      "type": "string"
+    },
+    {
+      "key": "okres",
+      "label": "Okres",
+      "type": "string"
+    },
+    {
+      "key": "zboren",
+      "label": "Zboren",
+      "type": "number"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    },
+    {
+      "key": "lat",
+      "label": "Lat",
+      "type": "number"
+    },
+    {
+      "key": "lon",
+      "label": "Lon",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Dolní Kralovice",
+      "okres": "Benešov",
+      "zboren": "1975",
+      "poznamka": "zbořen v důsledku výstavby vodního díla Švihov",
+      "lat": 49.67139,
+      "lon": 15.15778
+    },
+    {
+      "nazev": "kostel svatého Floriána",
+      "misto": "Brno - Černovice",
+      "okres": "Brno-město",
+      "zboren": "1960",
+      "poznamka": "odstřelen",
+      "lat": 49.17583,
+      "lon": 16.63972
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Staré Purkartice",
+      "okres": "Bruntál",
+      "zboren": "50. až 80. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Staré Purkartice",
+      "okres": "Bruntál",
+      "zboren": "50. až 80. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svaté Máří Magdaleny",
+      "misto": "Osoblaha",
+      "okres": "Bruntál",
+      "zboren": "11. října 1962",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Holčovice",
+      "okres": "Bruntál",
+      "zboren": "1974",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Panny Marie Lourdské",
+      "misto": "Rýmařov",
+      "okres": "Bruntál",
+      "zboren": "80. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Spálené",
+      "okres": "Bruntál",
+      "zboren": "80. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Šimona a Judy",
+      "misto": "Česká Ves",
+      "okres": "Bruntál",
+      "zboren": "1980 nebo 1981",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Františka Xaverského",
+      "misto": "Valštejn",
+      "okres": "Bruntál",
+      "zboren": "1984",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Václava",
+      "misto": "Hustopeče",
+      "okres": "Břeclav",
+      "zboren": "1962",
+      "poznamka": "zřícení věže v únoru 1961, zbytek kostela zbořen v září 1962",
+      "lat": 48.93972,
+      "lon": 16.7375
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Svébořice",
+      "okres": "Česká Lípa",
+      "zboren": "1948?",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Narození Panny Marie",
+      "misto": "Jabloneček, VVP Ralsko",
+      "okres": "Česká Lípa",
+      "zboren": "snad 60. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Stružnice",
+      "okres": "Česká Lípa",
+      "zboren": "16. prosince 1972",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel Krista spasitele",
+      "misto": "Nový Bor",
+      "okres": "Česká Lípa",
+      "zboren": "února 1983",
+      "poznamka": "",
+      "lat": 50.755,
+      "lon": 14.5525
+    },
+    {
+      "nazev": "kostel svatého Václava",
+      "misto": "Fukov",
+      "okres": "Děčín",
+      "zboren": "23. září 1960",
+      "poznamka": "odstřelen",
+      "lat": 51.04278,
+      "lon": 14.50139
+    },
+    {
+      "nazev": "kostel svatého Michaela",
+      "misto": "Krásný Studenec, Děčín",
+      "okres": "Děčín",
+      "zboren": "1966",
+      "poznamka": "zbořen",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Spasitele",
+      "misto": "Krásná Lípa",
+      "okres": "Děčín",
+      "zboren": "1971",
+      "poznamka": "",
+      "lat": 50.91083,
+      "lon": 14.50528
+    },
+    {
+      "nazev": "kostel svaté Kateřiny Alexandrijské",
+      "misto": "Merboltice",
+      "okres": "Děčín",
+      "zboren": "1975",
+      "poznamka": "odstřelen",
+      "lat": 50.68889,
+      "lon": 14.34167
+    },
+    {
+      "nazev": "kostel svatého Bartoloměje",
+      "misto": "Rychnov, Verneřice",
+      "okres": "Děčín",
+      "zboren": "1975",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svaté Barbory",
+      "misto": "Valkeřice",
+      "okres": "Děčín",
+      "zboren": "1975",
+      "poznamka": "odstřelen",
+      "lat": 50.69778,
+      "lon": 14.3175
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Verneřice",
+      "okres": "Děčín",
+      "zboren": "16. ledna 1975",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Martina",
+      "misto": "Brtníky",
+      "okres": "Děčín",
+      "zboren": "1975",
+      "poznamka": "odstřelen",
+      "lat": 50.94833,
+      "lon": 14.44111
+    },
+    {
+      "nazev": "kostel svatého Jiří",
+      "misto": "Lučina",
+      "okres": "Domažlice",
+      "zboren": "70. léta 20. století",
+      "poznamka": "odstřelen v 70. letech 20. století",
+      "lat": 49.43333,
+      "lon": 12.68083
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Pleš",
+      "okres": "Domažlice",
+      "zboren": "50. léta 20. století",
+      "poznamka": "",
+      "lat": 49.54556,
+      "lon": 12.60278
+    },
+    {
+      "nazev": "kostel svaté Barbory",
+      "misto": "Železná",
+      "okres": "Domažlice",
+      "zboren": "zbořen v roce 1965",
+      "poznamka": "",
+      "lat": 49.58639,
+      "lon": 12.5875
+    },
+    {
+      "nazev": "kostel Všech svatých",
+      "misto": "Konská",
+      "okres": "Frýdek-Místek",
+      "zboren": "1957",
+      "poznamka": "zbořen při rozšiřování Třineckých železáren",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Navštívení Panny Marie",
+      "misto": "Soběšovice",
+      "okres": "Frýdek-Místek",
+      "zboren": "1957",
+      "poznamka": "zbořen kvůli stavbě Žermanické přehrady",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svaté Anny",
+      "misto": "Horní Pelhřimov",
+      "okres": "Cheb",
+      "zboren": "1967",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Jošta",
+      "misto": "Cheb",
+      "okres": "Cheb",
+      "zboren": "1969",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel Svaté Trojice",
+      "misto": "Aš",
+      "okres": "Cheb",
+      "zboren": "1987",
+      "poznamka": "zničen při požáru 1960",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Linharta",
+      "misto": "Prameny",
+      "okres": "Cheb",
+      "zboren": "1958",
+      "poznamka": "zbořen po zrušení vojenského výcvikového prostoru Prameny jako zdevastovaný",
+      "lat": 50.05083,
+      "lon": 12.73194
+    },
+    {
+      "nazev": "kostel svatého Vojtěcha",
+      "misto": "Svatý Vojtěch",
+      "okres": "Cheb",
+      "zboren": "1959",
+      "poznamka": "demolován pomocí minometů a těžké techniky",
+      "lat": 49.94861,
+      "lon": 12.83472
+    },
+    {
+      "nazev": "kostel svatých Andělů strážných",
+      "misto": "Vysočany",
+      "okres": "Chomutov",
+      "zboren": "1965",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Bartoloměje",
+      "misto": "Hrušovany",
+      "okres": "Chomutov",
+      "zboren": "1966",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svaté Kateřiny",
+      "misto": "Dolany",
+      "okres": "Chomutov",
+      "zboren": "1967",
+      "poznamka": "",
+      "lat": 50.34361,
+      "lon": 13.35611
+    },
+    {
+      "nazev": "kostel svaté Máří Magdalény",
+      "misto": "Lomazice",
+      "okres": "Chomutov",
+      "zboren": "1967",
+      "poznamka": "",
+      "lat": 50.35056,
+      "lon": 13.36389
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Nová Ves, Hora Svatého Šebestiána",
+      "okres": "Chomutov",
+      "zboren": "1967",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Šebestiána",
+      "misto": "Hora Svatého Šebestiána",
+      "okres": "Chomutov",
+      "zboren": "15. března 1967",
+      "poznamka": "postaven 1873–1876",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Bartoloměje",
+      "misto": "Kojetín",
+      "okres": "Chomutov",
+      "zboren": "1969",
+      "poznamka": "postaven 1747",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel v Chomutově",
+      "misto": "Chomutov",
+      "okres": "Chomutov",
+      "zboren": "22. srpna 1972",
+      "poznamka": "postaven 1896–1899",
+      "lat": 50.46278,
+      "lon": 13.41556
+    },
+    {
+      "nazev": "kostel svatého Michaela archanděla",
+      "misto": "Tušimice",
+      "okres": "Chomutov",
+      "zboren": "1972",
+      "poznamka": "postaven 1823",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Obrácení svatého Pavla",
+      "misto": "Loučná pod Klínovcem",
+      "okres": "Chomutov",
+      "zboren": "1981",
+      "poznamka": "",
+      "lat": 50.41861,
+      "lon": 12.98194
+    },
+    {
+      "nazev": "kostel Všech svatých",
+      "misto": "Krbice",
+      "okres": "Chomutov",
+      "zboren": "1985",
+      "poznamka": "",
+      "lat": 50.42778,
+      "lon": 13.35083
+    },
+    {
+      "nazev": "kostel Panny Marie Pomocné",
+      "misto": "Zlaté Hory",
+      "okres": "Jeseník",
+      "zboren": "22. září 1973",
+      "poznamka": "znovu vystavěn 1993–1995",
+      "lat": 50.22611,
+      "lon": 17.39556
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Nové Vilémovice, Uhelná",
+      "okres": "Jeseník",
+      "zboren": "1987 nebo 1988",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Františka z Assisi",
+      "misto": "Jihlava",
+      "okres": "Jihlava",
+      "zboren": "80. léta",
+      "poznamka": "postaven 1631–1632",
+      "lat": 49.39806,
+      "lon": 15.58944
+    },
+    {
+      "nazev": "kostel svaté Alžběty",
+      "misto": "Doupov, VVP Hradiště",
+      "okres": "Karlovy Vary",
+      "zboren": "snad 60. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "hřbitovní kostel svatého Volfganga",
+      "misto": "Doupov, VVP Hradiště",
+      "okres": "Karlovy Vary",
+      "zboren": "snad 60. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Doupov, VVP Hradiště",
+      "okres": "Karlovy Vary",
+      "zboren": "snad 60. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Narození Panny Marie",
+      "misto": "Žďár u Doupova, VVP Hradiště",
+      "okres": "Karlovy Vary",
+      "zboren": "snad 60. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Mariánská",
+      "okres": "Karlovy Vary",
+      "zboren": "1965",
+      "poznamka": "postaven 1691–1699, odstřelen",
+      "lat": 50.35722,
+      "lon": 12.88472
+    },
+    {
+      "nazev": "kostel svatého Františka z Assisi",
+      "misto": "Mariánská",
+      "okres": "Karlovy Vary",
+      "zboren": "1965",
+      "poznamka": "postaven 1754–1765, odstřelen",
+      "lat": 50.35694,
+      "lon": 12.88528
+    },
+    {
+      "nazev": "kostel svatého Václava",
+      "misto": "Ryžovna",
+      "okres": "Karlovy Vary",
+      "zboren": "1968",
+      "poznamka": "",
+      "lat": 50.40278,
+      "lon": 12.83694
+    },
+    {
+      "nazev": "kostel svatého Antonína Paduánského",
+      "misto": "Jelení",
+      "okres": "Karlovy Vary",
+      "zboren": "60. léta",
+      "poznamka": "po konci druhé světové války došlo k začlenění do hraničního pásma později demolován",
+      "lat": 50.39583,
+      "lon": 12.67028
+    },
+    {
+      "nazev": "kostel svatého Jindřicha",
+      "misto": "Karviná – Solca",
+      "okres": "Karviná",
+      "zboren": "12. října 1960",
+      "poznamka": "zbořen kvůli poddolování",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Těrlicko",
+      "okres": "Karviná",
+      "zboren": "30. května 1962",
+      "poznamka": "zbořen kvůli stavbě Vodní nádrže Těrlicko",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Prokopa",
+      "misto": "Prášily",
+      "okres": "Klatovy",
+      "zboren": "4. ledna 1979",
+      "poznamka": "",
+      "lat": 49.10528,
+      "lon": 13.3775
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Liberec",
+      "okres": "Liberec",
+      "zboren": "29. května 1976",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Jakuba apoštola",
+      "misto": "Václavice, Hrádek nad Nisou",
+      "okres": "Liberec",
+      "zboren": "kolem 1980",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Povýšení svatého Kříže",
+      "misto": "Býčkovice",
+      "okres": "Litoměřice",
+      "zboren": "červenec 1965",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Všech svatých",
+      "misto": "Radovesice",
+      "okres": "Teplice",
+      "zboren": "1983",
+      "poznamka": "zasypán Radovesickou výsypkou",
+      "lat": 50.54167,
+      "lon": 13.83306
+    },
+    {
+      "nazev": "kostel svatého Michaela",
+      "misto": "Chožov",
+      "okres": "Louny",
+      "zboren": "28. listopadu 1968",
+      "poznamka": "",
+      "lat": 50.39889,
+      "lon": 13.85889
+    },
+    {
+      "nazev": "kostel svatého Antonína Paduánského",
+      "misto": "Klíny",
+      "okres": "Most",
+      "zboren": "1985",
+      "poznamka": "",
+      "lat": 50.63083,
+      "lon": 13.55889
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Most",
+      "okres": "Most",
+      "zboren": "70. léta",
+      "poznamka": "postaven 1618–1627",
+      "lat": 50.52528,
+      "lon": 13.63861
+    },
+    {
+      "nazev": "baptistický kostel",
+      "misto": "Šonov",
+      "okres": "Náchod",
+      "zboren": "1957",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Janovičky",
+      "okres": "Náchod",
+      "zboren": "1964",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Mikuláše",
+      "misto": "Tichá",
+      "okres": "Nový Jičín",
+      "zboren": "13. srpna 1964",
+      "poznamka": "shořel při požáru",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Poděbrady",
+      "okres": "Nymburk",
+      "zboren": "1962 (asi)",
+      "poznamka": "zbořen",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Mikuláše",
+      "misto": "Podlesí",
+      "okres": "Opava",
+      "zboren": "50. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Floriána",
+      "misto": "Kozmice",
+      "okres": "Opava",
+      "zboren": "1951",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Nové Oldřůvky, Budišov nad Budišovkou",
+      "okres": "Opava",
+      "zboren": "1961",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Hořejší Kunčice",
+      "okres": "Opava",
+      "zboren": "1965",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Všech svatých",
+      "misto": "Lesy, Budišov nad Budišovkou",
+      "okres": "Opava",
+      "zboren": "80. léta",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Martina",
+      "misto": "Kerhartice, Jakartovice",
+      "okres": "Opava",
+      "zboren": "1985",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel Navštívení Panny Marie",
+      "misto": "Medlice, Jakartovice",
+      "okres": "Opava",
+      "zboren": "1985",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Prokopa",
+      "misto": "Butovice, Jinonice, Praha",
+      "okres": "Praha",
+      "zboren": "1966",
+      "poznamka": "odstřelen",
+      "lat": 50.0425,
+      "lon": 14.375
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Brandýs nad Labem",
+      "okres": "Praha-východ",
+      "zboren": "1980",
+      "poznamka": "zbořen kvůli stavbě sídliště",
+      "lat": 50.18611,
+      "lon": 14.6575
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Knížecí Pláně",
+      "okres": "Prachatice",
+      "zboren": "60. léta",
+      "poznamka": "odstřelen, zničen i s přilehlým hřbitovem",
+      "lat": 48.95639,
+      "lon": 13.63111
+    },
+    {
+      "nazev": "kostel svaté Anny",
+      "misto": "Stožec, České Žleby",
+      "okres": "Prachatice",
+      "zboren": "září 1965",
+      "poznamka": "odstřelen",
+      "lat": 48.87806,
+      "lon": 13.77417
+    },
+    {
+      "nazev": "kostel svatého Martina",
+      "misto": "Nový Svět, Borová Lada",
+      "okres": "Prachatice",
+      "zboren": "1976",
+      "poznamka": "zničen i s přilehlým hřbitovem",
+      "lat": 49.00833,
+      "lon": 13.67083
+    },
+    {
+      "nazev": "kostel Panny Marie Sněžné",
+      "misto": "Luboměř pod Strážnou",
+      "okres": "Přerov",
+      "zboren": "asi 1960",
+      "poznamka": "kostel ve Vojenském újezdě Libavá",
+      "lat": 49.68806,
+      "lon": 17.66667
+    },
+    {
+      "nazev": "kostel svatého Štěpána",
+      "misto": "Těchnice",
+      "okres": "Příbram",
+      "zboren": "?",
+      "poznamka": "zatopen kvůli výstavbě Orlické přehrady",
+      "lat": 49.58111,
+      "lon": 14.16167
+    },
+    {
+      "nazev": "kostel svatého Michaela archanděla",
+      "misto": "Čistá",
+      "okres": "Sokolov",
+      "zboren": "50. léta",
+      "poznamka": "zničen a rozstřílen dělostřelectvem spolu s celým městem v době působení vojenského výcvikového prostoru Prameny",
+      "lat": 50.09944,
+      "lon": 12.72944
+    },
+    {
+      "nazev": "kostel svaté Anny",
+      "misto": "Habartov",
+      "okres": "Sokolov",
+      "zboren": "1951",
+      "poznamka": "zbořen kvůli těžbě uhlí",
+      "lat": 50.17611,
+      "lon": 12.56083
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Lipnice",
+      "okres": "Sokolov",
+      "zboren": "1952",
+      "poznamka": "zbořen kvůli těžbě uhlí",
+      "lat": 50.23333,
+      "lon": 12.66917
+    },
+    {
+      "nazev": "kostel svatého Vavřince",
+      "misto": "Lobzy",
+      "okres": "Sokolov",
+      "zboren": "50. léta",
+      "poznamka": "zbořen s celou vesnicí kvůli vojenskému výcvikovému prostoru Prameny",
+      "lat": 50.13361,
+      "lon": 12.68583
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Loket",
+      "okres": "Sokolov",
+      "zboren": "1973",
+      "poznamka": "zbořen jako zchátralý",
+      "lat": 50.18889,
+      "lon": 12.75778
+    },
+    {
+      "nazev": "kostel svatého Václava",
+      "misto": "Louka",
+      "okres": "Sokolov",
+      "zboren": "1987",
+      "poznamka": "zbořen po zrušení vojenského výcvikového prostoru Prameny jako zdevastovaný",
+      "lat": 50.05528,
+      "lon": 12.80833
+    },
+    {
+      "nazev": "kostel svatého Václava",
+      "misto": "Smrkovec",
+      "okres": "Sokolov",
+      "zboren": "50. léta",
+      "poznamka": "zbořen s celou vesnicí kvůli vojenskému výcvikovému prostoru Prameny",
+      "lat": 50.06972,
+      "lon": 12.59722
+    },
+    {
+      "nazev": "kostel svatého Jakuba Většího",
+      "misto": "Vranov",
+      "okres": "Sokolov",
+      "zboren": "50. léta",
+      "poznamka": "zbořen s celou vesnicí kvůli vojenskému výcvikovému prostoru Prameny",
+      "lat": 50.10194,
+      "lon": 12.68528
+    },
+    {
+      "nazev": "kostel svatého Vavřince",
+      "misto": "Gruna",
+      "okres": "Svitavy",
+      "zboren": "1964",
+      "poznamka": "zbořen po poškození požárem",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Floriána",
+      "misto": "Svitavy",
+      "okres": "Svitavy",
+      "zboren": "25. 7. 1976",
+      "poznamka": "odstřelen při rozšiřování silnice",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Bartoloměje",
+      "misto": "Pořejov",
+      "okres": "Tachov",
+      "zboren": "1971",
+      "poznamka": "zbořen jako poslední stavba v zaniklé obci",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svatého Havla",
+      "misto": "Habartice, Krupka",
+      "okres": "Teplice",
+      "zboren": "1959",
+      "poznamka": "zbořen s celou vesnicí v pohraničí",
+      "lat": 50.72194,
+      "lon": 13.88056
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Trnovany, Teplice",
+      "okres": "Teplice",
+      "zboren": "1974",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "kostel svaté Kateřiny",
+      "misto": "Ves Svaté Kateřiny",
+      "okres": "Trutnov",
+      "zboren": "5. května 1966",
+      "poznamka": "",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Prostřední Lánov",
+      "okres": "Trutnov",
+      "zboren": "25. září 1982",
+      "poznamka": "",
+      "lat": 50.61361,
+      "lon": 15.65944
+    },
+    {
+      "nazev": "evangelický kostel",
+      "misto": "Chabařovice",
+      "okres": "Ústí nad Labem",
+      "zboren": "23. května 1987",
+      "poznamka": "",
+      "lat": 50.67444,
+      "lon": 13.93806
+    },
+    {
+      "nazev": "kostel svatého Vavřince",
+      "misto": "Chlumec",
+      "okres": "Ústí nad Labem",
+      "zboren": "leden 1967",
+      "poznamka": "zničen i s přilehlým hřbitovem kvůli plánované a neuskutečněné těžbě uhlí",
+      "lat": 50.67,
+      "lon": 13.97472
+    },
+    {
+      "nazev": "kostel svatého Josefa",
+      "misto": "Nakléřov",
+      "okres": "Ústí nad Labem",
+      "zboren": "28. dubna 1975",
+      "poznamka": "odstřelen, aby uvolnil místo památníku Rudé armádě, zničen i přilehlý hřbitov",
+      "lat": 50.74306,
+      "lon": 13.97861
+    },
+    {
+      "nazev": "kostel svatého Martina",
+      "misto": "Velké Chvojno",
+      "okres": "Ústí nad Labem",
+      "zboren": "1977",
+      "poznamka": "",
+      "lat": 50.7325,
+      "lon": 14.03528
+    },
+    {
+      "nazev": "kostel svatého Jiří",
+      "misto": "Huntířov",
+      "okres": "Děčín",
+      "zboren": "1968",
+      "poznamka": "",
+      "lat": 50.78417,
+      "lon": 14.3025
+    },
+    {
+      "nazev": "kostel Nejsvětější Trojice",
+      "misto": "Jestřabí",
+      "okres": "vojenský újezd Libavá",
+      "zboren": "",
+      "poznamka": "od zřízení vojenského prostoru chátrá",
+      "lat": 49.62889,
+      "lon": 17.47444
+    },
+    {
+      "nazev": "kostel svatého Jana Křtitele",
+      "misto": "Mnich (Nová Bystřice)",
+      "okres": "Jindřichův Hradec",
+      "zboren": "",
+      "poznamka": "součást hraničního pásma, zbořen",
+      "lat": 49.00472,
+      "lon": 15.09667
+    },
+    {
+      "nazev": "kostel svatých Petra a Pavla",
+      "misto": "Liptice",
+      "okres": "Teplice",
+      "zboren": "1978",
+      "poznamka": "zbořen s celou obcí kvůli těžbě uhlí",
+      "lat": 50.58583,
+      "lon": 13.73306
+    },
+    {
+      "nazev": "kostel svatého Mikuláše",
+      "misto": "Přísečnice",
+      "okres": "Chomutov",
+      "zboren": "1963",
+      "poznamka": "zbořen kvůli výstavbě vodní nádrže Přísečnice",
+      "lat": 50.45944,
+      "lon": 13.13694
+    },
+    {
+      "nazev": "kostel Nanebevzetí Panny Marie",
+      "misto": "Přísečnice",
+      "okres": "Chomutov",
+      "zboren": "před rokem 1974",
+      "poznamka": "zbořen kvůli výstavbě vodní nádrže Přísečnice",
+      "lat": 50.46306,
+      "lon": 13.13194
+    }
+  ],
+  "meta": {
+    "title": "Kostely v Česku zaniklé za komunistického režimu - Free Download",
+    "description": "Seznam kostelů zbořených či zaniklých v Česku v letech 1948–1989 (např. kvůli těžbě uhlí, přehradám či vojenským újezdům) s obcí, okresem, rokem zboření, poznámkou a souřadnicemi. Contains 108 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kostely v Česku zaniklé za komunistického režimu | ListBase",
+    "seo_description": "Download Kostely v Česku zaniklé za komunistického režimu — 108 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 108 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_kostelů_v_Česku_zaniklých_za_komunistického_režimu"
+    ]
+  }
+}
