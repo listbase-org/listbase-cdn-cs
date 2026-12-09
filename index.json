@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-09T02:15:53.765Z",
-  "total_datasets": 631,
-  "total_records": 433193,
+  "generated": "2026-12-09T02:16:02.158Z",
+  "total_datasets": 632,
+  "total_records": 433251,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -9130,6 +9130,36 @@
         "xlsx": {
           "name": "cs-husitske-bitvy_CS.xlsx",
           "size": 15019
+        }
+      }
+    },
+    {
+      "id": "cs-korunovace-ceskych-panovniku",
+      "name": "Korunovace českých králů a královen",
+      "category": "history",
+      "record_count": 58,
+      "columns": [
+        "status",
+        "panovnik",
+        "zivot",
+        "poznamka",
+        "obdobi_vlady",
+        "datum_korunovace",
+        "rok_korunovace",
+        "misto",
+        "korunovator"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Korunovace_českých_panovníků",
+      "updated": "2026-12",
+      "size": 26036,
+      "files": {
+        "csv": {
+          "name": "cs-korunovace-ceskych-panovniku_CS.csv",
+          "size": 12623
+        },
+        "xlsx": {
+          "name": "cs-korunovace-ceskych-panovniku_CS.xlsx",
+          "size": 11973
         }
       }
     },

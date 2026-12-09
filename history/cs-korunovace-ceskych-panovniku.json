@@ -1,0 +1,709 @@
+{
+  "id": "cs-korunovace-ceskych-panovniku",
+  "name": "Korunovace českých králů a královen",
+  "title": "Korunovace českých králů a královen",
+  "description": "Přehled korunovací českých panovníků a jejich manželek od Vratislava I. (1085) po Ferdinanda V. a Marii Annu Savojskou (1836) – datum, místo korunovace, období vlády a konsekrátor (korunovátor).",
+  "category": "history",
+  "source": "https://cs.wikipedia.org/wiki/Korunovace_českých_panovníků",
+  "source_url": "https://cs.wikipedia.org/wiki/Korunovace_českých_panovníků",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "panovnik",
+      "label": "Panovnik",
+      "type": "string"
+    },
+    {
+      "key": "zivot",
+      "label": "Zivot",
+      "type": "string"
+    },
+    {
+      "key": "poznamka",
+      "label": "Poznamka",
+      "type": "string"
+    },
+    {
+      "key": "obdobi_vlady",
+      "label": "Obdobi Vlady",
+      "type": "string"
+    },
+    {
+      "key": "datum_korunovace",
+      "label": "Datum Korunovace",
+      "type": "string"
+    },
+    {
+      "key": "rok_korunovace",
+      "label": "Rok Korunovace",
+      "type": "number"
+    },
+    {
+      "key": "misto",
+      "label": "Misto",
+      "type": "string"
+    },
+    {
+      "key": "korunovator",
+      "label": "Korunovator",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "status": "Král",
+      "panovnik": "Vratislav I.",
+      "zivot": "* cca 1032; † 1092",
+      "poznamka": "",
+      "obdobi_vlady": "1061–1092",
+      "datum_korunovace": "20. dubna 1085",
+      "rok_korunovace": 1085,
+      "misto": "Mohuč",
+      "korunovator": "císař Jindřich IV."
+    },
+    {
+      "status": "Král",
+      "panovnik": "Vratislav I.",
+      "zivot": "* cca 1032; † 1092",
+      "poznamka": "",
+      "obdobi_vlady": "1061–1092",
+      "datum_korunovace": "15. června 1086",
+      "rok_korunovace": 1086,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Egilbert z Ortenburgu arcibiskup trevírský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Svatava Polská",
+      "zivot": "* cca 1047; † 1126",
+      "poznamka": "manželka Vratislava I",
+      "obdobi_vlady": "1062–1092",
+      "datum_korunovace": "15. června 1086",
+      "rok_korunovace": 1086,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Egilbert z Ortenburgu arcibiskup trevírský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Vladislav I.",
+      "zivot": "* cca 1110; † 1174",
+      "poznamka": "",
+      "obdobi_vlady": "1140–1172",
+      "datum_korunovace": "11. ledna 1158",
+      "rok_korunovace": 1158,
+      "misto": "Řezno",
+      "korunovator": "císař Fridrich I. Barbarossa"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Vladislav I.",
+      "zivot": "* cca 1110; † 1174",
+      "poznamka": "",
+      "obdobi_vlady": "1140–1172",
+      "datum_korunovace": "8. září 1158",
+      "rok_korunovace": 1158,
+      "misto": "Milán",
+      "korunovator": "císař Fridrich I. Barbarossa"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Přemysl Otakar I.",
+      "zivot": "* 1155/1167; † 1230",
+      "poznamka": "",
+      "obdobi_vlady": "1192–1193 1179–1230",
+      "datum_korunovace": "8. září 1198",
+      "rok_korunovace": 1198,
+      "misto": "Mohuč",
+      "korunovator": "císař Filip Švábský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Přemysl Otakar I.",
+      "zivot": "* 1155/1167; † 1230",
+      "poznamka": "",
+      "obdobi_vlady": "1192–1193 1179–1230",
+      "datum_korunovace": "24. srpna 1203",
+      "rok_korunovace": 1203,
+      "misto": "Merseburg",
+      "korunovator": "Guido z Praeneste papežský legát"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Václav I.",
+      "zivot": "* 1205; † 1253",
+      "poznamka": "",
+      "obdobi_vlady": "1230–1253",
+      "datum_korunovace": "6. února 1228",
+      "rok_korunovace": 1228,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Siegfried z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Kunhuta Štaufská",
+      "zivot": "* 1202; † 1248",
+      "poznamka": "manželka Václava I.",
+      "obdobi_vlady": "1224–1248",
+      "datum_korunovace": "6. února 1228",
+      "rok_korunovace": 1228,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Siegfried z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Přemysl Otakar II.",
+      "zivot": "* 1233; † 1278",
+      "poznamka": "",
+      "obdobi_vlady": "1253–1278",
+      "datum_korunovace": "25. prosince 1261",
+      "rok_korunovace": 1261,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Werner z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Kunhuta Uherská",
+      "zivot": "* 1245; † 1285",
+      "poznamka": "manželka Přemysla Otakara II.",
+      "obdobi_vlady": "1261–1278",
+      "datum_korunovace": "25. prosince 1261",
+      "rok_korunovace": 1261,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Werner z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Václav II.",
+      "zivot": "* 1271; † 1305",
+      "poznamka": "",
+      "obdobi_vlady": "1283–1305",
+      "datum_korunovace": "2. června 1297",
+      "rok_korunovace": 1297,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Gerhard z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Guta Habsburská",
+      "zivot": "* 1271; † 1297",
+      "poznamka": "manželka Václava II.",
+      "obdobi_vlady": "1285–1297",
+      "datum_korunovace": "2. června 1297",
+      "rok_korunovace": 1297,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Gerhard z Eppenštejna mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Eliška Rejčka",
+      "zivot": "* 1288; † 1335",
+      "poznamka": "manželka Václava II.",
+      "obdobi_vlady": "1300–1305 1306–1307",
+      "datum_korunovace": "26. května 1303",
+      "rok_korunovace": 1303,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Jindřich z Vrbna biskup vratislavský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Jan Lucemburský",
+      "zivot": "* 1296; † 1346",
+      "poznamka": "",
+      "obdobi_vlady": "1310–1346",
+      "datum_korunovace": "7. února 1311",
+      "rok_korunovace": 1311,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Petr z Aspeltu mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Eliška Přemyslovna",
+      "zivot": "* 1292; † 1330",
+      "poznamka": "manželka Jana Lucemburského",
+      "obdobi_vlady": "1310–1330",
+      "datum_korunovace": "7. února 1311",
+      "rok_korunovace": 1311,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Petr z Aspeltu mohučský arcibiskup"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Beatrix Bourbonská",
+      "zivot": "* 1320; † 1383",
+      "poznamka": "manželka Jana Lucemburského",
+      "obdobi_vlady": "1334–1346",
+      "datum_korunovace": "18. května 1337",
+      "rok_korunovace": 1337,
+      "misto": "Bazilika sv. Víta, Praha",
+      "korunovator": "Jan IV. z Dražic biskup pražský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Karel I.",
+      "zivot": "* 1316; † 1378",
+      "poznamka": "císař Karel IV.",
+      "obdobi_vlady": "1346–1378",
+      "datum_korunovace": "2. září 1347",
+      "rok_korunovace": 1347,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Blanka z Valois",
+      "zivot": "* 1316; † 1348",
+      "poznamka": "manželka Karla I.",
+      "obdobi_vlady": "1346–1348",
+      "datum_korunovace": "2. září 1347",
+      "rok_korunovace": 1347,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Anna Falcká",
+      "zivot": "* 1329; † 1353",
+      "poznamka": "manželka Karla I.",
+      "obdobi_vlady": "1349–1353",
+      "datum_korunovace": "1. listopadu 1349",
+      "rok_korunovace": 1349,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Anna Svídnická",
+      "zivot": "* 1339; † 1362",
+      "poznamka": "manželka Karla I.",
+      "obdobi_vlady": "1353–1362",
+      "datum_korunovace": "28. července 1353",
+      "rok_korunovace": 1353,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Václav IV.",
+      "zivot": "* 1361; † 1419",
+      "poznamka": "",
+      "obdobi_vlady": "1378–1419",
+      "datum_korunovace": "15. června 1363",
+      "rok_korunovace": 1363,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Alžběta Pomořanská",
+      "zivot": "* 1346; † 1393",
+      "poznamka": "manželka Karla I.",
+      "obdobi_vlady": "1363–1378",
+      "datum_korunovace": "18. června 1363",
+      "rok_korunovace": 1363,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt z Pardubic arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Johana Bavorská",
+      "zivot": "* 1356; † 1386",
+      "poznamka": "manželka Václava IV.",
+      "obdobi_vlady": "1378–1386",
+      "datum_korunovace": "17. listopadu 1370",
+      "rok_korunovace": 1370,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jan Očko z Vlašimi arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Žofie Bavorská",
+      "zivot": "* 1376; † 1428",
+      "poznamka": "manželka Václava IV.",
+      "obdobi_vlady": "1389–1419",
+      "datum_korunovace": "15. března 1400",
+      "rok_korunovace": 1400,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Olbram III. ze Škvorce arcibiskup pražský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Zikmund Lucemburský",
+      "zivot": "* 1368; † 1437",
+      "poznamka": "",
+      "obdobi_vlady": "1419–1437",
+      "datum_korunovace": "28. července 1420",
+      "rok_korunovace": 1420,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Konrád z Vechty arcibiskup pražský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Barbora Celjská",
+      "zivot": "* 1392; † 1451",
+      "poznamka": "manželka Zikmunda",
+      "obdobi_vlady": "1405–1437",
+      "datum_korunovace": "11. února 1437",
+      "rok_korunovace": 1437,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Filibert de Montjeu, biskup coutanceský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Albrecht Habsburský",
+      "zivot": "* 1397; † 1439",
+      "poznamka": "",
+      "obdobi_vlady": "1438–1439",
+      "datum_korunovace": "29. června 1438",
+      "rok_korunovace": 1438,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Pavel z Miličína, biskup olomoucký"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ladislav I. Pohrobek",
+      "zivot": "* 1440; † 1457",
+      "poznamka": "",
+      "obdobi_vlady": "1453–1457",
+      "datum_korunovace": "28. října 1453",
+      "rok_korunovace": 1453,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Jan XIII., biskup olomoucký"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Jiří z Poděbrad",
+      "zivot": "* 1420; † 1471",
+      "poznamka": "",
+      "obdobi_vlady": "1458–1471",
+      "datum_korunovace": "7. května 1458",
+      "rok_korunovace": 1458,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Ágoston Salánki, biskup rábský Vince Szilassi, biskup vácovský"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Johana z Rožmitálu",
+      "zivot": "* 1430; † 1475",
+      "poznamka": "manželka Jiřího z Poděbrad",
+      "obdobi_vlady": "1458–1471",
+      "datum_korunovace": "8. května 1458",
+      "rok_korunovace": 1458,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Ágoston Salánki, biskup rábský Vince Szilassi, biskup vácovský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Vladislav II.",
+      "zivot": "* 1456; † 1516",
+      "poznamka": "",
+      "obdobi_vlady": "1471–1516",
+      "datum_korunovace": "22. srpna 1471",
+      "rok_korunovace": 1471,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Mikuláš Próchnicki biskup z Podolského Kamence"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ludvík Jagellonský",
+      "zivot": "* 1506; † 1526",
+      "poznamka": "",
+      "obdobi_vlady": "1516–1526",
+      "datum_korunovace": "11. března 1509",
+      "rok_korunovace": 1509,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Stanislav I. Turzo, biskup olomoucký"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Habsburská",
+      "zivot": "* 1505; † 1558",
+      "poznamka": "manželka Ludvíka",
+      "obdobi_vlady": "1522–1526",
+      "datum_korunovace": "1. června 1522",
+      "rok_korunovace": 1522,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Stanislav I. Turzo, biskup olomoucký"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ferdinand I. Habsburský",
+      "zivot": "* 1503; † 1564",
+      "poznamka": "",
+      "obdobi_vlady": "1526–1564",
+      "datum_korunovace": "24. února 1527",
+      "rok_korunovace": 1527,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Stanislav I. Turzo, biskup olomoucký spolukoronátor: Zdeněk Lev z Rožmitálu nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Anna Jagellonská",
+      "zivot": "* 1503; † 1547",
+      "poznamka": "manželka Ferdinanda I.",
+      "obdobi_vlady": "1526–1547",
+      "datum_korunovace": "25. února 1527",
+      "rok_korunovace": 1527,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "sedisvakance Stanislav I. Turzo, biskup olomoucký"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Maxmilián",
+      "zivot": "* 1527; † 1576",
+      "poznamka": "",
+      "obdobi_vlady": "1564–1576",
+      "datum_korunovace": "20. listopadu 1562",
+      "rok_korunovace": 1562,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Brus z Mohelnice arcibiskup pražský spolukoronátor: Jan mladší z Lobkovic nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Španělská",
+      "zivot": "* 1528; † 1603",
+      "poznamka": "manželka Maxmiliána",
+      "obdobi_vlady": "1564–1576",
+      "datum_korunovace": "21. listopadu 1562",
+      "rok_korunovace": 1562,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Brus z Mohelnice arcibiskup pražský spolukoronátor: Jan mladší z Lobkovic nejvyšší purkrabí"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Rudolf II.",
+      "zivot": "* 1552; † 1612",
+      "poznamka": "",
+      "obdobi_vlady": "1576–1611",
+      "datum_korunovace": "22. září 1575",
+      "rok_korunovace": 1575,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Brus z Mohelnice arcibiskup pražský spolukoronátor: Vilém z Rožmberka nejvyšší purkrabí"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Matyáš Habsburský",
+      "zivot": "* 1557; † 1619",
+      "poznamka": "",
+      "obdobi_vlady": "1611–1619",
+      "datum_korunovace": "23. května 1611",
+      "rok_korunovace": 1611,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "František z Ditrichštejna biskup olomoucký spolukoronátor: Adam ze Šternberka nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Anna Tyrolská",
+      "zivot": "* 1585; † 1618",
+      "poznamka": "manželka Matyáše",
+      "obdobi_vlady": "1611–1618",
+      "datum_korunovace": "10. ledna 1616",
+      "rok_korunovace": 1616,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jan Lohelius arcibiskup pražský spolukoronátoři: Adam ze Šternberka nejvyšší purkrabí Žofie Albínka z Helfenburku kněžna abatyše kláštera u sv. Jiří"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ferdinand II.",
+      "zivot": "* 1578; † 1637",
+      "poznamka": "",
+      "obdobi_vlady": "1619–1637",
+      "datum_korunovace": "29. června 1617",
+      "rok_korunovace": 1617,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jan Lohelius arcibiskup pražský"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Fridrich Falcký",
+      "zivot": "* 1596; † 1632",
+      "poznamka": "",
+      "obdobi_vlady": "1619–1620",
+      "datum_korunovace": "4. listopadu 1619",
+      "rok_korunovace": 1619,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jiří Dikast z Mířkova administrátor dolní konzistoře Jan Cyril Třebíčský senior Jednoty bratrské Vilém starší z Lobkovic nejvyšší hofmistr Bohuchval Berka z Dubé nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Alžběta Stuartovna",
+      "zivot": "* 1596; † 1662",
+      "poznamka": "manželka Fridricha",
+      "obdobi_vlady": "1619–1620",
+      "datum_korunovace": "7. listopadu 1619",
+      "rok_korunovace": 1619,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jiří Dikast z Mířkova administrátor dolní konzistoře"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Eleonora Gonzaga",
+      "zivot": "* 1598; † 1655",
+      "poznamka": "manželka Ferdinanda II.",
+      "obdobi_vlady": "1622–1637",
+      "datum_korunovace": "21. listopadu 1627",
+      "rok_korunovace": 1627,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt Vojtěch z Harrachu arcibiskup pražský, primas český spolukoronátoři: Adam z Valdštejna nejvyšší purkrabí Žofie Albínka z Helfenburka kněžna abatyše kláštera u sv. Jiří"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ferdinand III.",
+      "zivot": "* 1608; † 1657",
+      "poznamka": "",
+      "obdobi_vlady": "1637–1657",
+      "datum_korunovace": "24. listopadu 1627",
+      "rok_korunovace": 1627,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt Vojtěch z Harrachu arcibiskup pražský, primas český spolukoronátor: Adam z Valdštejna nejvyšší purkrabí"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ferdinand IV.",
+      "zivot": "* 1633; † 1654",
+      "poznamka": "",
+      "obdobi_vlady": "fakticky nevládl",
+      "datum_korunovace": "5. srpna 1646",
+      "rok_korunovace": 1646,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt Vojtěch z Harrachu arcibiskup pražský, primas český spolukoronátor: Jaroslav Bořita z Martinic nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Eleonora Magdalena Gonzaga",
+      "zivot": "* 1630; † 1686",
+      "poznamka": "manželka Ferdinanda III.",
+      "obdobi_vlady": "1651–1657",
+      "datum_korunovace": "11. září 1656",
+      "rok_korunovace": 1656,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt Vojtěch z Harrachu arcibiskup pražský, primas český spolukoronátoři: Bernard Ignác Jan z Martinic nejvyšší purkrabí Justýna Anna Ettlová z Rosenfelsu kněžna abatyše kláštera u sv. Jiří"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Leopold I.",
+      "zivot": "* 1640; † 1705",
+      "poznamka": "",
+      "obdobi_vlady": "1657–1705",
+      "datum_korunovace": "14. září 1656",
+      "rok_korunovace": 1656,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Arnošt Vojtěch z Harrachu arcibiskup pražský, primas český spolukoronátor: Bernard Ignác Jan z Martinic nejvyšší purkrabí"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Karel II.",
+      "zivot": "* 1685; † 1740",
+      "poznamka": "",
+      "obdobi_vlady": "1711–1740",
+      "datum_korunovace": "5. září 1723",
+      "rok_korunovace": 1723,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "František Ferdinand Khünburg arcibiskup pražský, primas český spolukoronátor: Jan Josef z Vrtby nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Alžběta Kristýna Brunšvická",
+      "zivot": "* 1691; † 1750",
+      "poznamka": "manželka Karla II.",
+      "obdobi_vlady": "1711–1740",
+      "datum_korunovace": "8. září 1723",
+      "rok_korunovace": 1723,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "František Ferdinand Khünburg arcibiskup pražský, primas český spolukoronátoři: Jan Josef z Vrtby nejvyšší purkrabí Isidora Konstancie Roudnická z Březnice kněžna abatyše kláštera u sv. Jiří"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Terezie",
+      "zivot": "* 1717; † 1780",
+      "poznamka": "",
+      "obdobi_vlady": "1740–1780",
+      "datum_korunovace": "12. května 1743",
+      "rok_korunovace": 1743,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Jakub Arnošt z Lichtenštejna-Kastelkornu biskup olomoucký spolukoronátor: Jan Arnošt Antonín Schaffgotsch nejvyšší purkrabí"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Leopold II.",
+      "zivot": "* 1747; † 1792",
+      "poznamka": "",
+      "obdobi_vlady": "1790–1792",
+      "datum_korunovace": "6. září 1791",
+      "rok_korunovace": 1791,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Petr Příchovský arcibiskup pražský, primas český spolukoronátor: Jindřich František z Rottenhanu nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Ludovika Španělská",
+      "zivot": "* 1745; † 1792",
+      "poznamka": "manželka Leopolda II.",
+      "obdobi_vlady": "1790–1792",
+      "datum_korunovace": "12. září 1791",
+      "rok_korunovace": 1791,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Theodor Colloredo-Waldsee arcibiskup olomoucký spolukoronátoři: Jindřich František z Rottenhanu nejvyšší purkrabí Marie Anna Rakouská abatyše Tereziánského ústavu šlechtičen"
+    },
+    {
+      "status": "Král",
+      "panovnik": "František I.",
+      "zivot": "* 1768; † 1835",
+      "poznamka": "",
+      "obdobi_vlady": "1792–1835",
+      "datum_korunovace": "9. srpna 1792",
+      "rok_korunovace": 1792,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Petr Příchovský arcibiskup pražský, primas český spolukoronátor: Jindřich František z Rottenhanu nejvyšší purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Terezie Sicilská",
+      "zivot": "* 1772; † 1807",
+      "poznamka": "manželka Františka I.",
+      "obdobi_vlady": "1792–1835",
+      "datum_korunovace": "11. srpna 1792",
+      "rok_korunovace": 1792,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Antonín Petr Příchovský arcibiskup pražský, primas český spolukoronátoři: Jindřich František z Rottenhanu nejvyšší purkrabí Marie Anna Rakouská abatyše Tereziánského ústavu šlechtičen"
+    },
+    {
+      "status": "Král",
+      "panovnik": "Ferdinand V.",
+      "zivot": "* 1793; † 1875",
+      "poznamka": "",
+      "obdobi_vlady": "1835–1848",
+      "datum_korunovace": "7. září 1836",
+      "rok_korunovace": 1836,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Ondřej Alois Ankwicz arcibiskup pražský, primas český spolukoronátor: František Antonín Libštejnský-Kolovrat zástupce nejvyššího purkrabí"
+    },
+    {
+      "status": "Královna",
+      "panovnik": "Marie Anna Savojská",
+      "zivot": "* 1803; † 1884",
+      "poznamka": "manželka Ferdinanda V.",
+      "obdobi_vlady": "1835–1848",
+      "datum_korunovace": "12. září 1836",
+      "rok_korunovace": 1836,
+      "misto": "Katedrála sv. Víta, Praha",
+      "korunovator": "Ondřej Alois Ankwicz arcibiskup pražský, primas český spolukoronátoři: Karel Chotek nejvyšší purkrabí Marie Terezie Izabela Rakouská abatyše Tereziánského ústavu šlechtičen"
+    }
+  ],
+  "meta": {
+    "title": "Korunovace českých králů a královen - Free Download",
+    "description": "Přehled korunovací českých panovníků a jejich manželek od Vratislava I. (1085) po Ferdinanda V. a Marii Annu Savojskou (1836) – datum, místo korunovace, období vlády a konsekrátor (korunovátor). Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Korunovace českých králů a královen | ListBase",
+    "seo_description": "Download Korunovace českých králů a královen — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Korunovace_českých_panovníků"
+    ]
+  }
+}
