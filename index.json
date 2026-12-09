@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-08T02:08:32.230Z",
-  "total_datasets": 630,
-  "total_records": 433155,
+  "generated": "2026-12-09T02:15:53.765Z",
+  "total_datasets": 631,
+  "total_records": 433193,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -16870,6 +16870,30 @@
         "xlsx": {
           "name": "cs-ceske-nazvy-mesicu-etymologie_CS.xlsx",
           "size": 7696
+        }
+      }
+    },
+    {
+      "id": "cs-data-velikonoc-2001-2038",
+      "name": "Data Velikonoční neděle 2001–2038 (západní a pravoslavné)",
+      "category": "time",
+      "record_count": 38,
+      "columns": [
+        "rok",
+        "velikonocni_nedele_zapadni",
+        "velikonocni_nedele_pravoslavna"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Výpočet_data_Velikonoc",
+      "updated": "2026-12",
+      "size": 6778,
+      "files": {
+        "csv": {
+          "name": "cs-data-velikonoc-2001-2038_CS.csv",
+          "size": 1257
+        },
+        "xlsx": {
+          "name": "cs-data-velikonoc-2001-2038_CS.xlsx",
+          "size": 7473
         }
       }
     },
