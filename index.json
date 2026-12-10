@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-09T02:16:11.020Z",
-  "total_datasets": 633,
-  "total_records": 433359,
+  "generated": "2026-12-10T02:08:10.007Z",
+  "total_datasets": 634,
+  "total_records": 433397,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -9079,6 +9079,31 @@
         "xlsx": {
           "name": "cs-ceske-knezny-a-kralovny_CS.xlsx",
           "size": 12497
+        }
+      }
+    },
+    {
+      "id": "cs-historicke-povodne",
+      "name": "Historické povodně v Česku (1118–2024)",
+      "category": "history",
+      "record_count": 38,
+      "columns": [
+        "rok",
+        "obdobi",
+        "popis",
+        "obeti"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_povodní_v_Česku",
+      "updated": "2026-12",
+      "size": 8468,
+      "files": {
+        "csv": {
+          "name": "cs-historicke-povodne_CS.csv",
+          "size": 3967
+        },
+        "xlsx": {
+          "name": "cs-historicke-povodne_CS.xlsx",
+          "size": 9161
         }
       }
     },

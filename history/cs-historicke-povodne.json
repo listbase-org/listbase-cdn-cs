@@ -1,0 +1,274 @@
+{
+  "id": "cs-historicke-povodne",
+  "name": "Historické povodně v Česku (1118–2024)",
+  "title": "Historické povodně v Česku (1118–2024)",
+  "description": "Chronologický přehled významných povodní na území Česka od první zaznamenané povodně v Praze roku 1118 po povodně v září 2024 – rok, období, zasažené oblasti a toky a počet obětí, je-li uveden.",
+  "category": "history",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_povodní_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_povodní_v_Česku",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "obdobi",
+      "label": "Obdobi",
+      "type": "string"
+    },
+    {
+      "key": "popis",
+      "label": "Popis",
+      "type": "string"
+    },
+    {
+      "key": "obeti",
+      "label": "Obeti",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1118,
+      "obdobi": "",
+      "popis": "Praha – v září povodeň strhla mnoho domů (kronikář Kosmas), kdy „vystoupila voda přes deset loktů nad most“",
+      "obeti": ""
+    },
+    {
+      "rok": 1272,
+      "obdobi": "",
+      "popis": "Praha – v březnu Juditin most poškodila velká voda ledovými krami.",
+      "obeti": ""
+    },
+    {
+      "rok": 1316,
+      "obdobi": "léto",
+      "popis": "Praha, střední a východní Čechy. Labe a Vltava zatopily kolem 450 osad a vesnic, následoval hladomor s desetitisíci obětí. Jako preventivní opatření byla následně v Praze zvýšena niveleta terénu na východním břehu až o několik metrů.",
+      "obeti": ""
+    },
+    {
+      "rok": 1342,
+      "obdobi": "",
+      "popis": "Praha – v únoru Juditin most pod náporem ledu zásadně poničen a Karel IV. rozhodl o jeho nahrazení novým mostem.",
+      "obeti": ""
+    },
+    {
+      "rok": 1432,
+      "obdobi": "",
+      "popis": "Praha – po velkém suchu přišly v červenci 4 dny dešťů, připlavené dřevo ucpalo Vltavu a Karlův most přišel o pět pilířů (oprava trvala 71 let).",
+      "obeti": ""
+    },
+    {
+      "rok": 1655,
+      "obdobi": "",
+      "popis": "Praha, březen, „voda led po dvakráte přinesla na staroměstský rynk“, odhad 4000 m³/s",
+      "obeti": ""
+    },
+    {
+      "rok": 1768,
+      "obdobi": "únor",
+      "popis": "Písek – při povodni se zřítila levobřežní brána Kamenného mostu.",
+      "obeti": ""
+    },
+    {
+      "rok": 1774,
+      "obdobi": "",
+      "popis": "Labe",
+      "obeti": ""
+    },
+    {
+      "rok": 1784,
+      "obdobi": "únor/březen",
+      "popis": "28. února průtok Vltavy v Praze 4500 m³/s",
+      "obeti": ""
+    },
+    {
+      "rok": 1799,
+      "obdobi": "únor",
+      "popis": "Labe",
+      "obeti": ""
+    },
+    {
+      "rok": 1824,
+      "obdobi": "červen",
+      "popis": "Vltava",
+      "obeti": ""
+    },
+    {
+      "rok": 1830,
+      "obdobi": "březen",
+      "popis": "Vltava",
+      "obeti": ""
+    },
+    {
+      "rok": 1845,
+      "obdobi": "březen",
+      "popis": "jedna z historicky největších povodní, odhadovaný průtok Vltavy v Praze 4500 m³/s, kde byla hladina 544 cm nad normálem",
+      "obeti": ""
+    },
+    {
+      "rok": 1862,
+      "obdobi": "únor/březen",
+      "popis": "Labe",
+      "obeti": ""
+    },
+    {
+      "rok": 1872,
+      "obdobi": "květen",
+      "popis": "zasažena hlavně Berounka a Vltava, na Berounsku zahynulo několik desítek lidí, některé vesnice byly úplně zničeny, voda se na berounském náměstí zastavila ve výšce dvou metrů. Průtok vody ve Vltavě 3300 m³/s.",
+      "obeti": ""
+    },
+    {
+      "rok": 1876,
+      "obdobi": "únor",
+      "popis": "Labe",
+      "obeti": ""
+    },
+    {
+      "rok": 1880,
+      "obdobi": "5. srpna",
+      "popis": "Ostravice, Odra zaplavily Ostravu a okolí",
+      "obeti": ""
+    },
+    {
+      "rok": 1888,
+      "obdobi": "3.–4. září",
+      "popis": "více toků v jižních Čechách, jedna z nejničivějších povodní v Českých Budějovicích, zničen nový Kamýcký most",
+      "obeti": ""
+    },
+    {
+      "rok": 1890,
+      "obdobi": "září",
+      "popis": "Vltava, opět pobořen Karlův most převážně nahromaděním dříví a vorů, průtok Vltavy v Praze 4000 m³/s, voroplavba v Čechách byla již na ústupu",
+      "obeti": ""
+    },
+    {
+      "rok": 1893,
+      "obdobi": "únor",
+      "popis": "Vltava",
+      "obeti": ""
+    },
+    {
+      "rok": 1915,
+      "obdobi": "",
+      "popis": "Vltava, říjen",
+      "obeti": ""
+    },
+    {
+      "rok": 1940,
+      "obdobi": "březen",
+      "popis": "Vltava – 15. březen průtok 3245 m³/s, Labe – 18. březen",
+      "obeti": ""
+    },
+    {
+      "rok": 1954,
+      "obdobi": "červenec",
+      "popis": "Vltava (velkou část povodňové vody zadržela dokončovaná vodní nádrž Slapy; Vltavská kaskáda již brání tvorbě ledu, který při povodních ucpával koryto)",
+      "obeti": ""
+    },
+    {
+      "rok": 1966,
+      "obdobi": "červenec",
+      "popis": "Slezsko, oblast Novojičínska (škody přes 100 milionů Kčs)",
+      "obeti": ""
+    },
+    {
+      "rok": 1970,
+      "obdobi": "červen",
+      "popis": "jižní Morava (35 mrtvých)",
+      "obeti": 35
+    },
+    {
+      "rok": 1981,
+      "obdobi": "červenec",
+      "popis": "Čechy; po čtyřdenních deštích trval povodňový stav na Berounce více než týden.",
+      "obeti": ""
+    },
+    {
+      "rok": 1985,
+      "obdobi": "květen",
+      "popis": "jižní Morava, Vysočina, severní Morava",
+      "obeti": ""
+    },
+    {
+      "rok": 1987,
+      "obdobi": "červen/červenec",
+      "popis": "severní a západní Čechy",
+      "obeti": ""
+    },
+    {
+      "rok": 1993,
+      "obdobi": "prosinec",
+      "popis": "jižní Čechy; na Otavě v Rejštejně zaznamenána absolutně nejvyšší povodeň za dobu trvání zdejšího měření.",
+      "obeti": ""
+    },
+    {
+      "rok": 1997,
+      "obdobi": "červenec",
+      "popis": "Morava, Slezsko a východní Čechy (50 mrtvých). Tato nejrozsáhlejší katastrofa konce 20. století prokázala nepřipravenost tehdejších institucí a vedla k rozsáhlému přepracování havarijních plánů.",
+      "obeti": 50
+    },
+    {
+      "rok": 1998,
+      "obdobi": "23. července",
+      "popis": "Královéhradecký kraj (6 obětí)",
+      "obeti": 6
+    },
+    {
+      "rok": 2002,
+      "obdobi": "srpen",
+      "popis": "Vltava a Labe, dosud největší změřené povodně v Čechách – průtok Vltavy v Praze 5300 m³/s (17 mrtvých)",
+      "obeti": 17
+    },
+    {
+      "rok": 2006,
+      "obdobi": "březen a duben",
+      "popis": "různé řeky (7 obětí)",
+      "obeti": 7
+    },
+    {
+      "rok": 2009,
+      "obdobi": "červen a červenec",
+      "popis": "především Moravskoslezský, Olomoucký, Zlínský a Jihočeský kraj (13 mrtvých)",
+      "obeti": 13
+    },
+    {
+      "rok": 2010,
+      "obdobi": "květen",
+      "popis": "především Moravskoslezský, Olomoucký (Troubky) a Zlínský (1 mrtvý)",
+      "obeti": 1
+    },
+    {
+      "rok": 2010,
+      "obdobi": "srpen",
+      "popis": "hlavně Liberecký kraj (5 mrtvých)",
+      "obeti": 5
+    },
+    {
+      "rok": 2013,
+      "obdobi": "červen",
+      "popis": "zasažena celá povodí toků Labe a Vltavy – průtok Vltavy v Praze 3210 m³/s (7 mrtvých)",
+      "obeti": 7
+    },
+    {
+      "rok": 2024,
+      "obdobi": "září",
+      "popis": "zasažen zejména Moravskoslezský a Olomoucký kraj (5 mrtvých k 21. 9. 2024)",
+      "obeti": 5
+    }
+  ],
+  "meta": {
+    "title": "Historické povodně v Česku (1118–2024) - Free Download",
+    "description": "Chronologický přehled významných povodní na území Česka od první zaznamenané povodně v Praze roku 1118 po povodně v září 2024 – rok, období, zasažené oblasti a toky a počet obětí, je-li uveden. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Historické povodně v Česku (1118–2024) | ListBase",
+    "seo_description": "Download Historické povodně v Česku (1118–2024) — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_povodní_v_Česku"
+    ]
+  }
+}
