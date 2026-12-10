@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-10T02:08:10.007Z",
-  "total_datasets": 634,
-  "total_records": 433397,
+  "generated": "2026-12-10T02:08:20.180Z",
+  "total_datasets": 635,
+  "total_records": 433699,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -8714,6 +8714,31 @@
         "xlsx": {
           "name": "geo-us-states_CS.xlsx",
           "size": 10038
+        }
+      }
+    },
+    {
+      "id": "cs-kody-lekarskych-odbornosti",
+      "name": "Kódy lékařských odborností (VZP) v Česku",
+      "category": "health",
+      "record_count": 302,
+      "columns": [
+        "kod",
+        "odbornost",
+        "skupina",
+        "pece"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_lékařských_odborností",
+      "updated": "2026-12",
+      "size": 56164,
+      "files": {
+        "csv": {
+          "name": "cs-kody-lekarskych-odbornosti_CS.csv",
+          "size": 30557
+        },
+        "xlsx": {
+          "name": "cs-kody-lekarskych-odbornosti_CS.xlsx",
+          "size": 15652
         }
       }
     },

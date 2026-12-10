@@ -1,0 +1,1858 @@
+{
+  "id": "cs-kody-lekarskych-odbornosti",
+  "name": "Kódy lékařských odborností (VZP) v Česku",
+  "title": "Kódy lékařských odborností (VZP) v Česku",
+  "description": "Číselník kódů odborností zdravotní péče používaných zdravotními pojišťovnami v Česku – třímístný kód, název odbornosti, skupina a typ péče (ambulantní/lůžková).",
+  "category": "health",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_lékařských_odborností",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_lékařských_odborností",
+  "updated": "2026-12",
+  "record_count": 302,
+  "columns": [
+    {
+      "key": "kod",
+      "label": "Kod",
+      "type": "number"
+    },
+    {
+      "key": "odbornost",
+      "label": "Odbornost",
+      "type": "string"
+    },
+    {
+      "key": "skupina",
+      "label": "Skupina",
+      "type": "string"
+    },
+    {
+      "key": "pece",
+      "label": "Pece",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kod": "001",
+      "odbornost": "praktické lékařství pro dospělé",
+      "skupina": "skupina 0 – část I. – praktické lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "002",
+      "odbornost": "praktické lékařství pro děti a dorost",
+      "skupina": "skupina 0 – část I. – praktické lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "003",
+      "odbornost": "lékařská služba první pomoci",
+      "skupina": "skupina 0 – část I. – praktické lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "013",
+      "odbornost": "stomatologická chirurgie (bývalá)",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "014",
+      "odbornost": "praktické zubní lékařství",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "015",
+      "odbornost": "čelistní ortopedie",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "016",
+      "odbornost": "dětská stomatologie (bývalá)",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "017",
+      "odbornost": "parodontologie (bývalá)",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "019",
+      "odbornost": "stomatologická LSPP",
+      "skupina": "skupina 0 – část II. – zubní lékařství (stomatologie)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "101",
+      "odbornost": "interní lékařství",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "102",
+      "odbornost": "angiologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "103",
+      "odbornost": "diabetologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "104",
+      "odbornost": "endokrinologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "105",
+      "odbornost": "gastroenterologie a hepatologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "106",
+      "odbornost": "geriatrie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "107",
+      "odbornost": "kardiologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "108",
+      "odbornost": "nefrologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "109",
+      "odbornost": "revmatologie",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "128",
+      "odbornost": "hemodialýza",
+      "skupina": "skupina 1 – interní lékařství",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "201",
+      "odbornost": "fyziatrie a rehabilitační lékařství",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "202",
+      "odbornost": "klinická hematologie",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "203",
+      "odbornost": "přenosné nemoce",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "204",
+      "odbornost": "tělovýchovné lékařství",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "205",
+      "odbornost": "tuberkulóza a respirační nemoce",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "206",
+      "odbornost": "klinická farmakologie",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "207",
+      "odbornost": "alergologie a klinická imunologie",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "208",
+      "odbornost": "lékařská genetika",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "209",
+      "odbornost": "neurologie",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "222",
+      "odbornost": "transfuzní lékařství",
+      "skupina": "skupina 2",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "301",
+      "odbornost": "pediatrie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "302",
+      "odbornost": "dětská kardiologie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "303",
+      "odbornost": "dorostové lékařství",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "304",
+      "odbornost": "neonatologie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "305",
+      "odbornost": "psychiatrie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "306",
+      "odbornost": "dětská psychiatrie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "307",
+      "odbornost": "gerontopsychiatrie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "308",
+      "odbornost": "léčba alkoholismu a jiných toxikomanií",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "309",
+      "odbornost": "sexuologie",
+      "skupina": "skupina 3",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "401",
+      "odbornost": "pracovní lékařství",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "402",
+      "odbornost": "klinická onkologie (bez radiační onkologie)",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "403",
+      "odbornost": "radioterapie a radiační onkologie",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "404",
+      "odbornost": "dermatovenerologie",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "405",
+      "odbornost": "dětská dermatologie",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "406",
+      "odbornost": "korektivní dermatologie",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "407",
+      "odbornost": "nukleární medicína",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "409",
+      "odbornost": "dětská neurologie",
+      "skupina": "skupina 4",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "501",
+      "odbornost": "chirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "502",
+      "odbornost": "dětská chirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "503",
+      "odbornost": "úrazová chirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "504",
+      "odbornost": "cévní chirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "505",
+      "odbornost": "kardiochirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "506",
+      "odbornost": "neurochirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "507",
+      "odbornost": "hrudní chirurgie",
+      "skupina": "skupina 5 – chirurgie",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "601",
+      "odbornost": "plastická chirurgie",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "602",
+      "odbornost": "popáleninová medicína",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "603",
+      "odbornost": "gynekologie a porodnictví",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "604",
+      "odbornost": "dětská gynekologie",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "605",
+      "odbornost": "maxilofaciální chirurgie",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "606",
+      "odbornost": "ortopedie",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "607",
+      "odbornost": "ortopedická protetika",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "613",
+      "odbornost": "asistovaná reprodukce",
+      "skupina": "skupina 6",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "701",
+      "odbornost": "otorinolaryngologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "702",
+      "odbornost": "foniatrie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "703",
+      "odbornost": "audiologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "704",
+      "odbornost": "dětská otorinolaryngologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "705",
+      "odbornost": "oftalmologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "706",
+      "odbornost": "urologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "707",
+      "odbornost": "dětská urologie",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "708",
+      "odbornost": "ARO a intenzivní péče",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "709",
+      "odbornost": "zdravotnická záchranná služba",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "710",
+      "odbornost": "léčba bolesti",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "720",
+      "odbornost": "paliativní medicína",
+      "skupina": "skupina 7",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "801",
+      "odbornost": "klinická biochemie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "802",
+      "odbornost": "lékařská mikrobiologie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "803",
+      "odbornost": "lékařská bakteriologie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "804",
+      "odbornost": "lékařská parazitologie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "805",
+      "odbornost": "lékařská virologie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "806",
+      "odbornost": "screening nádorů prsu",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "807",
+      "odbornost": "patologická anatomie",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "808",
+      "odbornost": "soudní lékařství",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "809",
+      "odbornost": "radiodiagnostika",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "810",
+      "odbornost": "magnetická rezonance",
+      "skupina": "skupina 8 – část I.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "813",
+      "odbornost": "laboratoř alergologická a imunologická",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "814",
+      "odbornost": "laboratoř toxikologická",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "815",
+      "odbornost": "laboratoř nukleární medicíny",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "816",
+      "odbornost": "laboratoř lékařské genetiky",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "817",
+      "odbornost": "laboratoř klinické cytologie",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "818",
+      "odbornost": "laboratoř hematologická",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "820",
+      "odbornost": "laboratoř provádějící screening karcinomu děložního hrdla",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "822",
+      "odbornost": "laboratoř mykologická",
+      "skupina": "skupina 8 – část II.",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "901",
+      "odbornost": "klinická psychologie",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "902",
+      "odbornost": "rehabilitace (vysokoškolák)",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "903",
+      "odbornost": "klinická logopedie",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "904",
+      "odbornost": "jiný zdravotnický pracovník - vysokoškolák",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "907",
+      "odbornost": "pracovovník ústavní péče na ošetřovatelském lůžku",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "909",
+      "odbornost": "jiný zdravotnický pracovník - vysokoškolák",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "911",
+      "odbornost": "všeobecná sestra",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "913",
+      "odbornost": "všeobecná sestra v sociálních službách",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "914",
+      "odbornost": "psychiatrická sestra",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "916",
+      "odbornost": "nutriční terapeut",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "917",
+      "odbornost": "ergoterapie",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "918",
+      "odbornost": "rehabilitace (střední zdravotní škola)",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "921",
+      "odbornost": "porodní asistentka",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "922",
+      "odbornost": "centrum duševního zdraví pro adiktologické pacienty",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "925",
+      "odbornost": "domácí péče (střední zdravotní pracovník)",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "926",
+      "odbornost": "domácí paliativní péče o pacienta v terminálním stavu (domácí hospic)",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "927",
+      "odbornost": "ortoptická sestra",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "989",
+      "odbornost": "doprava raněných, nemocných a rodiček (zkratka DRNR)",
+      "skupina": "skupina 9 (výběr)",
+      "pece": "Ambulantní péče"
+    },
+    {
+      "kod": "1F1",
+      "odbornost": "standardní ústavní lůžková péče interní – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F3",
+      "odbornost": "standardní ústavní lůžková péče diabetologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F4",
+      "odbornost": "standardní ústavní lůžková péče endokrinologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F5",
+      "odbornost": "standardní ústavní lůžková péče gastroenterologická a hepatologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F6",
+      "odbornost": "standardní ústavní lůžková péče geriatrická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F7",
+      "odbornost": "standardní ústavní lůžková péče kardiologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F8",
+      "odbornost": "standardní ústavní lůžková péče nefrologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1F9",
+      "odbornost": "standardní ústavní lůžková péče revmatologická – F typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H1",
+      "odbornost": "standardní ústavní lůžková péče interní – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H3",
+      "odbornost": "standardní ústavní lůžková péče diabetologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H4",
+      "odbornost": "standardní ústavní lůžková péče endokrinologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H5",
+      "odbornost": "standardní ústavní lůžková péče gastroenterologická a hepatologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H6",
+      "odbornost": "standardní ústavní lůžková péče geriatrická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H7",
+      "odbornost": "standardní ústavní lůžková péče kardiologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H8",
+      "odbornost": "standardní ústavní lůžková péče nefrologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1H9",
+      "odbornost": "standardní ústavní lůžková péče revmatologická – H typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče interní – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I3",
+      "odbornost": "intenzivní ústavní lůžková péče diabetologická – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I5",
+      "odbornost": "intenzivní ústavní lůžková péče hepatologická – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče geriatrická – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče kardiologická – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1I8",
+      "odbornost": "intenzivní ústavní lůžková péče nefrologická – I typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče interní – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T3",
+      "odbornost": "intenzivní ústavní lůžková péče diabetologická – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T5",
+      "odbornost": "intenzivní ústavní lůžková péče hepatologická – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče geriatrická – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče kardiologká – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1T8",
+      "odbornost": "intenzivní ústavní lůžková péče nefrologická – T typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1U1",
+      "odbornost": "dlouhodobá (chronická) interní lůžková péče – U typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1U6",
+      "odbornost": "dlouhodobá (chronická) geriatrické lůžková péče – U typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "1U9",
+      "odbornost": "dlouhodobá (chronická) revmatologická lůžková péče – U typu",
+      "skupina": "skupina 1",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F1",
+      "odbornost": "standardní ústavní lůžková péče rehabilitační – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F2",
+      "odbornost": "standardní ústavní lůžková péče klinické hematologie – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F3",
+      "odbornost": "standardní ústavní lůžková péče přenosných nemocí – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F5",
+      "odbornost": "standardní ústavní lůžková péče TRN a pneumologie – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F6",
+      "odbornost": "standardní ústavní lůžková péče klinické farmakologie – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F7",
+      "odbornost": "standardní ústavní lůžková péče klinické imunologie a alergologie – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2F9",
+      "odbornost": "standardní ústavní lůžková péče neurologická – F typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H1",
+      "odbornost": "standardní ústavní lůžková péče rehabilitační – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H2",
+      "odbornost": "standardní ústavní lůžková péče klinické hematologie – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H3",
+      "odbornost": "standardní ústavní lůžková péče přenosných nemocí – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H5",
+      "odbornost": "standardní ústavní lůžková péče TRN a pneumologie – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H7",
+      "odbornost": "standardní ústavní lůžková péče klinické imunologie a alergologie – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2H9",
+      "odbornost": "standardní ústavní lůžková péče neurologické – H typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2I2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče klinické hematologie – I typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2I3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče přenosných nemocí – I typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2I5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče TRN a pneumologie – I typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2I9",
+      "odbornost": "resuscirační a intenzivní ústavní lůžková péče neurologické – I typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2S1",
+      "odbornost": "péče na spinálních rehabilitačních jednotkách",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2T2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče klinické hematologie – T typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2T3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče přenosných nemocí – T typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2T5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče TRN a pneumologie – T typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2T9",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče neurologické – T typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2U1",
+      "odbornost": "dlouhodobé ústavní lůžková rehabilitační péče – U typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2U5",
+      "odbornost": "dlouhodobé ústavní lůžková TRN a pneumologická péče – U typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "2U9",
+      "odbornost": "dlouhodobé (chronické) ústavní neurologická péče – U typu",
+      "skupina": "skupina 2",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F1",
+      "odbornost": "standardní ústavní lůžková péče pediatrická – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F2",
+      "odbornost": "standardní ústavní lůžková péče dětské kardiologie – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F3",
+      "odbornost": "standardní ústavní lůžková péče dorostového lékařství – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F4",
+      "odbornost": "standardní ústavní lůžková péče o novorozence – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F5",
+      "odbornost": "standardní ústavní lůžková péče psychiatrická – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F6",
+      "odbornost": "standardní ústavní lůžková péče dětské psychiatrie – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3F7",
+      "odbornost": "standardní ústavní lůžková péče gerontopsychiatrická – F typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H1",
+      "odbornost": "standardní ústavní lůžková péče pediatrická – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H2",
+      "odbornost": "standardní ústavní lůžková péče dětské kardiologie – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H3",
+      "odbornost": "standardní ústavní lůžková péče dorostového lékařství – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H4",
+      "odbornost": "standardní ústavní lůžková péče o novorozence – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H5",
+      "odbornost": "standardní ústavní lůžková péče psychiatrická – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H6",
+      "odbornost": "standardní ústavní lůžková péče dětské psychiatrie – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3H7",
+      "odbornost": "standardní ústavní lůžková péče gerontopsychiatrická – H typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3I1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče pediatrická – I typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3I2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské kardiologie – I typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3I4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče neonatologická – I typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3I5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče psychiatrická – I typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3I6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské psychiatrie – I typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3T1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče pediatrická – T typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3T2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské kardiologie – T typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3T4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče neonatologická – T typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3T5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče psychiatrická – T typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3T6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské psychiatrie – T typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3U1",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče pediatrické – U typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3U5",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče psychiatická – U typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3U6",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče dětské psychiatrie – U typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3U7",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče gerontopsychiatrická – U typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "3U8",
+      "odbornost": "dlouhodobá (chronická) léčba alkoholismu a jiných toxikomanií – U typu",
+      "skupina": "skupina 3",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F1",
+      "odbornost": "standardní ústavní lůžková péče nemocí z povolání – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F2",
+      "odbornost": "standardní ústavní lůžková péče onkologická – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F3",
+      "odbornost": "standardní ústavní lůžková péče radioterapeutická – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F4",
+      "odbornost": "standardní ústavní lůžková péče dermatovenerologická – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F5",
+      "odbornost": "standardní ústavní lůžková péče dětské dermatologie – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F7",
+      "odbornost": "standardní ústavní lůžková péče nukleární medicíny – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4F9",
+      "odbornost": "standardní ústavní lůžková péče dětské neurologie – F typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H1",
+      "odbornost": "standardní ústavní lůžková péče nemocí z povolání – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H2",
+      "odbornost": "standardní ústavní lůžková péče onkologická – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H3",
+      "odbornost": "standardní ústavní lůžková péče radioterapeutická – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H4",
+      "odbornost": "standardní ústavní lůžková péče dermatovenerologická – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H5",
+      "odbornost": "standardní ústavní lůžková péče dětské dermatologie – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H7",
+      "odbornost": "standardní ústavní lůžková péče nukleární medicíny – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4H9",
+      "odbornost": "standardní ústavní lůžková péče dětské neurologie – H typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4I2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče onkologická – I typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4I3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče radioterapie – I typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4I9",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské neurologie – I typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4T2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče onkologická – T typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4T3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče radioterapie – T typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4T9",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské neurologie – T typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4U5",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče dětské dermatologie – U typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "4U9",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče dětské neurologie – U typu",
+      "skupina": "skupina 4",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F1",
+      "odbornost": "standardní ústavní lůžková péče chirurgická – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F2",
+      "odbornost": "standardní ústavní lůžková péče dětské chirurgie – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F3",
+      "odbornost": "standardní ústavní lůžková péče úrazové chirurgie – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F4",
+      "odbornost": "standardní ústavní lůžková péče cévní chirurgie – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F5",
+      "odbornost": "standardní ústavní lůžková péče kardiochirurgická – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F6",
+      "odbornost": "standardní ústavní lůžková péče neurochirurgická – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5F7",
+      "odbornost": "standardní ústavní lůžková péče hrudní chirurgie – F typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H1",
+      "odbornost": "standardní ústavní lůžková péče chirurgické – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H2",
+      "odbornost": "standardní ústavní lůžková péče dětské chirurgie – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H3",
+      "odbornost": "standardní ústavní lůžková péče úrazové chirurgie – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H4",
+      "odbornost": "standardní ústavní lůžková péče cévní chirurgie – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H5",
+      "odbornost": "standardní ústavní lůžková péče kardiochirurgická – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H6",
+      "odbornost": "standardní ústavní lůžková péče neurochirurgická – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5H7",
+      "odbornost": "standardní ústavní lůžková péče hrudní chirurgie – H typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče chirurgická – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské chirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče úrazové chirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče cévní chirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče kardiochirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče neurochirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5I7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče hrudní chirurgie – I typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5S9",
+      "odbornost": "poskytující péči na spinálních jednotkách",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče chirurgická – T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské chirurgie – T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče úrazové chirurgie – T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče cévní chirurgie - T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče kardiochirurgie – T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče neurochirurgie – T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "5T7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče hrudní chirurgie - T typu",
+      "skupina": "skupina 5",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F1",
+      "odbornost": "standardní ústavní lůžková péče plastické chirurgie – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F2",
+      "odbornost": "standardní ústavní lůžková péče popáleninové medicíny – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F3",
+      "odbornost": "standardní ústavní lůžková péče gynekologická – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F4",
+      "odbornost": "standardní ústavní lůžková péče dětské gynekologie – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F5",
+      "odbornost": "standardní ústavní lůžková péče maxilofaciální chirurgie – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F6",
+      "odbornost": "standardní ústavní lůžková péče ortopedická – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6F7",
+      "odbornost": "standardní ústavní lůžková péče ortopedické protetiky – F typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H1",
+      "odbornost": "standardní ústavní lůžková péče plastické chirurgie – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H2",
+      "odbornost": "standardní ústavní lůžková péče popáleninové medicíny – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H3",
+      "odbornost": "standardní ústavní lůžková péče gynekologická – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H4",
+      "odbornost": "standardní ústavní lůžková péče dětské gynekologie – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H5",
+      "odbornost": "standardní ústavní lůžková péče maxilofaciální chirurgie – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H6",
+      "odbornost": "standardní ústavní lůžková péče ortopedická – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6H7",
+      "odbornost": "standardní ústavní lůžková péče ortopedické protetiky – H typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče plastické chirurgie – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče popáleninové medicíny – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče gynekologické – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské gynekologie – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I5",
+      "odbornost": "intenzivní ústavní lůžková péče stomato chirurgie a čelistní ortopedie – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6I6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče ortopedická – I typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6J3",
+      "odbornost": "jednodenní péče v oboru gynekologie",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6P3",
+      "odbornost": "intenzivní a intermediární ústavní lůžková porodnické péče",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče plastické chirurgie – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T2",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče popáleninové medicíny – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T3",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče gynekologická – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské gynekologie – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T5",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče stomatochirurgie a čelistní ortopedie – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "6T6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče ortopedická – T typu",
+      "skupina": "skupina 6",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F1",
+      "odbornost": "standardní ústavní lůžková péče ORL – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F2",
+      "odbornost": "standardní ústavní lůžková péče foniatrická – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F4",
+      "odbornost": "standardní ústavní lůžková péče dětské ORL – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F5",
+      "odbornost": "standardní ústavní lůžková péče oftalmologická – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F6",
+      "odbornost": "standardní ústavní lůžková péče urologická – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7F7",
+      "odbornost": "standardní ústavní lůžková péče dětské urologie – F typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H1",
+      "odbornost": "standardní ústavní lůžková péče ORL – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H2",
+      "odbornost": "standardní ústavní lůžková péče foniatrická – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H4",
+      "odbornost": "standardní ústavní lůžková péče dětské ORL – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H5",
+      "odbornost": "standardní ústavní lůžková péče oftalmologická – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H6",
+      "odbornost": "standardní ústavní lůžková péče urologické – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7H7",
+      "odbornost": "standardní ústavní lůžková péče dětské urologie – H typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7I1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče ORL – I typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7I4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské ORL – I typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7I6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče urologická – I typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7I7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské urologie – I typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7I8",
+      "odbornost": "resuscitační ústavní lůžková péče ARO – I typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7T1",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče ORL – T typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7T4",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské ORL – T typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7T6",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče urologická – T typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7T7",
+      "odbornost": "resuscitační a intenzivní ústavní lůžková péče dětské urologie – T typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7T8",
+      "odbornost": "resuscitační ústavní lůžková péče ARO – T typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7U4",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče dětské ORL – U typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "7U5",
+      "odbornost": "dlouhodobá (chronická) ústavní lůžková péče oftalmologie – U typu",
+      "skupina": "skupina 7",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9F8",
+      "odbornost": "neúplná ústavní péče – F typu",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9F9",
+      "odbornost": "ústavní péče na ošetřovatelském lůžku – F typu",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9H8",
+      "odbornost": "neúplná ústavní péče – H typu",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9H9",
+      "odbornost": "ústavní péče na ošetřovatelském lůžku – H typu",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9U7",
+      "odbornost": "ústavní následná péče v léčebně dlouhodobě nemocných",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    },
+    {
+      "kod": "9U9",
+      "odbornost": "ústavní následná ošetřovatelská péče v hospici",
+      "skupina": "skupina 9",
+      "pece": "Lůžková péče"
+    }
+  ],
+  "meta": {
+    "title": "Kódy lékařských odborností (VZP) v Česku - Free Download",
+    "description": "Číselník kódů odborností zdravotní péče používaných zdravotními pojišťovnami v Česku – třímístný kód, název odbornosti, skupina a typ péče (ambulantní/lůžková). Contains 302 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kódy lékařských odborností (VZP) v Česku | ListBase",
+    "seo_description": "Download Kódy lékařských odborností (VZP) v Česku — 302 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 302 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_lékařských_odborností"
+    ]
+  }
+}
