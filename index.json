@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-10T02:08:20.180Z",
-  "total_datasets": 635,
-  "total_records": 433699,
+  "generated": "2026-12-10T02:08:29.691Z",
+  "total_datasets": 636,
+  "total_records": 434111,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -9631,6 +9631,30 @@
         "xlsx": {
           "name": "cs-slovniky-cizich-slov_CS.xlsx",
           "size": 10933
+        }
+      }
+    },
+    {
+      "id": "cs-zkratky-v-online-diskusich",
+      "name": "Zkratky používané v online diskusích a chatu",
+      "category": "language",
+      "record_count": 412,
+      "columns": [
+        "zkratka",
+        "anglicky",
+        "vyznam_cesky"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_zkratek_v_online_diskusích",
+      "updated": "2026-12",
+      "size": 51032,
+      "files": {
+        "csv": {
+          "name": "cs-zkratky-v-online-diskusich_CS.csv",
+          "size": 19710
+        },
+        "xlsx": {
+          "name": "cs-zkratky-v-online-diskusich_CS.xlsx",
+          "size": 23377
         }
       }
     },
