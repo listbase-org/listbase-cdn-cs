@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-11T02:15:37.387Z",
-  "total_datasets": 638,
-  "total_records": 434476,
+  "generated": "2026-12-11T02:15:46.398Z",
+  "total_datasets": 639,
+  "total_records": 434592,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -2261,6 +2261,32 @@
         "xlsx": {
           "name": "cs-skoly_CS.xlsx",
           "size": 125660
+        }
+      }
+    },
+    {
+      "id": "cs-stredni-skoly-v-praze",
+      "name": "Seznam středních škol v Praze",
+      "category": "education",
+      "record_count": 116,
+      "columns": [
+        "nazev",
+        "adresa",
+        "obvod",
+        "cast",
+        "typ"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_středních_škol_v_Praze",
+      "updated": "2026-12",
+      "size": 24253,
+      "files": {
+        "csv": {
+          "name": "cs-stredni-skoly-v-praze_CS.csv",
+          "size": 12061
+        },
+        "xlsx": {
+          "name": "cs-stredni-skoly-v-praze_CS.xlsx",
+          "size": 12833
         }
       }
     },

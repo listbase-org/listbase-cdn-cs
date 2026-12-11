@@ -1,0 +1,863 @@
+{
+  "id": "cs-stredni-skoly-v-praze",
+  "name": "Seznam středních škol v Praze",
+  "title": "Seznam středních škol v Praze",
+  "description": "Přehled středních škol v Praze (gymnázia, střední odborné školy a učiliště, konzervatoře, církevní a cizojazyčné školy) s adresou, městským obvodem a katastrální částí.",
+  "category": "education",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_středních_škol_v_Praze",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_středních_škol_v_Praze",
+  "updated": "2026-12",
+  "record_count": 116,
+  "columns": [
+    {
+      "key": "nazev",
+      "label": "Nazev",
+      "type": "string"
+    },
+    {
+      "key": "adresa",
+      "label": "Adresa",
+      "type": "string"
+    },
+    {
+      "key": "obvod",
+      "label": "Obvod",
+      "type": "string"
+    },
+    {
+      "key": "cast",
+      "label": "Cast",
+      "type": "string"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazev": "Francouzské gymnázium v Praze - Lycée français de Prague",
+      "adresa": "Drtinova 304/7",
+      "obvod": "Praha 5",
+      "cast": "Smíchov",
+      "typ": "Cizojazyčné a zahraniční školy"
+    },
+    {
+      "nazev": "Německá škola v Praze",
+      "adresa": "Schwarzenberská 700/1",
+      "obvod": "Praha 5",
+      "cast": "Jinonice",
+      "typ": "Cizojazyčné a zahraniční školy"
+    },
+    {
+      "nazev": "Rakouské gymnázium v Praze",
+      "adresa": "U Uranie 1576/14",
+      "obvod": "Praha 7",
+      "cast": "Holešovice",
+      "typ": "Cizojazyčné a zahraniční školy"
+    },
+    {
+      "nazev": "The English College in Prague - Anglické gymnázium",
+      "adresa": "Sokolovská 139/320",
+      "obvod": "Praha 9",
+      "cast": "Vysočany",
+      "typ": "Cizojazyčné a zahraniční školy"
+    },
+    {
+      "nazev": "Arcibiskupské gymnázium v Praze",
+      "adresa": "Korunní 586/2",
+      "obvod": "Praha 2",
+      "cast": "Vinohrady",
+      "typ": "Církevní školy"
+    },
+    {
+      "nazev": "Církevní střední zdravotnická škola Jana Pavla II.",
+      "adresa": "Ječná 527/33",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Církevní školy"
+    },
+    {
+      "nazev": "Dívčí katolická střední škola",
+      "adresa": "Platnéřská 191/4",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Církevní školy"
+    },
+    {
+      "nazev": "Křesťanské gymnázium",
+      "adresa": "Kozinova 1000/1",
+      "obvod": "Praha 10 (15)",
+      "cast": "Hostivař",
+      "typ": "Církevní školy"
+    },
+    {
+      "nazev": "Lauderova mateřská škola",
+      "adresa": "základní škola a gymnázium při Židovské obci v Praze, Belgická 25/33",
+      "obvod": "Praha 2",
+      "cast": "Vinohrady",
+      "typ": "Církevní školy"
+    },
+    {
+      "nazev": "Akademické gymnázium Štěpánská",
+      "adresa": "Štěpánská 614/22",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Arcibiskupské gymnázium v Praze",
+      "adresa": "Korunní 586/2",
+      "obvod": "Praha 2",
+      "cast": "Vinohrady",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Česko-italské jazykové gymnázium",
+      "adresa": "Sadská 530/20",
+      "obvod": "Praha 9 (14)",
+      "cast": "Hloubětín",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "EDUCAnet-gymnázium Praha",
+      "adresa": "Roztylská 1860/1",
+      "obvod": "Praha 4",
+      "cast": "Chodov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Amazon",
+      "adresa": "Rytířská 406/10",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Arabská",
+      "adresa": "Arabská 682/14",
+      "obvod": "Praha 6",
+      "cast": "Vokovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Botičská",
+      "adresa": "Botičská 424/1",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium bratří Čapků",
+      "adresa": "Trhanovské náměstí 129/8",
+      "obvod": "Praha 10 (15)",
+      "cast": "Hostivař",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Budějovická",
+      "adresa": "Budějovická 680/17",
+      "obvod": "Praha 4",
+      "cast": "Michle",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Čakovice",
+      "adresa": "náměstí 25. března 100/2",
+      "obvod": "Praha 9",
+      "cast": "Čakovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Českolipská",
+      "adresa": "Českolipská 373/27",
+      "obvod": "Praha 9",
+      "cast": "Střížkov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Duhovka",
+      "adresa": "Ortenovo náměstí 34",
+      "obvod": "Praha 7",
+      "cast": "Holešovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Elišky Krásnohorské",
+      "adresa": "Ohradní 111/55",
+      "obvod": "Praha 4",
+      "cast": "Michle",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Chodovická",
+      "adresa": "Chodovická 2250/36",
+      "obvod": "Praha 9",
+      "cast": "Horní Počernice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Christiana Dopplera",
+      "adresa": "Zborovská 621/45",
+      "obvod": "Praha 5",
+      "cast": "Malá Strana",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium J. Seiferta",
+      "adresa": "Vysočanské náměstí 500",
+      "obvod": "Praha 9",
+      "cast": "Vysočany",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Jana Keplera",
+      "adresa": "Parléřova 118/2",
+      "obvod": "Praha 6",
+      "cast": "Hradčany",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Jana Nerudy (s dvojjazyčným francouzsko-českým studiem)",
+      "adresa": "Hellichova 457/3",
+      "obvod": "Praha 1",
+      "cast": "Malá Strana",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Jana Palacha",
+      "adresa": "Pštrossova 203/13",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium prof. Jana Patočky",
+      "adresa": "Jindřišská 966/36",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Jaroslava Heyrovského",
+      "adresa": "Mezi Školami 2475/29",
+      "obvod": "Praha 5 (13)",
+      "cast": "Stodůlky",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Jiřího Gutha-Jarkovského",
+      "adresa": "Truhlářská 1120/22",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnasium Evolution Jižní Město",
+      "adresa": "Tererova 2135/17",
+      "obvod": "Praha 4 (11)",
+      "cast": "Chodov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Karla Sladkovského",
+      "adresa": "Praha 3, Sladkovského náměstí 900/8",
+      "obvod": "Praha 3",
+      "cast": "Žižkov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Litoměřická",
+      "adresa": "Litoměřická 726/17",
+      "obvod": "Praha 9",
+      "cast": "Prosek",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium mezinárodních a veřejných vztahů Praha (dříve: Soukromé gymnázium Cognos Praha)",
+      "adresa": "Kuncova 1580/1",
+      "obvod": "Praha 5 (13)",
+      "cast": "Stodůlky",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Milady Horákové",
+      "adresa": "Na Planině 1393",
+      "obvod": "Praha 4",
+      "cast": "Krč",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Na Pražačce",
+      "adresa": "Nad Ohradou 2825/23",
+      "obvod": "Praha 3",
+      "cast": "Žižkov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Na Vítězné pláni",
+      "adresa": "Na Vítězné pláni 1160/7",
+      "obvod": "Praha 4",
+      "cast": "Nusle",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Na Zatlance",
+      "adresa": "Na Zatlance 1330/11",
+      "obvod": "Praha 5",
+      "cast": "Smíchov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Nad Alejí",
+      "adresa": "Nad Alejí 1952/5",
+      "obvod": "Praha 6",
+      "cast": "Břevnov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Nad Kavalírkou",
+      "adresa": "Nad Kavalírkou 100/1",
+      "obvod": "Praha 5",
+      "cast": "Košíře",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Nad Štolou",
+      "adresa": "Nad Štolou 1510/1",
+      "obvod": "Praha 7",
+      "cast": "Holešovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Omská",
+      "adresa": "Omská 1300/4",
+      "obvod": "Praha 10",
+      "cast": "Vršovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Opatov",
+      "adresa": "Konstantinova 1500/50",
+      "obvod": "Praha 4",
+      "cast": "Chodov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Oty Pavla",
+      "adresa": "Loučanská 520/1",
+      "obvod": "Praha 5",
+      "cast": "Radotín",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Písnická",
+      "adresa": "Písnická 760/11",
+      "obvod": "Praha 4 (12)",
+      "cast": "Kamýk",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Postupická",
+      "adresa": "Postupická 3150/4",
+      "obvod": "Praha 4",
+      "cast": "Záběhlice (Spořilov)",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium pro zrakově postižené a Střední odborná škola pro zrakově postižené",
+      "adresa": "Radlická 591/115",
+      "obvod": "Praha 5",
+      "cast": "Jinonice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Přípotoční",
+      "adresa": "Přípotoční 1337/1a",
+      "obvod": "Praha 10",
+      "cast": "Vršovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Přírodní škola",
+      "adresa": "Letohradská 370/1",
+      "obvod": "Praha 7",
+      "cast": "Holešovice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Evolution Sázavská",
+      "adresa": "Sázavská 830/5",
+      "obvod": "Praha 2",
+      "cast": "Vinohrady",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Špitálská",
+      "adresa": "Špitálská 700/2",
+      "obvod": "Praha 9",
+      "cast": "Vysočany",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Thomase Manna",
+      "adresa": "Střížkovská 27/32",
+      "obvod": "Praha 8",
+      "cast": "Střížkov",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium U Libeňského zámku",
+      "adresa": "U Libeňského zámku 3/1",
+      "obvod": "Praha 8",
+      "cast": "Libeň",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Ústavní",
+      "adresa": "Ústavní 400",
+      "obvod": "Praha 8",
+      "cast": "Bohnice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium Voděradská",
+      "adresa": "Voděradská 900/2",
+      "obvod": "Praha 10",
+      "cast": "Strašnice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Gymnázium",
+      "adresa": "Základní škola a Mateřská škola pro sluchově postižené, Ječná 530/27",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Heřmánek Praha",
+      "adresa": "základní škola, gymnazium a pedagogické lyceum, Klapkova 4",
+      "obvod": "Praha 8",
+      "cast": "Kobylisy",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Karlínské gymnázium",
+      "adresa": "Pernerova 273/25",
+      "obvod": "Praha 8",
+      "cast": "Karlín",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Klasické gymnázium Modřany",
+      "adresa": "Rakovského 3136/1 (3136/II)",
+      "obvod": "Praha 4 (12)",
+      "cast": "Modřany",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Křesťanské gymnázium",
+      "adresa": "Kozinova 1000/1",
+      "obvod": "Praha 10 (15)",
+      "cast": "Hostivař",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Malostranské gymnázium",
+      "adresa": "Josefská 626/7",
+      "obvod": "Praha 1",
+      "cast": "Malá Strana",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Mensa gymnázium (dříve: Osmileté gymnázium Buďánka)",
+      "adresa": "Španielova 1111/19",
+      "obvod": "Praha 6 (17)",
+      "cast": "Řepy",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "První česko-ruské gymnázium",
+      "adresa": "Hovorčovická 1281/11",
+      "obvod": "Praha 8",
+      "cast": "Kobylisy",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "První obnovené reálné gymnázium (PORG)",
+      "adresa": "Lindnerova 517/3",
+      "obvod": "Praha 8",
+      "cast": "Libeň",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Slovanské soukromé gymnázium",
+      "adresa": "Weberova 1090/1",
+      "obvod": "Praha 5",
+      "cast": "Košíře",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Soukromé gymnázium Altis",
+      "adresa": "K Libuši 57/30",
+      "obvod": "Praha 4",
+      "cast": "Kunratice",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Soukromé gymnázium Arcus Praha",
+      "adresa": "Bratří Venclíků 1140/1",
+      "obvod": "Praha 9 (14)",
+      "cast": "Černý Most",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Soukromé gymnázium Pod Vyšehradem a Na Dlouhém lánu",
+      "adresa": "Boleslavova 250/1",
+      "obvod": "Praha 4",
+      "cast": "Nusle",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Trojské gymnázium Sv. Čecha",
+      "adresa": "Trojská 211/110",
+      "obvod": "Praha 7",
+      "cast": "Troja",
+      "typ": "Gymnázia"
+    },
+    {
+      "nazev": "Konzervatoř a Vyšší odborná škola Jaroslava Ježka",
+      "adresa": "Roškotova 1692/4",
+      "obvod": "Praha 4",
+      "cast": "Braník",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Konzervatoř Duncan centre",
+      "adresa": "Branická 145/41",
+      "obvod": "Praha 4",
+      "cast": "Braník",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Mezinárodní konzervatoř Praha",
+      "adresa": "Olšanská 55/5",
+      "obvod": "Praha 3",
+      "cast": "Žižkov",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Pražská konzervatoř",
+      "adresa": "Na Rejdišti 77/1",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "První soukromá taneční konzervatoř v Praze",
+      "adresa": "Michalská 432/12",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Taneční centrum Praha – konzervatoř",
+      "adresa": "Pod Žvahovem 463/21b",
+      "obvod": "Praha 5",
+      "cast": "Hlubočepy",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Taneční konzervatoř",
+      "adresa": "Křižovnická 81/7",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Výtvarná škola Václava Hollara",
+      "adresa": "Hollarovo náměstí 2275/2",
+      "obvod": "Praha 3",
+      "cast": "Vinohrady",
+      "typ": "Konzervatoře a umělecké školy"
+    },
+    {
+      "nazev": "Českoslovanská akademie obchodní",
+      "adresa": "Resslova 1940/5",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Českoslovanská akademie obchodní Dr. Edvarda Beneše",
+      "adresa": "Resslova 1780/8",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Ekonoma - soukromá obchodní akademie",
+      "adresa": "Pertoldova 3373/51",
+      "obvod": "Praha 4 (12)",
+      "cast": "Modřany",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Dušní",
+      "adresa": "Dušní 1083/7",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Heroldovy sady",
+      "adresa": "Heroldovy sady 362/1",
+      "obvod": "Praha 10",
+      "cast": "Vršovice",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Holešovice",
+      "adresa": "Jablonského 333/3",
+      "obvod": "Praha 7",
+      "cast": "Holešovice",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Hovorčovická",
+      "adresa": "Hovorčovická 1281/11",
+      "obvod": "Praha 8",
+      "cast": "Kobylisy",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Krupkovo náměstí",
+      "adresa": "Krupkovo náměstí 26/4",
+      "obvod": "Praha 6",
+      "cast": "Bubeneč",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Kubelíkova",
+      "adresa": "Kubelíkova 1221/37",
+      "obvod": "Praha 3",
+      "cast": "Žižkov",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Svatoslavova",
+      "adresa": "Svatoslavova 333/6",
+      "obvod": "Praha 4",
+      "cast": "Nusle",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Vinohradská",
+      "adresa": "Vinohradská 1971/38",
+      "obvod": "Praha 2",
+      "cast": "Vinohrady",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Obchodní akademie Vinořská",
+      "adresa": "Vinořská 163/17",
+      "obvod": "Praha 9",
+      "cast": "Satalice",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Soukromá obchodní akademie Stodůlky",
+      "adresa": "Kuncova 1580/1",
+      "obvod": "Praha 5 (13)",
+      "cast": "Stodůlky",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Soukromá obchodní akademie Vzdušná",
+      "adresa": "Vzdušná 564/8",
+      "obvod": "Praha 4",
+      "cast": "Lhotka",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Vyšší odborná škola ekonomická a Obchodní akademie Kollárova",
+      "adresa": "Kollárova 271/5",
+      "obvod": "Praha 8",
+      "cast": "Karlín",
+      "typ": "Obchodní akademie"
+    },
+    {
+      "nazev": "Masarykova střední škola chemická",
+      "adresa": "Křemencova 179/12",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "PB - Vyšší odborná škola a Střední škola managementu",
+      "adresa": "Nad Rokoskou 111/7",
+      "obvod": "Praha 8",
+      "cast": "Libeň",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Smíchovská střední průmyslová škola a gymnázium",
+      "adresa": "Preslova 72/25",
+      "obvod": "Praha 5",
+      "cast": "Smíchov",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Soukromá střední škola výpočetní techniky",
+      "adresa": "Litvínovská 600",
+      "obvod": "Praha 9",
+      "cast": "Prosek",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "ŠKOLA EU PRAHA",
+      "adresa": "střední odborná škola a gymnázium, Lipí 1911",
+      "obvod": "Praha 9",
+      "cast": "Horní Počernice",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola elektrotechnická Ječná 30",
+      "adresa": "Ječná 517/30",
+      "obvod": "Praha 2",
+      "cast": "Nové Město",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola elektrotechnická V Úžlabině",
+      "adresa": "V Úžlabině 320/23",
+      "obvod": "Praha 10",
+      "cast": "Malešice",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola Praha 10",
+      "adresa": "Na Třebešíně 2299/69",
+      "obvod": "Praha 10",
+      "cast": "Strašnice",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola sdělovací techniky",
+      "adresa": "Panská 856/3",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola strojnická",
+      "adresa": "škola hlavního města Prahy, Betlémská 287/4",
+      "obvod": "Praha 1",
+      "cast": "Nové Město",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední průmyslová škola zeměměřická a Geografické gymnázium Praha",
+      "adresa": "Pod Táborem 300/7",
+      "obvod": "Praha 9",
+      "cast": "Hrdlořezy",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední škola automobilní a informatiky",
+      "adresa": "Weilova 1270/4",
+      "obvod": "Praha 10",
+      "cast": "Hostivař",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední škola designu a umění",
+      "adresa": "knižní kultury a ekonomiky Náhorní, U Měšťanských škol 525/1",
+      "obvod": "Praha 8",
+      "cast": "Kobylisy",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední škola hotelnictví a gastronomie Hotelu International",
+      "adresa": "Koulova 1501/15",
+      "obvod": "Praha 6",
+      "cast": "Dejvice",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Škola mezinárodních a veřejných vztahů Praha",
+      "adresa": "Vyšší odborná škola, Střední odborná škola, Michelská 323/12",
+      "obvod": "Praha 4",
+      "cast": "Michle",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Vyšší odborná škola grafická a Střední průmyslová škola grafická",
+      "adresa": "Hellichova 535/22",
+      "obvod": "Praha 1",
+      "cast": "Malá Strana",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Vyšší odborná škola a Střední průmyslová škola dopravní Praha",
+      "adresa": "Masná 18",
+      "obvod": "Praha 1",
+      "cast": "Staré Město",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Vyšší policejní škola a Střední policejní škola Ministerstva vnitra v Praze",
+      "adresa": "Pod Táborem 102/5",
+      "obvod": "Praha 9",
+      "cast": "Hrdlořezy",
+      "typ": "Odborné školy"
+    },
+    {
+      "nazev": "Střední pedagogická škola Futurum",
+      "adresa": "Hornoměcholupská 873",
+      "obvod": "Praha 10 (15)",
+      "cast": "Hostivař",
+      "typ": "Pedagogické školy"
+    },
+    {
+      "nazev": "Vyšší odborná škola pedagogická a sociální",
+      "adresa": "Střední odborná škola pedagogická a Gymnázium, Evropská 330/33",
+      "obvod": "Praha 6",
+      "cast": "Dejvice",
+      "typ": "Pedagogické školy"
+    },
+    {
+      "nazev": "Jedličkův ústav a Základní škola a Střední škola",
+      "adresa": "V Pevnosti 13/4",
+      "obvod": "Praha 2",
+      "cast": "Vyšehrad",
+      "typ": "Ostatní školy"
+    },
+    {
+      "nazev": "Střední škola Aloyse Klara",
+      "adresa": "Vídeňská 756/28",
+      "obvod": "Praha 4",
+      "cast": "Krč",
+      "typ": "Ostatní školy"
+    },
+    {
+      "nazev": "Střední škola Waldorfské lyceum",
+      "adresa": "Křejpského 1501/12",
+      "obvod": "Praha 4 (11)",
+      "cast": "Opatov",
+      "typ": "Ostatní školy"
+    }
+  ],
+  "meta": {
+    "title": "Seznam středních škol v Praze - Free Download",
+    "description": "Přehled středních škol v Praze (gymnázia, střední odborné školy a učiliště, konzervatoře, církevní a cizojazyčné školy) s adresou, městským obvodem a katastrální částí. Contains 116 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Seznam středních škol v Praze | ListBase",
+    "seo_description": "Download Seznam středních škol v Praze — 116 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 116 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_středních_škol_v_Praze"
+    ]
+  }
+}
