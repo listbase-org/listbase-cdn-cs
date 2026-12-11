@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-10T02:08:29.691Z",
-  "total_datasets": 636,
-  "total_records": 434111,
+  "generated": "2026-12-11T02:15:28.908Z",
+  "total_datasets": 637,
+  "total_records": 434261,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -10435,6 +10435,36 @@
         "xlsx": {
           "name": "cs-skaly_CS.xlsx",
           "size": 25744
+        }
+      }
+    },
+    {
+      "id": "cs-skladby-bedricha-smetany",
+      "name": "Seznam skladeb Bedřicha Smetany",
+      "category": "music",
+      "record_count": 150,
+      "columns": [
+        "nazev",
+        "zanr",
+        "datum_kompozice",
+        "tonina",
+        "opus",
+        "jb",
+        "b",
+        "t",
+        "poznamky"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_skladeb_Bedřicha_Smetany",
+      "updated": "2026-12",
+      "size": 43127,
+      "files": {
+        "csv": {
+          "name": "cs-skladby-bedricha-smetany_CS.csv",
+          "size": 17589
+        },
+        "xlsx": {
+          "name": "cs-skladby-bedricha-smetany_CS.xlsx",
+          "size": 17818
         }
       }
     },
