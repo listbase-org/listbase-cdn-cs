@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-11T02:15:28.908Z",
-  "total_datasets": 637,
-  "total_records": 434261,
+  "generated": "2026-12-11T02:15:37.387Z",
+  "total_datasets": 638,
+  "total_records": 434476,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -10303,6 +10303,32 @@
         "xlsx": {
           "name": "cs-cesti-hudebni-skladatele_CS.xlsx",
           "size": 33444
+        }
+      }
+    },
+    {
+      "id": "cs-dila-leose-janacka",
+      "name": "Seznam děl Leoše Janáčka",
+      "category": "music",
+      "record_count": 215,
+      "columns": [
+        "cislo_jw",
+        "titul",
+        "podtitul",
+        "druh_dila",
+        "rok_vzniku"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_děl_Leoše_Janáčka",
+      "updated": "2026-12",
+      "size": 57329,
+      "files": {
+        "csv": {
+          "name": "cs-dila-leose-janacka_CS.csv",
+          "size": 32748
+        },
+        "xlsx": {
+          "name": "cs-dila-leose-janacka_CS.xlsx",
+          "size": 22220
         }
       }
     },

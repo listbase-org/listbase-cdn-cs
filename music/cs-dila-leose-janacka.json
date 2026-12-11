@@ -1,0 +1,1556 @@
+{
+  "id": "cs-dila-leose-janacka",
+  "name": "Seznam děl Leoše Janáčka",
+  "title": "Seznam děl Leoše Janáčka",
+  "description": "Katalog děl Leoše Janáčka podle Janáčkova katalogu (JW) – číslo, titul, podtitul, druh díla a rok vzniku.",
+  "category": "music",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_děl_Leoše_Janáčka",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_děl_Leoše_Janáčka",
+  "updated": "2026-12",
+  "record_count": 215,
+  "columns": [
+    {
+      "key": "cislo_jw",
+      "label": "Cislo Jw",
+      "type": "string"
+    },
+    {
+      "key": "titul",
+      "label": "Titul",
+      "type": "string"
+    },
+    {
+      "key": "podtitul",
+      "label": "Podtitul",
+      "type": "string"
+    },
+    {
+      "key": "druh_dila",
+      "label": "Druh Dila",
+      "type": "string"
+    },
+    {
+      "key": "rok_vzniku",
+      "label": "Rok Vzniku",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "cislo_jw": "JW I/1",
+      "titul": "Šárka",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1888"
+    },
+    {
+      "cislo_jw": "JW I/2",
+      "titul": "Rákos Rákoczy",
+      "podtitul": "obrázek z moravského Slovenska s původními zpěvy a tanci",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1891"
+    },
+    {
+      "cislo_jw": "JW I/3",
+      "titul": "Počátek románu",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1891"
+    },
+    {
+      "cislo_jw": "JW I/4",
+      "titul": "Její pastorkyňa",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1903"
+    },
+    {
+      "cislo_jw": "JW I/5",
+      "titul": "Osud",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1905"
+    },
+    {
+      "cislo_jw": "JW I/6",
+      "titul": "Výlet pana Broučka do Měsíce",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1917"
+    },
+    {
+      "cislo_jw": "JW I/7",
+      "titul": "Výlety páně Broučkovy",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1918"
+    },
+    {
+      "cislo_jw": "JW I/8",
+      "titul": "Káťa Kabanová",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1921"
+    },
+    {
+      "cislo_jw": "JW I/9",
+      "titul": "Příhody lišky Bystroušky",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1923"
+    },
+    {
+      "cislo_jw": "JW I/10",
+      "titul": "Věc Makropulos",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1925"
+    },
+    {
+      "cislo_jw": "JW I/11",
+      "titul": "Z mrtvého domu",
+      "podtitul": "opera",
+      "druh_dila": "Hudebně dramatická díla",
+      "rok_vzniku": "1928"
+    },
+    {
+      "cislo_jw": "JW II/1",
+      "titul": "Graduale \"Speciosus forma\"",
+      "podtitul": "moteto pro smíšený sbor a varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1874"
+    },
+    {
+      "cislo_jw": "JW II/2",
+      "titul": "Introitus in festo Ss. Nominis Jesu",
+      "podtitul": "moteto pro smíšený sbor a varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW II/3",
+      "titul": "Exaudi Deus",
+      "podtitul": "moteto pro smíšený sbor a varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW II/4",
+      "titul": "Exaudi Deus",
+      "podtitul": "moteto pro smíšený sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW II/5",
+      "titul": "Benedictus",
+      "podtitul": "moteto pro smíšený sbor a varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW II/6",
+      "titul": "Communi",
+      "podtitul": "moteto pro smíšený sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW II/7",
+      "titul": "Regnum mundi",
+      "podtitul": "moteto pro smíšený sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875?–78"
+    },
+    {
+      "cislo_jw": "JW II/8",
+      "titul": "Exurge Domine",
+      "podtitul": "moteto pro smíšený sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875?–79"
+    },
+    {
+      "cislo_jw": "JW II/9",
+      "titul": "Graduale in festo purifacationis BVM \"Suscepimus\"",
+      "podtitul": "moteto pro smíšený sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1875?–79"
+    },
+    {
+      "cislo_jw": "JW II/10",
+      "titul": "České církevní zpěvy z Lehnerova mešního kancionálu",
+      "podtitul": "",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1881"
+    },
+    {
+      "cislo_jw": "JW II/11",
+      "titul": "Svatý Václave",
+      "podtitul": "varhanní doprovod k starému českému hymnu",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1902?"
+    },
+    {
+      "cislo_jw": "JW II/12",
+      "titul": "Constitues",
+      "podtitul": "moteto pro mužský sbor a varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1903?"
+    },
+    {
+      "cislo_jw": "JW II/13",
+      "titul": "Veni Sancte Spiritus",
+      "podtitul": "moteto pro mužský sbor",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1903?"
+    },
+    {
+      "cislo_jw": "JW II/14",
+      "titul": "Zdrávas Maria",
+      "podtitul": "první verze pro tenor, smíšený sbor, housle a varhany, druhá verze pro tenor nebo soprán, housle a klavír nebo varhany",
+      "druh_dila": "Liturgické skladby",
+      "rok_vzniku": "1904"
+    },
+    {
+      "cislo_jw": "JW III/1",
+      "titul": "Naše píseň",
+      "podtitul": "pro smíšený sbor a orchestr na báseň Svatopluka Čecha",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1890"
+    },
+    {
+      "cislo_jw": "JW III/2",
+      "titul": "Komáři se ženili",
+      "podtitul": "úprava lidové písně pro smíšený sbor a orchestr",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1891"
+    },
+    {
+      "cislo_jw": "JW III/3",
+      "titul": "Zelené sem sela",
+      "podtitul": "úprava lidové písně pro smíšený sbor a orchestr",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1892, 1897?"
+    },
+    {
+      "cislo_jw": "JW III/4",
+      "titul": "Keď jsme šli na hody",
+      "podtitul": "úprava lidové písně pro smíšený sbor a orchestr",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1893"
+    },
+    {
+      "cislo_jw": "JW III/5",
+      "titul": "Hospodine!",
+      "podtitul": "první verze pro sóla, smíšený dvojsbor, žestě, harfu a varhany, druhá verze pro sóla, smíšený sbor, žestě, harfu a varhany",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1896"
+    },
+    {
+      "cislo_jw": "JW III/6",
+      "titul": "Amarus",
+      "podtitul": "kantáta pro sóla, smíšený sbor a orchestr na báseň Jaroslava Vrchlického",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1897"
+    },
+    {
+      "cislo_jw": "JW III/7",
+      "titul": "Na Soláni čarták",
+      "podtitul": "kantáta pro tenor, mužský sbor a orchestr na báseň Maxmiliána Kurta",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1911"
+    },
+    {
+      "cislo_jw": "JW III/8",
+      "titul": "Věčné evangelium",
+      "podtitul": "legenda pro sóla, smíšený sbor a orchestr na báseň Jaroslava Vrchlického",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1913?–14"
+    },
+    {
+      "cislo_jw": "JW III/9",
+      "titul": "Mša glagolskaja",
+      "podtitul": "pro sóla, smíšený sbor, varhany a orchestr na staroslovanský text",
+      "druh_dila": "Skladby pro sbor a orchestr",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW IV/1",
+      "titul": "Orání",
+      "podtitul": "pro mužský sbor na text lidové písně ze sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873"
+    },
+    {
+      "cislo_jw": "JW IV/2",
+      "titul": "Válečná",
+      "podtitul": "pro mužský sbor na text neznámého autora",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873?"
+    },
+    {
+      "cislo_jw": "JW IV/3",
+      "titul": "Válečná: K svěcení praporu",
+      "podtitul": "pro mužský sbor, trumpetu, tři trombóny a klavír na text neznámého autora",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873"
+    },
+    {
+      "cislo_jw": "JW IV/4",
+      "titul": "Nestálost lásky",
+      "podtitul": "pro mužský sbor na text lidové písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873"
+    },
+    {
+      "cislo_jw": "JW IV/5",
+      "titul": "Divím se milému",
+      "podtitul": "pro mužský sbor na text lidové písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873-1876"
+    },
+    {
+      "cislo_jw": "JW IV/6",
+      "titul": "Vínek stonulý",
+      "podtitul": "pro mužský sbor na text lidové písně sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1873-1876"
+    },
+    {
+      "cislo_jw": "JW IV/7",
+      "titul": "Osamělá bez těchy",
+      "podtitul": "pro mužský sbor na text lidové písně z Kollárovy sbírky Národnije zpěvánky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1874"
+    },
+    {
+      "cislo_jw": "JW IV/8",
+      "titul": "Láska opravdivá",
+      "podtitul": "pro mužský sbor na text lidové písně z Kollárovy sbírky Národnije zpěvánky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1876"
+    },
+    {
+      "cislo_jw": "JW IV/9",
+      "titul": "Osudu neujdeš",
+      "podtitul": "pro mužský sbor na český překlad textu srbské lidové písně ze sbírky Zpěvy lidu srbského",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1876?"
+    },
+    {
+      "cislo_jw": "JW IV/10",
+      "titul": "Zpěvná dumka",
+      "podtitul": "pro mužský sbor na text Františka Ladislava Čelakovského Zrušení slibu ze sbírky Ohlas písní českých",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1876"
+    },
+    {
+      "cislo_jw": "JW IV/11",
+      "titul": "Na košatej jedli dva holubi seďá",
+      "podtitul": "pro mužský sbor na text lidové písně ze sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1876?"
+    },
+    {
+      "cislo_jw": "JW IV/12",
+      "titul": "Slavnostní sbor [k položení základního kamene Ústavu ku vzdělání učitelů]",
+      "podtitul": "pro mužské kvarteto a smíšený sbor na text Karla Kučery",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1877"
+    },
+    {
+      "cislo_jw": "JW IV/13",
+      "titul": "Slavnostní sbor ku svěcení nové budovy c. k. Slovanského ústavu ku vzdělání učitelů v Brně",
+      "podtitul": "pro baryton, mužský sbor a klavír na text Karla Kučery?",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1878"
+    },
+    {
+      "cislo_jw": "JW IV/14",
+      "titul": "Píseň v jeseni",
+      "podtitul": "pro smíšený sbor na báseň Jaroslava Vrchlického",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW IV/15",
+      "titul": "Na prievoze",
+      "podtitul": "pro mužský sbor na text slovenské lidové písně ze sbírky Jána Kadavého Slovenské spevy",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1880?-1884"
+    },
+    {
+      "cislo_jw": "JW IV/16",
+      "titul": "Ave Maria",
+      "podtitul": "pro mužský sbor na část básně Georga Gordona Byrona Don Juan v překladu Josefa Durdíka",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1883"
+    },
+    {
+      "cislo_jw": "JW IV/17",
+      "titul": "Čtveřice mužských sborů",
+      "podtitul": "1. Vyhrůžka, 2. Ó, lásko, 3. Ach vojna, vojna, 4. Krásné oči tvé. Texty: 1. a 3. lidové písně ze sbírky Františka Sušila, 2. lidová píseň ze Vnorov, 4. na text Jaroslava Tichého",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1885"
+    },
+    {
+      "cislo_jw": "JW IV/18",
+      "titul": "Kačena divoká",
+      "podtitul": "pro smíšený sbor na text lidové písně ze sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1885"
+    },
+    {
+      "cislo_jw": "JW IV/19",
+      "titul": "3 sbory mužské",
+      "podtitul": "1. Loučení, 2. Holubička, 3. Žárlivec. Texty: 1. a 2. básně Elišky Krásnohorské Na rozchodu a Holubička ze sbírky Letorosty, 3. text lidové písně ze sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1888"
+    },
+    {
+      "cislo_jw": "JW IV/20",
+      "titul": "Královničky",
+      "podtitul": "Staré národní tance obřadné se zpěvy. 1. Neseme, neseme májiček, 2. Vyletěl sokol, 3. Máme králku chromou, 4. Hejsa, hejsa, má králenko, hejsa, 5. Co to ten král za královnu dostal, 6. Cib, cib, cibulenka, 7. Šohajova mladá žena, 8. Pojedem do mlýna, 9. Naša královna, 10. Vrby se nám zelenají. Na texty lidových písní ze sbírky Františka Sušila a sbírky Královničky Františka X. Bakeše",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1889?"
+    },
+    {
+      "cislo_jw": "JW IV/21",
+      "titul": "Naše píseň",
+      "podtitul": "pro smíšený sbor na báseň Svatopluka Čecha Píseň",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1890"
+    },
+    {
+      "cislo_jw": "JW IV/22",
+      "titul": "Což ta naše bříza",
+      "podtitul": "pro mužský sbor na báseň Elišky Krásnohorské ze sbírky Máje žití",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1893"
+    },
+    {
+      "cislo_jw": "JW IV/23",
+      "titul": "Už je slunko z téj hory ven",
+      "podtitul": "pro baryton, smíšený sbor a klavír na text lidové písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1894"
+    },
+    {
+      "cislo_jw": "JW IV/24",
+      "titul": "Odpočiň si (\"Smuteční sbor\")",
+      "podtitul": "pro mužský sbor na báseň Františka Sušila Zpěv u hrobu P. Ant. Bočka",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1894"
+    },
+    {
+      "cislo_jw": "JW IV/25",
+      "titul": "Slavnostní sbor [K svěcení praporu svatojosefské jednoty]",
+      "podtitul": "pro mužský sbor na text Vladimíra Šťastného",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1897"
+    },
+    {
+      "cislo_jw": "JW IV/26",
+      "titul": "Osamělá bez těchy",
+      "podtitul": "pro mužský sbor na text lidové písně z Kollárovy sbírky Národnije zpěvánky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1898, rev. 1925"
+    },
+    {
+      "cislo_jw": "JW IV/27",
+      "titul": "Ukvalské písně",
+      "podtitul": "úprava lidových písní, pro smíšený sbor na texty a nápěvy ukvalských lidových písní, 1. Ondraš, Ondraš!, 2. Ty ukvalsky kosteličku!, 3. Na tych fojtových lukach, 4. Ty ukvalsky kosteličku, hej!, 5. Pan Buh vam zaplať, 6. Fojtova Hanka",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1899"
+    },
+    {
+      "cislo_jw": "JW IV/28",
+      "titul": "Čtvero mužských sborů moravských",
+      "podtitul": "1. Dež viš, 2. Komáři, 3. Klekánica, 4. Rozloučení. Texty: 1. a 3. ze sbírky Ondřeje Přikryla Hanácký pěsničky, 2. Bartoš-Janáček: Kytice z národních písní, 4. na text ze sbírky Františka Sušila",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1900, 1906"
+    },
+    {
+      "cislo_jw": "JW IV/29",
+      "titul": "Otče náš",
+      "podtitul": "první verze 1901 pro tenor, smíšený sbor a klavír nebo harmonium; druhá verze 1906 pro tenor, smíšený sbor, harfu a varhany na text Otče náš z Matoušova evangelia",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1901, rev. 1906"
+    },
+    {
+      "cislo_jw": "JW IV/30",
+      "titul": "Elegie na smrt dcery Olgy",
+      "podtitul": "pro tenor, smíšený sbor a klavír na text Marie Nikolajevny Vevericy",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1903"
+    },
+    {
+      "cislo_jw": "JW IV/31",
+      "titul": "Vínek",
+      "podtitul": "pro mužský sbor na text lidové písně sebrané Antonínem Kustkou",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1904-1906?"
+    },
+    {
+      "cislo_jw": "JW IV/32",
+      "titul": "Lidová nokturna",
+      "podtitul": "Večerní zpěvy slovenského lidu z Rovného (26 lidových balad, část II), lidové písně upravené pro \"lidový dvojhlas\" a klavír, 1. Ej, žalo děvča, 2. Ej, bude zima, bude mráz, 3. Panská lúčka je zelená, 4. Jede furman dolinú, 5. Náš Janyčko malovaný, 6. Keď já pojdem na tu vojnu, milá má!, 7. Vysoko si, laštověnka, lietala, na texty a nápěvy lidových písní z Makova a Velké Rovné sesbíraných Leošem Janáčkem",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1906"
+    },
+    {
+      "cislo_jw": "JW IV/33",
+      "titul": "Kantor Halfar",
+      "podtitul": "pro mužský sbor na stejnojmennou báseň Petra Bezruče ze sbírky Slezské písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1906"
+    },
+    {
+      "cislo_jw": "JW IV/34",
+      "titul": "Maryčka Magdónova",
+      "podtitul": "pro mužský sbor na stejnojmennou báseň Petra Bezruče ze sbírky Slezské písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1906"
+    },
+    {
+      "cislo_jw": "JW IV/35",
+      "titul": "Maryčka Magdónova",
+      "podtitul": "pro baryton a mužský sbor na stejnojmennou báseň Petra Bezruče ze sbírky Slezské písně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1907"
+    },
+    {
+      "cislo_jw": "JW IV/36",
+      "titul": "70 tisíc",
+      "podtitul": "pro tenor, mužské kvarteto a mužský sbor na stejnojmennou báseň Petra Bezruče ze sbírky Slezské písně, první verze 1909, druhá verze 1912",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1909, 1912"
+    },
+    {
+      "cislo_jw": "JW IV/37",
+      "titul": "Pět národních písní",
+      "podtitul": "úprava lidových písní pro tenor, mužský sbor a klavír nebo harmonium, 1. Išly panny na jahody, 2. V tom velickém širém poli, 3. Proč, kalino, neprokvétáš?, 4. Putovali hudci, 5. A byl jeden zeman.",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1912"
+    },
+    {
+      "cislo_jw": "JW IV/38",
+      "titul": "Perina",
+      "podtitul": "pro mužský sbor na text a nápěv lidové písně ze sbírky Josefa Poláčka Slovácké pěsničky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1914?"
+    },
+    {
+      "cislo_jw": "JW IV/39",
+      "titul": "Vlčí stopa",
+      "podtitul": "pro ženský sbor a klavír na stejnojmennou báseň Jaroslava Vrchlického ze sbírky Epické básně",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1916"
+    },
+    {
+      "cislo_jw": "JW IV/40",
+      "titul": "Hradčanské písničky",
+      "podtitul": "pro soprán, smíšený sbor, flétnu a harfu, 1. Zlatá ulička, 2. Plačící fontána, 3. Belvedér na texty básní ze sbírky Hradčanské písničky F. S. Procházky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1916"
+    },
+    {
+      "cislo_jw": "JW IV/41",
+      "titul": "Kašpar Rucký",
+      "podtitul": "pro ženský sbor na báseň F. S. Procházky O Kašparovi Ruckém ze sbírky Hradčanské písničky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1916"
+    },
+    {
+      "cislo_jw": "JW IV/42",
+      "titul": "Česká legie",
+      "podtitul": "pro mužský sbor na nepodepsaný text uveřejněný v Národních listech (autorem byl Antonín Horák)",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1918"
+    },
+    {
+      "cislo_jw": "JW IV/43",
+      "titul": "Potulný šílenec",
+      "podtitul": "pro baryton, soprán a mužský sbor na text stejnojmenné básně Rabindranata Thákura ze sbírky Zahradník",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1922"
+    },
+    {
+      "cislo_jw": "JW IV/44",
+      "titul": "Naše vlajka",
+      "podtitul": "pro mužský sbor a dva soprány na báseň F. S. Procházky Vlajka ze sbírky Nové hradčanské písničky",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1925-1926"
+    },
+    {
+      "cislo_jw": "JW IV/45",
+      "titul": "Sbor při kladení základního kamene Masarykovy univerzity Brno",
+      "podtitul": "pro mužský sbor na text Antonína Trýba",
+      "druh_dila": "Sbory",
+      "rok_vzniku": "1928"
+    },
+    {
+      "cislo_jw": "JW V/1",
+      "titul": "Když mě nechceš, což je víc?",
+      "podtitul": "píseň pro tenor a klavír na text Františka Ladislava Čelakovského z Popěvků z Ohlasů písní českých 1871?–72",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1875?"
+    },
+    {
+      "cislo_jw": "JW V/2",
+      "titul": "Moravská lidová poezie v písních",
+      "podtitul": "úprava lidových písní pro hlas a klavír",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1892–1901"
+    },
+    {
+      "cislo_jw": "JW V/3",
+      "titul": "Jarní píseň",
+      "podtitul": "pro hlas a klavír na text Jaroslava Tichého",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1897, 1898, rev. 1905"
+    },
+    {
+      "cislo_jw": "JW V/4",
+      "titul": "Ukvalská lidová poezie v písních",
+      "podtitul": "úprava lidových písní pro hlas a klavír",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1898"
+    },
+    {
+      "cislo_jw": "JW V/5",
+      "titul": "Návod pro vyučování zpěvu",
+      "podtitul": "104 příkladů včetně cvičení pro jeden nebo dva hlasy a klavírní doprovod",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1899"
+    },
+    {
+      "cislo_jw": "JW V/6",
+      "titul": "[Pět moravských tanců]",
+      "podtitul": "úprava lidových písní pro hlas a klavír, 1. Starodávný lašský: Ten ukvalský kostelíček, 2. Tovačov, Tovačov, tovačovské zámek, 3. Pilařská: Na pile zme dořezale, 4. Vrtěná: Aj, ženy, 5. Krajcpolka: Bratr umřel, já sem zůstal na texty a nápěvy lidových písní",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1908, 1912"
+    },
+    {
+      "cislo_jw": "JW V/7",
+      "titul": "[Čtyři balady]",
+      "podtitul": "úprava lidových písní pro hlas a klavír, 1. Ballada, 2. Seděl vězeň, 3. Ballada, 4. Rodinu mám. Texty a nápěvy: č. 1 lidová píseň zapsaná Martinem Zemanem, č. 2 lidová píseň zapsaná Metodějem Duškem, č. 3 lidová píseň zapsaná Františkou Kyselkovou, č. 4 lidová píseň zapsaná Ludvíkem Kubou",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1908-1912"
+    },
+    {
+      "cislo_jw": "JW V/8",
+      "titul": "Dvě balady",
+      "podtitul": "úprava lidových písní pro hlas a klavír, Ballada 1 Vandrovali hudci, Ballada 2 A byl jeden zeman. Texty a nápěvy: 1. lidová píseň z Vnorov sebraná Hynkem Bímem, 2. lidová píseň sebraná Metodějem Duškem",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1908-1912"
+    },
+    {
+      "cislo_jw": "JW V/9",
+      "titul": "6 národních písní, jež zpívala Gabel Eva",
+      "podtitul": "(26 balad lidových, část I), úprava lidových písní pro hlas a klavír, 1. Něumrem ja na zemi, 2. Šiel som cez mesto, 3. Štyri kosy, 4. Na Slatinských lúkách, 5. Široko, ďaleko, 6. Už tebe, Anička na texty a nápěvy lidových písní, jež zpívala Eva Gabel, sebrané Františkou Kyselkovou",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1909"
+    },
+    {
+      "cislo_jw": "JW V/10",
+      "titul": "Podme, milá, podme!",
+      "podtitul": "úprava lidové písně pro hlas a klavír, text a nápěv lidová píseň neznámé provenience",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "do 1911"
+    },
+    {
+      "cislo_jw": "JW V/11",
+      "titul": "Písně detvanské, zbojnické balady",
+      "podtitul": "26 balad lidových, část III), úprava lidových písní pro hlas a klavír, 1. Ej nebudu já dobrý, 2. Ej, sedeu sem ja sedeu, 3. Ej šetko luďia vravia, 4. Pod javorkom, pod zeleným, 5. Ide Kračuň, ide, 6. Byľa jedna sirá vdova, 7. Na horách, na doľách, 8. Šla milá na zdávání, texty a nápěvy: č. 1-5 slovenské lidové písně ze sbírky Detva Karola A. Medveckého, č. 6-8 lidové písně ze sbírky Kytice z národních písní Bartoše a Janáčka",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1916"
+    },
+    {
+      "cislo_jw": "JW V/12",
+      "titul": "Zápisník zmizelého",
+      "podtitul": "písňový cyklus pro tenor, alt, tři ženské hlasy a klavír, 1. Potkal sem mladou cigánku, 2. Ta černá cigánka, 3. Svatojánské mušky tančia po hrázi, 4. Už mladé vlaštúvky v hnízdě vrnoží, 5. Těžko sa mi oře, vyspal sem sa malo, 6. Hajsi, vy siví volci, 7. Ztratil sem kolíček, 8. Nehleďte, volečci, 9. \"Vitaj, Janičku\", 10. Bože dálný, nesmrtelný, 11. Tahne vůňa k lesu, 12. Tmavá olšinka, 13. Klavírní mezihra, 14. Slnéčko sa zdvíhá, 15. Moji siví volci, 16. Co sem to udělal?, 17. Co komu súzeno, 18. Nedbám já včil o nic, 19. Letí straka, letí, 20. Mám já panenku, 21. Můj drahý tatíčku, 22. Sbohem, rodný kraju, na text Ozefa Kaldy",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1917-1919, rev. 1920"
+    },
+    {
+      "cislo_jw": "JW V/13",
+      "titul": "Slezské písně (ze sbírky Heleny Salichové)",
+      "podtitul": "úprava lidových písní pro hlas a klavír, 1. A choť sem ja drobnušinka, drobna, 2. Dyž sem šel okolo vrat, 3. A choť sem ja děvucha chodobného otce, 4. To naše staveni z drobneho kameni, 5. Aj, co to tam šusti, 6. V kolaji voda, 7. Aj, co to je za slaviček, 8. Panimamo, švarnu ceru mate, 9. A dybysťe zapřihli štyradvacet koni, 10. V černym lese ptaček zpiva, na texty a nápěvy lidových písní ze sbírky Heleny Salichové publikované ve sbírce Slezské lidové písně svatební a jiné z Kyjovic a okolí",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1918"
+    },
+    {
+      "cislo_jw": "JW V/14",
+      "titul": "Ukolébavka",
+      "podtitul": "úprava pro hlas a klavír na text a nápěv písně Spi, mé milé poupě z Informatorium školy mateřské Jana Amose Komenského",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "do 1920"
+    },
+    {
+      "cislo_jw": "JW V/15",
+      "titul": "[Lidové písně upravené ve fejetonu \"Starosta Smolík\"]",
+      "podtitul": "pro hlas a nespecifikovaný nástroj, [1.] Radujte se všichni, [2.] Sklenovské pomezí, [3.] Pojďte, pojďte, děvčátka na texty a nápěvy lidových písní sebraných Leošem Janáčkem",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "do 1923"
+    },
+    {
+      "cislo_jw": "JW V/16",
+      "titul": "Říkadla",
+      "podtitul": "osm písní pro jeden až tři mezzosoprány, klarinet a klavír na texty českých a moravských říkadel, 1. Leze krtek podle meze, 2. Karel do pekla zajel, 3. Franta rasů hrál na basudo 4. Dělám, dělám kázání, 5. Hó, hó, krávy dó, 6. Koza bílá hrušky sbírá, 7. Vašek, pašek, bubeník, 8. Frantíku, Frantíku",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1925"
+    },
+    {
+      "cislo_jw": "JW V/17",
+      "titul": "Říkadla",
+      "podtitul": "úvod a osmnáct písní pro devět hlasů a deset hudebních nástrojů na texty říkadel z Čech, Moravy a podkarpatské Rusi, 1. Úvod, 2. Řípa se vdávala, 3. Není lepší jako z jara, 4. Leze krtek podle meze, 5. Karel do pekla zajel, 6. Roztrhané kalhoty, 7. Franta rasů hrál na basu, 8. Náš pes, náš pes, 9. Dělám, dělám kázání, 10. Stará bába čarovala, 11. Hó, hó, krávy dó, 12. Moje žena malučičká, 13. Bába leze do bezu, 14. Koza bílá hrušky sbírá, 15. Němec brouk, hrnce tlouk, 16. Koza leží na seně, 17. Vašek, pašek, bubeník, 18. Frantíku, Frantíku, 19. Sedit medviď na kolodi",
+      "druh_dila": "Písňová tvorba",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW VI/1",
+      "titul": "Zvuky ku památce Förchgotta Tovačovského (II. oddíl)",
+      "podtitul": "pro smyčce",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VI/2",
+      "titul": "Suita",
+      "podtitul": "pro smyčce, 1. Moderato, 2. Adagio, 3. Andante con moto, 4. Presto-Andante-Presto, 5. Adagio, 6. Andante",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1877"
+    },
+    {
+      "cislo_jw": "JW VI/3",
+      "titul": "Idylla",
+      "podtitul": "pro smyčce, 1. Andante-Meno mosso-Da capo, 2. Allegro-Moderato-[Allegro], 3. Moderato-Con moto-[Moderato], 4. Allegro, 5. Adagio-Presto-Adagio, 6. Scherzo-[Trio-Tempo I], 7. Moderato",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1878"
+    },
+    {
+      "cislo_jw": "JW VI/4",
+      "titul": "Valašské tance op. 2",
+      "podtitul": "úprava lidových tanců pro orchestr, Čeladenský, Dymák, Kožich, Pilky, Požehnaný, Starodávný I, Starodávný II (a), Starodávný II (b), Troják lašský",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1889"
+    },
+    {
+      "cislo_jw": "JW VI/5",
+      "titul": "[Adagio]",
+      "podtitul": "pro orchestr",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1890"
+    },
+    {
+      "cislo_jw": "JW VI/6",
+      "titul": "[Suita] op. 3",
+      "podtitul": "pro orchestr, 1. Con moto, 2. Adagio, 3. Allegretto, 4. Con moto",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1891"
+    },
+    {
+      "cislo_jw": "JW VI/7",
+      "titul": "[Moravské tance]",
+      "podtitul": "úprava lidových tanců pro orchestr, 1. Kožich, 2. Kalamajka, 3. Trojky, 4. Silnice, 5. Rožek",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1889, 1891"
+    },
+    {
+      "cislo_jw": "JW VI/8",
+      "titul": "[Hanácké tance]",
+      "podtitul": "úprava lidových tanců pro orchestr, číslo 4 pro mužský sbor a orchestr, 1. Kalamajka, 2. Trojky, 3. Silnice, 4. Troják",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1891–92"
+    },
+    {
+      "cislo_jw": "JW VI/9",
+      "titul": "České tance",
+      "podtitul": "1. Suita, úprava lidových tanců pro orchestr, číslo 3 pro mužský sbor a orchestr, 1. Dymák, 2. Požehnaný, 3. Keď sme šli na hody, 4. Křížový, 5. Čeladenský",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1893"
+    },
+    {
+      "cislo_jw": "JW VI/10",
+      "titul": "Žárlivost (Úvod k Její pastorkyni)",
+      "podtitul": "pro orchestr podle moravské lidové písně Žárlivec",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1895"
+    },
+    {
+      "cislo_jw": "JW VI/11",
+      "titul": "Požehnaný",
+      "podtitul": "úprava lidového tance pro orchestr",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1899"
+    },
+    {
+      "cislo_jw": "JW VI/12",
+      "titul": "Kozáček",
+      "podtitul": "úprava ruské lidové písně pro orchestr",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1899"
+    },
+    {
+      "cislo_jw": "JW VI/13",
+      "titul": "Srbské kolo",
+      "podtitul": "úprava srbského lidového tance pro orchestr",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1900"
+    },
+    {
+      "cislo_jw": "JW VI/14",
+      "titul": "Šumařovo dítě",
+      "podtitul": "balada pro orchestr na báseň Svatopluka Čecha",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1913"
+    },
+    {
+      "cislo_jw": "JW VI/15",
+      "titul": "Taras Bulba",
+      "podtitul": "rapsodie pro orchestr podle románu Nikolaje Vasiljeviče Gogola, 1. Smrt Andrijova, 2. Smrt Ostapova, 3. Proroctví a smrt Tarase Bulby",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1915, rev. 1918"
+    },
+    {
+      "cislo_jw": "JW VI/16",
+      "titul": "Balada blanická",
+      "podtitul": "pro orchestr na báseň Jaroslava Vrchlického",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1919?"
+    },
+    {
+      "cislo_jw": "JW VI/17",
+      "titul": "Lašské tance",
+      "podtitul": "úprava lidových tanců pro orchestr, 1. Starodávný I, 2. Požehnaný, 3. Dymák, 4. Starodávný II, 5. Čeladenský, 6. Pilky. Dokončeno 1924",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW VI/18",
+      "titul": "Sinfonietta",
+      "podtitul": "pro orchestr, 1. Allegretto, 2. Andante, 3. Moderato, 4. Allegretto, 5. Allegro",
+      "druh_dila": "Orchestrální díla",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW VII/1",
+      "titul": "Znělka",
+      "podtitul": "pro čtyři housle",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VII/2",
+      "titul": "Znělka",
+      "podtitul": "pro čtyři housle",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VII/3",
+      "titul": "Romance",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW VII/4",
+      "titul": "Dumka",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1879?–1880"
+    },
+    {
+      "cislo_jw": "JW VII/5",
+      "titul": "Pohádka",
+      "podtitul": "pro violoncello a klavír na báseň Vasilije Andrejeviče Žukovského, 1. Con moto, 2. Con moto, 3. Allegro, 4. [Adagio]",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1910, 1912, 1923"
+    },
+    {
+      "cislo_jw": "JW VII/6",
+      "titul": "Presto",
+      "podtitul": "pro violoncello a klavír",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1910?, 1924?"
+    },
+    {
+      "cislo_jw": "JW VII/7",
+      "titul": "Sonáta",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1914–15, rev. 1916, 1920"
+    },
+    {
+      "cislo_jw": "JW VII/8",
+      "titul": "Kvartet z podnětu L. N. Tolstého \" Kreutzerovy sonáty \"",
+      "podtitul": "pro smyčcový kvartet, 1. Adagio, 2. Con moto, 3. Con moto, 4. Con moto",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1923"
+    },
+    {
+      "cislo_jw": "JW VII/9",
+      "titul": "Pochod modráčků",
+      "podtitul": "pro pikolu a klavír",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW VII/10",
+      "titul": "Mládí",
+      "podtitul": "suita pro dechový sextet, 1. Andante, 2. Moderato, 3. Allegro, 4. Con moto",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW VII/11",
+      "titul": "Concertino",
+      "podtitul": "pro klavír, dvoje housle, violu, klarinet, lesní roh a fagot, 1. Moderato, 2. Piú mosso, 3. Con moto, 4. Allegro",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1925"
+    },
+    {
+      "cislo_jw": "JW VII/12",
+      "titul": "Capriccio",
+      "podtitul": "pro klavír levou rukou, flétnu/pikolu, dvě trubky, tři pozouny a tenorovou tubu, 1. Allegro, 2. Adagio, 3. Allegretto, 4. Andante",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW VII/13",
+      "titul": "Kvartet pro dvoje housle, violu a violoncello \"Listy důvěrné\"",
+      "podtitul": "1. Andante, 2. Adagio, 3. Moderato, 4. Allegro",
+      "druh_dila": "komorní díla",
+      "rok_vzniku": "1928"
+    },
+    {
+      "cislo_jw": "JW VIII/1",
+      "titul": "[Zápisky z harmonie a kontrapunktu]",
+      "podtitul": "pro klavír, zapsané v pražské varhanické škole",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VIII/2",
+      "titul": "Předehra",
+      "podtitul": "pro varhany",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VIII/3",
+      "titul": "Varyto",
+      "podtitul": "pro varhany",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VIII/4",
+      "titul": "Chorální fantazie",
+      "podtitul": "pro varhany",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1875"
+    },
+    {
+      "cislo_jw": "JW VIII/5",
+      "titul": "[Zápisky z forem]",
+      "podtitul": "pro klavír, zapsané v pražské varhanické škole",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1877"
+    },
+    {
+      "cislo_jw": "JW VIII/6",
+      "titul": "Thema con variazioni",
+      "podtitul": "pro klavír, Thema Andante var. 1 Andante, var. 2 Allegro, var. 3 Con moto, var. 4 Con moto, var. 5 Meno mosso, var. 6 Adagio, var. 7 [Adagio-Tempo I]",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW VIII/7",
+      "titul": "Skladby pro varhany č. 1 a 2",
+      "podtitul": "1. Adagio, 2. Adagio",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1884"
+    },
+    {
+      "cislo_jw": "JW VIII/8",
+      "titul": "Dymák",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "po roce 1875"
+    },
+    {
+      "cislo_jw": "JW VIII/9",
+      "titul": "Na památku",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1887?"
+    },
+    {
+      "cislo_jw": "JW VIII/10",
+      "titul": "Národní tance na Moravě",
+      "podtitul": "úprava lidových tanců pro klavír (dvojruční a čtyřruční), cimbál, některé s texty, Sv. 1: 1. Troják, 2. Silnice, 3. Tetka, 4. Kukačka, 5. Trojky, 6. Starodávný. Sv. 2: 7. Kalamajka, 8. Sivá holubička, 9. Sekerečka, 10. Rožek, 11. Konopie, 12. Čeladenský. Sv. 3: 13. Kožušek, 14. Korčanský troják, 15. Kyjový, 16. Valaška, 17. Sedlácká, 18. Dokola, 19. Troják lašský, 20. Požehnaný, 21. Kolo",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1888–1889"
+    },
+    {
+      "cislo_jw": "JW VIII/11",
+      "titul": "Srňátko",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "po 1888"
+    },
+    {
+      "cislo_jw": "JW VIII/12",
+      "titul": "Ej, danaj!",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1892"
+    },
+    {
+      "cislo_jw": "JW VIII/13",
+      "titul": "Hudba ke kroužení kužely",
+      "podtitul": "pro klavír, 1. Rázně, 2. [bez označení], 3. Mírně, 4. [bez označení], 5. [bez označení]",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1893"
+    },
+    {
+      "cislo_jw": "JW VIII/14",
+      "titul": "Řezníček",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1893?"
+    },
+    {
+      "cislo_jw": "JW VIII/15",
+      "titul": "Zezulenka",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1893"
+    },
+    {
+      "cislo_jw": "JW VIII/16",
+      "titul": "Úvod k Její pastorkyni (Žárlivost)",
+      "podtitul": "pro klavír na čtyři ruce",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1894"
+    },
+    {
+      "cislo_jw": "JW VIII/17",
+      "titul": "Po zarostlém chodníčku, drobné skladby pro klavír",
+      "podtitul": "Řada 1: 1. Naše večery, 2. Lístek odvanutý, 3. Pojďte s námi!, 4. Frýdecká panna Maria, 5. Štěbetaly jak laštovičky, 6. Nelze domluvit!, 7. Dobrou noc!, 8. Tak neskonale úzko, 9. V pláči, 10. Sýček neodletěl!, Řada 2 (podle vydání Hudební matice UB 1942): 1. (11) Andante, 2. (12) Allegretto, 3. (13) Piú mosso, 4. (14) Allegro, 5. (15) Vivo",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1900, 1908, 1911"
+    },
+    {
+      "cislo_jw": "JW VIII/18",
+      "titul": "Moravské tance",
+      "podtitul": "úprava lidových tanců pro klavír, 1. Čeladenský, 2. Pilky",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "do roku 1904"
+    },
+    {
+      "cislo_jw": "JW VIII/19",
+      "titul": "1. X. 1905 (Z ulice dne 1. října 1905)",
+      "podtitul": "pro klavír, 1. Předtucha, 2. Smrt, [3. Smuteční pochod – Janáčkem zničená část]",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1905–1906"
+    },
+    {
+      "cislo_jw": "JW VIII/20",
+      "titul": "Narodil se Kristus Pán",
+      "podtitul": "česká vánoční koleda pro klavír s podloženým textem",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1909"
+    },
+    {
+      "cislo_jw": "JW VIII/21",
+      "titul": "[Moderato]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "do 1911"
+    },
+    {
+      "cislo_jw": "JW VIII/22",
+      "titul": "V mlhách",
+      "podtitul": "pro klavír, 1. Andante, 2. Molto adagio, 3. Andantino, 4. Presto",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1912"
+    },
+    {
+      "cislo_jw": "JW VIII/23",
+      "titul": "[Moravské lidové písně]",
+      "podtitul": "úprava lidových písní pro klavír s podloženým textem, 1. Ty hodiny vivanské, 2. Ked si já zazpívám, 3. Ach, ty Jurko, Jurenko, 4. Mariš, moja Mariš, 5. Už sa mě můj milý pryč ubírá, 6. Plelo, dívča, plelo len, 7. Slubovals mi, že mě vezmeš, 8. Čí to pochole v noci chodí, 9. Čí je to děvče na tom vršku, 10. Dyž já budu ležat v černém lesi, 11. Bězí voda, bězí, 12. Hradčanské hodiny z temna bijou, 13. Na černej hoře sedláček oře, 14. Na Javorině, 15. V tem hrušeckém čirém poli",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1922"
+    },
+    {
+      "cislo_jw": "JW VIII/24",
+      "titul": "Ej, dudy, dudy",
+      "podtitul": "úprava lidové písně s podloženým textem, text a nápěv ze sbírky Jana Kollára Národnié zpievanky",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "do 1922"
+    },
+    {
+      "cislo_jw": "JW VIII/25",
+      "titul": "Budem tady stat",
+      "podtitul": "úprava lidové písně s podloženým textem",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1922"
+    },
+    {
+      "cislo_jw": "JW VIII/26",
+      "titul": "[Con moto]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1923"
+    },
+    {
+      "cislo_jw": "JW VIII/27",
+      "titul": "[bez názvu]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW VIII/28",
+      "titul": "Bratřím Mrštíkům",
+      "podtitul": "pro klavír, nepublikováno",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1925"
+    },
+    {
+      "cislo_jw": "JW VIII/29",
+      "titul": "[bez názvu]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1926?"
+    },
+    {
+      "cislo_jw": "JW VIII/30",
+      "titul": "Na starém hradě Hukvaldském",
+      "podtitul": "úprava lidového tance pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW VIII/31",
+      "titul": "[Andante]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1927"
+    },
+    {
+      "cislo_jw": "JW VIII/32",
+      "titul": "Vzpomínka",
+      "podtitul": "pro klavír",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1928"
+    },
+    {
+      "cislo_jw": "JW VIII/33",
+      "titul": "[Skladbičky z památníku pro Kamilu Stösslovou ]",
+      "podtitul": "pro klavír nebo harmonium, [1.] Naše děti, [2.] Dolce, [3. bez názvu], [4.] Ať mám Tě, [5.] Aby už se nemohlo jíti nikdy zpět (Andante), [6.] Dolcissimo, [7. bez názvu], [8.] Dolce, [9. bez názvu], [10.] vášnivě, [11.] Ty vlnky mé zlaté Kamily, [12.] Čekám Tě, [13.] Zlatý kroužek",
+      "druh_dila": "Skladby pro klávesové nástroje",
+      "rok_vzniku": "1927-1928"
+    },
+    {
+      "cislo_jw": "JW IX/1",
+      "titul": "Rondo",
+      "podtitul": "pro klavír",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1877"
+    },
+    {
+      "cislo_jw": "JW IX/2",
+      "titul": "V Oettingenách IV VIII 1878",
+      "podtitul": "pro varhany",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1878"
+    },
+    {
+      "cislo_jw": "JW IX/3",
+      "titul": "Paní mincmistrová",
+      "podtitul": "komická opera o jednom jednání na hru Ladislava Stroupežnického",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1906-07"
+    },
+    {
+      "cislo_jw": "JW IX/4",
+      "titul": "Anna Karenina",
+      "podtitul": "opera o třech jednáních podle románu Lva Nikolajeviče Tolstého",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1907"
+    },
+    {
+      "cislo_jw": "JW IX/5",
+      "titul": "Mše Es dur",
+      "podtitul": "pro sóla, smíšený sbor a varhany, 1. Kyrie, 2. Credo [nedokončeno], 3. Agnus Dei",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1908"
+    },
+    {
+      "cislo_jw": "JW IX/6",
+      "titul": "Živá mrtvola",
+      "podtitul": "opera na Tolstého drama",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1916"
+    },
+    {
+      "cislo_jw": "JW IX/7",
+      "titul": "Dunaj",
+      "podtitul": "symfonie pro orchestr, 1. Andante, 2. [bez označení], 3. Allegro, 4. [bez označení]",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1923–25"
+    },
+    {
+      "cislo_jw": "JW IX/8",
+      "titul": "[Sanssouci (Teskně)]",
+      "podtitul": "pro flétnu a spinet",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW IX/9",
+      "titul": "[Allegro]",
+      "podtitul": "pro pikolu, zvonkohru a bubínek",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1924"
+    },
+    {
+      "cislo_jw": "JW IX/10",
+      "titul": "Houslový koncert \"Putování dušičky\"",
+      "podtitul": "pro sólové housle a orchestr",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1926"
+    },
+    {
+      "cislo_jw": "JW IX/11",
+      "titul": "Schluck und Jau",
+      "podtitul": "scénická hudba ke hře Gerharta Hauptmanna, 1. Andante, 2. Allegretto, [3. Adagio, nedokončené]",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "datum kompozice neznámo"
+    },
+    {
+      "cislo_jw": "JW IX/12",
+      "titul": "Pensistům učitelům po 50. letech maturit",
+      "podtitul": "pro mužský sbor",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "1928"
+    },
+    {
+      "cislo_jw": "JW IX/13",
+      "titul": "[fragment, bez názvu]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Nedokončené skladby",
+      "rok_vzniku": "datum kompozice neznámo"
+    },
+    {
+      "cislo_jw": "JW X/1",
+      "titul": "Mše",
+      "podtitul": "",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1872-75"
+    },
+    {
+      "cislo_jw": "JW X/2",
+      "titul": "Ženich vnucený",
+      "podtitul": "pro mužský sbor",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1873"
+    },
+    {
+      "cislo_jw": "JW X/3",
+      "titul": "Smrt",
+      "podtitul": "melodram pro recitátora a orchestr podle Michala Lermontova",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1876"
+    },
+    {
+      "cislo_jw": "JW X/4",
+      "titul": "Dumka",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/5",
+      "titul": "Klaviersonate Es dur",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/6",
+      "titul": "Fugen",
+      "podtitul": "pro klávesový nástroj",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879-1880"
+    },
+    {
+      "cislo_jw": "JW X/7",
+      "titul": "Die Abendschatten",
+      "podtitul": "písňový cyklus pro zpěv a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/8",
+      "titul": "Romanzen",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/9",
+      "titul": "[píseň pro Grilla]",
+      "podtitul": "pro zpěv a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/10",
+      "titul": "Sanctus",
+      "podtitul": "včetně fugy",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1879"
+    },
+    {
+      "cislo_jw": "JW X/11",
+      "titul": "Zdenči-menuetto",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/12",
+      "titul": "Violinsonate [č.1]",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/13",
+      "titul": "Scherzo [ze symfonie]",
+      "podtitul": "",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/14",
+      "titul": "Rondos",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/15",
+      "titul": "[skladba v sonátové formě]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/16",
+      "titul": "Violinsonate [č. 2]",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/17",
+      "titul": "Frühlingslieder",
+      "podtitul": "pro vysoký hlas a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/18",
+      "titul": "Streichquartett",
+      "podtitul": "pro smyčcové kvarteto",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1880"
+    },
+    {
+      "cislo_jw": "JW X/19",
+      "titul": "Menuetto a Scherzo",
+      "podtitul": "pro klarinet a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1881"
+    },
+    {
+      "cislo_jw": "JW X/20",
+      "titul": "Valašské tance",
+      "podtitul": "\"idylický obraz v jednom jednání\"",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1889"
+    },
+    {
+      "cislo_jw": "JW X/21",
+      "titul": "[skladba z cyklu Po zarostlém chodníčku]",
+      "podtitul": "pro klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1908"
+    },
+    {
+      "cislo_jw": "JW X/22",
+      "titul": "Klavírní trio",
+      "podtitul": "pro housle, violoncello a klavír podle novely Kreutzerova sonáta Lva Nikolajeviče Tolstého",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1908"
+    },
+    {
+      "cislo_jw": "JW X/23",
+      "titul": "Komár",
+      "podtitul": "pro housle a klavír",
+      "druh_dila": "Ztracené skladby",
+      "rok_vzniku": "1922?-1928"
+    },
+    {
+      "cislo_jw": "JW XI/1",
+      "titul": "Poslední Abencérage",
+      "podtitul": "opera o třech jednáních na Chateaubriandovu povídku Les Abentures du dernier des Abencérage",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1884–85"
+    },
+    {
+      "cislo_jw": "JW XI/2",
+      "titul": "Pod Radhošťem",
+      "podtitul": "balet na báseň Vítězslava Hálka Děvče z Tater",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1888-89"
+    },
+    {
+      "cislo_jw": "JW XI/3",
+      "titul": "Sonáta pro varhany",
+      "podtitul": "",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1895–96"
+    },
+    {
+      "cislo_jw": "JW XI/4",
+      "titul": "Písně otroka",
+      "podtitul": "kantáta na báseň Svatopluka Čecha",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1895"
+    },
+    {
+      "cislo_jw": "JW XI/5",
+      "titul": "Život",
+      "podtitul": "blíže nespecifikovaná skladba",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1901?"
+    },
+    {
+      "cislo_jw": "JW XI/6",
+      "titul": "Andělská sonáta",
+      "podtitul": "opera o čtyřech jednáních podle románu Josefa Merhauta",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1903"
+    },
+    {
+      "cislo_jw": "JW XI/7",
+      "titul": "Maryša",
+      "podtitul": "opera podle dramatu bří Mrštíků",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1904"
+    },
+    {
+      "cislo_jw": "JW XI/8",
+      "titul": "Gazdina roba",
+      "podtitul": "opera podle dramatu Gabriely Preissové",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1904"
+    },
+    {
+      "cislo_jw": "JW XI/9",
+      "titul": "Dítě",
+      "podtitul": "opera na hru Františka Xavera Šaldy",
+      "druh_dila": "Nerealizované skladby",
+      "rok_vzniku": "1923"
+    },
+    {
+      "cislo_jw": "JW XII/1",
+      "titul": "Joseph Haydn: Gott erhalte den Kaiser",
+      "podtitul": "úprava pro zpěv a varhany",
+      "druh_dila": "Úpravy a transkripce",
+      "rok_vzniku": "1872?-03"
+    },
+    {
+      "cislo_jw": "JW XII/2",
+      "titul": "Antonín Dvořák, 6 moravských dvojzpěvů",
+      "podtitul": "úprava pro smíšený sbor a klavír",
+      "druh_dila": "Úpravy a transkripce",
+      "rok_vzniku": "1877, 1884"
+    },
+    {
+      "cislo_jw": "JW XII/3",
+      "titul": "Edvard Grieg: Landkjending, op.31",
+      "podtitul": "transkripce pro baryton, mužský sbor, kalvír nebo harmonium",
+      "druh_dila": "Úpravy a transkripce",
+      "rok_vzniku": "1901"
+    },
+    {
+      "cislo_jw": "JW XII/4",
+      "titul": "Mše dle Lisztovy Messe pour orgue",
+      "podtitul": "úprava pro smíšený sbor a varhany",
+      "druh_dila": "Úpravy a transkripce",
+      "rok_vzniku": "1901"
+    },
+    {
+      "cislo_jw": "JW XII/5",
+      "titul": "Církevní zpěvy české vícehlasé z příborského kancionálu",
+      "podtitul": "transkripce vánočních a velikonočních hymnů pro smíšený sbor",
+      "druh_dila": "Úpravy a transkripce",
+      "rok_vzniku": "1904"
+    },
+    {
+      "cislo_jw": "JW XIII/1",
+      "titul": "Kytice z národních písní moravských",
+      "podtitul": "174 písní uspořádaných Františkem Bartošem a Leošem Janáčkem",
+      "druh_dila": "Edice lidové hudby",
+      "rok_vzniku": "1890"
+    },
+    {
+      "cislo_jw": "JW XIII/2",
+      "titul": "Kytice z národních písní moravských, slovenských a českých",
+      "podtitul": "195 písní uspořádaných Františkem Bartošem a Leošem Janáčkem",
+      "druh_dila": "Edice lidové hudby",
+      "rok_vzniku": "1901"
+    },
+    {
+      "cislo_jw": "JW XIII/3",
+      "titul": "Národní písně moravské v nově nasbírané",
+      "podtitul": "2057 písní a tanců uspořádaných Františkem Bartošem a Leošem Janáčkem,",
+      "druh_dila": "Edice lidové hudby",
+      "rok_vzniku": "1901"
+    },
+    {
+      "cislo_jw": "JW XIII/4",
+      "titul": "Z nové sbírky národních písní moravských",
+      "podtitul": "25 písní a tanců uspořádaných Leošem Janáčkem a Pavlem Vášou,",
+      "druh_dila": "Edice lidové hudby",
+      "rok_vzniku": "1911, 1912"
+    },
+    {
+      "cislo_jw": "JW XIII/5",
+      "titul": "Moravské písně milostné 1",
+      "podtitul": "150 písní uspořádaných Leošem Janáčkem a Pavlem Vášou,",
+      "druh_dila": "Edice lidové hudby",
+      "rok_vzniku": "1930–36"
+    }
+  ],
+  "meta": {
+    "title": "Seznam děl Leoše Janáčka - Free Download",
+    "description": "Katalog děl Leoše Janáčka podle Janáčkova katalogu (JW) – číslo, titul, podtitul, druh díla a rok vzniku. Contains 215 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Seznam děl Leoše Janáčka | ListBase",
+    "seo_description": "Download Seznam děl Leoše Janáčka — 215 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 215 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_děl_Leoše_Janáčka"
+    ]
+  }
+}
