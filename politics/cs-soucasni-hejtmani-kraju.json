@@ -1,0 +1,130 @@
+{
+  "id": "cs-soucasni-hejtmani-kraju",
+  "name": "Současní hejtmani krajů Česka",
+  "title": "Současní hejtmani krajů Česka",
+  "description": "Přehled současných hejtmanů 13 krajů Česka a primátora hlavního města Prahy – kraj, jméno, navrhující strana a roky zvolení do funkce.",
+  "category": "politics",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_hejtmanů_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_hejtmanů_v_Česku",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "hejtman",
+      "label": "Hejtman",
+      "type": "string"
+    },
+    {
+      "key": "navrhujici_strana",
+      "label": "Navrhujici Strana",
+      "type": "string"
+    },
+    {
+      "key": "zvoleni_do_funkce",
+      "label": "Zvoleni Do Funkce",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kraj": "Hlavní město Praha",
+      "hejtman": "Petr Hlaváček (primátor hl. m. Prahy)",
+      "navrhujici_strana": "STAN",
+      "zvoleni_do_funkce": "2026"
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "hejtman": "Petra Pecková",
+      "navrhujici_strana": "STAN",
+      "zvoleni_do_funkce": "2020 2024"
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "hejtman": "Martin Kuba",
+      "navrhujici_strana": "ODS",
+      "zvoleni_do_funkce": "2020 2024"
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "hejtman": "Kamal Farhan",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024"
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "hejtman": "Petr Kubis",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2025"
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "hejtman": "Richard Brabec",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024"
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "hejtman": "Martin Půta",
+      "navrhujici_strana": "SLK",
+      "zvoleni_do_funkce": "2012 2016 2020 2024"
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "hejtman": "Petr Koleta",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024"
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "hejtman": "Martin Netolický",
+      "navrhujici_strana": "SOCDEM",
+      "zvoleni_do_funkce": "2012 2016 2020 2024"
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "hejtman": "Martin Kukla",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024"
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "hejtman": "Jan Grolich",
+      "navrhujici_strana": "KDU-ČSL",
+      "zvoleni_do_funkce": "2020 2024"
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "hejtman": "Ladislav Okleštěk",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024"
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "hejtman": "Josef Bělica",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2024 2024"
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "hejtman": "Radim Holiš",
+      "navrhujici_strana": "ANO",
+      "zvoleni_do_funkce": "2020 2024"
+    }
+  ],
+  "meta": {
+    "title": "Současní hejtmani krajů Česka - Free Download",
+    "description": "Přehled současných hejtmanů 13 krajů Česka a primátora hlavního města Prahy – kraj, jméno, navrhující strana a roky zvolení do funkce. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Současní hejtmani krajů Česka | ListBase",
+    "seo_description": "Download Současní hejtmani krajů Česka — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_hejtmanů_v_Česku"
+    ]
+  }
+}
