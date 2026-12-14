@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-11T02:15:46.398Z",
-  "total_datasets": 639,
-  "total_records": 434592,
+  "generated": "2026-12-14T02:16:08.480Z",
+  "total_datasets": 640,
+  "total_records": 434676,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3842,6 +3842,42 @@
         "xlsx": {
           "name": "cs-bary_CS.xlsx",
           "size": 56895
+        }
+      }
+    },
+    {
+      "id": "cs-ceny-zakladnich-potravin-mesicne",
+      "name": "Průměrné spotřebitelské ceny základních potravin v Česku po měsících (2019–2025)",
+      "category": "food",
+      "record_count": 84,
+      "columns": [
+        "mesic",
+        "mesic_nazev",
+        "veprova_pecene_kc_1kg",
+        "mleko_polotucne_pasterovane_kc_1_l",
+        "eidamska_cihla_kc_1_kg",
+        "jogurt_bily_netucny_kc_150_g",
+        "vejce_slepici_cerstva_kc_10_ks",
+        "maslo_kc_1_kg",
+        "psenicna_mouka_hladka_kc_1_kg",
+        "chleb_konzumni_kminovy_kc_1_kg",
+        "pecivo_psenicne_bile_kc_1_kg",
+        "cukr_krystalovy_kc_1_kg",
+        "pivo_vycepni_svetle_lahvove_kc_0_5_l",
+        "konzumni_brambory_kc_1_kg",
+        "jablka_konzumni_kc_1_kg"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/CEN0101F",
+      "updated": "2026-12",
+      "size": 57321,
+      "files": {
+        "csv": {
+          "name": "cs-ceny-zakladnich-potravin-mesicne_CS.csv",
+          "size": 11314
+        },
+        "xlsx": {
+          "name": "cs-ceny-zakladnich-potravin-mesicne_CS.xlsx",
+          "size": 14892
         }
       }
     },
