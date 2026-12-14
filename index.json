@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-14T02:16:08.480Z",
-  "total_datasets": 640,
-  "total_records": 434676,
+  "generated": "2026-12-14T02:16:17.666Z",
+  "total_datasets": 641,
+  "total_records": 435066,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -16239,6 +16239,32 @@
         "xlsx": {
           "name": "cs-registrovane-cirkve_CS.xlsx",
           "size": 9367
+        }
+      }
+    },
+    {
+      "id": "cs-snatky-a-rozvody-podle-kraju",
+      "name": "Sňatky a rozvody v Česku podle krajů (2000–2025)",
+      "category": "society",
+      "record_count": 390,
+      "columns": [
+        "uzemi",
+        "kod_nuts",
+        "rok",
+        "snatky",
+        "rozvody"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/OBY05A",
+      "updated": "2026-12",
+      "size": 55685,
+      "files": {
+        "csv": {
+          "name": "cs-snatky-a-rozvody-podle-kraju_CS.csv",
+          "size": 18783
+        },
+        "xlsx": {
+          "name": "cs-snatky-a-rozvody-podle-kraju_CS.xlsx",
+          "size": 16732
         }
       }
     },

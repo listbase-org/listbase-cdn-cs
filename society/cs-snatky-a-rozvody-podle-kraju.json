@@ -1,0 +1,2781 @@
+{
+  "id": "cs-snatky-a-rozvody-podle-kraju",
+  "name": "Sňatky a rozvody v Česku podle krajů (2000–2025)",
+  "title": "Sňatky a rozvody v Česku podle krajů (2000–2025)",
+  "description": "Roční počet sňatků a rozvodů v Česku celkem a v jednotlivých krajích za roky 2000–2025 podle Českého statistického úřadu (obyvatelé s trvalým nebo dlouhodobým pobytem).",
+  "category": "society",
+  "source": "https://data.csu.gov.cz/opendata/sady/OBY05A",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/OBY05A",
+  "updated": "2026-12",
+  "record_count": 390,
+  "columns": [
+    {
+      "key": "uzemi",
+      "label": "Uzemi",
+      "type": "string"
+    },
+    {
+      "key": "kod_nuts",
+      "label": "Kod Nuts",
+      "type": "string"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "snatky",
+      "label": "Snatky",
+      "type": "number"
+    },
+    {
+      "key": "rozvody",
+      "label": "Rozvody",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2000,
+      "snatky": 55321,
+      "rozvody": 29704
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2001,
+      "snatky": 52374,
+      "rozvody": 31586
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2002,
+      "snatky": 52732,
+      "rozvody": 31758
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2003,
+      "snatky": 48943,
+      "rozvody": 32824
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2004,
+      "snatky": 51447,
+      "rozvody": 33060
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2005,
+      "snatky": 51829,
+      "rozvody": 31288
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2006,
+      "snatky": 52860,
+      "rozvody": 31415
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2007,
+      "snatky": 57157,
+      "rozvody": 31129
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2008,
+      "snatky": 52457,
+      "rozvody": 31300
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2009,
+      "snatky": 47862,
+      "rozvody": 29133
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2010,
+      "snatky": 46746,
+      "rozvody": 30783
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2011,
+      "snatky": 45137,
+      "rozvody": 28113
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2012,
+      "snatky": 45206,
+      "rozvody": 26402
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2013,
+      "snatky": 43499,
+      "rozvody": 27895
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2014,
+      "snatky": 45575,
+      "rozvody": 26764
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2015,
+      "snatky": 48191,
+      "rozvody": 26083
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2016,
+      "snatky": 50768,
+      "rozvody": 24996
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2017,
+      "snatky": 52567,
+      "rozvody": 25755
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2018,
+      "snatky": 54470,
+      "rozvody": 24313
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2019,
+      "snatky": 54870,
+      "rozvody": 24141
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2020,
+      "snatky": 45415,
+      "rozvody": 21734
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2021,
+      "snatky": 46778,
+      "rozvody": 21107
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2022,
+      "snatky": 54820,
+      "rozvody": 19846
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2023,
+      "snatky": 48268,
+      "rozvody": 19453
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2024,
+      "snatky": 44486,
+      "rozvody": 20796
+    },
+    {
+      "uzemi": "Česko",
+      "kod_nuts": "CZ",
+      "rok": 2025,
+      "snatky": 42548,
+      "rozvody": 21231
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2000,
+      "snatky": 6973,
+      "rozvody": 3842
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2001,
+      "snatky": 6405,
+      "rozvody": 4099
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2002,
+      "snatky": 6647,
+      "rozvody": 3854
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2003,
+      "snatky": 6467,
+      "rozvody": 3884
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2004,
+      "snatky": 6761,
+      "rozvody": 3969
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2005,
+      "snatky": 6777,
+      "rozvody": 3680
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2006,
+      "snatky": 6841,
+      "rozvody": 3737
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2007,
+      "snatky": 7149,
+      "rozvody": 3621
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2008,
+      "snatky": 6580,
+      "rozvody": 3666
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2009,
+      "snatky": 6258,
+      "rozvody": 3150
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2010,
+      "snatky": 5978,
+      "rozvody": 3524
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2011,
+      "snatky": 5873,
+      "rozvody": 3220
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2012,
+      "snatky": 5807,
+      "rozvody": 2788
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2013,
+      "snatky": 5531,
+      "rozvody": 3002
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2014,
+      "snatky": 5862,
+      "rozvody": 2828
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2015,
+      "snatky": 6073,
+      "rozvody": 2983
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2016,
+      "snatky": 6415,
+      "rozvody": 2715
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2017,
+      "snatky": 6604,
+      "rozvody": 2860
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2018,
+      "snatky": 6549,
+      "rozvody": 2798
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2019,
+      "snatky": 6841,
+      "rozvody": 2743
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2020,
+      "snatky": 5455,
+      "rozvody": 2633
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2021,
+      "snatky": 5704,
+      "rozvody": 2404
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2022,
+      "snatky": 6983,
+      "rozvody": 2370
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2023,
+      "snatky": 6393,
+      "rozvody": 2288
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2024,
+      "snatky": 6189,
+      "rozvody": 2380
+    },
+    {
+      "uzemi": "Hlavní město Praha",
+      "kod_nuts": "CZ010",
+      "rok": 2025,
+      "snatky": 6025,
+      "rozvody": 2345
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2000,
+      "snatky": 6038,
+      "rozvody": 3303
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2001,
+      "snatky": 5857,
+      "rozvody": 3401
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2002,
+      "snatky": 5872,
+      "rozvody": 3529
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2003,
+      "snatky": 5587,
+      "rozvody": 3837
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2004,
+      "snatky": 5847,
+      "rozvody": 3819
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2005,
+      "snatky": 5989,
+      "rozvody": 3692
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2006,
+      "snatky": 6140,
+      "rozvody": 3743
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2007,
+      "snatky": 6682,
+      "rozvody": 3696
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2008,
+      "snatky": 6320,
+      "rozvody": 3695
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2009,
+      "snatky": 5758,
+      "rozvody": 3541
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2010,
+      "snatky": 5732,
+      "rozvody": 4130
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2011,
+      "snatky": 5540,
+      "rozvody": 3615
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2012,
+      "snatky": 5567,
+      "rozvody": 3614
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2013,
+      "snatky": 5252,
+      "rozvody": 3793
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2014,
+      "snatky": 5376,
+      "rozvody": 3938
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2015,
+      "snatky": 5903,
+      "rozvody": 3670
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2016,
+      "snatky": 6154,
+      "rozvody": 3524
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2017,
+      "snatky": 6524,
+      "rozvody": 3768
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2018,
+      "snatky": 6656,
+      "rozvody": 3397
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2019,
+      "snatky": 6872,
+      "rozvody": 3381
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2020,
+      "snatky": 5631,
+      "rozvody": 3209
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2021,
+      "snatky": 5660,
+      "rozvody": 3177
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2022,
+      "snatky": 6904,
+      "rozvody": 3048
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2023,
+      "snatky": 6181,
+      "rozvody": 2758
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2024,
+      "snatky": 5658,
+      "rozvody": 2946
+    },
+    {
+      "uzemi": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "rok": 2025,
+      "snatky": 5492,
+      "rozvody": 3257
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2000,
+      "snatky": 3423,
+      "rozvody": 1718
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2001,
+      "snatky": 3190,
+      "rozvody": 1867
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2002,
+      "snatky": 3237,
+      "rozvody": 1990
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2003,
+      "snatky": 2918,
+      "rozvody": 2001
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2004,
+      "snatky": 3028,
+      "rozvody": 1827
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2005,
+      "snatky": 3075,
+      "rozvody": 1886
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2006,
+      "snatky": 3110,
+      "rozvody": 1729
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2007,
+      "snatky": 3449,
+      "rozvody": 1627
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2008,
+      "snatky": 3112,
+      "rozvody": 1966
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2009,
+      "snatky": 2871,
+      "rozvody": 1731
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2010,
+      "snatky": 2891,
+      "rozvody": 1863
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2011,
+      "snatky": 2845,
+      "rozvody": 1807
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2012,
+      "snatky": 2756,
+      "rozvody": 1595
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2013,
+      "snatky": 2600,
+      "rozvody": 1747
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2014,
+      "snatky": 2806,
+      "rozvody": 1568
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2015,
+      "snatky": 2887,
+      "rozvody": 1583
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2016,
+      "snatky": 3175,
+      "rozvody": 1532
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2017,
+      "snatky": 3145,
+      "rozvody": 1498
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2018,
+      "snatky": 3407,
+      "rozvody": 1439
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2019,
+      "snatky": 3284,
+      "rozvody": 1433
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2020,
+      "snatky": 2792,
+      "rozvody": 1345
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2021,
+      "snatky": 2656,
+      "rozvody": 1276
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2022,
+      "snatky": 3313,
+      "rozvody": 1148
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2023,
+      "snatky": 2990,
+      "rozvody": 1201
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2024,
+      "snatky": 2684,
+      "rozvody": 1270
+    },
+    {
+      "uzemi": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "rok": 2025,
+      "snatky": 2433,
+      "rozvody": 1265
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2000,
+      "snatky": 3129,
+      "rozvody": 1672
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2001,
+      "snatky": 2942,
+      "rozvody": 1696
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2002,
+      "snatky": 2921,
+      "rozvody": 1693
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2003,
+      "snatky": 2585,
+      "rozvody": 1874
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2004,
+      "snatky": 2799,
+      "rozvody": 1812
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2005,
+      "snatky": 2745,
+      "rozvody": 1683
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2006,
+      "snatky": 2897,
+      "rozvody": 1643
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2007,
+      "snatky": 2989,
+      "rozvody": 1734
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2008,
+      "snatky": 2763,
+      "rozvody": 1604
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2009,
+      "snatky": 2528,
+      "rozvody": 1543
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2010,
+      "snatky": 2545,
+      "rozvody": 1626
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2011,
+      "snatky": 2454,
+      "rozvody": 1630
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2012,
+      "snatky": 2498,
+      "rozvody": 1452
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2013,
+      "snatky": 2367,
+      "rozvody": 1613
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2014,
+      "snatky": 2519,
+      "rozvody": 1374
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2015,
+      "snatky": 2638,
+      "rozvody": 1462
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2016,
+      "snatky": 2857,
+      "rozvody": 1380
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2017,
+      "snatky": 2857,
+      "rozvody": 1356
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2018,
+      "snatky": 3034,
+      "rozvody": 1386
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2019,
+      "snatky": 3006,
+      "rozvody": 1279
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2020,
+      "snatky": 2479,
+      "rozvody": 1207
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2021,
+      "snatky": 2654,
+      "rozvody": 1149
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2022,
+      "snatky": 2987,
+      "rozvody": 1043
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2023,
+      "snatky": 2630,
+      "rozvody": 1106
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2024,
+      "snatky": 2561,
+      "rozvody": 1229
+    },
+    {
+      "uzemi": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "rok": 2025,
+      "snatky": 2413,
+      "rozvody": 1207
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2000,
+      "snatky": 1847,
+      "rozvody": 1161
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2001,
+      "snatky": 1792,
+      "rozvody": 1050
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2002,
+      "snatky": 1829,
+      "rozvody": 1152
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2003,
+      "snatky": 1584,
+      "rozvody": 1238
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2004,
+      "snatky": 1716,
+      "rozvody": 1145
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2005,
+      "snatky": 1583,
+      "rozvody": 1192
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2006,
+      "snatky": 1573,
+      "rozvody": 1108
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2007,
+      "snatky": 1737,
+      "rozvody": 1111
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2008,
+      "snatky": 1514,
+      "rozvody": 1155
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2009,
+      "snatky": 1336,
+      "rozvody": 1110
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2010,
+      "snatky": 1280,
+      "rozvody": 1028
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2011,
+      "snatky": 1238,
+      "rozvody": 891
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2012,
+      "snatky": 1297,
+      "rozvody": 880
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2013,
+      "snatky": 1300,
+      "rozvody": 879
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2014,
+      "snatky": 1249,
+      "rozvody": 777
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2015,
+      "snatky": 1392,
+      "rozvody": 747
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2016,
+      "snatky": 1504,
+      "rozvody": 739
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2017,
+      "snatky": 1551,
+      "rozvody": 734
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2018,
+      "snatky": 1631,
+      "rozvody": 678
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2019,
+      "snatky": 1593,
+      "rozvody": 694
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2020,
+      "snatky": 1232,
+      "rozvody": 672
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2021,
+      "snatky": 1313,
+      "rozvody": 633
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2022,
+      "snatky": 1527,
+      "rozvody": 577
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2023,
+      "snatky": 1304,
+      "rozvody": 589
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2024,
+      "snatky": 1210,
+      "rozvody": 632
+    },
+    {
+      "uzemi": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "rok": 2025,
+      "snatky": 1152,
+      "rozvody": 639
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2000,
+      "snatky": 4499,
+      "rozvody": 2717
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2001,
+      "snatky": 4411,
+      "rozvody": 3267
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2002,
+      "snatky": 4447,
+      "rozvody": 3129
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2003,
+      "snatky": 3996,
+      "rozvody": 3126
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2004,
+      "snatky": 4398,
+      "rozvody": 3363
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2005,
+      "snatky": 4320,
+      "rozvody": 2894
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2006,
+      "snatky": 4387,
+      "rozvody": 2930
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2007,
+      "snatky": 5006,
+      "rozvody": 2783
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2008,
+      "snatky": 4477,
+      "rozvody": 2889
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2009,
+      "snatky": 3945,
+      "rozvody": 2805
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2010,
+      "snatky": 3669,
+      "rozvody": 2573
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2011,
+      "snatky": 3447,
+      "rozvody": 2319
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2012,
+      "snatky": 3341,
+      "rozvody": 2294
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2013,
+      "snatky": 3161,
+      "rozvody": 2252
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2014,
+      "snatky": 3325,
+      "rozvody": 2352
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2015,
+      "snatky": 3572,
+      "rozvody": 2117
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2016,
+      "snatky": 3723,
+      "rozvody": 2245
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2017,
+      "snatky": 3901,
+      "rozvody": 2252
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2018,
+      "snatky": 4299,
+      "rozvody": 2106
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2019,
+      "snatky": 4207,
+      "rozvody": 2022
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2020,
+      "snatky": 3508,
+      "rozvody": 1745
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2021,
+      "snatky": 3616,
+      "rozvody": 1619
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2022,
+      "snatky": 4281,
+      "rozvody": 1740
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2023,
+      "snatky": 3703,
+      "rozvody": 1591
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2024,
+      "snatky": 3399,
+      "rozvody": 1655
+    },
+    {
+      "uzemi": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "rok": 2025,
+      "snatky": 3232,
+      "rozvody": 1702
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2000,
+      "snatky": 2458,
+      "rozvody": 1307
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2001,
+      "snatky": 2362,
+      "rozvody": 1448
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2002,
+      "snatky": 2425,
+      "rozvody": 1466
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2003,
+      "snatky": 2067,
+      "rozvody": 1504
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2004,
+      "snatky": 2254,
+      "rozvody": 1468
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2005,
+      "snatky": 2278,
+      "rozvody": 1394
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2006,
+      "snatky": 2339,
+      "rozvody": 1548
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2007,
+      "snatky": 2564,
+      "rozvody": 1537
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2008,
+      "snatky": 2343,
+      "rozvody": 1400
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2009,
+      "snatky": 2094,
+      "rozvody": 1401
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2010,
+      "snatky": 1928,
+      "rozvody": 1351
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2011,
+      "snatky": 1954,
+      "rozvody": 1296
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2012,
+      "snatky": 1929,
+      "rozvody": 1142
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2013,
+      "snatky": 1877,
+      "rozvody": 1311
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2014,
+      "snatky": 1849,
+      "rozvody": 1236
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2015,
+      "snatky": 2031,
+      "rozvody": 1235
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2016,
+      "snatky": 2126,
+      "rozvody": 1102
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2017,
+      "snatky": 2289,
+      "rozvody": 1158
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2018,
+      "snatky": 2265,
+      "rozvody": 1000
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2019,
+      "snatky": 2288,
+      "rozvody": 1180
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2020,
+      "snatky": 1906,
+      "rozvody": 991
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2021,
+      "snatky": 1949,
+      "rozvody": 929
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2022,
+      "snatky": 2257,
+      "rozvody": 826
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2023,
+      "snatky": 1939,
+      "rozvody": 890
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2024,
+      "snatky": 1815,
+      "rozvody": 880
+    },
+    {
+      "uzemi": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "rok": 2025,
+      "snatky": 1716,
+      "rozvody": 977
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2000,
+      "snatky": 3049,
+      "rozvody": 1559
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2001,
+      "snatky": 2844,
+      "rozvody": 1647
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2002,
+      "snatky": 2731,
+      "rozvody": 1801
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2003,
+      "snatky": 2618,
+      "rozvody": 1661
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2004,
+      "snatky": 2650,
+      "rozvody": 1779
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2005,
+      "snatky": 2706,
+      "rozvody": 1716
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2006,
+      "snatky": 2738,
+      "rozvody": 1692
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2007,
+      "snatky": 2964,
+      "rozvody": 1736
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2008,
+      "snatky": 2738,
+      "rozvody": 1515
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2009,
+      "snatky": 2421,
+      "rozvody": 1597
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2010,
+      "snatky": 2484,
+      "rozvody": 1640
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2011,
+      "snatky": 2347,
+      "rozvody": 1459
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2012,
+      "snatky": 2337,
+      "rozvody": 1354
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2013,
+      "snatky": 2268,
+      "rozvody": 1543
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2014,
+      "snatky": 2508,
+      "rozvody": 1379
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2015,
+      "snatky": 2465,
+      "rozvody": 1360
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2016,
+      "snatky": 2565,
+      "rozvody": 1300
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2017,
+      "snatky": 2669,
+      "rozvody": 1343
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2018,
+      "snatky": 2791,
+      "rozvody": 1273
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2019,
+      "snatky": 2797,
+      "rozvody": 1286
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2020,
+      "snatky": 2228,
+      "rozvody": 1124
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2021,
+      "snatky": 2272,
+      "rozvody": 1068
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2022,
+      "snatky": 2836,
+      "rozvody": 955
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2023,
+      "snatky": 2444,
+      "rozvody": 957
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2024,
+      "snatky": 2270,
+      "rozvody": 1078
+    },
+    {
+      "uzemi": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "rok": 2025,
+      "snatky": 2057,
+      "rozvody": 1115
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2000,
+      "snatky": 2666,
+      "rozvody": 1328
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2001,
+      "snatky": 2515,
+      "rozvody": 1400
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2002,
+      "snatky": 2561,
+      "rozvody": 1391
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2003,
+      "snatky": 2260,
+      "rozvody": 1433
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2004,
+      "snatky": 2343,
+      "rozvody": 1463
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2005,
+      "snatky": 2468,
+      "rozvody": 1417
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2006,
+      "snatky": 2603,
+      "rozvody": 1330
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2007,
+      "snatky": 2765,
+      "rozvody": 1400
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2008,
+      "snatky": 2470,
+      "rozvody": 1292
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2009,
+      "snatky": 2223,
+      "rozvody": 1361
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2010,
+      "snatky": 2166,
+      "rozvody": 1281
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2011,
+      "snatky": 2228,
+      "rozvody": 1258
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2012,
+      "snatky": 2205,
+      "rozvody": 1275
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2013,
+      "snatky": 2057,
+      "rozvody": 1257
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2014,
+      "snatky": 2232,
+      "rozvody": 1330
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2015,
+      "snatky": 2382,
+      "rozvody": 1219
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2016,
+      "snatky": 2472,
+      "rozvody": 1171
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2017,
+      "snatky": 2450,
+      "rozvody": 1327
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2018,
+      "snatky": 2648,
+      "rozvody": 1120
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2019,
+      "snatky": 2552,
+      "rozvody": 1117
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2020,
+      "snatky": 2184,
+      "rozvody": 1012
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2021,
+      "snatky": 2309,
+      "rozvody": 955
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2022,
+      "snatky": 2647,
+      "rozvody": 829
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2023,
+      "snatky": 2231,
+      "rozvody": 907
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2024,
+      "snatky": 2107,
+      "rozvody": 1024
+    },
+    {
+      "uzemi": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "rok": 2025,
+      "snatky": 1943,
+      "rozvody": 1004
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2000,
+      "snatky": 2656,
+      "rozvody": 1161
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2001,
+      "snatky": 2560,
+      "rozvody": 1193
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2002,
+      "snatky": 2600,
+      "rozvody": 1185
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2003,
+      "snatky": 2398,
+      "rozvody": 1252
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2004,
+      "snatky": 2435,
+      "rozvody": 1216
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2005,
+      "snatky": 2428,
+      "rozvody": 1247
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2006,
+      "snatky": 2393,
+      "rozvody": 1224
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2007,
+      "snatky": 2580,
+      "rozvody": 1252
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2008,
+      "snatky": 2332,
+      "rozvody": 1343
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2009,
+      "snatky": 2187,
+      "rozvody": 1157
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2010,
+      "snatky": 2216,
+      "rozvody": 1328
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2011,
+      "snatky": 2167,
+      "rozvody": 1105
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2012,
+      "snatky": 2208,
+      "rozvody": 995
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2013,
+      "snatky": 2043,
+      "rozvody": 1125
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2014,
+      "snatky": 2188,
+      "rozvody": 1107
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2015,
+      "snatky": 2333,
+      "rozvody": 1049
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2016,
+      "snatky": 2445,
+      "rozvody": 945
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2017,
+      "snatky": 2554,
+      "rozvody": 1100
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2018,
+      "snatky": 2689,
+      "rozvody": 1064
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2019,
+      "snatky": 2666,
+      "rozvody": 1030
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2020,
+      "snatky": 2154,
+      "rozvody": 890
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2021,
+      "snatky": 2262,
+      "rozvody": 863
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2022,
+      "snatky": 2416,
+      "rozvody": 813
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2023,
+      "snatky": 2184,
+      "rozvody": 835
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2024,
+      "snatky": 1985,
+      "rozvody": 888
+    },
+    {
+      "uzemi": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "rok": 2025,
+      "snatky": 1952,
+      "rozvody": 870
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2000,
+      "snatky": 6053,
+      "rozvody": 2915
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2001,
+      "snatky": 5602,
+      "rozvody": 3102
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2002,
+      "snatky": 5628,
+      "rozvody": 3110
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2003,
+      "snatky": 5441,
+      "rozvody": 3193
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2004,
+      "snatky": 5647,
+      "rozvody": 3294
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2005,
+      "snatky": 5693,
+      "rozvody": 3154
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2006,
+      "snatky": 5859,
+      "rozvody": 3096
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2007,
+      "snatky": 6287,
+      "rozvody": 3369
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2008,
+      "snatky": 5802,
+      "rozvody": 3334
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2009,
+      "snatky": 5252,
+      "rozvody": 3047
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2010,
+      "snatky": 5099,
+      "rozvody": 3548
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2011,
+      "snatky": 4894,
+      "rozvody": 2945
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2012,
+      "snatky": 4973,
+      "rozvody": 3001
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2013,
+      "snatky": 5043,
+      "rozvody": 3000
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2014,
+      "snatky": 5153,
+      "rozvody": 2924
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2015,
+      "snatky": 5414,
+      "rozvody": 2770
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2016,
+      "snatky": 5837,
+      "rozvody": 2758
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2017,
+      "snatky": 6040,
+      "rozvody": 2867
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2018,
+      "snatky": 6156,
+      "rozvody": 2684
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2019,
+      "snatky": 6164,
+      "rozvody": 2631
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2020,
+      "snatky": 5272,
+      "rozvody": 2266
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2021,
+      "snatky": 5348,
+      "rozvody": 2392
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2022,
+      "snatky": 6171,
+      "rozvody": 2177
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2023,
+      "snatky": 5578,
+      "rozvody": 2083
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2024,
+      "snatky": 5044,
+      "rozvody": 2288
+    },
+    {
+      "uzemi": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "rok": 2025,
+      "snatky": 4942,
+      "rozvody": 2302
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2000,
+      "snatky": 3169,
+      "rozvody": 1735
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2001,
+      "snatky": 3025,
+      "rozvody": 1768
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2002,
+      "snatky": 3009,
+      "rozvody": 1866
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2003,
+      "snatky": 2871,
+      "rozvody": 1887
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2004,
+      "snatky": 2936,
+      "rozvody": 1969
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2005,
+      "snatky": 3063,
+      "rozvody": 1926
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2006,
+      "snatky": 3206,
+      "rozvody": 2003
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2007,
+      "snatky": 3325,
+      "rozvody": 1853
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2008,
+      "snatky": 3098,
+      "rozvody": 1884
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2009,
+      "snatky": 2827,
+      "rozvody": 1741
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2010,
+      "snatky": 2675,
+      "rozvody": 1823
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2011,
+      "snatky": 2605,
+      "rozvody": 1733
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2012,
+      "snatky": 2669,
+      "rozvody": 1526
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2013,
+      "snatky": 2632,
+      "rozvody": 1713
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2014,
+      "snatky": 2737,
+      "rozvody": 1521
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2015,
+      "snatky": 2864,
+      "rozvody": 1515
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2016,
+      "snatky": 2925,
+      "rozvody": 1432
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2017,
+      "snatky": 3039,
+      "rozvody": 1430
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2018,
+      "snatky": 3204,
+      "rozvody": 1417
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2019,
+      "snatky": 3213,
+      "rozvody": 1377
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2020,
+      "snatky": 2665,
+      "rozvody": 1255
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2021,
+      "snatky": 2795,
+      "rozvody": 1237
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2022,
+      "snatky": 3242,
+      "rozvody": 1104
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2023,
+      "snatky": 2774,
+      "rozvody": 1121
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2024,
+      "snatky": 2419,
+      "rozvody": 1236
+    },
+    {
+      "uzemi": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "rok": 2025,
+      "snatky": 2428,
+      "rozvody": 1217
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2000,
+      "snatky": 2980,
+      "rozvody": 1290
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2001,
+      "snatky": 2797,
+      "rozvody": 1485
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2002,
+      "snatky": 2877,
+      "rozvody": 1435
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2003,
+      "snatky": 2496,
+      "rozvody": 1584
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2004,
+      "snatky": 2731,
+      "rozvody": 1532
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2005,
+      "snatky": 2804,
+      "rozvody": 1420
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2006,
+      "snatky": 2706,
+      "rozvody": 1618
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2007,
+      "snatky": 2966,
+      "rozvody": 1536
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2008,
+      "snatky": 2710,
+      "rozvody": 1593
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2009,
+      "snatky": 2568,
+      "rozvody": 1461
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2010,
+      "snatky": 2564,
+      "rozvody": 1472
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2011,
+      "snatky": 2404,
+      "rozvody": 1415
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2012,
+      "snatky": 2420,
+      "rozvody": 1327
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2013,
+      "snatky": 2383,
+      "rozvody": 1381
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2014,
+      "snatky": 2482,
+      "rozvody": 1277
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2015,
+      "snatky": 2696,
+      "rozvody": 1323
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2016,
+      "snatky": 2802,
+      "rozvody": 1228
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2017,
+      "snatky": 2940,
+      "rozvody": 1246
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2018,
+      "snatky": 2856,
+      "rozvody": 1285
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2019,
+      "snatky": 2903,
+      "rozvody": 1274
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2020,
+      "snatky": 2513,
+      "rozvody": 1033
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2021,
+      "snatky": 2651,
+      "rozvody": 1087
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2022,
+      "snatky": 2901,
+      "rozvody": 1002
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2023,
+      "snatky": 2423,
+      "rozvody": 948
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2024,
+      "snatky": 2229,
+      "rozvody": 1062
+    },
+    {
+      "uzemi": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "rok": 2025,
+      "snatky": 2097,
+      "rozvody": 1023
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2000,
+      "snatky": 6381,
+      "rozvody": 3996
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2001,
+      "snatky": 6072,
+      "rozvody": 4163
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2002,
+      "snatky": 5948,
+      "rozvody": 4157
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2003,
+      "snatky": 5655,
+      "rozvody": 4350
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2004,
+      "snatky": 5902,
+      "rozvody": 4404
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2005,
+      "snatky": 5900,
+      "rozvody": 3987
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2006,
+      "snatky": 6068,
+      "rozvody": 4014
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2007,
+      "snatky": 6694,
+      "rozvody": 3874
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2008,
+      "snatky": 6198,
+      "rozvody": 3964
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2009,
+      "snatky": 5594,
+      "rozvody": 3488
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2010,
+      "snatky": 5519,
+      "rozvody": 3596
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2011,
+      "snatky": 5141,
+      "rozvody": 3420
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2012,
+      "snatky": 5199,
+      "rozvody": 3159
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2013,
+      "snatky": 4985,
+      "rozvody": 3279
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2014,
+      "snatky": 5289,
+      "rozvody": 3153
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2015,
+      "snatky": 5541,
+      "rozvody": 3050
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2016,
+      "snatky": 5768,
+      "rozvody": 2925
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2017,
+      "snatky": 6004,
+      "rozvody": 2816
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2018,
+      "snatky": 6285,
+      "rozvody": 2666
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2019,
+      "snatky": 6484,
+      "rozvody": 2694
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2020,
+      "snatky": 5396,
+      "rozvody": 2352
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2021,
+      "snatky": 5589,
+      "rozvody": 2318
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2022,
+      "snatky": 6355,
+      "rozvody": 2214
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2023,
+      "snatky": 5494,
+      "rozvody": 2179
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2024,
+      "snatky": 4916,
+      "rozvody": 2228
+    },
+    {
+      "uzemi": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "rok": 2025,
+      "snatky": 4666,
+      "rozvody": 2308
+    }
+  ],
+  "meta": {
+    "title": "Sňatky a rozvody v Česku podle krajů (2000–2025) - Free Download",
+    "description": "Roční počet sňatků a rozvodů v Česku celkem a v jednotlivých krajích za roky 2000–2025 podle Českého statistického úřadu (obyvatelé s trvalým nebo dlouhodobým pobytem). Contains 390 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sňatky a rozvody v Česku podle krajů (2000–2025) | ListBase",
+    "seo_description": "Download Sňatky a rozvody v Česku podle krajů (2000–2025) — 390 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 390 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/OBY05A"
+    ]
+  }
+}
