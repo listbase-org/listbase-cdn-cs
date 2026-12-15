@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-15T02:14:18.867Z",
-  "total_datasets": 643,
-  "total_records": 435176,
+  "generated": "2026-12-15T02:14:27.515Z",
+  "total_datasets": 644,
+  "total_records": 435359,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -10663,6 +10663,34 @@
         "xlsx": {
           "name": "cs-kamerove-body_CS.xlsx",
           "size": 41191
+        }
+      }
+    },
+    {
+      "id": "cs-krajske-volby-2024-vysledky-podle-kraju",
+      "name": "Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran",
+      "category": "politics",
+      "record_count": 183,
+      "columns": [
+        "kraj",
+        "kod_nuts",
+        "volebni_strana",
+        "platne_hlasy",
+        "platne_hlasy_pct",
+        "mandaty",
+        "mandaty_pct"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/VOLKR202403",
+      "updated": "2026-12",
+      "size": 46975,
+      "files": {
+        "csv": {
+          "name": "cs-krajske-volby-2024-vysledky-podle-kraju_CS.csv",
+          "size": 16867
+        },
+        "xlsx": {
+          "name": "cs-krajske-volby-2024-vysledky-podle-kraju_CS.xlsx",
+          "size": 14956
         }
       }
     },

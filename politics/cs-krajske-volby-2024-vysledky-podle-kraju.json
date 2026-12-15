@@ -1,0 +1,1708 @@
+{
+  "id": "cs-krajske-volby-2024-vysledky-podle-kraju",
+  "name": "Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran",
+  "title": "Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran",
+  "description": "Platné hlasy a získané mandáty jednotlivých volebních stran ve volbách do zastupitelstev krajů v roce 2024 v každém ze 13 krajů Česka (absolutně i v %) podle Českého statistického úřadu.",
+  "category": "politics",
+  "source": "https://data.csu.gov.cz/opendata/sady/VOLKR202403",
+  "source_url": "https://data.csu.gov.cz/opendata/sady/VOLKR202403",
+  "updated": "2026-12",
+  "record_count": 183,
+  "columns": [
+    {
+      "key": "kraj",
+      "label": "Kraj",
+      "type": "string"
+    },
+    {
+      "key": "kod_nuts",
+      "label": "Kod Nuts",
+      "type": "string"
+    },
+    {
+      "key": "volebni_strana",
+      "label": "Volebni Strana",
+      "type": "string"
+    },
+    {
+      "key": "platne_hlasy",
+      "label": "Platne Hlasy",
+      "type": "number"
+    },
+    {
+      "key": "platne_hlasy_pct",
+      "label": "Platne Hlasy Pct",
+      "type": "number"
+    },
+    {
+      "key": "mandaty",
+      "label": "Mandaty",
+      "type": "number"
+    },
+    {
+      "key": "mandaty_pct",
+      "label": "Mandaty Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 115893,
+      "platne_hlasy_pct": 33.35,
+      "mandaty": 25,
+      "mandaty_pct": 38.46
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "STAROSTOVÉ A NEZÁVISLÍ",
+      "platne_hlasy": 93534,
+      "platne_hlasy_pct": 26.91,
+      "mandaty": 20,
+      "mandaty_pct": 30.77
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "SPOLU (ODS + TOP 09 + KDU-ČSL)",
+      "platne_hlasy": 61027,
+      "platne_hlasy_pct": 17.56,
+      "mandaty": 13,
+      "mandaty_pct": 20
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 18884,
+      "platne_hlasy_pct": 5.43,
+      "mandaty": 4,
+      "mandaty_pct": 6.15
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "STAČILO! - SPOJENÁ LEVICE KSČM, ČSSD A ČSNS",
+      "platne_hlasy": 18049,
+      "platne_hlasy_pct": 5.19,
+      "mandaty": 3,
+      "mandaty_pct": 4.62
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 14019,
+      "platne_hlasy_pct": 4.03,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 8165,
+      "platne_hlasy_pct": 2.34,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 4992,
+      "platne_hlasy_pct": 1.43,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Zelení a SEN 21",
+      "platne_hlasy": 3669,
+      "platne_hlasy_pct": 1.05,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "JISTOTA A BUDOUCNOST",
+      "platne_hlasy": 2586,
+      "platne_hlasy_pct": 0.74,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "ANO LEPŠÍ ČESKO S MIMOZEMŠŤANY A OBČANY MOTORISTY - (dostupnější bydlení, jízdné zdarma školákům a studentům,...)",
+      "platne_hlasy": 2308,
+      "platne_hlasy_pct": 0.66,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 1757,
+      "platne_hlasy_pct": 0.5,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI-min.mzda 70.000 Kč,min.důchod 50.000 Kč,ceny energií 2019,v obchodech zboží nej. kvality,STOP válce",
+      "platne_hlasy": 1179,
+      "platne_hlasy_pct": 0.33,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "ČISTÝ A BEZPEČNÝ KRAJ",
+      "platne_hlasy": 745,
+      "platne_hlasy_pct": 0.21,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Švýcarská demokracie (www.svycarska-demokracie.cz)",
+      "platne_hlasy": 462,
+      "platne_hlasy_pct": 0.13,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Středočeský kraj",
+      "kod_nuts": "CZ020",
+      "volebni_strana": "Liberální aliance nezávislých občanů",
+      "platne_hlasy": 224,
+      "platne_hlasy_pct": 0.06,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Občanská demokratická strana",
+      "platne_hlasy": 87383,
+      "platne_hlasy_pct": 47.51,
+      "mandaty": 34,
+      "mandaty_pct": 61.82
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 44390,
+      "platne_hlasy_pct": 24.13,
+      "mandaty": 17,
+      "mandaty_pct": 30.91
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "STAČILO!, koalice KSČM, ČSSD, ČSNS, SD-SN",
+      "platne_hlasy": 10247,
+      "platne_hlasy_pct": 5.57,
+      "mandaty": 4,
+      "mandaty_pct": 7.27
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Společně pro jižní Čechy - TOP 09, KDU-ČSL, Tábor 2020",
+      "platne_hlasy": 8202,
+      "platne_hlasy_pct": 4.45,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 7581,
+      "platne_hlasy_pct": 4.12,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "JIHOČEŠI 2012",
+      "platne_hlasy": 6071,
+      "platne_hlasy_pct": 3.3,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "STAROSTOVÉ pro Jihočeský kraj",
+      "platne_hlasy": 5361,
+      "platne_hlasy_pct": 2.91,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 4485,
+      "platne_hlasy_pct": 2.43,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 3654,
+      "platne_hlasy_pct": 1.98,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 2138,
+      "platne_hlasy_pct": 1.16,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Jihočeská veřejnost",
+      "platne_hlasy": 1813,
+      "platne_hlasy_pct": 0.98,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Spolu pro lidi a krajinu",
+      "platne_hlasy": 1220,
+      "platne_hlasy_pct": 0.66,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 746,
+      "platne_hlasy_pct": 0.4,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihočeský kraj",
+      "kod_nuts": "CZ031",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 616,
+      "platne_hlasy_pct": 0.33,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 55521,
+      "platne_hlasy_pct": 38.63,
+      "mandaty": 24,
+      "mandaty_pct": 43.64
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "ODS a TOP 09 - SPOLEČNĚ DO KRAJE",
+      "platne_hlasy": 23069,
+      "platne_hlasy_pct": 16.05,
+      "mandaty": 9,
+      "mandaty_pct": 16.36
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "STAROSTOVÉ A NEZÁVISLÍ",
+      "platne_hlasy": 18813,
+      "platne_hlasy_pct": 13.09,
+      "mandaty": 8,
+      "mandaty_pct": 14.55
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "STAČILO! Koalice Komunistické strany Čech a Moravy, Spojených demokratů - Sdružení nez. a České strany národně sociální",
+      "platne_hlasy": 9602,
+      "platne_hlasy_pct": 6.68,
+      "mandaty": 4,
+      "mandaty_pct": 7.27
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "PRO NÁŠ KRAJ - PRO PLZEŇ a KDU-ČSL s podporou Svobodných, agrárníků, starostů a sportovců",
+      "platne_hlasy": 9293,
+      "platne_hlasy_pct": 6.46,
+      "mandaty": 4,
+      "mandaty_pct": 7.27
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "SPD a Trikolora",
+      "platne_hlasy": 8764,
+      "platne_hlasy_pct": 6.09,
+      "mandaty": 3,
+      "mandaty_pct": 5.45
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 8489,
+      "platne_hlasy_pct": 5.9,
+      "mandaty": 3,
+      "mandaty_pct": 5.45
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 3616,
+      "platne_hlasy_pct": 2.51,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 3606,
+      "platne_hlasy_pct": 2.5,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 1289,
+      "platne_hlasy_pct": 0.89,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI-min.mzda 70.000 Kč,min.důchod 50.000 Kč,ceny energií 2019,v obchodech zboží nej. kvality,STOP válce",
+      "platne_hlasy": 641,
+      "platne_hlasy_pct": 0.44,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "ČISTÝ A BEZPEČNÝ KRAJ",
+      "platne_hlasy": 512,
+      "platne_hlasy_pct": 0.35,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Plzeňský kraj",
+      "kod_nuts": "CZ032",
+      "volebni_strana": "Koruna Česká (monarchistická strana Čech, Moravy a Slezska)",
+      "platne_hlasy": 480,
+      "platne_hlasy_pct": 0.33,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 29503,
+      "platne_hlasy_pct": 44.03,
+      "mandaty": 28,
+      "mandaty_pct": 62.22
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "STAROSTOVÉ A NEZÁVISLÍ",
+      "platne_hlasy": 8424,
+      "platne_hlasy_pct": 12.57,
+      "mandaty": 7,
+      "mandaty_pct": 15.56
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "SPD a Trikolora",
+      "platne_hlasy": 4378,
+      "platne_hlasy_pct": 6.53,
+      "mandaty": 4,
+      "mandaty_pct": 8.89
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Volba pro kraj",
+      "platne_hlasy": 4070,
+      "platne_hlasy_pct": 6.07,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Občanská demokratická strana",
+      "platne_hlasy": 3992,
+      "platne_hlasy_pct": 5.95,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Vize pro Karlovarský kraj",
+      "platne_hlasy": 3113,
+      "platne_hlasy_pct": 4.64,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "MÍSTNÍ HNUTÍ NEZÁVISLÝCH ZA HARMONICKÝ ROZVOJ OBCÍ A MĚST",
+      "platne_hlasy": 2888,
+      "platne_hlasy_pct": 4.31,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 2527,
+      "platne_hlasy_pct": 3.77,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Komunistická strana Čech a Moravy",
+      "platne_hlasy": 1786,
+      "platne_hlasy_pct": 2.66,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Koalice SNK 1 - Starostové našeho kraje a KDU-ČSL",
+      "platne_hlasy": 1540,
+      "platne_hlasy_pct": 2.29,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Správná Volba PRO kraj",
+      "platne_hlasy": 1030,
+      "platne_hlasy_pct": 1.53,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 906,
+      "platne_hlasy_pct": 1.35,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "H L A S pro Karlovarský kraj",
+      "platne_hlasy": 801,
+      "platne_hlasy_pct": 1.19,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "SRDCEM PRO...",
+      "platne_hlasy": 769,
+      "platne_hlasy_pct": 1.14,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 464,
+      "platne_hlasy_pct": 0.69,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Svobodní a Soukromníci",
+      "platne_hlasy": 331,
+      "platne_hlasy_pct": 0.49,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 250,
+      "platne_hlasy_pct": 0.37,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Švýcarská demokracie (www.svycarska-demokracie.cz)",
+      "platne_hlasy": 126,
+      "platne_hlasy_pct": 0.18,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Karlovarský kraj",
+      "kod_nuts": "CZ041",
+      "volebni_strana": "Volt Česko",
+      "platne_hlasy": 100,
+      "platne_hlasy_pct": 0.14,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 69839,
+      "platne_hlasy_pct": 39.47,
+      "mandaty": 26,
+      "mandaty_pct": 47.27
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "STAROSTOVÉ PRO ÚSTECKÝ KRAJ",
+      "platne_hlasy": 21126,
+      "platne_hlasy_pct": 11.94,
+      "mandaty": 7,
+      "mandaty_pct": 12.73
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "Občanská demokratická strana",
+      "platne_hlasy": 19374,
+      "platne_hlasy_pct": 10.94,
+      "mandaty": 7,
+      "mandaty_pct": 12.73
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 18489,
+      "platne_hlasy_pct": 10.44,
+      "mandaty": 6,
+      "mandaty_pct": 10.91
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "STAČILO! v Ústeckém kraji - KSČM, SOCDEM, ČSNS",
+      "platne_hlasy": 14052,
+      "platne_hlasy_pct": 7.94,
+      "mandaty": 5,
+      "mandaty_pct": 9.09
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "LEPŠÍ SEVER",
+      "platne_hlasy": 11733,
+      "platne_hlasy_pct": 6.63,
+      "mandaty": 4,
+      "mandaty_pct": 7.27
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "Spojenci pro kraj",
+      "platne_hlasy": 7112,
+      "platne_hlasy_pct": 4.01,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 5417,
+      "platne_hlasy_pct": 3.06,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "HLAS Regionů",
+      "platne_hlasy": 3520,
+      "platne_hlasy_pct": 1.98,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 3245,
+      "platne_hlasy_pct": 1.83,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "ČSSD - ČISTÝ KRAJ",
+      "platne_hlasy": 953,
+      "platne_hlasy_pct": 0.53,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 852,
+      "platne_hlasy_pct": 0.48,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 697,
+      "platne_hlasy_pct": 0.39,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Ústecký kraj",
+      "kod_nuts": "CZ042",
+      "volebni_strana": "SVOBODNÍ A ŠVÝCARSKÁ DEMOKRACIE",
+      "platne_hlasy": 525,
+      "platne_hlasy_pct": 0.29,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Starostové pro Liberecký kraj",
+      "platne_hlasy": 39464,
+      "platne_hlasy_pct": 34.75,
+      "mandaty": 20,
+      "mandaty_pct": 44.44
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 37329,
+      "platne_hlasy_pct": 32.87,
+      "mandaty": 18,
+      "mandaty_pct": 40
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "SPOLU pro Liberecký kraj - ODS, TOP 09, KDU-ČSL",
+      "platne_hlasy": 9937,
+      "platne_hlasy_pct": 8.75,
+      "mandaty": 5,
+      "mandaty_pct": 11.11
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "SPD a Trikolora",
+      "platne_hlasy": 5875,
+      "platne_hlasy_pct": 5.17,
+      "mandaty": 2,
+      "mandaty_pct": 4.44
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "STAČILO!, koalice Komunistické strany Čech a Moravy a České strany národně sociální",
+      "platne_hlasy": 5670,
+      "platne_hlasy_pct": 4.99,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 4296,
+      "platne_hlasy_pct": 3.78,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Zelení pro kraj",
+      "platne_hlasy": 3169,
+      "platne_hlasy_pct": 2.79,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 2700,
+      "platne_hlasy_pct": 2.37,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "SPOLU PRO Liberecký kraj",
+      "platne_hlasy": 1619,
+      "platne_hlasy_pct": 1.42,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Právo Respekt Odbornost",
+      "platne_hlasy": 1576,
+      "platne_hlasy_pct": 1.38,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 1059,
+      "platne_hlasy_pct": 0.93,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 465,
+      "platne_hlasy_pct": 0.4,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Liberecký kraj",
+      "kod_nuts": "CZ051",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 404,
+      "platne_hlasy_pct": 0.35,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 50581,
+      "platne_hlasy_pct": 34.54,
+      "mandaty": 18,
+      "mandaty_pct": 40
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "SILNÍ LÍDŘI pro kraj - ODS, KDU-ČSL a VÝCHODOČEŠI",
+      "platne_hlasy": 39045,
+      "platne_hlasy_pct": 26.66,
+      "mandaty": 13,
+      "mandaty_pct": 28.89
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "Čtyřkoalice STAROSTOVÉ, TOP 09, HDK, LES",
+      "platne_hlasy": 17792,
+      "platne_hlasy_pct": 12.15,
+      "mandaty": 6,
+      "mandaty_pct": 13.33
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "HLAS samospráv - pro spravedlivý rozvoj Královéhradeckého kraje",
+      "platne_hlasy": 10324,
+      "platne_hlasy_pct": 7.05,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "SPD, Trikolora, PRO a Svobodní",
+      "platne_hlasy": 9414,
+      "platne_hlasy_pct": 6.42,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "STAČILO!, koalice Komunistické strany Čech a Moravy a České strany národně sociální",
+      "platne_hlasy": 7572,
+      "platne_hlasy_pct": 5.17,
+      "mandaty": 2,
+      "mandaty_pct": 4.44
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 5812,
+      "platne_hlasy_pct": 3.96,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "PRO KRAJINU - Zelení, Změna pro Hradec a nezávislí",
+      "platne_hlasy": 2735,
+      "platne_hlasy_pct": 1.86,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "ČSSD",
+      "platne_hlasy": 830,
+      "platne_hlasy_pct": 0.56,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 829,
+      "platne_hlasy_pct": 0.56,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 750,
+      "platne_hlasy_pct": 0.51,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "Jasný Signál Nezávislých",
+      "platne_hlasy": 395,
+      "platne_hlasy_pct": 0.26,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Královéhradecký kraj",
+      "kod_nuts": "CZ052",
+      "volebni_strana": "Koruna Česká (monarchistická strana Čech, Moravy a Slezska)",
+      "platne_hlasy": 341,
+      "platne_hlasy_pct": 0.23,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 40933,
+      "platne_hlasy_pct": 29.78,
+      "mandaty": 15,
+      "mandaty_pct": 33.33
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "3PK - Pro prosperující Pardubický kraj",
+      "platne_hlasy": 30770,
+      "platne_hlasy_pct": 22.39,
+      "mandaty": 11,
+      "mandaty_pct": 24.44
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "Koalice pro Pardubický kraj",
+      "platne_hlasy": 16680,
+      "platne_hlasy_pct": 12.13,
+      "mandaty": 6,
+      "mandaty_pct": 13.33
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "ODS a TOP 09",
+      "platne_hlasy": 15329,
+      "platne_hlasy_pct": 11.15,
+      "mandaty": 5,
+      "mandaty_pct": 11.11
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "STAROSTOVÉ A NEZÁVISLÍ",
+      "platne_hlasy": 9576,
+      "platne_hlasy_pct": 6.96,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "STAČILO! (KSČM, ČSNS, ČSSD)",
+      "platne_hlasy": 8315,
+      "platne_hlasy_pct": 6.05,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 8069,
+      "platne_hlasy_pct": 5.87,
+      "mandaty": 2,
+      "mandaty_pct": 4.44
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 5007,
+      "platne_hlasy_pct": 3.64,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "NAŠE PARDUBICE -",
+      "platne_hlasy": 1690,
+      "platne_hlasy_pct": 1.22,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 640,
+      "platne_hlasy_pct": 0.46,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "REFERENDUM - Hlas Lidu",
+      "platne_hlasy": 229,
+      "platne_hlasy_pct": 0.16,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Pardubický kraj",
+      "kod_nuts": "CZ053",
+      "volebni_strana": "Švýcarská demokracie (www.svycarska-demokracie.cz)",
+      "platne_hlasy": 185,
+      "platne_hlasy_pct": 0.13,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 49907,
+      "platne_hlasy_pct": 34.77,
+      "mandaty": 18,
+      "mandaty_pct": 40
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "Společně se Starosty pro občany",
+      "platne_hlasy": 31144,
+      "platne_hlasy_pct": 21.7,
+      "mandaty": 11,
+      "mandaty_pct": 24.44
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "KDU-ČSL",
+      "platne_hlasy": 12538,
+      "platne_hlasy_pct": 8.73,
+      "mandaty": 4,
+      "mandaty_pct": 8.89
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "STAROSTOVÉ PRO VYSOČINU",
+      "platne_hlasy": 12529,
+      "platne_hlasy_pct": 8.73,
+      "mandaty": 4,
+      "mandaty_pct": 8.89
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "STAČILO!",
+      "platne_hlasy": 8616,
+      "platne_hlasy_pct": 6,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 8112,
+      "platne_hlasy_pct": 5.65,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 7896,
+      "platne_hlasy_pct": 5.5,
+      "mandaty": 2,
+      "mandaty_pct": 4.44
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 6533,
+      "platne_hlasy_pct": 4.55,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 3860,
+      "platne_hlasy_pct": 2.68,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "MÁ VLAST ČECHY MORAVA SLEZSKO",
+      "platne_hlasy": 648,
+      "platne_hlasy_pct": 0.45,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 613,
+      "platne_hlasy_pct": 0.42,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "Nezávislá kandidátka",
+      "platne_hlasy": 600,
+      "platne_hlasy_pct": 0.41,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Kraj Vysočina",
+      "kod_nuts": "CZ063",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 504,
+      "platne_hlasy_pct": 0.35,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "SPOLU - ODS, KDU-ČSL, TOP 09",
+      "platne_hlasy": 131058,
+      "platne_hlasy_pct": 39.91,
+      "mandaty": 31,
+      "mandaty_pct": 47.69
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 94541,
+      "platne_hlasy_pct": 28.79,
+      "mandaty": 22,
+      "mandaty_pct": 33.85
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "STAČILO! v Jihomoravském kraji, koalice KSČM, ČSSD, ČSNS, SD-SN a DOMOV",
+      "platne_hlasy": 19816,
+      "platne_hlasy_pct": 6.03,
+      "mandaty": 4,
+      "mandaty_pct": 6.15
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "SPD, Trikolora, PRO a Svobodní",
+      "platne_hlasy": 18834,
+      "platne_hlasy_pct": 5.73,
+      "mandaty": 4,
+      "mandaty_pct": 6.15
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "STAROSTOVÉ PRO JIŽNÍ MORAVU",
+      "platne_hlasy": 18680,
+      "platne_hlasy_pct": 5.68,
+      "mandaty": 4,
+      "mandaty_pct": 6.15
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 12699,
+      "platne_hlasy_pct": 3.86,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 10666,
+      "platne_hlasy_pct": 3.24,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 6053,
+      "platne_hlasy_pct": 1.84,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Hlas Moravy",
+      "platne_hlasy": 6050,
+      "platne_hlasy_pct": 1.84,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "NESTRANÍCI PRO JIŽNÍ MORAVU",
+      "platne_hlasy": 4990,
+      "platne_hlasy_pct": 1.51,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "ZA MORAVU!",
+      "platne_hlasy": 2861,
+      "platne_hlasy_pct": 0.87,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 796,
+      "platne_hlasy_pct": 0.24,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "LEPŠÍ ŽIVOT PRO LIDI - minimální MZDA 70.000 Kč, minimální DŮCHOD 50.000 Kč, ZRUŠENÍ daně z nemovitostí,...",
+      "platne_hlasy": 733,
+      "platne_hlasy_pct": 0.22,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Koruna Česká (monarchistická strana Čech, Moravy a Slezska)",
+      "platne_hlasy": 368,
+      "platne_hlasy_pct": 0.11,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Jihomoravský kraj",
+      "kod_nuts": "CZ064",
+      "volebni_strana": "Nový směr",
+      "platne_hlasy": 207,
+      "platne_hlasy_pct": 0.06,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 63054,
+      "platne_hlasy_pct": 40.42,
+      "mandaty": 26,
+      "mandaty_pct": 47.27
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "STAROSTOVÉ PRO OLOMOUCKÝ KRAJ",
+      "platne_hlasy": 23879,
+      "platne_hlasy_pct": 15.3,
+      "mandaty": 9,
+      "mandaty_pct": 16.36
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Spojenci24 s vámi (KDU-ČSL, TOP 09, Strana zelených, Nestraníci)",
+      "platne_hlasy": 15008,
+      "platne_hlasy_pct": 9.62,
+      "mandaty": 6,
+      "mandaty_pct": 10.91
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "SPD, Trikolora, PRO a Svobodní",
+      "platne_hlasy": 14467,
+      "platne_hlasy_pct": 9.27,
+      "mandaty": 5,
+      "mandaty_pct": 9.09
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Občanská demokratická strana",
+      "platne_hlasy": 13493,
+      "platne_hlasy_pct": 8.64,
+      "mandaty": 5,
+      "mandaty_pct": 9.09
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "STAČILO!",
+      "platne_hlasy": 9823,
+      "platne_hlasy_pct": 6.29,
+      "mandaty": 4,
+      "mandaty_pct": 7.27
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Piráti s podporou ProOlomouc, Společně pro Přerov, Naše Litovelsko a osobností z regionu",
+      "platne_hlasy": 6998,
+      "platne_hlasy_pct": 4.48,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 3775,
+      "platne_hlasy_pct": 2.41,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Hlas pro náš kraj, koalice SOCDEM a SproK",
+      "platne_hlasy": 2881,
+      "platne_hlasy_pct": 1.84,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Moravané",
+      "platne_hlasy": 1133,
+      "platne_hlasy_pct": 0.72,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 780,
+      "platne_hlasy_pct": 0.5,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "Koruna Česká (monarchistická strana Čech, Moravy a Slezska)",
+      "platne_hlasy": 555,
+      "platne_hlasy_pct": 0.35,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Olomoucký kraj",
+      "kod_nuts": "CZ071",
+      "volebni_strana": "SDRUŽENÍ PRO REPUBLIKU - REPUBLIKÁNSKÁ STRANA ČECH, MORAVY A SLEZSKA",
+      "platne_hlasy": 148,
+      "platne_hlasy_pct": 0.09,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 57872,
+      "platne_hlasy_pct": 37.27,
+      "mandaty": 20,
+      "mandaty_pct": 44.44
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "K21 ZLÍNSKÝ KRAJ 21. STOLETÍ",
+      "platne_hlasy": 28247,
+      "platne_hlasy_pct": 18.19,
+      "mandaty": 10,
+      "mandaty_pct": 22.22
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Občanská demokratická strana",
+      "platne_hlasy": 16302,
+      "platne_hlasy_pct": 10.49,
+      "mandaty": 5,
+      "mandaty_pct": 11.11
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "STAROSTOVÉ pro Zlínský kraj s podporou TOP 09 a ZVUK 12",
+      "platne_hlasy": 15929,
+      "platne_hlasy_pct": 10.25,
+      "mandaty": 5,
+      "mandaty_pct": 11.11
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "STAČILO! koalice Komunistické strany Čech a Moravy, České strany národně sociální a ČSSD - České suverenity soc. dem.",
+      "platne_hlasy": 8743,
+      "platne_hlasy_pct": 5.63,
+      "mandaty": 3,
+      "mandaty_pct": 6.67
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Svoboda a přímá demokracie (SPD)",
+      "platne_hlasy": 7865,
+      "platne_hlasy_pct": 5.06,
+      "mandaty": 2,
+      "mandaty_pct": 4.44
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 7007,
+      "platne_hlasy_pct": 4.51,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 4344,
+      "platne_hlasy_pct": 2.79,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Nezávislý HLAS pro Zlínský kraj",
+      "platne_hlasy": 3765,
+      "platne_hlasy_pct": 2.42,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Právo Respekt Odbornost",
+      "platne_hlasy": 2383,
+      "platne_hlasy_pct": 1.53,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Za Moravu, obnovenou z moravských krajů a okresů",
+      "platne_hlasy": 937,
+      "platne_hlasy_pct": 0.6,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 723,
+      "platne_hlasy_pct": 0.46,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Trikolora",
+      "platne_hlasy": 718,
+      "platne_hlasy_pct": 0.46,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Koruna Česká (monarchistická strana Čech, Moravy a Slezska)",
+      "platne_hlasy": 214,
+      "platne_hlasy_pct": 0.13,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Zlínský kraj",
+      "kod_nuts": "CZ072",
+      "volebni_strana": "Švýcarská demokracie (www.svycarska-demokracie.cz)",
+      "platne_hlasy": 210,
+      "platne_hlasy_pct": 0.13,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "ANO 2011",
+      "platne_hlasy": 133584,
+      "platne_hlasy_pct": 47.22,
+      "mandaty": 35,
+      "mandaty_pct": 53.85
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "STAROSTOVÉ A OSOBNOSTI PRO KRAJ",
+      "platne_hlasy": 41525,
+      "platne_hlasy_pct": 14.67,
+      "mandaty": 11,
+      "mandaty_pct": 16.92
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "SPOLU MSK",
+      "platne_hlasy": 38746,
+      "platne_hlasy_pct": 13.69,
+      "mandaty": 10,
+      "mandaty_pct": 15.38
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "STAČILO!, koalice Komunistické strany Čech a Moravy a České strany národně sociální",
+      "platne_hlasy": 20945,
+      "platne_hlasy_pct": 7.4,
+      "mandaty": 5,
+      "mandaty_pct": 7.69
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "SPD, Trikolora a PRO",
+      "platne_hlasy": 18145,
+      "platne_hlasy_pct": 6.41,
+      "mandaty": 4,
+      "mandaty_pct": 6.15
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "Česká pirátská strana",
+      "platne_hlasy": 10911,
+      "platne_hlasy_pct": 3.85,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "Sociální demokracie",
+      "platne_hlasy": 7570,
+      "platne_hlasy_pct": 2.67,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "PŘÍSAHA občanské hnutí",
+      "platne_hlasy": 6118,
+      "platne_hlasy_pct": 2.16,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "ČSSD A NEZÁVISLÉ OSOBNOSTI",
+      "platne_hlasy": 1774,
+      "platne_hlasy_pct": 0.62,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "Demokratická strana zelených - ZA PRÁVA ZVÍŘAT",
+      "platne_hlasy": 1076,
+      "platne_hlasy_pct": 0.38,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "Moravané",
+      "platne_hlasy": 973,
+      "platne_hlasy_pct": 0.34,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "REFERENDUM - Hlas Lidu",
+      "platne_hlasy": 845,
+      "platne_hlasy_pct": 0.29,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    },
+    {
+      "kraj": "Moravskoslezský kraj",
+      "kod_nuts": "CZ080",
+      "volebni_strana": "Švýcarská demokracie (www.svycarska-demokracie.cz)",
+      "platne_hlasy": 672,
+      "platne_hlasy_pct": 0.23,
+      "mandaty": 0,
+      "mandaty_pct": 0
+    }
+  ],
+  "meta": {
+    "title": "Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran - Free Download",
+    "description": "Platné hlasy a získané mandáty jednotlivých volebních stran ve volbách do zastupitelstev krajů v roce 2024 v každém ze 13 krajů Česka (absolutně i v %) podle Českého statistického úřadu. Contains 183 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran | ListBase",
+    "seo_description": "Download Výsledky voleb do zastupitelstev krajů 2024 podle krajů a stran — 183 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 183 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.csu.gov.cz/opendata/sady/VOLKR202403"
+    ]
+  }
+}
