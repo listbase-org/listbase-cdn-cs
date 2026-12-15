@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-14T02:16:27.022Z",
-  "total_datasets": 642,
-  "total_records": 435080,
+  "generated": "2026-12-15T02:14:18.867Z",
+  "total_datasets": 643,
+  "total_records": 435176,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -10974,6 +10974,37 @@
         "xlsx": {
           "name": "cs-vlady-ceske-republiky_CS.xlsx",
           "size": 8515
+        }
+      }
+    },
+    {
+      "id": "cs-volba-prezidenta-ucast-podle-kraju",
+      "name": "Přímá volba prezidenta v Česku – voliči a volební účast podle krajů (2013–2023)",
+      "category": "politics",
+      "record_count": 96,
+      "columns": [
+        "uzemi",
+        "kod_nuts",
+        "rok",
+        "kolo",
+        "pocet_okrsku",
+        "volici_v_seznamu",
+        "vydane_obalky",
+        "odevzdane_obalky",
+        "platne_hlasy",
+        "volebni_ucast_pct"
+      ],
+      "source": "https://data.csu.gov.cz/opendata/sady/VOLPR",
+      "updated": "2026-12",
+      "size": 32068,
+      "files": {
+        "csv": {
+          "name": "cs-volba-prezidenta-ucast-podle-kraju_CS.csv",
+          "size": 8870
+        },
+        "xlsx": {
+          "name": "cs-volba-prezidenta-ucast-podle-kraju_CS.xlsx",
+          "size": 12290
         }
       }
     },
