@@ -1,0 +1,583 @@
+{
+  "id": "cs-zlata-hokejka-vitezove",
+  "name": "Zlatá hokejka – vítězové a umístění podle let",
+  "title": "Zlatá hokejka – vítězové a umístění podle let",
+  "description": "Vítězové ankety Zlatá hokejka pro nejlepšího českého (do roku 1993 československého) hokejistu roku od roku 1969 včetně hráčů na 2. a 3. místě a jejich klubů.",
+  "category": "sports",
+  "source": "https://cs.wikipedia.org/wiki/Zlatá_hokejka",
+  "source_url": "https://cs.wikipedia.org/wiki/Zlatá_hokejka",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "vitez",
+      "label": "Vitez",
+      "type": "string"
+    },
+    {
+      "key": "klub_viteze",
+      "label": "Klub Viteze",
+      "type": "string"
+    },
+    {
+      "key": "druhe_misto",
+      "label": "Druhe Misto",
+      "type": "string"
+    },
+    {
+      "key": "klub_druheho",
+      "label": "Klub Druheho",
+      "type": "string"
+    },
+    {
+      "key": "treti_misto",
+      "label": "Treti Misto",
+      "type": "string"
+    },
+    {
+      "key": "klub_tretiho",
+      "label": "Klub Tretiho",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1969,
+      "vitez": "Jan Suchý",
+      "klub_viteze": "Dukla Jihlava",
+      "druhe_misto": "Jaroslav Jiřík",
+      "klub_druheho": "ZKL Brno",
+      "treti_misto": "Jaroslav Holík",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1970,
+      "vitez": "Jan Suchý",
+      "klub_viteze": "Dukla Jihlava",
+      "druhe_misto": "Josef Černý",
+      "klub_druheho": "ZKL Brno",
+      "treti_misto": "Václav Nedomanský",
+      "klub_tretiho": "Slovan Bratislava"
+    },
+    {
+      "rok": 1971,
+      "vitez": "František Pospíšil",
+      "klub_viteze": "Poldi Kladno",
+      "druhe_misto": "Jan Suchý",
+      "klub_druheho": "Dukla Jihlava",
+      "treti_misto": "Václav Nedomanský",
+      "klub_tretiho": "Slovan Bratislava"
+    },
+    {
+      "rok": 1972,
+      "vitez": "František Pospíšil",
+      "klub_viteze": "Poldi Kladno",
+      "druhe_misto": "Jaroslav Holík",
+      "klub_druheho": "Dukla Jihlava",
+      "treti_misto": "Vladimír Dzurilla",
+      "klub_tretiho": "Slovan Bratislava"
+    },
+    {
+      "rok": 1973,
+      "vitez": "Vladimír Martinec",
+      "klub_viteze": "Tesla Pardubice",
+      "druhe_misto": "Jiří Holík",
+      "klub_druheho": "Dukla Jihlava",
+      "treti_misto": "František Pospíšil",
+      "klub_tretiho": "SONP Kladno"
+    },
+    {
+      "rok": 1974,
+      "vitez": "Jiří Holeček",
+      "klub_viteze": "HC Sparta Praha",
+      "druhe_misto": "Jiří Holík",
+      "klub_druheho": "Dukla Jihlava",
+      "treti_misto": "Vladimír Martinec",
+      "klub_tretiho": "Tesla Pardubice"
+    },
+    {
+      "rok": 1975,
+      "vitez": "Vladimír Martinec",
+      "klub_viteze": "Tesla Pardubice",
+      "druhe_misto": "Jiří Holeček",
+      "klub_druheho": "Sparta Praha",
+      "treti_misto": "Jiří Holík",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1976,
+      "vitez": "Vladimír Martinec",
+      "klub_viteze": "Tesla Pardubice",
+      "druhe_misto": "Jiří Holeček",
+      "klub_druheho": "Sparta Praha",
+      "treti_misto": "Milan Nový",
+      "klub_tretiho": "SONP Kladno"
+    },
+    {
+      "rok": 1977,
+      "vitez": "Milan Nový",
+      "klub_viteze": "Poldi Kladno",
+      "druhe_misto": "Ivan Hlinka",
+      "klub_druheho": "CHZ Litvínov",
+      "treti_misto": "František Pospíšil",
+      "klub_tretiho": "Poldi SONP Kladno"
+    },
+    {
+      "rok": 1978,
+      "vitez": "Ivan Hlinka",
+      "klub_viteze": "CHZ Litvínov",
+      "druhe_misto": "Jiří Holeček",
+      "klub_druheho": "Sparta ČKD Praha",
+      "treti_misto": "Jiří Bubla",
+      "klub_tretiho": "CHZ Litvínov"
+    },
+    {
+      "rok": 1979,
+      "vitez": "Vladimír Martinec",
+      "klub_viteze": "Tesla Pardubice, Dukla Jihlava",
+      "druhe_misto": "Marián Šťastný",
+      "klub_druheho": "Slovan Bratislava",
+      "treti_misto": "Jiří Bubla",
+      "klub_tretiho": "CHZ Litvínov"
+    },
+    {
+      "rok": 1980,
+      "vitez": "Peter Šťastný",
+      "klub_viteze": "HC Slovan Bratislava",
+      "druhe_misto": "Milan Nový",
+      "klub_druheho": "Poldi SONP Kladno",
+      "treti_misto": "Jaroslav Pouzar",
+      "klub_tretiho": "Motor České Budějovice"
+    },
+    {
+      "rok": 1981,
+      "vitez": "Milan Nový",
+      "klub_viteze": "Poldi Kladno",
+      "druhe_misto": "Miroslav Dvořák",
+      "klub_druheho": "Motor České Budějovice",
+      "treti_misto": "Jiří Lála",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1982,
+      "vitez": "Milan Nový",
+      "klub_viteze": "Poldi Kladno",
+      "druhe_misto": "Miroslav Dvořák",
+      "klub_druheho": "Motor České Budějovice",
+      "treti_misto": "Jiří Lála",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1983,
+      "vitez": "Vincent Lukáč",
+      "klub_viteze": "VSŽ Košice",
+      "druhe_misto": "Jiří Králík",
+      "klub_druheho": "Dukla Jihlava",
+      "treti_misto": "Jiří Lála",
+      "klub_tretiho": "Motor České Budějovice"
+    },
+    {
+      "rok": 1984,
+      "vitez": "Igor Liba",
+      "klub_viteze": "VSŽ Košice",
+      "druhe_misto": "Vladimír Růžička",
+      "klub_druheho": "CHZ Litvínov",
+      "treti_misto": "Milan Chalupa",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1985,
+      "vitez": "Jiří Králík",
+      "klub_viteze": "TJ Gottwaldov",
+      "druhe_misto": "Igor Liba",
+      "klub_druheho": "VSŽ Košice",
+      "treti_misto": "Miloslav Hořava",
+      "klub_tretiho": "Dukla Jihlava"
+    },
+    {
+      "rok": 1986,
+      "vitez": "Vladimír Růžička",
+      "klub_viteze": "CHZ Litvínov",
+      "druhe_misto": "Igor Liba",
+      "klub_druheho": "VSŽ Košice",
+      "treti_misto": "Jiří Hrdina",
+      "klub_tretiho": "Sparta Praha"
+    },
+    {
+      "rok": 1987,
+      "vitez": "Dominik Hašek",
+      "klub_viteze": "Tesla Pardubice",
+      "druhe_misto": "Jiří Hrdina",
+      "klub_druheho": "Sparta Praha",
+      "treti_misto": "Dušan Pašek",
+      "klub_tretiho": "Slovan Bratislava"
+    },
+    {
+      "rok": 1988,
+      "vitez": "Vladimír Růžička",
+      "klub_viteze": "CHZ Litvínov",
+      "druhe_misto": "Igor Liba",
+      "klub_druheho": "VSŽ Košice",
+      "treti_misto": "Jaromír Šindel",
+      "klub_tretiho": "Sparta Praha"
+    },
+    {
+      "rok": 1989,
+      "vitez": "Dominik Hašek",
+      "klub_viteze": "Tesla Pardubice",
+      "druhe_misto": "Vladimír Růžička",
+      "klub_druheho": "CHZ Litvínov",
+      "treti_misto": "Oto Haščák",
+      "klub_tretiho": "Dukla Trenčín"
+    },
+    {
+      "rok": 1990,
+      "vitez": "Dominik Hašek",
+      "klub_viteze": "Dukla Jihlava",
+      "druhe_misto": "Robert Reichel",
+      "klub_druheho": "CHZ Litvínov",
+      "treti_misto": "Jiří Doležal",
+      "klub_tretiho": "Sparta Praha"
+    },
+    {
+      "rok": 1991,
+      "vitez": "Bedřich Ščerban",
+      "klub_viteze": "Dukla Jihlava",
+      "druhe_misto": "Jiří Šlégr",
+      "klub_druheho": "CHZ Litvínov",
+      "treti_misto": "Petr Bříza",
+      "klub_tretiho": "Sparta Praha"
+    },
+    {
+      "rok": 1992,
+      "vitez": "Róbert Švehla",
+      "klub_viteze": "Dukla Trenčín",
+      "druhe_misto": "Žigmund Pálffy",
+      "klub_druheho": "Dukla Trenčín",
+      "treti_misto": "Petr Bříza",
+      "klub_tretiho": "Rauman Lukko, Finsko"
+    },
+    {
+      "rok": 1993,
+      "vitez": "Miloš Holaň",
+      "klub_viteze": "SSK Vítkovice",
+      "druhe_misto": "Jan Čaloun",
+      "klub_druheho": "HC Chemopetrol Litvínov",
+      "treti_misto": "Petr Bříza",
+      "klub_tretiho": "Rauman Lukko, Finsko"
+    },
+    {
+      "rok": 1994,
+      "vitez": "Roman Turek",
+      "klub_viteze": "HC České Budějovice",
+      "druhe_misto": "Jiří Vykoukal",
+      "klub_druheho": "HC Sparta Praha",
+      "treti_misto": "Roman Horák",
+      "klub_tretiho": "HC České Budějovice"
+    },
+    {
+      "rok": 1995,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Pittsburgh Penguins",
+      "druhe_misto": "Roman Turek",
+      "klub_druheho": "HC České Budějovice",
+      "treti_misto": "Pavel Patera",
+      "klub_tretiho": "HC Kladno"
+    },
+    {
+      "rok": 1996,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Pittsburgh Penguins",
+      "druhe_misto": "Roman Turek",
+      "klub_druheho": "Nürnberg Ice Tigers",
+      "treti_misto": "Robert Reichel",
+      "klub_tretiho": "Frankfurt Lions"
+    },
+    {
+      "rok": 1997,
+      "vitez": "Dominik Hašek",
+      "klub_viteze": "Buffalo Sabres",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Pittsburgh Penguins",
+      "treti_misto": "Vladimír Vůjtek",
+      "klub_tretiho": "Porin Ässät"
+    },
+    {
+      "rok": 1998,
+      "vitez": "Dominik Hašek",
+      "klub_viteze": "Buffalo Sabres",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Pittsburgh Penguins",
+      "treti_misto": "Jiří Dopita",
+      "klub_tretiho": "HC Petra Vsetín"
+    },
+    {
+      "rok": 1999,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Pittsburgh Penguins",
+      "druhe_misto": "Dominik Hašek",
+      "klub_druheho": "Buffalo Sabres",
+      "treti_misto": "Martin Straka",
+      "klub_tretiho": "Pittsburgh Penguins"
+    },
+    {
+      "rok": 2000,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Pittsburgh Penguins",
+      "druhe_misto": "Jiří Dopita",
+      "klub_druheho": "HC Slovnaft Vsetín",
+      "treti_misto": "Roman Čechmánek",
+      "klub_tretiho": "HC Slovnaft Vsetín"
+    },
+    {
+      "rok": 2001,
+      "vitez": "Jiří Dopita",
+      "klub_viteze": "HC Slovnaft Vsetín",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Pittsburgh Penguins",
+      "treti_misto": "Robert Reichel",
+      "klub_tretiho": "HC Chemopetrol Litvínov"
+    },
+    {
+      "rok": 2002,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Washington Capitals",
+      "druhe_misto": "Dominik Hašek",
+      "klub_druheho": "Detroit Red Wings",
+      "treti_misto": "Martin Havlát",
+      "klub_tretiho": "Ottawa Senators"
+    },
+    {
+      "rok": 2003,
+      "vitez": "Milan Hejduk",
+      "klub_viteze": "Colorado Avalanche",
+      "druhe_misto": "Martin Havlát",
+      "klub_druheho": "Ottawa Senators",
+      "treti_misto": "Patrik Eliáš",
+      "klub_tretiho": "New Jersey Devils"
+    },
+    {
+      "rok": 2004,
+      "vitez": "Robert Lang",
+      "klub_viteze": "Detroit Red Wings",
+      "druhe_misto": "Tomáš Vokoun",
+      "klub_druheho": "Nashville Predators",
+      "treti_misto": "Jaromír Jágr",
+      "klub_tretiho": "New York Rangers"
+    },
+    {
+      "rok": 2005,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "HC Rabat Kladno Avangard Omsk",
+      "druhe_misto": "Tomáš Kaberle",
+      "klub_druheho": "HC Rabat Kladno",
+      "treti_misto": "Tomáš Vokoun",
+      "klub_tretiho": "HC Znojemští Orli HIFK Hockey"
+    },
+    {
+      "rok": 2006,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "New York Rangers",
+      "druhe_misto": "Tomáš Kaberle",
+      "klub_druheho": "Toronto Maple Leafs",
+      "treti_misto": "David Výborný",
+      "klub_tretiho": "Columbus Blue Jackets"
+    },
+    {
+      "rok": 2007,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "New York Rangers",
+      "druhe_misto": "Dominik Hašek",
+      "klub_druheho": "Detroit Red Wings",
+      "treti_misto": "Martin Straka",
+      "klub_tretiho": "New York Rangers"
+    },
+    {
+      "rok": 2008,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "New York Rangers",
+      "druhe_misto": "Tomáš Plekanec",
+      "klub_druheho": "Montreal Canadiens",
+      "treti_misto": "Tomáš Kaberle",
+      "klub_tretiho": "Toronto Maple Leafs"
+    },
+    {
+      "rok": 2009,
+      "vitez": "Patrik Eliáš",
+      "klub_viteze": "New Jersey Devils",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Avangard Omsk",
+      "treti_misto": "Jan Marek",
+      "klub_tretiho": "Metallurg Magnitogorsk"
+    },
+    {
+      "rok": 2010,
+      "vitez": "Tomáš Vokoun",
+      "klub_viteze": "Florida Panthers",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Avangard Omsk",
+      "treti_misto": "Tomáš Plekanec",
+      "klub_tretiho": "Montreal Canadiens"
+    },
+    {
+      "rok": 2011,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Avangard Omsk",
+      "druhe_misto": "Tomáš Plekanec",
+      "klub_druheho": "Montreal Canadiens",
+      "treti_misto": "Roman Červenka",
+      "klub_tretiho": "Avangard Omsk"
+    },
+    {
+      "rok": 2012,
+      "vitez": "Patrik Eliáš",
+      "klub_viteze": "New Jersey Devils",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Philadelphia Flyers",
+      "treti_misto": "Milan Michálek",
+      "klub_tretiho": "Ottawa Senators"
+    },
+    {
+      "rok": 2013,
+      "vitez": "David Krejčí",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Boston Bruins",
+      "treti_misto": "Tomáš Plekanec",
+      "klub_tretiho": "Montreal Canadiens"
+    },
+    {
+      "rok": 2014,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "New Jersey Devils",
+      "druhe_misto": "Tomáš Plekanec",
+      "klub_druheho": "Montreal Canadiens",
+      "treti_misto": "David Krejčí",
+      "klub_tretiho": "Boston Bruins"
+    },
+    {
+      "rok": 2015,
+      "vitez": "Jakub Voráček",
+      "klub_viteze": "Philadelphia Flyers",
+      "druhe_misto": "Jaromír Jágr",
+      "klub_druheho": "Florida Panthers",
+      "treti_misto": "Ondřej Palát",
+      "klub_tretiho": "Tampa Bay Lightning"
+    },
+    {
+      "rok": 2016,
+      "vitez": "Jaromír Jágr",
+      "klub_viteze": "Florida Panthers",
+      "druhe_misto": "Tomáš Hertl",
+      "klub_druheho": "San Jose Sharks",
+      "treti_misto": "Tomáš Plekanec",
+      "klub_tretiho": "Montreal Canadiens"
+    },
+    {
+      "rok": 2017,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Jakub Voráček",
+      "klub_druheho": "Philadelphia Flyers",
+      "treti_misto": "David Krejčí",
+      "klub_tretiho": "Boston Bruins"
+    },
+    {
+      "rok": 2018,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Jakub Voráček",
+      "klub_druheho": "Philadelphia Flyers",
+      "treti_misto": "David Krejčí",
+      "klub_tretiho": "Boston Bruins"
+    },
+    {
+      "rok": 2019,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Tomáš Hertl",
+      "klub_druheho": "San Jose Sharks",
+      "treti_misto": "Jakub Voráček",
+      "klub_tretiho": "Philadelphia Flyers"
+    },
+    {
+      "rok": 2020,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Dominik Kubalík",
+      "klub_druheho": "Chicago Blackhawks",
+      "treti_misto": "Jakub Voráček",
+      "klub_tretiho": "Philadelphia Flyers"
+    },
+    {
+      "rok": 2021,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Ondřej Palát",
+      "klub_druheho": "Tampa Bay Lightning",
+      "treti_misto": "David Krejčí",
+      "klub_tretiho": "Boston Bruins"
+    },
+    {
+      "rok": 2022,
+      "vitez": "Ondřej Palát",
+      "klub_viteze": "Tampa Bay Lightning",
+      "druhe_misto": "David Pastrňák",
+      "klub_druheho": "Boston Bruins",
+      "treti_misto": "Roman Červenka",
+      "klub_tretiho": "SC Rapperswil-Jona Lakers"
+    },
+    {
+      "rok": 2023,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Martin Nečas",
+      "klub_druheho": "Carolina Hurricanes",
+      "treti_misto": "David Krejčí",
+      "klub_tretiho": "Boston Bruins"
+    },
+    {
+      "rok": 2024,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Lukáš Dostál",
+      "klub_druheho": "Anaheim Ducks",
+      "treti_misto": "Martin Nečas",
+      "klub_tretiho": "Carolina Hurricanes"
+    },
+    {
+      "rok": 2025,
+      "vitez": "David Pastrňák",
+      "klub_viteze": "Boston Bruins",
+      "druhe_misto": "Martin Nečas",
+      "klub_druheho": "Colorado Avalanche",
+      "treti_misto": "Roman Červenka",
+      "klub_tretiho": "HC Dynamo Pardubice"
+    },
+    {
+      "rok": 2026,
+      "vitez": "Martin Nečas",
+      "klub_viteze": "Colorado Avalanche",
+      "druhe_misto": "David Pastrňák",
+      "klub_druheho": "Boston Bruins",
+      "treti_misto": "Tomáš Hertl",
+      "klub_tretiho": "Vegas Golden Knights"
+    }
+  ],
+  "meta": {
+    "title": "Zlatá hokejka – vítězové a umístění podle let - Free Download",
+    "description": "Vítězové ankety Zlatá hokejka pro nejlepšího českého (do roku 1993 československého) hokejistu roku od roku 1969 včetně hráčů na 2. a 3. místě a jejich klubů. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zlatá hokejka – vítězové a umístění podle let | ListBase",
+    "seo_description": "Download Zlatá hokejka – vítězové a umístění podle let — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Zlatá_hokejka"
+    ]
+  }
+}

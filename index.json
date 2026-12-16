@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-16T02:14:50.115Z",
-  "total_datasets": 645,
-  "total_records": 435392,
+  "generated": "2026-12-16T02:14:58.877Z",
+  "total_datasets": 646,
+  "total_records": 435450,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -16749,6 +16749,34 @@
         "xlsx": {
           "name": "cs-velka-pardubicka-vitezove_CS.xlsx",
           "size": 15875
+        }
+      }
+    },
+    {
+      "id": "cs-zlata-hokejka-vitezove",
+      "name": "Zlatá hokejka – vítězové a umístění podle let",
+      "category": "sports",
+      "record_count": 58,
+      "columns": [
+        "rok",
+        "vitez",
+        "klub_viteze",
+        "druhe_misto",
+        "klub_druheho",
+        "treti_misto",
+        "klub_tretiho"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Zlatá_hokejka",
+      "updated": "2026-12",
+      "size": 17576,
+      "files": {
+        "csv": {
+          "name": "cs-zlata-hokejka-vitezove_CS.csv",
+          "size": 6812
+        },
+        "xlsx": {
+          "name": "cs-zlata-hokejka-vitezove_CS.xlsx",
+          "size": 9925
         }
       }
     },
