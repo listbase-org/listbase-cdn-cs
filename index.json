@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-15T02:14:27.515Z",
-  "total_datasets": 644,
-  "total_records": 435359,
+  "generated": "2026-12-16T02:14:50.115Z",
+  "total_datasets": 645,
+  "total_records": 435392,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -16509,6 +16509,31 @@
         "xlsx": {
           "name": "cs-finale-poharu-facr_CS.xlsx",
           "size": 9018
+        }
+      }
+    },
+    {
+      "id": "cs-fotbalista-roku-vitezove",
+      "name": "Fotbalista roku (Česko) – vítězové a umístění",
+      "category": "sports",
+      "record_count": 33,
+      "columns": [
+        "rok",
+        "vitez",
+        "druhe_misto",
+        "treti_misto"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Fotbalista_roku_(Česko)",
+      "updated": "2026-12",
+      "size": 6270,
+      "files": {
+        "csv": {
+          "name": "cs-fotbalista-roku-vitezove_CS.csv",
+          "size": 1924
+        },
+        "xlsx": {
+          "name": "cs-fotbalista-roku-vitezove_CS.xlsx",
+          "size": 7897
         }
       }
     },

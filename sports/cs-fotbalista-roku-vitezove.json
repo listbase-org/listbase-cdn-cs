@@ -1,0 +1,244 @@
+{
+  "id": "cs-fotbalista-roku-vitezove",
+  "name": "Fotbalista roku (Česko) – vítězové a umístění",
+  "title": "Fotbalista roku (Česko) – vítězové a umístění",
+  "description": "Vítězové ankety Fotbalista roku v Česku od roku 1993 včetně hráčů na 2. a 3. místě.",
+  "category": "sports",
+  "source": "https://cs.wikipedia.org/wiki/Fotbalista_roku_(Česko)",
+  "source_url": "https://cs.wikipedia.org/wiki/Fotbalista_roku_(Česko)",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "vitez",
+      "label": "Vitez",
+      "type": "string"
+    },
+    {
+      "key": "druhe_misto",
+      "label": "Druhe Misto",
+      "type": "string"
+    },
+    {
+      "key": "treti_misto",
+      "label": "Treti Misto",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1993,
+      "vitez": "Petr Kouba",
+      "druhe_misto": "Miroslav Kadlec",
+      "treti_misto": "Patrik Berger"
+    },
+    {
+      "rok": 1994,
+      "vitez": "Pavel Kuka",
+      "druhe_misto": "Jiří Němec",
+      "treti_misto": "Pavel Srniček"
+    },
+    {
+      "rok": 1995,
+      "vitez": "Radek Drulák",
+      "druhe_misto": "Petr Kouba",
+      "treti_misto": "Martin Frýdek"
+    },
+    {
+      "rok": 1996,
+      "vitez": "Karel Poborský Patrik Berger",
+      "druhe_misto": "—",
+      "treti_misto": "Pavel Nedvěd"
+    },
+    {
+      "rok": 1997,
+      "vitez": "Jiří Němec",
+      "druhe_misto": "",
+      "treti_misto": ""
+    },
+    {
+      "rok": 1998,
+      "vitez": "Pavel Nedvěd",
+      "druhe_misto": "",
+      "treti_misto": ""
+    },
+    {
+      "rok": 1999,
+      "vitez": "Jan Koller",
+      "druhe_misto": "",
+      "treti_misto": ""
+    },
+    {
+      "rok": 2000,
+      "vitez": "Pavel Nedvěd (2)",
+      "druhe_misto": "Tomáš Rosický",
+      "treti_misto": "Jan Koller"
+    },
+    {
+      "rok": 2001,
+      "vitez": "Tomáš Rosický",
+      "druhe_misto": "Pavel Nedvěd",
+      "treti_misto": "Jiří Jarošík"
+    },
+    {
+      "rok": 2002,
+      "vitez": "Tomáš Rosický (2)",
+      "druhe_misto": "Jan Koller",
+      "treti_misto": "Pavel Nedvěd"
+    },
+    {
+      "rok": 2003,
+      "vitez": "Pavel Nedvěd (3)",
+      "druhe_misto": "Jan Koller",
+      "treti_misto": "Karel Poborský"
+    },
+    {
+      "rok": 2004,
+      "vitez": "Pavel Nedvěd (4)",
+      "druhe_misto": "Milan Baroš",
+      "treti_misto": "Petr Čech"
+    },
+    {
+      "rok": 2005,
+      "vitez": "Petr Čech",
+      "druhe_misto": "Tomáš Rosický",
+      "treti_misto": "Pavel Nedvěd"
+    },
+    {
+      "rok": 2006,
+      "vitez": "Tomáš Rosický (3)",
+      "druhe_misto": "Petr Čech",
+      "treti_misto": "Pavel Nedvěd"
+    },
+    {
+      "rok": 2007,
+      "vitez": "Marek Jankulovski",
+      "druhe_misto": "Petr Čech",
+      "treti_misto": "Tomáš Rosický"
+    },
+    {
+      "rok": 2008,
+      "vitez": "Petr Čech (2)",
+      "druhe_misto": "Pavel Nedvěd",
+      "treti_misto": "Tomáš Ujfaluši"
+    },
+    {
+      "rok": 2009,
+      "vitez": "Petr Čech (3)",
+      "druhe_misto": "Milan Baroš",
+      "treti_misto": "Jaroslav Plašil"
+    },
+    {
+      "rok": 2010,
+      "vitez": "Petr Čech (4)",
+      "druhe_misto": "Tomáš Rosický",
+      "treti_misto": "Tomáš Ujfaluši"
+    },
+    {
+      "rok": 2011,
+      "vitez": "Petr Čech (5)",
+      "druhe_misto": "Petr Jiráček",
+      "treti_misto": "Tomáš Rosický"
+    },
+    {
+      "rok": 2012,
+      "vitez": "Petr Čech (6)",
+      "druhe_misto": "Theodor Gebre Selassie",
+      "treti_misto": "Petr Jiráček"
+    },
+    {
+      "rok": 2013,
+      "vitez": "Petr Čech (7)",
+      "druhe_misto": "Tomáš Rosický",
+      "treti_misto": "Vladimír Darida"
+    },
+    {
+      "rok": 2014,
+      "vitez": "David Lafata",
+      "druhe_misto": "Pavel Kadeřábek",
+      "treti_misto": "Tomáš Rosický"
+    },
+    {
+      "rok": 2015,
+      "vitez": "Petr Čech (8)",
+      "druhe_misto": "David Lafata",
+      "treti_misto": "Vladimír Darida"
+    },
+    {
+      "rok": 2016,
+      "vitez": "Petr Čech (9)",
+      "druhe_misto": "Vladimír Darida",
+      "treti_misto": "Bořek Dočkal"
+    },
+    {
+      "rok": 2017,
+      "vitez": "Vladimír Darida",
+      "druhe_misto": "Petr Čech",
+      "treti_misto": "Michael Krmenčík"
+    },
+    {
+      "rok": 2018,
+      "vitez": "Tomáš Vaclík",
+      "druhe_misto": "Pavel Kadeřábek",
+      "treti_misto": "Tomáš Souček"
+    },
+    {
+      "rok": 2019,
+      "vitez": "Tomáš Souček",
+      "druhe_misto": "Tomáš Vaclík",
+      "treti_misto": "Vladimír Darida"
+    },
+    {
+      "rok": 2020,
+      "vitez": "Tomáš Souček (2)",
+      "druhe_misto": "Vladimír Coufal",
+      "treti_misto": "Vladimír Darida"
+    },
+    {
+      "rok": 2021,
+      "vitez": "Patrik Schick",
+      "druhe_misto": "Tomáš Souček",
+      "treti_misto": "Vladimír Coufal"
+    },
+    {
+      "rok": 2022,
+      "vitez": "Patrik Schick (2)",
+      "druhe_misto": "Antonín Barák",
+      "treti_misto": "Jindřich Staněk"
+    },
+    {
+      "rok": 2023,
+      "vitez": "Tomáš Souček (3)",
+      "druhe_misto": "Ladislav Krejčí",
+      "treti_misto": "Vladimír Coufal"
+    },
+    {
+      "rok": 2024,
+      "vitez": "Tomáš Souček (4)",
+      "druhe_misto": "Lukáš Provod",
+      "treti_misto": "Pavel Šulc"
+    },
+    {
+      "rok": 2025,
+      "vitez": "Pavel Šulc",
+      "druhe_misto": "Patrik Schick",
+      "treti_misto": "Ladislav Krejčí"
+    }
+  ],
+  "meta": {
+    "title": "Fotbalista roku (Česko) – vítězové a umístění - Free Download",
+    "description": "Vítězové ankety Fotbalista roku v Česku od roku 1993 včetně hráčů na 2. a 3. místě. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fotbalista roku (Česko) – vítězové a umístění | ListBase",
+    "seo_description": "Download Fotbalista roku (Česko) – vítězové a umístění — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Fotbalista_roku_(Česko)"
+    ]
+  }
+}
