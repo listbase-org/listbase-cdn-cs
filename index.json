@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-16T02:14:58.877Z",
-  "total_datasets": 646,
-  "total_records": 435450,
+  "generated": "2026-12-17T02:13:46.411Z",
+  "total_datasets": 647,
+  "total_records": 435508,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "transport",
@@ -17803,6 +17803,29 @@
         "xlsx": {
           "name": "cs-penziony_CS.xlsx",
           "size": 113271
+        }
+      }
+    },
+    {
+      "id": "cs-poutni-mista-jubilejni-rok-2025",
+      "name": "Poutní místa k jubilejnímu roku 2025 v Česku",
+      "category": "tourism",
+      "record_count": 58,
+      "columns": [
+        "dieceze",
+        "nazev"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_poutních_míst_k_jubilejnímu_roku_2025_v_Česku",
+      "updated": "2026-12",
+      "size": 8943,
+      "files": {
+        "csv": {
+          "name": "cs-poutni-mista-jubilejni-rok-2025_CS.csv",
+          "size": 4753
+        },
+        "xlsx": {
+          "name": "cs-poutni-mista-jubilejni-rok-2025_CS.xlsx",
+          "size": 8591
         }
       }
     },
