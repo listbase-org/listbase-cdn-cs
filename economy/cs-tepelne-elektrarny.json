@@ -1,0 +1,368 @@
+{
+  "id": "cs-tepelne-elektrarny",
+  "name": "Tepelné elektrárny v Česku",
+  "title": "Tepelné elektrárny v Česku",
+  "description": "Přehled provozovaných i odstavených tepelných elektráren v České republice s lokalitou, kódem ENTSO-E, instalovaným výkonem (MW), počtem bloků, rokem uvedení do provozu a druhem paliva.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "plant_name",
+      "label": "Plant Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "entso_e_code",
+      "label": "Entso E Code",
+      "type": "string"
+    },
+    {
+      "key": "installed_capacity_mw",
+      "label": "Installed Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "blocks",
+      "label": "Blocks",
+      "type": "number"
+    },
+    {
+      "key": "gross_production_2010_gwh",
+      "label": "Gross Production 2010 Gwh",
+      "type": "number"
+    },
+    {
+      "key": "commissioned",
+      "label": "Commissioned",
+      "type": "string"
+    },
+    {
+      "key": "fuel",
+      "label": "Fuel",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "plant_name": "Počerady I",
+      "location": "Počerady",
+      "entso_e_code": "EPC1",
+      "installed_capacity_mw": 1050,
+      "blocks": 5,
+      "gross_production_2010_gwh": 7019,
+      "commissioned": "1970–1977",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Počerady II",
+      "location": "Počerady",
+      "entso_e_code": "EPC2",
+      "installed_capacity_mw": 845,
+      "blocks": 3,
+      "gross_production_2010_gwh": "",
+      "commissioned": "2015",
+      "fuel": "zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Chvaletice",
+      "location": "Chvaletice",
+      "entso_e_code": "ECHV",
+      "installed_capacity_mw": 840,
+      "blocks": 4,
+      "gross_production_2010_gwh": 3171,
+      "commissioned": "1977–1978",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Tušimice II",
+      "location": "Tušimice",
+      "entso_e_code": "ETU2",
+      "installed_capacity_mw": 800,
+      "blocks": 4,
+      "gross_production_2010_gwh": 1905,
+      "commissioned": "1974–1975",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Prunéřov II",
+      "location": "Prunéřov",
+      "entso_e_code": "EPR2",
+      "installed_capacity_mw": 750,
+      "blocks": 3,
+      "gross_production_2010_gwh": 6363,
+      "commissioned": "1981–1982",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Ledvice IV B6",
+      "location": "Ledvice",
+      "entso_e_code": "ELED",
+      "installed_capacity_mw": 660,
+      "blocks": 1,
+      "gross_production_2010_gwh": "",
+      "commissioned": "2017",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Kladno – Dubská",
+      "location": "Kladno",
+      "entso_e_code": "EECK",
+      "installed_capacity_mw": 473,
+      "blocks": 4,
+      "gross_production_2010_gwh": 1585,
+      "commissioned": "1976–2014",
+      "fuel": "černé uhlí, hnědé uhlí, biomasa, zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "PPC Vřesová",
+      "location": "Vřesová",
+      "entso_e_code": "EPVR",
+      "installed_capacity_mw": 400,
+      "blocks": 2,
+      "gross_production_2010_gwh": 2138,
+      "commissioned": "1996",
+      "fuel": "energoplyn, zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Opatovice",
+      "location": "Opatovice n. L.",
+      "entso_e_code": "EOPA",
+      "installed_capacity_mw": 378,
+      "blocks": 6,
+      "gross_production_2010_gwh": 2023,
+      "commissioned": "1960",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Komořany",
+      "location": "Komořany",
+      "entso_e_code": "EKOM",
+      "installed_capacity_mw": 244,
+      "blocks": 8,
+      "gross_production_2010_gwh": 558,
+      "commissioned": "1951–1964",
+      "fuel": "hnědé uhlí, zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Mělník I",
+      "location": "Horní Počaply",
+      "entso_e_code": "EME1",
+      "installed_capacity_mw": 240,
+      "blocks": 4,
+      "gross_production_2010_gwh": 1439,
+      "commissioned": "1960–1961",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Teplárna Vřesová",
+      "location": "Vřesová",
+      "entso_e_code": "EVRE",
+      "installed_capacity_mw": 239,
+      "blocks": 4,
+      "gross_production_2010_gwh": 1620,
+      "commissioned": "1967–1969",
+      "fuel": "hnědé uhlí, zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Mělník II",
+      "location": "Horní Počaply",
+      "entso_e_code": "EME2",
+      "installed_capacity_mw": 220,
+      "blocks": 2,
+      "gross_production_2010_gwh": 1350,
+      "commissioned": "1971",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Třebovice",
+      "location": "Ostrava",
+      "entso_e_code": "ETBE",
+      "installed_capacity_mw": 187,
+      "blocks": 2,
+      "gross_production_2010_gwh": 910,
+      "commissioned": "1933",
+      "fuel": "černé uhlí, zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Tisová I",
+      "location": "Tisová",
+      "entso_e_code": "ETI1",
+      "installed_capacity_mw": 184,
+      "blocks": 4,
+      "gross_production_2010_gwh": 785,
+      "commissioned": "1959–1960",
+      "fuel": "hnědé uhlí, biomasa",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Štětí",
+      "location": "Štětí",
+      "entso_e_code": "",
+      "installed_capacity_mw": 164,
+      "blocks": 3,
+      "gross_production_2010_gwh": 602,
+      "commissioned": "1984–2008",
+      "fuel": "??",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Plzeň",
+      "location": "Plzeň",
+      "entso_e_code": "ETPL",
+      "installed_capacity_mw": 151,
+      "blocks": 3,
+      "gross_production_2010_gwh": 656,
+      "commissioned": "1984–2008",
+      "fuel": "hnědé uhlí , zemní plyn , biomasa",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Poříčí",
+      "location": "Poříčí",
+      "entso_e_code": "EPOR",
+      "installed_capacity_mw": 110,
+      "blocks": 2,
+      "gross_production_2010_gwh": 593,
+      "commissioned": "1957",
+      "fuel": "hnědé uhlí, biomasa, černé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Ledvice 3",
+      "location": "Ledvice",
+      "entso_e_code": "ELED2",
+      "installed_capacity_mw": 110,
+      "blocks": 1,
+      "gross_production_2010_gwh": 651,
+      "commissioned": "1967",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Špičkový zdroj Prostějov",
+      "location": "Prostějov",
+      "entso_e_code": "",
+      "installed_capacity_mw": 108,
+      "blocks": 2,
+      "gross_production_2010_gwh": "",
+      "commissioned": "",
+      "fuel": "zemní plyn",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Hodonín",
+      "location": "Hodonín",
+      "entso_e_code": "",
+      "installed_capacity_mw": 107,
+      "blocks": 2,
+      "gross_production_2010_gwh": 430,
+      "commissioned": "1951–1957",
+      "fuel": "hnědé uhlí, biomasa",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Litvínov T700",
+      "location": "Litvínov",
+      "entso_e_code": "",
+      "installed_capacity_mw": 106,
+      "blocks": 4,
+      "gross_production_2010_gwh": 814,
+      "commissioned": "1963–1995",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Tisová II",
+      "location": "Tisová",
+      "entso_e_code": "ETI2",
+      "installed_capacity_mw": 105,
+      "blocks": 1,
+      "gross_production_2010_gwh": 756,
+      "commissioned": "1961",
+      "fuel": "hnědé uhlí",
+      "status": "V provozu"
+    },
+    {
+      "plant_name": "Ostrava-Kunčice",
+      "location": "Ostrava",
+      "entso_e_code": "",
+      "installed_capacity_mw": 875,
+      "blocks": 12,
+      "gross_production_2010_gwh": "",
+      "commissioned": "1957–2017",
+      "fuel": "černé uhlí, vysokopecní plyn , koksárenský plyn",
+      "status": "Odstavena (2024)"
+    },
+    {
+      "plant_name": "Dětmarovice",
+      "location": "Dětmarovice",
+      "entso_e_code": "",
+      "installed_capacity_mw": 800,
+      "blocks": 4,
+      "gross_production_2010_gwh": "",
+      "commissioned": "1975–1976",
+      "fuel": "černé uhlí",
+      "status": "Odstavena (2025)"
+    },
+    {
+      "plant_name": "Ledvice 2",
+      "location": "Ledvice",
+      "entso_e_code": "",
+      "installed_capacity_mw": "",
+      "blocks": 2,
+      "gross_production_2010_gwh": "",
+      "commissioned": "1967",
+      "fuel": "hnědé uhlí",
+      "status": "Odstavena (2015)"
+    },
+    {
+      "plant_name": "Teplárna Malešice",
+      "location": "Malešice",
+      "entso_e_code": "",
+      "installed_capacity_mw": 122,
+      "blocks": 4,
+      "gross_production_2010_gwh": "",
+      "commissioned": "&0000000000000158.000000 158",
+      "fuel": "uhlí",
+      "status": "Odstavena (?)"
+    }
+  ],
+  "meta": {
+    "title": "Tepelné elektrárny v Česku - Free Download",
+    "description": "Přehled provozovaných i odstavených tepelných elektráren v České republice s lokalitou, kódem ENTSO-E, instalovaným výkonem (MW), počtem bloků, rokem uvedení do provozu a druhem paliva. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tepelné elektrárny v Česku | ListBase",
+    "seo_description": "Download Tepelné elektrárny v Česku — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

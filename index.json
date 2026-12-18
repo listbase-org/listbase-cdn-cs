@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-18T02:25:18.031Z",
-  "total_datasets": 648,
-  "total_records": 437892,
+  "generated": "2026-12-18T02:25:27.076Z",
+  "total_datasets": 649,
+  "total_records": 437919,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -2032,6 +2032,36 @@
         "xlsx": {
           "name": "cs-statni-dluh-a-saldo-rozpoctu_CS.xlsx",
           "size": 9156
+        }
+      }
+    },
+    {
+      "id": "cs-tepelne-elektrarny",
+      "name": "Tepelné elektrárny v Česku",
+      "category": "economy",
+      "record_count": 27,
+      "columns": [
+        "plant_name",
+        "location",
+        "entso_e_code",
+        "installed_capacity_mw",
+        "blocks",
+        "gross_production_2010_gwh",
+        "commissioned",
+        "fuel",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10288,
+      "files": {
+        "csv": {
+          "name": "cs-tepelne-elektrarny_CS.csv",
+          "size": 2711
+        },
+        "xlsx": {
+          "name": "cs-tepelne-elektrarny_CS.xlsx",
+          "size": 8698
         }
       }
     },
