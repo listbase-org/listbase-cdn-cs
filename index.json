@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-19T02:16:23.890Z",
-  "total_datasets": 650,
-  "total_records": 437940,
+  "generated": "2026-12-19T02:16:31.997Z",
+  "total_datasets": 651,
+  "total_records": 437948,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -17436,6 +17436,31 @@
         "xlsx": {
           "name": "cs-liturgicky-kalendar-sanktoral_CS.xlsx",
           "size": 15913
+        }
+      }
+    },
+    {
+      "id": "cs-osm-rocnich-obdobi",
+      "name": "Osm ročních období v českém prostředí",
+      "category": "time",
+      "record_count": 8,
+      "columns": [
+        "obdobi",
+        "jiny_nazev",
+        "zacatek_svatek",
+        "zacatek_datum"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Roční_období",
+      "updated": "2026-12",
+      "size": 2871,
+      "files": {
+        "csv": {
+          "name": "cs-osm-rocnich-obdobi_CS.csv",
+          "size": 459
+        },
+        "xlsx": {
+          "name": "cs-osm-rocnich-obdobi_CS.xlsx",
+          "size": 7118
         }
       }
     },

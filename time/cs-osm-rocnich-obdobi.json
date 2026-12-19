@@ -1,0 +1,94 @@
+{
+  "id": "cs-osm-rocnich-obdobi",
+  "name": "Osm ročních období v českém prostředí",
+  "title": "Osm ročních období v českém prostředí",
+  "description": "Tradiční členění roku na osm ročních období, které se v českém prostředí objevovalo ještě v 19. století, s počátkem podle svátku a data.",
+  "category": "time",
+  "source": "https://cs.wikipedia.org/wiki/Roční_období",
+  "source_url": "https://cs.wikipedia.org/wiki/Roční_období",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "obdobi",
+      "label": "Obdobi",
+      "type": "string"
+    },
+    {
+      "key": "jiny_nazev",
+      "label": "Jiny Nazev",
+      "type": "string"
+    },
+    {
+      "key": "zacatek_svatek",
+      "label": "Zacatek Svatek",
+      "type": "string"
+    },
+    {
+      "key": "zacatek_datum",
+      "label": "Zacatek Datum",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "obdobi": "pozimek",
+      "jiny_nazev": "předjaří",
+      "zacatek_svatek": "svatého Matěje",
+      "zacatek_datum": "24. února"
+    },
+    {
+      "obdobi": "jaro",
+      "jiny_nazev": "",
+      "zacatek_svatek": "svatého Josefa",
+      "zacatek_datum": "9. března"
+    },
+    {
+      "obdobi": "podletí",
+      "jiny_nazev": "",
+      "zacatek_svatek": "svatého Jana Nepomuckého",
+      "zacatek_datum": "19. května"
+    },
+    {
+      "obdobi": "léto",
+      "jiny_nazev": "",
+      "zacatek_svatek": "svatého Medarda",
+      "zacatek_datum": "8. června"
+    },
+    {
+      "obdobi": "poletí",
+      "jiny_nazev": "polétí",
+      "zacatek_svatek": "Panny Marie kořenné",
+      "zacatek_datum": "15. srpna"
+    },
+    {
+      "obdobi": "podzimek",
+      "jiny_nazev": "podzim",
+      "zacatek_svatek": "svatého Matouše",
+      "zacatek_datum": "21. září"
+    },
+    {
+      "obdobi": "předzima",
+      "jiny_nazev": "",
+      "zacatek_svatek": "svatého Martina",
+      "zacatek_datum": "11. listopadu"
+    },
+    {
+      "obdobi": "zima",
+      "jiny_nazev": "",
+      "zacatek_svatek": "Narození Páně",
+      "zacatek_datum": "25. prosince"
+    }
+  ],
+  "meta": {
+    "title": "Osm ročních období v českém prostředí - Free Download",
+    "description": "Tradiční členění roku na osm ročních období, které se v českém prostředí objevovalo ještě v 19. století, s počátkem podle svátku a data. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Osm ročních období v českém prostředí | ListBase",
+    "seo_description": "Download Osm ročních období v českém prostředí — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Roční_období"
+    ]
+  }
+}
