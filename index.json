@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-18T02:25:27.076Z",
-  "total_datasets": 649,
-  "total_records": 437919,
+  "generated": "2026-12-19T02:16:23.890Z",
+  "total_datasets": 650,
+  "total_records": 437940,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -17341,6 +17341,28 @@
         "xlsx": {
           "name": "cs-ceske-nazvy-mesicu-etymologie_CS.xlsx",
           "size": 7696
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-pranostiky",
+      "name": "České pranostiky",
+      "category": "time",
+      "record_count": 21,
+      "columns": [
+        "pranostika"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Pranostika",
+      "updated": "2026-12",
+      "size": 2834,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-pranostiky_CS.csv",
+          "size": 978
+        },
+        "xlsx": {
+          "name": "cs-ceske-pranostiky_CS.xlsx",
+          "size": 7356
         }
       }
     },
