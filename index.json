@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-19T02:16:31.997Z",
-  "total_datasets": 651,
-  "total_records": 437948,
+  "generated": "2026-12-19T02:16:39.517Z",
+  "total_datasets": 652,
+  "total_records": 438044,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -10241,6 +10241,28 @@
         "xlsx": {
           "name": "cs-veznice_CS.xlsx",
           "size": 9640
+        }
+      }
+    },
+    {
+      "id": "cs-zakony-parlamentu-ceske-republiky",
+      "name": "Zákony Parlamentu České republiky",
+      "category": "law",
+      "record_count": 96,
+      "columns": [
+        "zakon"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:Zákony_Parlamentu_České_republiky",
+      "updated": "2026-12",
+      "size": 7663,
+      "files": {
+        "csv": {
+          "name": "cs-zakony-parlamentu-ceske-republiky_CS.csv",
+          "size": 3655
+        },
+        "xlsx": {
+          "name": "cs-zakony-parlamentu-ceske-republiky_CS.xlsx",
+          "size": 8839
         }
       }
     },
