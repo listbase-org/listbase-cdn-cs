@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-20T02:21:57.723Z",
-  "total_datasets": 654,
-  "total_records": 438100,
+  "generated": "2026-12-20T02:22:06.896Z",
+  "total_datasets": 655,
+  "total_records": 438239,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -9802,6 +9802,30 @@
         "xlsx": {
           "name": "cs-slovniky-cizich-slov_CS.xlsx",
           "size": 10933
+        }
+      }
+    },
+    {
+      "id": "cs-vyjmenovana-slova",
+      "name": "Vyjmenovaná slova v češtině",
+      "category": "language",
+      "record_count": 139,
+      "columns": [
+        "letter",
+        "entry",
+        "group"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Vyjmenovaná_slova",
+      "updated": "2026-12",
+      "size": 20147,
+      "files": {
+        "csv": {
+          "name": "cs-vyjmenovana-slova_CS.csv",
+          "size": 10261
+        },
+        "xlsx": {
+          "name": "cs-vyjmenovana-slova_CS.xlsx",
+          "size": 11340
         }
       }
     },

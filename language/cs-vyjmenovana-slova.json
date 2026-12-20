@@ -1,0 +1,736 @@
+{
+  "id": "cs-vyjmenovana-slova",
+  "name": "Vyjmenovaná slova v češtině",
+  "title": "Vyjmenovaná slova v češtině",
+  "description": "Seznam vyjmenovaných slov v češtině po souhláskách B, L, M, P, S, V a Z, včetně vlastních jmen, s poznámkami.",
+  "category": "language",
+  "source": "https://cs.wikipedia.org/wiki/Vyjmenovaná_slova",
+  "source_url": "https://cs.wikipedia.org/wiki/Vyjmenovaná_slova",
+  "updated": "2026-12",
+  "record_count": 139,
+  "columns": [
+    {
+      "key": "letter",
+      "label": "Letter",
+      "type": "string"
+    },
+    {
+      "key": "entry",
+      "label": "Entry",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "letter": "B",
+      "entry": "by (→ aby, kdyby, bych, byste atd.)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "být být (existovat) × bít (tlouct) dobýt (zmocnit se) × dobít ( baterii , zvěř ) nabýt (získat) × nabít ( náboj ) zbýt (zůstat) × zbít (zmlátit) Slova bydlit, obyvatel, byt , příbytek, nábytek , dobytek , zbytek jsou také odvozená od slova být , ale tato souvislost už není zcela zřejmá, pročež se zpravidla uvádějí zvlášť.",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "bydlit etymologicky původnějším tvarem je ovšem bydlo bydlo (příbytek) × bidlo (tyč)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "obyvatel",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "byt",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "příbytek",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "nábytek",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "dobytek",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "(zbytek )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "obyčej (obyčejný) toto slovo má původ ve stejném základu jako „obvyklý“, v však zde splynulo s b",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "bystrý (→ Bystrá , Bystrá nad Jizerou )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "bylina (→ býložravec, Brumov-Bylnice ) býlí (plevel) × bílí (zbarveni bíle) pelyněk černobýl , celík zlatobýl",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "kobyla (→ Kobylnice , Kobylí )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "býk (→ Býkovice )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "Přibyslav",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "(babyka) babyčka (malá babyka) × babička (prarodič)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "B",
+      "entry": "Bydžov",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Býchory",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Byseň",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Přibyslav , Přibyslavice",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Bylany",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Hrabyně",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Rabyně",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Byšice",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Kobylisy",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Zbyněk",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Zbyšek",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Radobýl",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Hlubyně [ chybí zdroj ]",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Obyčtov",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Zbýšov",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Býšť",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Bystřice ( Nová Bystřice , Bystřice nad Pernštejnem )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "B",
+      "entry": "Byteš – město Velká Byteš bylo roku 1924 oficiálně přejmenováno na Velká Bíteš , do té doby bylo uváděno ve vyjmenovaných slovech",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "L",
+      "entry": "slyšet",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "mlýn mlít (koncovka vzoru třít)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "blýskat se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "polykat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "plynout (plyn)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "plýtvat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "vzlykat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "lysý",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "lýtko",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "lýko lýčený (z lýka) × líčený (předstíraný, malovaný) ale lísat se, lišaj , lišej",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "lyže (slovo přejaté z ruštiny ) ližina (trámec) odvozeno od již neužívaného slova líha",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "pelyněk",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "plyš",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "( slynout ) ale slinout, slinovat (stlačením nebo spečením pevně spojit drobnější částice) , slín",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "( plytký )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "( vlys ) vlis (k vlisovat) × vlys (ozdobný pruh na stěně)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "L",
+      "entry": "Volyně ( Volyňka ), dříve uváděna též Volyň",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "L",
+      "entry": "Lysolaje (příbuzné s lysý )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "L",
+      "entry": "lišaj , ve 30. a 40. letech 20. století byla ve slovnících správná podoba lyšaj , Pravidla českého pravopisu z roku 1957 již uvádějí jedinou správnou podobu lišaj",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "M",
+      "entry": "my my všichni × mi (mně)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "mýt (→ mýdlo, myčka, umyvadlo) mýt (čistit) × mít (vlastnit) mýval (zvíře) × míval (měl)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "myslet i myslit",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "mýlit se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "hmyz",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "myš",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "hlemýžď",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "mýtit vymýtit (vykácet) × vymítat (vypuzovat např. ďábla ; příbuzné s vymetat, promítat atd.)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "zamykat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "smýkat (→ smýčit, smyčec)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "dmýchat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "chmýří",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "nachomýtnout se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "( mýto )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "( mykat )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "( mys )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "( sumýš )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "M",
+      "entry": "Nezamyslice",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "M",
+      "entry": "Litomyšl",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "M",
+      "entry": "Kamýk",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "M",
+      "entry": "Vysoké Mýto (odvozené od mýto )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "M",
+      "entry": "Přemysl (→ Nezamysl, Křesomysl apod.)",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "P",
+      "entry": "pýcha pýchavka je, stejně jako pýcha, odvozená ze zaniklého slovesa pýchati (dout, foukat) × píchat (bodat)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pytel",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pysk × pisk (pískot, základ ptačího pera )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "netopýr",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "slepýš slepýš ( plaz ) × slepíš ( lepidlem )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pyl opylovat (oplodňovat pylem) × opilovat (obrousit)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "kopyto",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "klopýtat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "třpytit se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "zpytovat (→ přípona -zpyt )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pykat pikaná (dětská hra) , pikola, pikat (slovo možná onomastického původu z citoslovce pik , piky piky na hlavu , popř. může souviset se slovem pikle nebo pocházet z němčiny ) Příruční slovník jazyka českého z r. 1944–1948 uváděl i pro dětskou hru tvar „pykat“, Slovník spisovného jazyka českého z roku 1960 začal obě slova pravopisně rozlišovat.",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pýr",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pýřit se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "čepýřit se",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pýří (chmýří)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "pyj",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "P",
+      "entry": "Chropyně",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "P",
+      "entry": "Pyšely",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "P",
+      "entry": "Přepychy",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "P",
+      "entry": "Spytihněv",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "syn",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sytý (→ sycený, Nesyt )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sýr sýrový (ze sýra) × sírový (ze síry)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "syrový syrý (syrový) × sirý (opuštěný)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sychravý",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "usychat i usýchat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sýkora",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sýček (→ sýc)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sysel",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "syčet",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "sypat (→ sýpka)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "S",
+      "entry": "Bosyně",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "Sychrov původní název mnoha Sychrovů je Sichrov",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "sirob , sirup (do změny v roce 1957 bylo v pravidlech pravopisu uvedeno jako syrob a syrup pod vlivem mylného etymologického výkladu )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "sípat (chraptět)",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "sivý (šedivý)",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "S",
+      "entry": "osyka – strom topol osika , Pravidla českého pravopisu a mluvnice do 30. let 20. století uváděla tvar osyka , protože se samohláska i po s, z, c od 16. stol. vyslovovala široce a psala se y",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "vy, vykat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "vysoký výška × vížka (věžička)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "výt výt (pes vyje) × vít (vinout)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "výskat výskat (jásat) × vískat (probírat se někomu ve vlasech)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "zvykat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "žvýkat",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "vydra",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "výr výr ( sova ) × vír (krouživý pohyb)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "vyžle , (původně plemeno loveckého psíka, později přeneseně pes-strašidlo a poté hubené dítě )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "povyk",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "výheň",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "předpony vy- a vý- například vy-setý (mák) visutý (visící) × vysunutý",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "cavyky",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "vyza",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "kavyl",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "V",
+      "entry": "Výpřež (předpona vy-, odvozeno ze slovesa vypřahati )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Výtoň (předpona vy-, odvozeno ze slovesa vytnout )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Vyškov (odvozeno od slova vysoký )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Vysočany (odvozeno od slova vysoký )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Vyšehrad (odvozeno od slova vysoký )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Vyžlovka (odvozeno od slova vyžle )",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "viklat, zviklat (zbavit jistoty)",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "V",
+      "entry": "Vizovice",
+      "group": "vlastní jména a odvozeniny"
+    },
+    {
+      "letter": "Z",
+      "entry": "brzy brzičko (přípona -ičko, jako mal-ičko)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "Z",
+      "entry": "jazyk (→ jazylka )",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "Z",
+      "entry": "nazývat (se) (→ ozývat se, vzývat) zívat (únavou) → nazívat se (často zívat)",
+      "group": "základní vyjmenovaná slova"
+    },
+    {
+      "letter": "Z",
+      "entry": "Ruzyně",
+      "group": "vlastní jména a odvozeniny"
+    }
+  ],
+  "meta": {
+    "title": "Vyjmenovaná slova v češtině - Free Download",
+    "description": "Seznam vyjmenovaných slov v češtině po souhláskách B, L, M, P, S, V a Z, včetně vlastních jmen, s poznámkami. Contains 139 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vyjmenovaná slova v češtině | ListBase",
+    "seo_description": "Download Vyjmenovaná slova v češtině — 139 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 139 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Vyjmenovaná_slova"
+    ]
+  }
+}
