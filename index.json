@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-20T02:21:48.512Z",
-  "total_datasets": 653,
-  "total_records": 438081,
+  "generated": "2026-12-20T02:21:57.723Z",
+  "total_datasets": 654,
+  "total_records": 438100,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3965,6 +3965,28 @@
         "xlsx": {
           "name": "cs-ceny-zakladnich-potravin-mesicne_CS.xlsx",
           "size": 14892
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-polevky",
+      "name": "České polévky",
+      "category": "food",
+      "record_count": 19,
+      "columns": [
+        "soup"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:%C4%8Cesk%C3%A9_pol%C3%A9vky",
+      "updated": "2026-12",
+      "size": 2078,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-polevky_CS.csv",
+          "size": 347
+        },
+        "xlsx": {
+          "name": "cs-ceske-polevky_CS.xlsx",
+          "size": 6972
         }
       }
     },
