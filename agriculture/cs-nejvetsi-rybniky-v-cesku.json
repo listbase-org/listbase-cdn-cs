@@ -1,0 +1,436 @@
+{
+  "id": "cs-nejvetsi-rybniky-v-cesku",
+  "name": "Největší rybníky v Česku",
+  "title": "Největší rybníky v Česku",
+  "description": "Největší rybníky v Česku podle rozlohy: rozloha, hloubka, nadmořská výška, objem, odtok a okres.",
+  "category": "agriculture",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_rybníků_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_rybníků_v_Česku",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "pond",
+      "label": "Pond",
+      "type": "string"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "depth_m",
+      "label": "Depth M",
+      "type": "number"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "number"
+    },
+    {
+      "key": "volume_million_m3",
+      "label": "Volume Million M3",
+      "type": "number"
+    },
+    {
+      "key": "outflow",
+      "label": "Outflow",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "pond": "Rožmberk",
+      "area_ha": 647,
+      "depth_m": 6.2,
+      "elevation_m": 427,
+      "volume_million_m3": 5.86,
+      "outflow": "Lužnice a Potěšilka",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "2",
+      "pond": "Bezdrev",
+      "area_ha": 425,
+      "depth_m": 7,
+      "elevation_m": 381,
+      "volume_million_m3": 5.63,
+      "outflow": "Netolický potok ( Vltava )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "3",
+      "pond": "Horusický rybník",
+      "area_ha": 415,
+      "depth_m": 6,
+      "elevation_m": 416,
+      "volume_million_m3": 3.97,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Tábor"
+    },
+    {
+      "rank": "4",
+      "pond": "Dvořiště",
+      "area_ha": 388,
+      "depth_m": 4.5,
+      "elevation_m": 434,
+      "volume_million_m3": 6.65,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "5",
+      "pond": "Velký Tisý",
+      "area_ha": 317,
+      "depth_m": 3.4,
+      "elevation_m": 421,
+      "volume_million_m3": 4.28,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "6",
+      "pond": "Máchovo jezero",
+      "area_ha": 312,
+      "depth_m": 5.2,
+      "elevation_m": 266,
+      "volume_million_m3": 6.78,
+      "outflow": "Robečský potok ( Ploučnice )",
+      "district": "Česká Lípa"
+    },
+    {
+      "rank": "7",
+      "pond": "Záblatský rybník",
+      "area_ha": 310,
+      "depth_m": 3,
+      "elevation_m": 427,
+      "volume_million_m3": 3.35,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "8",
+      "pond": "Nesyt",
+      "area_ha": 296,
+      "depth_m": 3,
+      "elevation_m": 175,
+      "volume_million_m3": 4.5,
+      "outflow": "Včelínek ( Dyje )",
+      "district": "Břeclav"
+    },
+    {
+      "rank": "9",
+      "pond": "Žehuňský rybník",
+      "area_ha": 258,
+      "depth_m": 6,
+      "elevation_m": 204,
+      "volume_million_m3": 6,
+      "outflow": "Cidlina",
+      "district": "Kolín"
+    },
+    {
+      "rank": "10",
+      "pond": "Dehtář",
+      "area_ha": 246,
+      "depth_m": 6,
+      "elevation_m": 406,
+      "volume_million_m3": 6.12,
+      "outflow": "Dehtářský potok ( Vltava )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "11",
+      "pond": "Jaroslavický rybník",
+      "area_ha": 245,
+      "depth_m": 5,
+      "elevation_m": 185,
+      "volume_million_m3": "?",
+      "outflow": "Mlýnská strouha ( Dyje )",
+      "district": "Znojmo"
+    },
+    {
+      "rank": "12",
+      "pond": "Staňkovský rybník",
+      "area_ha": 241,
+      "depth_m": 8.5,
+      "elevation_m": 469,
+      "volume_million_m3": 6.6,
+      "outflow": "Koštěnický potok ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "13",
+      "pond": "Velká Holná",
+      "area_ha": 230,
+      "depth_m": 3,
+      "elevation_m": 453,
+      "volume_million_m3": "?",
+      "outflow": "Holenský potok ( Nežárka )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "14",
+      "pond": "Velké Dářko",
+      "area_ha": 206,
+      "depth_m": 3,
+      "elevation_m": 610,
+      "volume_million_m3": 3.37,
+      "outflow": "Sázava",
+      "district": "Žďár nad Sázavou"
+    },
+    {
+      "rank": "15",
+      "pond": "Svět",
+      "area_ha": 202,
+      "depth_m": 3,
+      "elevation_m": 436,
+      "volume_million_m3": 3.325,
+      "outflow": "Spolský potok ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "16",
+      "pond": "Bošilecký rybník",
+      "area_ha": 200,
+      "depth_m": "?",
+      "elevation_m": 420,
+      "volume_million_m3": 1.81,
+      "outflow": "Bošilecký potok ( Lužnice )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "17",
+      "pond": "Kačležský rybník",
+      "area_ha": 196,
+      "depth_m": 2,
+      "elevation_m": 530,
+      "volume_million_m3": 3.4,
+      "outflow": "Koštěnický potok ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "18",
+      "pond": "Koclířov",
+      "area_ha": 202,
+      "depth_m": "?",
+      "elevation_m": "?",
+      "volume_million_m3": 1.95,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "19",
+      "pond": "Novoveský rybník",
+      "area_ha": 174,
+      "depth_m": 2,
+      "elevation_m": 178,
+      "volume_million_m3": 2.2,
+      "outflow": "Olbramovický potok ( Jihlava )",
+      "district": "Brno-venkov"
+    },
+    {
+      "rank": "20",
+      "pond": "Opatovický rybník",
+      "area_ha": 161,
+      "depth_m": 3,
+      "elevation_m": 436,
+      "volume_million_m3": 1.9,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "21",
+      "pond": "Bohdanečský rybník",
+      "area_ha": 160,
+      "depth_m": 2,
+      "elevation_m": 218,
+      "volume_million_m3": "?",
+      "outflow": "Opatovický kanál ( Labe )",
+      "district": "Pardubice"
+    },
+    {
+      "rank": "22",
+      "pond": "Kaňov",
+      "area_ha": 159,
+      "depth_m": "?",
+      "elevation_m": 427,
+      "volume_million_m3": 1.49,
+      "outflow": "Zlatá stoka ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "23",
+      "pond": "Vrkoč",
+      "area_ha": 156,
+      "depth_m": 2,
+      "elevation_m": 173,
+      "volume_million_m3": 1.7,
+      "outflow": "Mlýnský náhon Cvrčovice ( Jihlava )",
+      "district": "Brno-venkov"
+    },
+    {
+      "rank": "24",
+      "pond": "Ponědražský rybník",
+      "area_ha": 142,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Zlatá stoka , Ponědražský potok ( Lužnice )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "25",
+      "pond": "Olšina",
+      "area_ha": 140,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Olšina ( Vltava )",
+      "district": "Český Krumlov"
+    },
+    {
+      "rank": "26",
+      "pond": "Volešek",
+      "area_ha": 137,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "??? ( Vltava )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "27",
+      "pond": "(Velký) Spolský rybník",
+      "area_ha": 137,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Spolský potok ( Lužnice )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "28",
+      "pond": "Starý rybník",
+      "area_ha": 130,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Mlýnský náhon Cvrčovice",
+      "district": "Brno-venkov"
+    },
+    {
+      "rank": "29",
+      "pond": "Krvavý rybník",
+      "area_ha": 137,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Lomský potok ( Nežárka )",
+      "district": "Jindřichův Hradec"
+    },
+    {
+      "rank": "30",
+      "pond": "(Velký) Žárský rybník",
+      "area_ha": 120,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Žárský potok ( Stropnice )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "31",
+      "pond": "Munický rybník",
+      "area_ha": 112,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Munický potok , ??? ( Vltava )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "32",
+      "pond": "Labuť",
+      "area_ha": 108,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Kostratecký potok ( Lomnice )",
+      "district": "Strakonice"
+    },
+    {
+      "rank": "33",
+      "pond": "Vlkovický rybník",
+      "area_ha": 105,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Miletínský potok ( Lužnice )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "34",
+      "pond": "Vlhlavský rybník",
+      "area_ha": 105,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Pištínský potok ( Vltava )",
+      "district": "České Budějovice"
+    },
+    {
+      "rank": "35",
+      "pond": "Řežabinec",
+      "area_ha": 105,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Řežabinský potok ( Otava )",
+      "district": "Písek"
+    },
+    {
+      "rank": "36",
+      "pond": "Kovčínský rybník",
+      "area_ha": 104,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Kovčínský potok ( Úslava )",
+      "district": "Klatovy"
+    },
+    {
+      "rank": "37",
+      "pond": "Blatec (u Dívčic)",
+      "area_ha": 103,
+      "depth_m": "",
+      "elevation_m": "",
+      "volume_million_m3": "",
+      "outflow": "Jamský potok ( Vltava )",
+      "district": "České Budějovice"
+    }
+  ],
+  "meta": {
+    "title": "Největší rybníky v Česku - Free Download",
+    "description": "Největší rybníky v Česku podle rozlohy: rozloha, hloubka, nadmořská výška, objem, odtok a okres. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Největší rybníky v Česku | ListBase",
+    "seo_description": "Download Největší rybníky v Česku — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_rybníků_v_Česku"
+    ]
+  }
+}

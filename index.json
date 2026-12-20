@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-12-19T02:16:39.517Z",
-  "total_datasets": 652,
-  "total_records": 438044,
+  "generated": "2026-12-20T02:21:48.512Z",
+  "total_datasets": 653,
+  "total_records": 438081,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -250,6 +250,35 @@
         "xlsx": {
           "name": "cs-ministri-zemedelstvi_CS.xlsx",
           "size": 8017
+        }
+      }
+    },
+    {
+      "id": "cs-nejvetsi-rybniky-v-cesku",
+      "name": "Největší rybníky v Česku",
+      "category": "agriculture",
+      "record_count": 37,
+      "columns": [
+        "rank",
+        "pond",
+        "area_ha",
+        "depth_m",
+        "elevation_m",
+        "volume_million_m3",
+        "outflow",
+        "district"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_rybníků_v_Česku",
+      "updated": "2026-12",
+      "size": 11127,
+      "files": {
+        "csv": {
+          "name": "cs-nejvetsi-rybniky-v-cesku_CS.csv",
+          "size": 3430
+        },
+        "xlsx": {
+          "name": "cs-nejvetsi-rybniky-v-cesku_CS.xlsx",
+          "size": 9062
         }
       }
     },
