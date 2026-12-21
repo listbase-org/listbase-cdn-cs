@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-20T02:22:06.896Z",
-  "total_datasets": 655,
-  "total_records": 438239,
+  "generated": "2026-12-21T02:29:03.820Z",
+  "total_datasets": 656,
+  "total_records": 438274,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -3629,6 +3629,34 @@
         "xlsx": {
           "name": "cs-banky-certis_CS.xlsx",
           "size": 9604
+        }
+      }
+    },
+    {
+      "id": "cs-clenove-bankovni-rady-cnb",
+      "name": "Členové Bankovní rady České národní banky",
+      "category": "finance",
+      "record_count": 35,
+      "columns": [
+        "no",
+        "name",
+        "start",
+        "end",
+        "role",
+        "appointed_by",
+        "note"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_%C4%8Dlen%C5%AF_Bankovn%C3%AD_rady_%C4%8Cesk%C3%A9_n%C3%A1rodn%C3%AD_banky",
+      "updated": "2026-12",
+      "size": 10724,
+      "files": {
+        "csv": {
+          "name": "cs-clenove-bankovni-rady-cnb_CS.csv",
+          "size": 4435
+        },
+        "xlsx": {
+          "name": "cs-clenove-bankovni-rady-cnb_CS.xlsx",
+          "size": 8868
         }
       }
     },

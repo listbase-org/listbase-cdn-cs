@@ -1,0 +1,376 @@
+{
+  "id": "cs-clenove-bankovni-rady-cnb",
+  "name": "Členové Bankovní rady České národní banky",
+  "title": "Členové Bankovní rady České národní banky",
+  "description": "Členové Bankovní rady České národní banky od roku 1993 s datem nástupu a odchodu, funkcí a tím, kdo je jmenoval.",
+  "category": "finance",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_%C4%8Dlen%C5%AF_Bankovn%C3%AD_rady_%C4%8Cesk%C3%A9_n%C3%A1rodn%C3%AD_banky",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_%C4%8Dlen%C5%AF_Bankovn%C3%AD_rady_%C4%8Cesk%C3%A9_n%C3%A1rodn%C3%AD_banky",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "type": "string"
+    },
+    {
+      "key": "appointed_by",
+      "label": "Appointed By",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": "1.",
+      "name": "Josef Tošovský",
+      "start": "20. ledna 1993",
+      "end": "30. listopadu 2000",
+      "role": "guvernér",
+      "appointed_by": "Milan Uhde, Václav Havel",
+      "note": "Od 17. prosince 1997 do 22. července 1998 vykonával funkci premiéra, v ČNB dočasně zastupován Pavlem Kysilkou ."
+    },
+    {
+      "no": "2.",
+      "name": "Pavel Kysilka",
+      "start": "13. února 1993",
+      "end": "12. února 1999",
+      "role": "viceguvernér",
+      "appointed_by": "Václav Havel",
+      "note": "Zastupující guvernér od 17. prosince 1997 do 22. července 1998."
+    },
+    {
+      "no": "3.",
+      "name": "Jan Vít",
+      "start": "13. února 1993",
+      "end": "12. února 1999",
+      "role": "viceguvernér",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "4.",
+      "name": "Ota Kaftan",
+      "start": "13. února 1993",
+      "end": "12. února 1999",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "5.",
+      "name": "Miroslav Kučera",
+      "start": "13. února 1993",
+      "end": "9. listopadu 1995",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "6.",
+      "name": "Jiří Pospíšil",
+      "start": "13. února 1993",
+      "end": "12. února 1999",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "7.",
+      "name": "Miroslav Hrnčíř",
+      "start": "27. února 1996",
+      "end": "30. listopadu 2000",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "8.",
+      "name": "Luděk Niedermayer",
+      "start": "27. února 1996",
+      "end": "26. února 2008",
+      "role": "člen bankovní rady, viceguvernér",
+      "appointed_by": "Václav Havel",
+      "note": "Viceguvernér od 1. prosince 2000."
+    },
+    {
+      "no": "9.",
+      "name": "Oldřich Dědek",
+      "start": "13. února 1999",
+      "end": "12. února 2005",
+      "role": "viceguvernér",
+      "appointed_by": "Václav Havel",
+      "note": "první funkční období"
+    },
+    {
+      "no": "10.",
+      "name": "Zdeněk Tůma",
+      "start": "13. února 1999",
+      "end": "30. června 2010",
+      "role": "viceguvernér, guvernér",
+      "appointed_by": "Václav Havel, Václav Klaus",
+      "note": "Guvernér od 1. prosince 2000 do 30. června 2010."
+    },
+    {
+      "no": "11.",
+      "name": "Pavel Racocha",
+      "start": "13. února 1999",
+      "end": "12. února 2005",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "12.",
+      "name": "Pavel Štěpánek",
+      "start": "13. února 1999",
+      "end": "12. února 2005",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "13.",
+      "name": "Michaela Erbenová",
+      "start": "1. prosince 2000",
+      "end": "30. listopadu 2006",
+      "role": "členka bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "14.",
+      "name": "Jan Frait",
+      "start": "1. prosince 2000",
+      "end": "30. listopadu 2006",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Havel",
+      "note": ""
+    },
+    {
+      "no": "15.",
+      "name": "Miroslav Singer",
+      "start": "13. února 2005",
+      "end": "30. června 2016",
+      "role": "viceguvernér, guvernér",
+      "appointed_by": "Václav Klaus",
+      "note": "Guvernér od 1. července 2010 do 30. června 2016."
+    },
+    {
+      "no": "16.",
+      "name": "Robert Holman",
+      "start": "13. února 2005",
+      "end": "12. února 2011",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Klaus",
+      "note": ""
+    },
+    {
+      "no": "17.",
+      "name": "Pavel Řežábek",
+      "start": "13. února 2005",
+      "end": "12. února 2017",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Klaus",
+      "note": ""
+    },
+    {
+      "no": "18.",
+      "name": "Mojmír Hampl",
+      "start": "1. prosince 2006",
+      "end": "30. listopadu 2018",
+      "role": "člen bankovní rady, viceguvernér",
+      "appointed_by": "Václav Klaus",
+      "note": "Vicegurvernér od 1. března 2008."
+    },
+    {
+      "no": "19.",
+      "name": "Vladimír Tomšík",
+      "start": "1. prosince 2006",
+      "end": "30. listopadu 2018",
+      "role": "člen bankovní rady, viceguvernér",
+      "appointed_by": "Václav Klaus",
+      "note": "Viceguvernér od 1. července 2010."
+    },
+    {
+      "no": "20.",
+      "name": "Eva Zamrazilová",
+      "start": "1. března 2008",
+      "end": "28. února 2014",
+      "role": "členka bankovní rady",
+      "appointed_by": "Václav Klaus",
+      "note": ""
+    },
+    {
+      "no": "21.",
+      "name": "Kamil Janáček",
+      "start": "1. července 2010",
+      "end": "30. června 2016",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Klaus",
+      "note": ""
+    },
+    {
+      "no": "22.",
+      "name": "Lubomír Lízal",
+      "start": "13. února 2011",
+      "end": "12. února 2017",
+      "role": "člen bankovní rady",
+      "appointed_by": "Václav Klaus",
+      "note": ""
+    },
+    {
+      "no": "23.",
+      "name": "Jiří Rusnok",
+      "start": "1. března 2014",
+      "end": "30. června 2022",
+      "role": "člen bankovní rady, guvernér",
+      "appointed_by": "Miloš Zeman",
+      "note": "Guvernér od 1. července 2016 do 30. června 2022."
+    },
+    {
+      "no": "24.",
+      "name": "Tomáš Nidetzký",
+      "start": "1. července 2016",
+      "end": "30. června 2022",
+      "role": "člen bankovní rady, viceguvernér",
+      "appointed_by": "Miloš Zeman",
+      "note": "Viceguvernér od 1. prosince 2018 do 30. června 2022."
+    },
+    {
+      "no": "25.",
+      "name": "Vojtěch Benda",
+      "start": "1. července 2016",
+      "end": "30. června 2022",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": ""
+    },
+    {
+      "no": "26.",
+      "name": "Oldřich Dědek",
+      "start": "13. února 2017",
+      "end": "12. února 2023",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": "druhé funkční období"
+    },
+    {
+      "no": "27.",
+      "name": "Marek Mora",
+      "start": "13. února 2017",
+      "end": "12. února 2023",
+      "role": "člen bankovní rady, viceguvernér",
+      "appointed_by": "Miloš Zeman",
+      "note": "Viceguvernér od 1. prosince 2018."
+    },
+    {
+      "no": "28.",
+      "name": "Tomáš Holub",
+      "start": "1. prosince 2018",
+      "end": "30. listopadu 2024",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": ""
+    },
+    {
+      "no": "29.",
+      "name": "Aleš Michl",
+      "start": "1. prosince 2018",
+      "end": "",
+      "role": "člen bankovní rady, guvernér",
+      "appointed_by": "Miloš Zeman",
+      "note": "Guvernér od 1. července 2022."
+    },
+    {
+      "no": "30.",
+      "name": "Eva Zamrazilová",
+      "start": "1. července 2022",
+      "end": "",
+      "role": "členka bankovní rady, viceguvernérka",
+      "appointed_by": "Miloš Zeman",
+      "note": "Viceguvernérka od 1. července 2022. Byla členkou bankovní rady také v letech 2008 až 2014."
+    },
+    {
+      "no": "31.",
+      "name": "Jan Frait",
+      "start": "1. července 2022",
+      "end": "",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": "Byl členem bankovní rady také v letech 2000 až 2006. Viceguvernér od 13. února 2023."
+    },
+    {
+      "no": "32.",
+      "name": "Karina Kubelková",
+      "start": "1. července 2022",
+      "end": "",
+      "role": "členka bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": ""
+    },
+    {
+      "no": "33.",
+      "name": "Jan Kubíček",
+      "start": "13. února 2023",
+      "end": "",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": ""
+    },
+    {
+      "no": "34.",
+      "name": "Jan Procházka",
+      "start": "13. února 2023",
+      "end": "",
+      "role": "člen bankovní rady",
+      "appointed_by": "Miloš Zeman",
+      "note": ""
+    },
+    {
+      "no": "35.",
+      "name": "Jakub Seidler",
+      "start": "1. prosince 2024",
+      "end": "",
+      "role": "člen bankovní rady",
+      "appointed_by": "Petr Pavel",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Členové Bankovní rady České národní banky - Free Download",
+    "description": "Členové Bankovní rady České národní banky od roku 1993 s datem nástupu a odchodu, funkcí a tím, kdo je jmenoval. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Členové Bankovní rady České národní banky | ListBase",
+    "seo_description": "Download Členové Bankovní rady České národní banky — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_%C4%8Dlen%C5%AF_Bankovn%C3%AD_rady_%C4%8Cesk%C3%A9_n%C3%A1rodn%C3%AD_banky"
+    ]
+  }
+}
