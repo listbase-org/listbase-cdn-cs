@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-21T02:29:03.820Z",
-  "total_datasets": 656,
-  "total_records": 438274,
+  "generated": "2026-12-21T02:29:14.872Z",
+  "total_datasets": 657,
+  "total_records": 438279,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "math",
@@ -10128,6 +10128,30 @@
         "xlsx": {
           "name": "cs-okresni-soudy_CS.xlsx",
           "size": 8790
+        }
+      }
+    },
+    {
+      "id": "cs-predsedove-nejvyssiho-soudu",
+      "name": "Předsedové Nejvyššího soudu České republiky",
+      "category": "law",
+      "record_count": 5,
+      "columns": [
+        "no",
+        "name",
+        "term"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_p%C5%99edsed%C5%AF_Nejvy%C5%A1%C5%A1%C3%ADho_soudu_%C4%8Cesk%C3%A9_republiky",
+      "updated": "2026-12",
+      "size": 2139,
+      "files": {
+        "csv": {
+          "name": "cs-predsedove-nejvyssiho-soudu_CS.csv",
+          "size": 244
+        },
+        "xlsx": {
+          "name": "cs-predsedove-nejvyssiho-soudu_CS.xlsx",
+          "size": 6880
         }
       }
     },
