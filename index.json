@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-21T02:29:14.872Z",
-  "total_datasets": 657,
-  "total_records": 438279,
+  "generated": "2026-12-21T02:29:26.891Z",
+  "total_datasets": 658,
+  "total_records": 438810,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -2320,6 +2320,30 @@
         "xlsx": {
           "name": "cs-skoly_CS.xlsx",
           "size": 125660
+        }
+      }
+    },
+    {
+      "id": "cs-stredni-skoly-v-cesku",
+      "name": "Střední školy v Česku podle krajů",
+      "category": "education",
+      "record_count": 531,
+      "columns": [
+        "region",
+        "school",
+        "address"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_st%C5%99edn%C3%ADch_%C5%A1kol_v_%C4%8Cesku",
+      "updated": "2026-12",
+      "size": 87200,
+      "files": {
+        "csv": {
+          "name": "cs-stredni-skoly-v-cesku_CS.csv",
+          "size": 51743
+        },
+        "xlsx": {
+          "name": "cs-stredni-skoly-v-cesku_CS.xlsx",
+          "size": 26849
         }
       }
     },
