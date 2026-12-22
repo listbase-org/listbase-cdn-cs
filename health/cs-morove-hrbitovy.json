@@ -1,0 +1,163 @@
+{
+  "id": "cs-morove-hrbitovy",
+  "name": "Morové hřbitovy v Česku",
+  "title": "Morové hřbitovy v Česku",
+  "description": "Morové a cholerové hřbitovy v Česku s umístěním, okresem, obdobím vzniku a popisem.",
+  "category": "health",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_morových_hřbitovů_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_morových_hřbitovů_v_Česku",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Dolní hřbitov",
+      "location": "Žďár nad Sázavou",
+      "district": "Žďár nad Sázavou",
+      "period": "18. století",
+      "description": "Morový hřbitov projektovaný Janem Santinim roku 1709 ."
+    },
+    {
+      "name": "Dřevnovice",
+      "location": "Dřevnovice 49°19′58″ s. š. , 17°8′36″ v. d.",
+      "district": "Prostějov",
+      "period": "19. století",
+      "description": "Cholerový hřbitov z roku 1831 , který se nachází samostatně od obce a je označen novogotickým křížem."
+    },
+    {
+      "name": "Holasice",
+      "location": "Zaniklý",
+      "district": "Brno-venkov",
+      "period": "1831–1838",
+      "description": "Zaniklý hřbitov využívaný po vypuknutí epidemie cholery mezi lety 1831 a 1838 ; zrušen kvůli výstavbě železnice."
+    },
+    {
+      "name": "Hřbitov u kostelíka sv. Jan Nepomuckého V trníčku",
+      "location": "Jenerálka 50°6′25″ s. š. , 14°21′14″ v. d.",
+      "district": "Praha",
+      "period": "1680",
+      "description": "Založen při moru r. 1680 , po moru r. 1713 postaven kostel. V pozdějším 18. století kostel i hřbitov farní, v 19. století nejdříve zrušena farnost, později i hřbitov."
+    },
+    {
+      "name": "Cholerový hřbitov",
+      "location": "Tovačov 49°25′22″ s. š. , 17°16′29″ v. d.",
+      "district": "Přerov",
+      "period": "19. století",
+      "description": "První oběti cholerové epidemie zde byly pohřbeny v roce 1831. Epidemie zasáhla Tovačov a okolí v průběhu 19. století ještě několikrát, na tomto pietní místě spočívá cca 500 osob. Dnes toto místo připomíná kamenný kříž z roku 1883."
+    },
+    {
+      "name": "Kundratice",
+      "location": "Sviny 49°11′1″ s. š. , 14°38′40″ v. d.",
+      "district": "Tábor",
+      "period": "17. století",
+      "description": "Mezi Sviny a Kundraticemi byl založen hřbitov v souvislosti s morovou epidemií během třicetileté války . Mor sem údajně zanesl jistý Francouz s manželkou. Na jeho následky vymřela prakticky celá ves. Pozůstatky hřbitova existují, objekt je v dezolátním stavu."
+    },
+    {
+      "name": "Hřbitov kostelíku Nejsvětější Trojice a Čtrnácti sv. Pomocníků",
+      "location": "Louny 50°21′30″ s. š. , 13°47′7″ v. d.",
+      "district": "Louny",
+      "period": "1680",
+      "description": "První morová epidemie v Lounech z roku 1680 si vyžádala založení nového hřbitova. Při další vlně moru po 33 letech byla započata stavba kostelíku, která byla dokončena roku 1718 a 6. června byl kostelík vysvěcen a zasvěcen Nejsvětější Trojici a 14 sv. Pomocníkům, kteří se vzývají především při nemocech."
+    },
+    {
+      "name": "Malostranský hřbitov",
+      "location": "Praha 50°4′18″ s. š. , 14°23′29″ v. d.",
+      "district": "Smíchov",
+      "period": "1680",
+      "description": "Založen v době morové epidemie v roce 1680 na místě vinice. V roce 1787 se stal městským hřbitovem pro Malou stranu a Hradčany ."
+    },
+    {
+      "name": "Morový hřbitov",
+      "location": "Milevsko 49°27′40″ s. š. , 14°22′19″ v. d.",
+      "district": "Písek",
+      "period": "1771–1772",
+      "description": "V čase epidemií během hladomoru v českých zemích zemřelo v roce 1771 v milevské farnosti 544 lidí a v následujícím roce 565 lidí."
+    },
+    {
+      "name": "Slavičín",
+      "location": "Slavičín",
+      "district": "Zlín",
+      "period": "1831",
+      "description": "Cholerový hřbitov v lokalitě zvané Pod Vrškem . Pískovcový kříž se sochou a nápisem (doslovně) „Tento svatý kříž je vistaven od Františka Mudrák z Mladotic v 1872.“"
+    },
+    {
+      "name": "Morový hřbitov",
+      "location": "Starý Rožmitál 49°36′55″ s. š. , 13°50′52″ v. d.",
+      "district": "Příbram",
+      "period": "1771–1772",
+      "description": "Na morovém hřbitově nedaleko Starého Rožmitálu byl v roce 1815 pohřben Jakub Jan Ryba . Byl to starší morový hřbitov, který byl založen na nevhodném místě, novější morový hřbitov byl založen v poloze Na Chmelnici ."
+    },
+    {
+      "name": "Na Šerovně",
+      "location": "Záblatí 48°59′36″ s. š. , 13°55′56″ v. d.",
+      "district": "Prachatice",
+      "period": "",
+      "description": "Hřbitov v lokalitě Na Šerovně je označován jako židovský či morový, ačkoli o židovský hřbitov se nejedná. Oběti morové epidemie zde však pohřbívány byly."
+    },
+    {
+      "name": "Stini",
+      "location": "Dolní Vltavice",
+      "district": "Český Krumlov",
+      "period": "17. století",
+      "description": "Kaple (u silnice před Dolní Vltavicí) byla vystavěna v roce 1648 po třicetileté válce k pietnímu uctění místa, kam byly pochovány oběti morové epidemie."
+    },
+    {
+      "name": "U svítivých hlav",
+      "location": "Mokrosuky",
+      "district": "Klatovy",
+      "period": "",
+      "description": "Morový hřbitov a hroby Švédů z třicetileté války označuje památný dub na kraji obce v místech, kde se říká U svítivých hlav případně Na hřbitově ."
+    },
+    {
+      "name": "Záhorovice",
+      "location": "Záhorovice",
+      "district": "Uherské Hradiště",
+      "period": "",
+      "description": "Při přechodu pruských vojsk přes obec zde zůstal vojín nakažený cholerou . Zavlekl sem epidemii, která stála 67 životů. Oběti byly pochovány v místech, kde stojí kříž a trojice lip. Morový hřbitov byl roku 1994 prohlášen za kulturní památku ."
+    },
+    {
+      "name": "Židovský hřbitov v Praze-Žižkově",
+      "location": "Žižkov",
+      "district": "Praha",
+      "period": "17. století",
+      "description": "Hřbitov využívaný mezi lety 1680 a 1890 byl původně morovým hřbitovem, který od roku 1787 začala používat místní židovská komunita k pohřbívání svých zesnulých."
+    }
+  ],
+  "meta": {
+    "title": "Morové hřbitovy v Česku - Free Download",
+    "description": "Morové a cholerové hřbitovy v Česku s umístěním, okresem, obdobím vzniku a popisem. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Morové hřbitovy v Česku | ListBase",
+    "seo_description": "Download Morové hřbitovy v Česku — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_morových_hřbitovů_v_Česku"
+    ]
+  }
+}

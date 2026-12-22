@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-22T02:17:10.161Z",
-  "total_datasets": 659,
-  "total_records": 439065,
+  "generated": "2026-12-22T02:17:14.156Z",
+  "total_datasets": 660,
+  "total_records": 439081,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -9067,6 +9067,32 @@
         "xlsx": {
           "name": "cs-ministri-zdravotnictvi_CS.xlsx",
           "size": 9193
+        }
+      }
+    },
+    {
+      "id": "cs-morove-hrbitovy",
+      "name": "Morové hřbitovy v Česku",
+      "category": "health",
+      "record_count": 16,
+      "columns": [
+        "name",
+        "location",
+        "district",
+        "period",
+        "description"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_morových_hřbitovů_v_Česku",
+      "updated": "2026-12",
+      "size": 7658,
+      "files": {
+        "csv": {
+          "name": "cs-morove-hrbitovy_CS.csv",
+          "size": 4463
+        },
+        "xlsx": {
+          "name": "cs-morove-hrbitovy_CS.xlsx",
+          "size": 9183
         }
       }
     },
