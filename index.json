@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-21T02:29:26.891Z",
-  "total_datasets": 658,
-  "total_records": 438810,
+  "generated": "2026-12-22T02:17:10.161Z",
+  "total_datasets": 659,
+  "total_records": 439065,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -16554,6 +16554,31 @@
         "xlsx": {
           "name": "cs-registrovane-cirkve_CS.xlsx",
           "size": 9367
+        }
+      }
+    },
+    {
+      "id": "cs-sbory-ceskobratrske-cirkve-evangelicke",
+      "name": "Sbory Českobratrské církve evangelické",
+      "category": "society",
+      "record_count": 255,
+      "columns": [
+        "number",
+        "congregation",
+        "town",
+        "seniorate"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_sborů_Českobratrské_církve_evangelické",
+      "updated": "2026-12",
+      "size": 37190,
+      "files": {
+        "csv": {
+          "name": "cs-sbory-ceskobratrske-cirkve-evangelicke_CS.csv",
+          "size": 13387
+        },
+        "xlsx": {
+          "name": "cs-sbory-ceskobratrske-cirkve-evangelicke_CS.xlsx",
+          "size": 14267
         }
       }
     },

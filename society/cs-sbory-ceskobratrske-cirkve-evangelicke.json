@@ -1,0 +1,1576 @@
+{
+  "id": "cs-sbory-ceskobratrske-cirkve-evangelicke",
+  "name": "Sbory Českobratrské církve evangelické",
+  "title": "Sbory Českobratrské církve evangelické",
+  "description": "Farní sbory Českobratrské církve evangelické v Česku s číslem sboru, obcí a seniorátem.",
+  "category": "society",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_sborů_Českobratrské_církve_evangelické",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_sborů_Českobratrské_církve_evangelické",
+  "updated": "2026-12",
+  "record_count": 255,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "congregation",
+      "label": "Congregation",
+      "type": "string"
+    },
+    {
+      "key": "town",
+      "label": "Town",
+      "type": "string"
+    },
+    {
+      "key": "seniorate",
+      "label": "Seniorate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "0101",
+      "congregation": "Benešov",
+      "town": "Benešov",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0102",
+      "congregation": "Beroun",
+      "town": "Beroun",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0103",
+      "congregation": "Dobříš",
+      "town": "Dobříš",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0104",
+      "congregation": "Hořovice – zrušen",
+      "town": "Hořovice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0105",
+      "congregation": "Hvozdnice",
+      "town": "Hvozdnice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0106",
+      "congregation": "Kladno",
+      "town": "Kladno",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0107",
+      "congregation": "Libčice nad Vltavou",
+      "town": "Libčice nad Vltavou",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0108",
+      "congregation": "Praha 1 – Staré Město",
+      "town": "Praha 1 – Staré Město",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0109",
+      "congregation": "Praha 1 – Nové Město",
+      "town": "Praha 1 – Nové Město",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0110",
+      "congregation": "Praha 2 – Vinohrady",
+      "town": "Praha 2 – Vinohrady",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0111",
+      "congregation": "Praha 3 – Jarov",
+      "town": "Praha 3 – Jarov",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0112",
+      "congregation": "Praha 3 – Žižkov I",
+      "town": "Praha 3 – Žižkov",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0113",
+      "congregation": "Praha 3 – Žižkov II",
+      "town": "Praha 3 – Žižkov",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0114",
+      "congregation": "Praha 4 – Braník",
+      "town": "Praha 4 – Braník",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0115",
+      "congregation": "Praha 4 – Modřany",
+      "town": "Praha 4 – Modřany",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0116",
+      "congregation": "Praha 4 – Nusle",
+      "town": "Praha 4 – Nusle",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0117",
+      "congregation": "Praha 4 – Jižní Město",
+      "town": "Praha 4 – Jižní Město",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0118",
+      "congregation": "Praha 5 – Radotín",
+      "town": "Praha 5 – Radotín",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0119",
+      "congregation": "Praha 5 – Smíchov",
+      "town": "Praha 5 – Smíchov",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0120",
+      "congregation": "Praha 6 – Dejvice – Bubeneč",
+      "town": "Praha 6 – Dejvice – Bubeneč",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0121",
+      "congregation": "Praha 6 – Střešovice",
+      "town": "Praha 6 – Střešovice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0122",
+      "congregation": "Praha 8 – Kobylisy",
+      "town": "Praha 8 – Kobylisy",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0123",
+      "congregation": "Praha 8 – Libeň",
+      "town": "Praha 8 – Libeň",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0124",
+      "congregation": "Praha 9 – Horní Počernice",
+      "town": "Praha 9 – Horní Počernice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0125",
+      "congregation": "Praha 10 – Strašnice",
+      "town": "Praha 10 – Strašnice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0126",
+      "congregation": "Praha 10 – Uhříněves",
+      "town": "Praha 10 – Uhříněves",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0127",
+      "congregation": "Praha 10 – Vršovice",
+      "town": "Praha 10 – Vršovice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0129",
+      "congregation": "Sedlec-Prčice",
+      "town": "Sedlec-Prčice",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0130",
+      "congregation": "Soběhrdy",
+      "town": "Soběhrdy",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0131",
+      "congregation": "Škvorec",
+      "town": "Škvorec",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0132",
+      "congregation": "Praha 1 – Deutschsprachige Evangelische Gemeinde Prag",
+      "town": "Praha 1",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0133",
+      "congregation": "Zruč nad Sázavou",
+      "town": "Zruč nad Sázavou",
+      "seniorate": "Pražský"
+    },
+    {
+      "number": "0201",
+      "congregation": "Brandýs nad Labem – Na Vyšším Hrádku",
+      "town": "Brandýs nad Labem",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0202",
+      "congregation": "Český Brod",
+      "town": "Český Brod",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0204",
+      "congregation": "Chleby",
+      "town": "Chleby",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0205",
+      "congregation": "Kolín",
+      "town": "Kolín",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0207",
+      "congregation": "Kovanec",
+      "town": "Kovanec",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0208",
+      "congregation": "Krakovany v Čechách",
+      "town": "Krakovany",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0209",
+      "congregation": "Bošín",
+      "town": "Bošín",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0210",
+      "congregation": "Kutná Hora",
+      "town": "Kutná Hora",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0211",
+      "congregation": "Libenice",
+      "town": "Libenice",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0213",
+      "congregation": "Libice nad Cidlinou",
+      "town": "Libice nad Cidlinou",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0214",
+      "congregation": "Lysá nad Labem",
+      "town": "Lysá nad Labem",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0215",
+      "congregation": "Mělník",
+      "town": "Mělník",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0216",
+      "congregation": "Mladá Boleslav",
+      "town": "Mladá Boleslav",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0217",
+      "congregation": "Mšeno u Mělníka",
+      "town": "Mšeno",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0218",
+      "congregation": "Libiš",
+      "town": "Libiš",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0219",
+      "congregation": "Nymburk",
+      "town": "Nymburk",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0221",
+      "congregation": "Pečky",
+      "town": "Pečky",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0222",
+      "congregation": "Poděbrady",
+      "town": "Poděbrady",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0223",
+      "congregation": "Předhradí",
+      "town": "Předhradí",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0224",
+      "congregation": "Velenice",
+      "town": "Velenice",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0225",
+      "congregation": "Velim",
+      "town": "Velim",
+      "seniorate": "Poděbradský"
+    },
+    {
+      "number": "0301",
+      "congregation": "České Budějovice",
+      "town": "České Budějovice",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0302",
+      "congregation": "Jindřichův Hradec",
+      "town": "Jindřichův Hradec",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0303",
+      "congregation": "Písek",
+      "town": "Písek",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0304",
+      "congregation": "Soběslav",
+      "town": "Soběslav",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0306",
+      "congregation": "Strmilov",
+      "town": "Strmilov",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0307",
+      "congregation": "Tábor",
+      "town": "Tábor",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0308",
+      "congregation": "Volyně",
+      "town": "Volyně",
+      "seniorate": "Jihočeský"
+    },
+    {
+      "number": "0401",
+      "congregation": "Aš",
+      "town": "Aš",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0402",
+      "congregation": "Černošín",
+      "town": "Černošín",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0403",
+      "congregation": "Dolní Bělá",
+      "town": "Dolní Bělá",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0404",
+      "congregation": "Domažlice",
+      "town": "Domažlice",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0405",
+      "congregation": "Horní Slavkov",
+      "town": "Horní Slavkov",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0406",
+      "congregation": "Cheb",
+      "town": "Cheb",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0407",
+      "congregation": "Chodov u Karlových Varů",
+      "town": "Chodov",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0408",
+      "congregation": "Chrást u Plzně",
+      "town": "Chrást",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0409",
+      "congregation": "Karlovy Vary",
+      "town": "Karlovy Vary",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0410",
+      "congregation": "Kdyně",
+      "town": "Kdyně",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0411",
+      "congregation": "Kralovice – zrušen 2021",
+      "town": "Kralovice",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0412",
+      "congregation": "Mariánské Lázně",
+      "town": "Mariánské Lázně",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0413",
+      "congregation": "Merklín u Přeštic",
+      "town": "Merklín",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0414",
+      "congregation": "Nejdek",
+      "town": "Nejdek",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0415",
+      "congregation": "Ostrov",
+      "town": "Ostrov",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0416",
+      "congregation": "Plzeň – Korandův sbor",
+      "town": "Plzeň",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0417",
+      "congregation": "Plzeň – západní sbor",
+      "town": "Plzeň",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0418",
+      "congregation": "Podbořany",
+      "town": "Podbořany",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0419",
+      "congregation": "Přeštice",
+      "town": "Přeštice",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0420",
+      "congregation": "Rokycany",
+      "town": "Rokycany",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0421",
+      "congregation": "Sokolov",
+      "town": "Sokolov",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0422",
+      "congregation": "Stříbro",
+      "town": "Stříbro",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0423",
+      "congregation": "Teplá",
+      "town": "Teplá",
+      "seniorate": "Západočeský"
+    },
+    {
+      "number": "0501",
+      "congregation": "Děčín",
+      "town": "Děčín",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0502",
+      "congregation": "Duchcov",
+      "town": "Duchcov",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0503",
+      "congregation": "Chomutov",
+      "town": "Chomutov",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0504",
+      "congregation": "Chotiněves",
+      "town": "Chotiněves",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0505",
+      "congregation": "Kadaň",
+      "town": "Kadaň",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0506",
+      "congregation": "Krabčice",
+      "town": "Krabčice",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0508",
+      "congregation": "Libkovice pod Řípem",
+      "town": "Libkovice pod Řípem",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0509",
+      "congregation": "Litoměřice",
+      "town": "Litoměřice",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0510",
+      "congregation": "Louny",
+      "town": "Louny",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0511",
+      "congregation": "Most",
+      "town": "Most",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0512",
+      "congregation": "Roudnice nad Labem",
+      "town": "Roudnice nad Labem",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0513",
+      "congregation": "Teplice",
+      "town": "Teplice",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0514",
+      "congregation": "Třebenice",
+      "town": "Třebenice",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0515",
+      "congregation": "Ústí nad Labem",
+      "town": "Ústí nad Labem",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0516",
+      "congregation": "Žatec",
+      "town": "Žatec",
+      "seniorate": "Ústecký"
+    },
+    {
+      "number": "0601",
+      "congregation": "Česká Lípa",
+      "town": "Česká Lípa",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0603",
+      "congregation": "Jablonec nad Nisou",
+      "town": "Jablonec nad Nisou",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0604",
+      "congregation": "Jilemnice",
+      "town": "Jilemnice",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0605",
+      "congregation": "Křížlice",
+      "town": "Křížlice",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0606",
+      "congregation": "Liberec",
+      "town": "Liberec",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0607",
+      "congregation": "Libštát",
+      "town": "Libštát",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0608",
+      "congregation": "Nové Město pod Smrkem",
+      "town": "Nové Město pod Smrkem",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0609",
+      "congregation": "Rumburk",
+      "town": "Rumburk",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0612",
+      "congregation": "Varnsdorf",
+      "town": "Varnsdorf",
+      "seniorate": "Liberecký"
+    },
+    {
+      "number": "0702",
+      "congregation": "Broumov",
+      "town": "Broumov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0703",
+      "congregation": "Černilov",
+      "town": "Černilov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0704",
+      "congregation": "Dvůr Králové nad Labem",
+      "town": "Dvůr Králové nad Labem",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0705",
+      "congregation": "Hořice v Podkrkonoší",
+      "town": "Hořice",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0706",
+      "congregation": "Hradec Králové",
+      "town": "Hradec Králové",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0707",
+      "congregation": "Hronov",
+      "town": "Hronov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0708",
+      "congregation": "Jičín",
+      "town": "Jičín",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0709",
+      "congregation": "Klášter nad Dědinou",
+      "town": "Klášter nad Dědinou",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0710",
+      "congregation": "Kostelec nad Orlicí",
+      "town": "Kostelec nad Orlicí",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0712",
+      "congregation": "Letohrad",
+      "town": "Letohrad",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0713",
+      "congregation": "Náchod – Šonov",
+      "town": "Šonov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0714",
+      "congregation": "Nový Bydžov",
+      "town": "Nový Bydžov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0715",
+      "congregation": "Semonice",
+      "town": "Semonice",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0716",
+      "congregation": "Trutnov",
+      "town": "Trutnov",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0717",
+      "congregation": "Třebechovice pod Orebem",
+      "town": "Třebechovice pod Orebem",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0718",
+      "congregation": "Vrchlabí",
+      "town": "Vrchlabí",
+      "seniorate": "Královéhradecký"
+    },
+    {
+      "number": "0801",
+      "congregation": "Brandýs nad Orlicí",
+      "town": "Brandýs nad Orlicí",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0802",
+      "congregation": "Bučina",
+      "town": "Bučina",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0803",
+      "congregation": "Bukovka",
+      "town": "Bukovka",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0804",
+      "congregation": "Čáslav",
+      "town": "Čáslav",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0805",
+      "congregation": "Česká Třebová",
+      "town": "Česká Třebová",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0806",
+      "congregation": "Dvakačovice",
+      "town": "Dvakačovice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0807",
+      "congregation": "Džbánov",
+      "town": "Džbánov",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0808",
+      "congregation": "Heřmanův Městec",
+      "town": "Heřmanův Městec",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0810",
+      "congregation": "Horní Čermná",
+      "town": "Horní Čermná",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0811",
+      "congregation": "Hradiště",
+      "town": "Hradiště",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0812",
+      "congregation": "Choceň",
+      "town": "Choceň",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0813",
+      "congregation": "Chrudim",
+      "town": "Chrudim",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0814",
+      "congregation": "Chvaletice",
+      "town": "Chvaletice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0815",
+      "congregation": "Lanškroun",
+      "town": "Lanškroun",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0816",
+      "congregation": "Litomyšl",
+      "town": "Litomyšl",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0817",
+      "congregation": "Lozice",
+      "town": "Lozice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0818",
+      "congregation": "Opatovice",
+      "town": "Opatovice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0819",
+      "congregation": "Pardubice",
+      "town": "Pardubice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0820",
+      "congregation": "Přelouč",
+      "town": "Přelouč",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0821",
+      "congregation": "Semtěš",
+      "town": "Semtěš",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0822",
+      "congregation": "Sloupnice",
+      "town": "Sloupnice",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0823",
+      "congregation": "Trnávka",
+      "town": "Trnávka",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0824",
+      "congregation": "Vilémov u Golčova Jeníkova",
+      "town": "Vilémov u Golčova Jeníkova",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0825",
+      "congregation": "Vysoké Mýto",
+      "town": "Vysoké Mýto",
+      "seniorate": "Chrudimský"
+    },
+    {
+      "number": "0901",
+      "congregation": "Borová u Poličky",
+      "town": "Borová u Poličky",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0902",
+      "congregation": "Hlinsko",
+      "town": "Hlinsko",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0903",
+      "congregation": "Jimramov",
+      "town": "Jimramov",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0904",
+      "congregation": "Krouna",
+      "town": "Krouna",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0905",
+      "congregation": "Krucemburk",
+      "town": "Krucemburk",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0906",
+      "congregation": "Polička",
+      "town": "Polička",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0907",
+      "congregation": "Proseč u Skutče",
+      "town": "Proseč",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0909",
+      "congregation": "Raná u Hlinska",
+      "town": "Raná",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "0911",
+      "congregation": "Telecí",
+      "town": "Telecí",
+      "seniorate": "Poličský"
+    },
+    {
+      "number": "1001",
+      "congregation": "Daňkovice",
+      "town": "Daňkovice",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1002",
+      "congregation": "Horní Dubenky",
+      "town": "Horní Dubenky",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1003",
+      "congregation": "Horní Krupá",
+      "town": "Horní Krupá",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1004",
+      "congregation": "Horní Vilémovice",
+      "town": "Horní Vilémovice",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1005",
+      "congregation": "Humpolec",
+      "town": "Humpolec",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1006",
+      "congregation": "Jihlava",
+      "town": "Jihlava",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1007",
+      "congregation": "Moraveč",
+      "town": "Moraveč",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1008",
+      "congregation": "Nové Město na Moravě",
+      "town": "Nové Město na Moravě",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1009",
+      "congregation": "Opatov",
+      "town": "Opatov",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1010",
+      "congregation": "Sázava",
+      "town": "Sázava",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1011",
+      "congregation": "Sněžné na Moravě",
+      "town": "Sněžné na Moravě",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1012",
+      "congregation": "Pelhřimov-Strměchy",
+      "town": "Strměchy",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1013",
+      "congregation": "Telč",
+      "town": "Telč",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1014",
+      "congregation": "Třebíč",
+      "town": "Třebíč",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1016",
+      "congregation": "Velké Meziříčí",
+      "town": "Velké Meziříčí",
+      "seniorate": "Horácký"
+    },
+    {
+      "number": "1101",
+      "congregation": "Boskovice",
+      "town": "Boskovice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1102",
+      "congregation": "Brno-Husovice",
+      "town": "Brno-Husovice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1103",
+      "congregation": "Brno-Židenice",
+      "town": "Brno-Židenice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1104",
+      "congregation": "Brno I",
+      "town": "Brno",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1105",
+      "congregation": "Brno II",
+      "town": "Brno",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1106",
+      "congregation": "Břeclav",
+      "town": "Břeclav",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1107",
+      "congregation": "Dambořice",
+      "town": "Dambořice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1108",
+      "congregation": "Heršpice",
+      "town": "Heršpice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1109",
+      "congregation": "Hrabětice – zrušen",
+      "town": "Hrabětice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1110",
+      "congregation": "Hustopeče u Brna",
+      "town": "Hustopeče",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1111",
+      "congregation": "Klobouky u Brna",
+      "town": "Klobouky u Brna",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1112",
+      "congregation": "Miroslav",
+      "town": "Miroslav",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1113",
+      "congregation": "Moravská Třebová",
+      "town": "Moravská Třebová",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1114",
+      "congregation": "Nikolčice",
+      "town": "Nikolčice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1115",
+      "congregation": "Nosislav",
+      "town": "Nosislav",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1116",
+      "congregation": "Olešnice na Moravě",
+      "town": "Olešnice na Moravě",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1117",
+      "congregation": "Prosetín u Bystřice nad Pernštejnem",
+      "town": "Prosetín",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1118",
+      "congregation": "Rovečné",
+      "town": "Rovečné",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1119",
+      "congregation": "Silůvky u Brna",
+      "town": "Silůvky",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1120",
+      "congregation": "Svitavy",
+      "town": "Svitavy",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1121",
+      "congregation": "Vanovice",
+      "town": "Vanovice",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1122",
+      "congregation": "Veselí",
+      "town": "Veselí",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1123",
+      "congregation": "Znojmo",
+      "town": "Znojmo",
+      "seniorate": "Brněnský"
+    },
+    {
+      "number": "1201",
+      "congregation": "Hodonín",
+      "town": "Hodonín",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1202",
+      "congregation": "Hošťálková u Vsetína",
+      "town": "Hošťálková",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1203",
+      "congregation": "Hrubá Vrbka a Velká nad Veličkou",
+      "town": "Hrubá Vrbka",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1204",
+      "congregation": "Huslenky",
+      "town": "Huslenky",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1205",
+      "congregation": "Jablůnka",
+      "town": "Jablůnka",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1206",
+      "congregation": "Jasenná",
+      "town": "Jasenná",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1207",
+      "congregation": "Javorník nad Veličkou",
+      "town": "Javorník nad Veličkou",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1208",
+      "congregation": "Kateřinice",
+      "town": "Kateřinice",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1209",
+      "congregation": "Kroměříž",
+      "town": "Kroměříž",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1210",
+      "congregation": "Kyjov",
+      "town": "Kyjov",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1211",
+      "congregation": "Leskovec",
+      "town": "Leskovec",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1212",
+      "congregation": "Liptál",
+      "town": "Liptál",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1213",
+      "congregation": "Pozděchov",
+      "town": "Pozděchov",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1214",
+      "congregation": "Prusinovice",
+      "town": "Prusinovice",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1215",
+      "congregation": "Pržno",
+      "town": "Pržno",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1216",
+      "congregation": "Ratiboř u Vsetína",
+      "town": "Ratiboř",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1217",
+      "congregation": "Rusava",
+      "town": "Rusava",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1218",
+      "congregation": "Růžďka",
+      "town": "Růžďka",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1219",
+      "congregation": "Střítež nad Bečvou",
+      "town": "Střítež nad Bečvou",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1220",
+      "congregation": "Uherské Hradiště",
+      "town": "Uherské Hradiště",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1221",
+      "congregation": "Valašské Meziříčí",
+      "town": "Valašské Meziříčí",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1222",
+      "congregation": "Velká Lhota",
+      "town": "Velká Lhota",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1223",
+      "congregation": "Vizovice",
+      "town": "Vizovice",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1224",
+      "congregation": "Vsetín (horní sbor)",
+      "town": "Vsetín",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1225",
+      "congregation": "Vsetín (dolní sbor)",
+      "town": "Vsetín",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1226",
+      "congregation": "Zádveřice-Raková",
+      "town": "Zádveřice-Raková",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1227",
+      "congregation": "Zlín",
+      "town": "Zlín",
+      "seniorate": "Východomoravský"
+    },
+    {
+      "number": "1301",
+      "congregation": "Bruntál",
+      "town": "Bruntál",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1302",
+      "congregation": "Český Těšín",
+      "town": "Český Těšín",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1303",
+      "congregation": "Frýdek-Místek",
+      "town": "Frýdek-Místek",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1304",
+      "congregation": "Hodslavice",
+      "town": "Hodslavice",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1305",
+      "congregation": "Hrabová",
+      "town": "Hrabová",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1306",
+      "congregation": "Hranice",
+      "town": "Hranice",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1307",
+      "congregation": "Javorník u Jeseníku",
+      "town": "Javorník",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1308",
+      "congregation": "Jeseník",
+      "town": "Jeseník",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1309",
+      "congregation": "Krnov",
+      "town": "Krnov",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1310",
+      "congregation": "Nový Jičín",
+      "town": "Nový Jičín",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1311",
+      "congregation": "Odry",
+      "town": "Odry",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1312",
+      "congregation": "Olomouc",
+      "town": "Olomouc",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1313",
+      "congregation": "Opava",
+      "town": "Opava",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1314",
+      "congregation": "Orlová",
+      "town": "Orlová",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1316",
+      "congregation": "Ostrava",
+      "town": "Ostrava",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1317",
+      "congregation": "Ostravice",
+      "town": "Ostravice",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1318",
+      "congregation": "Prostějov",
+      "town": "Prostějov",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1319",
+      "congregation": "Přerov",
+      "town": "Přerov",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1321",
+      "congregation": "Suchdol nad Odrou",
+      "town": "Suchdol nad Odrou",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1322",
+      "congregation": "Šenov u Ostravy",
+      "town": "Šenov",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1323",
+      "congregation": "Šternberk",
+      "town": "Šternberk",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1324",
+      "congregation": "Štramberk",
+      "town": "Štramberk",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1325",
+      "congregation": "Šumperk",
+      "town": "Šumperk",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1326",
+      "congregation": "Vítkov",
+      "town": "Vítkov",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1327",
+      "congregation": "Zábřeh",
+      "town": "Zábřeh",
+      "seniorate": "Moravskoslezský"
+    },
+    {
+      "number": "1401",
+      "congregation": "Jablonec nad Nisou",
+      "town": "Jablonec nad Nisou",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1402",
+      "congregation": "Koberovy",
+      "town": "Koberovy",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1403",
+      "congregation": "Potštejn",
+      "town": "Potštejn",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1404",
+      "congregation": "Praha",
+      "town": "Praha",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1405",
+      "congregation": "Rovensko pod Troskami",
+      "town": "Rovensko pod Troskami",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1406",
+      "congregation": "Tanvald",
+      "town": "Tanvald",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1407",
+      "congregation": "Turnov",
+      "town": "Turnov",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1408",
+      "congregation": "Ujkovice",
+      "town": "Ujkovice",
+      "seniorate": "Ochranovský"
+    },
+    {
+      "number": "1409",
+      "congregation": "Železný Brod",
+      "town": "Železný Brod",
+      "seniorate": "Ochranovský"
+    }
+  ],
+  "meta": {
+    "title": "Sbory Českobratrské církve evangelické - Free Download",
+    "description": "Farní sbory Českobratrské církve evangelické v Česku s číslem sboru, obcí a seniorátem. Contains 255 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sbory Českobratrské církve evangelické | ListBase",
+    "seo_description": "Download Sbory Českobratrské církve evangelické — 255 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 255 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_sborů_Českobratrské_církve_evangelické"
+    ]
+  }
+}
