@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-23T02:47:02.785Z",
-  "total_datasets": 662,
-  "total_records": 439184,
+  "generated": "2026-12-23T02:47:10.791Z",
+  "total_datasets": 663,
+  "total_records": 439224,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -4017,6 +4017,29 @@
         "xlsx": {
           "name": "cs-ceny-zakladnich-potravin-mesicne_CS.xlsx",
           "size": 14892
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-dezerty",
+      "name": "České dezerty",
+      "category": "food",
+      "record_count": 40,
+      "columns": [
+        "dezert",
+        "popis"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8946,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-dezerty_CS.csv",
+          "size": 6062
+        },
+        "xlsx": {
+          "name": "cs-ceske-dezerty_CS.xlsx",
+          "size": 9763
         }
       }
     },
