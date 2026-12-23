@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-23T02:46:53.208Z",
-  "total_datasets": 661,
-  "total_records": 439173,
+  "generated": "2026-12-23T02:47:02.785Z",
+  "total_datasets": 662,
+  "total_records": 439184,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 25
+      "dataset_count": 26
     }
   ],
   "datasets": [
@@ -19280,6 +19280,30 @@
         "xlsx": {
           "name": "cs-zlinsky-vlakova-nadrazi_CS.xlsx",
           "size": 11308
+        }
+      }
+    },
+    {
+      "id": "cs-ceska-merna-soustava",
+      "name": "Česká měrná soustava – délkové míry",
+      "category": "units",
+      "record_count": 11,
+      "columns": [
+        "jednotka",
+        "mensi_jednotky",
+        "si"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2522,
+      "files": {
+        "csv": {
+          "name": "cs-ceska-merna-soustava_CS.csv",
+          "size": 398
+        },
+        "xlsx": {
+          "name": "cs-ceska-merna-soustava_CS.xlsx",
+          "size": 7102
         }
       }
     },

@@ -1,0 +1,96 @@
+{
+  "id": "cs-ceska-merna-soustava",
+  "name": "Česká měrná soustava – délkové míry",
+  "title": "Česká měrná soustava – délkové míry",
+  "description": "Délkové jednotky české (pražské) měrné soustavy platné od roku 1268 a jejich převod na menší jednotky a na soustavu SI.",
+  "category": "units",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "jednotka",
+      "label": "Jednotka",
+      "type": "string"
+    },
+    {
+      "key": "mensi_jednotky",
+      "label": "Mensi Jednotky",
+      "type": "string"
+    },
+    {
+      "key": "si",
+      "label": "Si",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jednotka": "1 zrno",
+      "mensi_jednotky": "",
+      "si": "4,94 mm"
+    },
+    {
+      "jednotka": "1 prst",
+      "mensi_jednotky": "4 zrna",
+      "si": "19,77 mm"
+    },
+    {
+      "jednotka": "1 dlaň",
+      "mensi_jednotky": "4 prsty",
+      "si": "79,1 mm"
+    },
+    {
+      "jednotka": "1 píď",
+      "mensi_jednotky": "10 prstů",
+      "si": "197,7 mm"
+    },
+    {
+      "jednotka": "1 loket",
+      "mensi_jednotky": "3 pídě",
+      "si": "593 mm"
+    },
+    {
+      "jednotka": "1 sáh",
+      "mensi_jednotky": "3 lokte",
+      "si": "1779 mm"
+    },
+    {
+      "jednotka": "1 zemský provazec",
+      "mensi_jednotky": "14 sáhů = 42 loktů",
+      "si": "24,906 m"
+    },
+    {
+      "jednotka": "1 jitro",
+      "mensi_jednotky": "5 provazců",
+      "si": "124,53 m"
+    },
+    {
+      "jednotka": "1 prut",
+      "mensi_jednotky": "5 jiter",
+      "si": "622,65 m"
+    },
+    {
+      "jednotka": "1 čtvrť",
+      "mensi_jednotky": "3 pruty",
+      "si": "1,86795 km"
+    },
+    {
+      "jednotka": "1 lán",
+      "mensi_jednotky": "4 čtvrtě",
+      "si": "7,4718 km"
+    }
+  ],
+  "meta": {
+    "title": "Česká měrná soustava – délkové míry - Free Download",
+    "description": "Délkové jednotky české (pražské) měrné soustavy platné od roku 1268 a jejich převod na menší jednotky a na soustavu SI. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Česká měrná soustava – délkové míry | ListBase",
+    "seo_description": "Download Česká měrná soustava – délkové míry — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
