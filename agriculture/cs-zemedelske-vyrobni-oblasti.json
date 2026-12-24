@@ -1,0 +1,112 @@
+{
+  "id": "cs-zemedelske-vyrobni-oblasti",
+  "name": "Zemědělské výrobní oblasti a podoblasti Česka",
+  "title": "Zemědělské výrobní oblasti a podoblasti Česka",
+  "description": "Zemědělské výrobní oblasti Česka vymezené od roku 2003 (kukuřičná, řepařská, bramborářská, horská) a jejich jedenáct podoblastí podle české Wikipedie.",
+  "category": "agriculture",
+  "source": "https://cs.wikipedia.org/wiki/Zemědělská_výrobní_oblast",
+  "source_url": "https://cs.wikipedia.org/wiki/Zemědělská_výrobní_oblast",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "podobblast",
+      "label": "Podobblast",
+      "type": "string"
+    },
+    {
+      "key": "vyrobni_oblast",
+      "label": "Vyrobni Oblast",
+      "type": "string"
+    },
+    {
+      "key": "oznaceni",
+      "label": "Oznaceni",
+      "type": "string"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "podobblast": "K1",
+      "vyrobni_oblast": "kukuřičná",
+      "oznaceni": "K",
+      "typ": "kukuřično-řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "K2",
+      "vyrobni_oblast": "kukuřičná",
+      "oznaceni": "K",
+      "typ": "kukuřično-řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "K3",
+      "vyrobni_oblast": "kukuřičná",
+      "oznaceni": "K",
+      "typ": "kukuřično-řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "Ř1",
+      "vyrobni_oblast": "řepařská",
+      "oznaceni": "Ř",
+      "typ": "řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "Ř2",
+      "vyrobni_oblast": "řepařská",
+      "oznaceni": "Ř",
+      "typ": "řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "Ř3",
+      "vyrobni_oblast": "řepařská",
+      "oznaceni": "Ř",
+      "typ": "řepařsko-obilnářský"
+    },
+    {
+      "podobblast": "B1",
+      "vyrobni_oblast": "bramborářská",
+      "oznaceni": "B",
+      "typ": "bramborářsko-obilnářský"
+    },
+    {
+      "podobblast": "B2",
+      "vyrobni_oblast": "bramborářská",
+      "oznaceni": "B",
+      "typ": "bramborářsko-obilnářský"
+    },
+    {
+      "podobblast": "B3",
+      "vyrobni_oblast": "bramborářská",
+      "oznaceni": "B",
+      "typ": "bramborářsko-obilnářský"
+    },
+    {
+      "podobblast": "H1",
+      "vyrobni_oblast": "horská",
+      "oznaceni": "H",
+      "typ": "pícninářský s rozhodujícím zaměřením na chov skotu"
+    },
+    {
+      "podobblast": "H2",
+      "vyrobni_oblast": "horská",
+      "oznaceni": "H",
+      "typ": "pícninářský s rozhodujícím zaměřením na chov skotu"
+    }
+  ],
+  "meta": {
+    "title": "Zemědělské výrobní oblasti a podoblasti Česka - Free Download",
+    "description": "Zemědělské výrobní oblasti Česka vymezené od roku 2003 (kukuřičná, řepařská, bramborářská, horská) a jejich jedenáct podoblastí podle české Wikipedie. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zemědělské výrobní oblasti a podoblasti Česka | ListBase",
+    "seo_description": "Download Zemědělské výrobní oblasti a podoblasti Česka — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Zemědělská_výrobní_oblast"
+    ]
+  }
+}

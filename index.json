@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2026-12-24T02:31:45.517Z",
-  "total_datasets": 665,
-  "total_records": 439552,
+  "generated": "2026-12-24T02:31:54.568Z",
+  "total_datasets": 666,
+  "total_records": 439563,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -573,6 +573,31 @@
         "xlsx": {
           "name": "cs-vinarske-podoblasti_CS.xlsx",
           "size": 7211
+        }
+      }
+    },
+    {
+      "id": "cs-zemedelske-vyrobni-oblasti",
+      "name": "Zemědělské výrobní oblasti a podoblasti Česka",
+      "category": "agriculture",
+      "record_count": 11,
+      "columns": [
+        "podobblast",
+        "vyrobni_oblast",
+        "oznaceni",
+        "typ"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Zemědělská_výrobní_oblast",
+      "updated": "2026-12",
+      "size": 3474,
+      "files": {
+        "csv": {
+          "name": "cs-zemedelske-vyrobni-oblasti_CS.csv",
+          "size": 730
+        },
+        "xlsx": {
+          "name": "cs-zemedelske-vyrobni-oblasti_CS.xlsx",
+          "size": 7082
         }
       }
     },
