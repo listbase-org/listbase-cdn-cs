@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-23T02:47:10.791Z",
-  "total_datasets": 663,
-  "total_records": 439224,
+  "generated": "2026-12-24T02:31:36.077Z",
+  "total_datasets": 664,
+  "total_records": 439545,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 4
+      "dataset_count": 5
     },
     {
       "id": "music",
@@ -10463,6 +10463,29 @@
         "xlsx": {
           "name": "cs-zakony-parlamentu-ceske-republiky_CS.xlsx",
           "size": 8839
+        }
+      }
+    },
+    {
+      "id": "cs-cesti-matematici",
+      "name": "Čeští matematici",
+      "category": "math",
+      "record_count": 321,
+      "columns": [
+        "poradi",
+        "jmeno"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:Čeští_matematici",
+      "updated": "2026-12",
+      "size": 23531,
+      "files": {
+        "csv": {
+          "name": "cs-cesti-matematici_CS.csv",
+          "size": 8493
+        },
+        "xlsx": {
+          "name": "cs-cesti-matematici_CS.xlsx",
+          "size": 14081
         }
       }
     },
