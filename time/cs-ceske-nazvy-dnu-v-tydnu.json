@@ -1,0 +1,76 @@
+{
+  "id": "cs-ceske-nazvy-dnu-v-tydnu",
+  "name": "České názvy dnů v týdnu a jejich původ",
+  "title": "České názvy dnů v týdnu a jejich původ",
+  "description": "Sedm dnů v týdnu s českými názvy a vysvětlením jejich původu podle české Wikipedie.",
+  "category": "time",
+  "source": "https://cs.wikipedia.org/wiki/Dny_v_týdnu",
+  "source_url": "https://cs.wikipedia.org/wiki/Dny_v_týdnu",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "poradi",
+      "label": "Poradi",
+      "type": "number"
+    },
+    {
+      "key": "den",
+      "label": "Den",
+      "type": "string"
+    },
+    {
+      "key": "puvod_nazvu",
+      "label": "Puvod Nazvu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "poradi": 1,
+      "den": "Pondělí",
+      "puvod_nazvu": "den po neděli"
+    },
+    {
+      "poradi": 2,
+      "den": "Úterý",
+      "puvod_nazvu": "pochází ze staročeského výrazu vterý (= druhý) či od jména Týr"
+    },
+    {
+      "poradi": 3,
+      "den": "Středa",
+      "puvod_nazvu": "střed týdne"
+    },
+    {
+      "poradi": 4,
+      "den": "Čtvrtek",
+      "puvod_nazvu": "čtvrtý den týdne (slovanský pobaltský název perundan ještě připomíná boha Peruna)"
+    },
+    {
+      "poradi": 5,
+      "den": "Pátek",
+      "puvod_nazvu": "pátý den týdne"
+    },
+    {
+      "poradi": 6,
+      "den": "Sobota",
+      "puvod_nazvu": "z hebrejského výrazu sabat"
+    },
+    {
+      "poradi": 7,
+      "den": "Neděle",
+      "puvod_nazvu": "sváteční den odpočinku (nedělání)"
+    }
+  ],
+  "meta": {
+    "title": "České názvy dnů v týdnu a jejich původ - Free Download",
+    "description": "Sedm dnů v týdnu s českými názvy a vysvětlením jejich původu podle české Wikipedie. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České názvy dnů v týdnu a jejich původ | ListBase",
+    "seo_description": "Download České názvy dnů v týdnu a jejich původ — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Dny_v_týdnu"
+    ]
+  }
+}
