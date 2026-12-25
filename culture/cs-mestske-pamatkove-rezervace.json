@@ -1,0 +1,430 @@
+{
+  "id": "cs-mestske-pamatkove-rezervace",
+  "name": "Městské památkové rezervace v Česku",
+  "title": "Městské památkové rezervace v Česku",
+  "description": "Seznam městských památkových rezervací v Česku s okresem, krajem, rejstříkovým číslem, rokem vyhlášení a rozhodnutím o vyhlášení.",
+  "category": "culture",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_m%C4%9Bstsk%C3%BDch_pam%C3%A1tkov%C3%BDch_rezervac%C3%AD_v_%C4%8Cesku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_m%C4%9Bstsk%C3%BDch_pam%C3%A1tkov%C3%BDch_rezervac%C3%AD_v_%C4%8Cesku",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "town",
+      "label": "Town",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "registry_number",
+      "label": "Registry Number",
+      "type": "number"
+    },
+    {
+      "key": "year_declared",
+      "label": "Year Declared",
+      "type": "number"
+    },
+    {
+      "key": "abolished_year",
+      "label": "Abolished Year",
+      "type": "number"
+    },
+    {
+      "key": "decision",
+      "label": "Decision",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "town": "Brno",
+      "district": "okres Brno-město",
+      "region": "Jihomoravský kraj",
+      "registry_number": "1049",
+      "year_declared": "1989",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 54/1989 Sb. ze dne 19. dubna 1989"
+    },
+    {
+      "town": "České Budějovice",
+      "district": "okres České Budějovice",
+      "region": "Jihočeský kraj",
+      "registry_number": "1038",
+      "year_declared": "1980",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 7.096/80-VI/1 ze dne 19. března 1980"
+    },
+    {
+      "town": "Český Krumlov",
+      "district": "okres Český Krumlov",
+      "region": "Jihočeský kraj",
+      "registry_number": "1011",
+      "year_declared": "1963",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 16.417/87-VI/1 ze dne 21. prosince 1987"
+    },
+    {
+      "town": "Domažlice",
+      "district": "okres Domažlice",
+      "region": "Plzeňský kraj",
+      "registry_number": "1032",
+      "year_declared": "1975",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 17.596/75-VI/1 ze dne 31. října 1975"
+    },
+    {
+      "town": "Horšovský Týn",
+      "district": "okres Domažlice",
+      "region": "Plzeňský kraj",
+      "registry_number": "1043",
+      "year_declared": "1982",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 7.645/82-VI/1 ze dne 13. dubna 1982"
+    },
+    {
+      "town": "Hradec Králové",
+      "district": "okres Hradec Králové",
+      "region": "Královéhradecký kraj",
+      "registry_number": "1010",
+      "year_declared": "1962",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 4.162/62-V/2"
+    },
+    {
+      "town": "Cheb",
+      "district": "okres Cheb",
+      "region": "Karlovarský kraj",
+      "registry_number": "1042",
+      "year_declared": "1981",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 16.429/81-VI/1 ze dne 6. října 1981"
+    },
+    {
+      "town": "Jičín",
+      "district": "okres Jičín",
+      "region": "Královéhradecký kraj",
+      "registry_number": "1020",
+      "year_declared": "1967",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 16.417/87-VI/1 ze dne 21. prosince 1987"
+    },
+    {
+      "town": "Jihlava",
+      "district": "okres Jihlava",
+      "region": "Kraj Vysočina",
+      "registry_number": "1045",
+      "year_declared": "1982",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 7.292/82-VI/1 ze dne 29. března 1982"
+    },
+    {
+      "town": "Jindřichův Hradec",
+      "district": "okres Jindřichův Hradec",
+      "region": "Jihočeský kraj",
+      "registry_number": "1006",
+      "year_declared": "1961",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 36.568/61-V/2"
+    },
+    {
+      "town": "Josefov",
+      "district": "okres Náchod",
+      "region": "Královéhradecký kraj",
+      "registry_number": "1029",
+      "year_declared": "1971",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 4.903/71-II/2"
+    },
+    {
+      "town": "Kadaň",
+      "district": "okres Chomutov",
+      "region": "Ústecký kraj",
+      "registry_number": "1034",
+      "year_declared": "1978",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 15.868/78-VI/1 ze dne 10. května 1978"
+    },
+    {
+      "town": "Kolín",
+      "district": "okres Kolín",
+      "region": "Středočeský kraj",
+      "registry_number": "1047",
+      "year_declared": "1989",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 54/1989 Sb. ze dne 19. dubna 1989"
+    },
+    {
+      "town": "Kroměříž",
+      "district": "okres Kroměříž",
+      "region": "Zlínský kraj",
+      "registry_number": "1036",
+      "year_declared": "1978",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 15.869/78-VI/1 ze dne 8. září 1978"
+    },
+    {
+      "town": "Kutná Hora",
+      "district": "okres Kutná Hora",
+      "region": "Středočeský kraj",
+      "registry_number": "1005",
+      "year_declared": "1961",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 36.568/61-V/2"
+    },
+    {
+      "town": "Lipník nad Bečvou",
+      "district": "okres Přerov",
+      "region": "Olomoucký kraj",
+      "registry_number": "1051",
+      "year_declared": "1989",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 54/1989 Sb. ze dne 19. dubna 1989"
+    },
+    {
+      "town": "Litoměřice",
+      "district": "okres Litoměřice",
+      "region": "Ústecký kraj",
+      "registry_number": "1035",
+      "year_declared": "1978",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 22.260/78-VI/1 ze dne 27. října 1978"
+    },
+    {
+      "town": "Litomyšl",
+      "district": "okres Svitavy",
+      "region": "Pardubický kraj",
+      "registry_number": "1015",
+      "year_declared": "1965",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 19.139/65-V/2"
+    },
+    {
+      "town": "Loket",
+      "district": "okres Sokolov",
+      "region": "Karlovarský kraj",
+      "registry_number": "1037",
+      "year_declared": "1980",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 24.756/79-VI/1 ze dne 29. prosince 1979"
+    },
+    {
+      "town": "Mikulov",
+      "district": "okres Břeclav",
+      "region": "Jihomoravský kraj",
+      "registry_number": "1044",
+      "year_declared": "1982",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 7.646/82-VI/1 ze dne 13. dubna 1982"
+    },
+    {
+      "town": "Moravská Třebová",
+      "district": "okres Svitavy",
+      "region": "Pardubický kraj",
+      "registry_number": "1040",
+      "year_declared": "1980",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 13.603/80-VI/1 ze dne 29. července 1980"
+    },
+    {
+      "town": "Nové Město nad Metují",
+      "district": "okres Náchod",
+      "region": "Královéhradecký kraj",
+      "registry_number": "1024",
+      "year_declared": "1970",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 15.106/69-II/2 ze dne 3. prosince 1969"
+    },
+    {
+      "town": "Nový Jičín",
+      "district": "okres Nový Jičín",
+      "region": "Moravskoslezský kraj",
+      "registry_number": "1021",
+      "year_declared": "1967",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 4.762/67-II/2"
+    },
+    {
+      "town": "Olomouc",
+      "district": "okres Olomouc",
+      "region": "Olomoucký kraj",
+      "registry_number": "1031",
+      "year_declared": "1971",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 6.489/71-II/2"
+    },
+    {
+      "town": "Pardubice",
+      "district": "okres Pardubice",
+      "region": "Pardubický kraj",
+      "registry_number": "1012",
+      "year_declared": "1964",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 10.630/64-V/2"
+    },
+    {
+      "town": "Pelhřimov",
+      "district": "okres Pelhřimov",
+      "region": "Kraj Vysočina",
+      "registry_number": "1022",
+      "year_declared": "1969",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 11.764/69-II/2 ze dne 10. září 1969"
+    },
+    {
+      "town": "Plzeň",
+      "district": "okres Plzeň-město",
+      "region": "Plzeňský kraj",
+      "registry_number": "1048",
+      "year_declared": "1989",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 54/1989 Sb. ze dne 19. dubna 1989"
+    },
+    {
+      "town": "Praha",
+      "district": "Praha",
+      "region": "Hlavní město Praha",
+      "registry_number": "1028",
+      "year_declared": "1971",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 66/1971 Sb. ze dne 21. července 1971"
+    },
+    {
+      "town": "Prachatice",
+      "district": "okres Prachatice",
+      "region": "Jihočeský kraj",
+      "registry_number": "1041",
+      "year_declared": "1981",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 16.428/81-VI/1 ze dne 6. října 1981"
+    },
+    {
+      "town": "Příbor",
+      "district": "okres Nový Jičín",
+      "region": "Moravskoslezský kraj",
+      "registry_number": "1050",
+      "year_declared": "1989",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 54/1989 Sb. ze dne 19. dubna 1989"
+    },
+    {
+      "town": "Slavonice",
+      "district": "okres Jindřichův Hradec",
+      "region": "Jihočeský kraj",
+      "registry_number": "1007",
+      "year_declared": "1961",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 36.568/61-V/2"
+    },
+    {
+      "town": "Štramberk",
+      "district": "okres Nový Jičín",
+      "region": "Moravskoslezský kraj",
+      "registry_number": "1023",
+      "year_declared": "1969",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 8.372/69-II/2 ze dne 29. května 1969"
+    },
+    {
+      "town": "Tábor",
+      "district": "okres Tábor",
+      "region": "Jihočeský kraj",
+      "registry_number": "1008",
+      "year_declared": "1961",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 36.568/61-V/2"
+    },
+    {
+      "town": "Telč",
+      "district": "okres Jihlava",
+      "region": "Kraj Vysočina",
+      "registry_number": "1025",
+      "year_declared": "1970",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 7.419/70-II/2 ze dne 27. dubna 1970"
+    },
+    {
+      "town": "Terezín",
+      "district": "okres Litoměřice",
+      "region": "Ústecký kraj",
+      "registry_number": "1053",
+      "year_declared": "1992",
+      "abolished_year": "",
+      "decision": "Nařízení vlády č. 443/1992 Sb. ze dne 29. července 1992"
+    },
+    {
+      "town": "Třeboň",
+      "district": "okres Jindřichův Hradec",
+      "region": "Jihočeský kraj",
+      "registry_number": "1033",
+      "year_declared": "1976",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 14.266/76-VI/1 ze dne 12. srpna 1980"
+    },
+    {
+      "town": "Úštěk",
+      "district": "okres Litoměřice",
+      "region": "Ústecký kraj",
+      "registry_number": "1039",
+      "year_declared": "1980",
+      "abolished_year": "",
+      "decision": "Výnos MK ČSR čj. 13.062/80-VI/1 ze dne 28. července 1980"
+    },
+    {
+      "town": "Znojmo",
+      "district": "okres Znojmo",
+      "region": "Jihomoravský kraj",
+      "registry_number": "1030",
+      "year_declared": "1971",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 3.038/71-II/2"
+    },
+    {
+      "town": "Žatec",
+      "district": "okres Louny",
+      "region": "Ústecký kraj",
+      "registry_number": "1009",
+      "year_declared": "1961",
+      "abolished_year": "",
+      "decision": "Výnos MŠK čj. 36.568/61-V/2"
+    },
+    {
+      "town": "Františkovy Lázně",
+      "district": "okres Cheb",
+      "region": "Karlovarský kraj",
+      "registry_number": "1052",
+      "year_declared": "1992",
+      "abolished_year": "2017",
+      "decision": "Nařízení vlády č. 443/1992 Sb. ze dne 29. července 1992, od roku 2018 součást ostatní památkové rezervace 1116 ( Pk )"
+    },
+    {
+      "town": "Horní Slavkov",
+      "district": "okres Sokolov",
+      "region": "Karlovarský kraj",
+      "registry_number": "—",
+      "year_declared": "1952",
+      "abolished_year": "1961",
+      "decision": "Výnos MŠK čj. 42.332/52-VII/3, od roku 1992 městská památková zóna 2153 ( Pk )"
+    }
+  ],
+  "meta": {
+    "title": "Městské památkové rezervace v Česku - Free Download",
+    "description": "Seznam městských památkových rezervací v Česku s okresem, krajem, rejstříkovým číslem, rokem vyhlášení a rozhodnutím o vyhlášení. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Městské památkové rezervace v Česku | ListBase",
+    "seo_description": "Download Městské památkové rezervace v Česku — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_m%C4%9Bstsk%C3%BDch_pam%C3%A1tkov%C3%BDch_rezervac%C3%AD_v_%C4%8Cesku"
+    ]
+  }
+}

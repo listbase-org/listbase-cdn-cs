@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-25T02:27:16.522Z",
-  "total_datasets": 667,
-  "total_records": 439804,
+  "generated": "2026-12-25T02:27:25.794Z",
+  "total_datasets": 668,
+  "total_records": 439845,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -1273,6 +1273,34 @@
         "xlsx": {
           "name": "cs-kostely_CS.xlsx",
           "size": 2694425
+        }
+      }
+    },
+    {
+      "id": "cs-mestske-pamatkove-rezervace",
+      "name": "Městské památkové rezervace v Česku",
+      "category": "culture",
+      "record_count": 41,
+      "columns": [
+        "town",
+        "district",
+        "region",
+        "registry_number",
+        "year_declared",
+        "abolished_year",
+        "decision"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_m%C4%9Bstsk%C3%BDch_pam%C3%A1tkov%C3%BDch_rezervac%C3%AD_v_%C4%8Cesku",
+      "updated": "2026-12",
+      "size": 13628,
+      "files": {
+        "csv": {
+          "name": "cs-mestske-pamatkove-rezervace_CS.csv",
+          "size": 5176
+        },
+        "xlsx": {
+          "name": "cs-mestske-pamatkove-rezervace_CS.xlsx",
+          "size": 9476
         }
       }
     },
