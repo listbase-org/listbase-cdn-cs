@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-25T02:27:25.794Z",
-  "total_datasets": 668,
-  "total_records": 439845,
+  "generated": "2026-12-25T02:27:34.346Z",
+  "total_datasets": 669,
+  "total_records": 439862,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -3758,6 +3758,41 @@
         "xlsx": {
           "name": "cs-index-px-rocni-maxima-minima_CS.xlsx",
           "size": 7306
+        }
+      }
+    },
+    {
+      "id": "cs-mince-a-bankovky-koruny-ceske",
+      "name": "Mince a bankovky koruny české",
+      "category": "finance",
+      "record_count": 17,
+      "columns": [
+        "type",
+        "denomination",
+        "diameter_or_width",
+        "height",
+        "thickness",
+        "weight",
+        "material",
+        "edge",
+        "obverse_motif",
+        "reverse_motif",
+        "color",
+        "designer",
+        "introduced",
+        "valid_until"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Koruna_%C4%8Desk%C3%A1",
+      "updated": "2026-12",
+      "size": 11278,
+      "files": {
+        "csv": {
+          "name": "cs-mince-a-bankovky-koruny-ceske_CS.csv",
+          "size": 3956
+        },
+        "xlsx": {
+          "name": "cs-mince-a-bankovky-koruny-ceske_CS.xlsx",
+          "size": 9219
         }
       }
     },

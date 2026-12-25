@@ -1,0 +1,368 @@
+{
+  "id": "cs-mince-a-bankovky-koruny-ceske",
+  "name": "Mince a bankovky koruny české",
+  "title": "Mince a bankovky koruny české",
+  "description": "Přehled oběžných mincí a bankovek koruny české: nominální hodnota, rozměry, materiál, motivy, návrh, uvedení do oběhu a konec platnosti.",
+  "category": "finance",
+  "source": "https://cs.wikipedia.org/wiki/Koruna_%C4%8Desk%C3%A1",
+  "source_url": "https://cs.wikipedia.org/wiki/Koruna_%C4%8Desk%C3%A1",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    },
+    {
+      "key": "diameter_or_width",
+      "label": "Diameter Or Width",
+      "type": "string"
+    },
+    {
+      "key": "height",
+      "label": "Height",
+      "type": "string"
+    },
+    {
+      "key": "thickness",
+      "label": "Thickness",
+      "type": "string"
+    },
+    {
+      "key": "weight",
+      "label": "Weight",
+      "type": "string"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "type": "string"
+    },
+    {
+      "key": "edge",
+      "label": "Edge",
+      "type": "string"
+    },
+    {
+      "key": "obverse_motif",
+      "label": "Obverse Motif",
+      "type": "string"
+    },
+    {
+      "key": "reverse_motif",
+      "label": "Reverse Motif",
+      "type": "string"
+    },
+    {
+      "key": "color",
+      "label": "Color",
+      "type": "string"
+    },
+    {
+      "key": "designer",
+      "label": "Designer",
+      "type": "string"
+    },
+    {
+      "key": "introduced",
+      "label": "Introduced",
+      "type": "string"
+    },
+    {
+      "key": "valid_until",
+      "label": "Valid Until",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "type": "mince",
+      "denomination": "1 koruna / Kč",
+      "diameter_or_width": "20 mm",
+      "height": "",
+      "thickness": "1,85 mm",
+      "weight": "3,6 g",
+      "material": "ocel galvanicky pokovená niklem, magnetická",
+      "edge": "kulatá, vroubkovaná, 80 vroubků",
+      "obverse_motif": "český lev",
+      "reverse_motif": "zjednodušená Svatováclavská koruna",
+      "color": "",
+      "designer": "Jarmila Truhlíková-Spěváková",
+      "introduced": "9. 6. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "2 koruny / Kč",
+      "diameter_or_width": "21,5 mm",
+      "height": "",
+      "thickness": "1,85 mm",
+      "weight": "3,7 g",
+      "material": "ocel galvanicky pokovená niklem, magnetická",
+      "edge": "jedenáctihran, zaoblená a hladká",
+      "obverse_motif": "český lev",
+      "reverse_motif": "velkomoravský gombík",
+      "color": "",
+      "designer": "Jarmila Truhlíková-Spěváková",
+      "introduced": "9. 6. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "5 korun / Kč",
+      "diameter_or_width": "23 mm",
+      "height": "",
+      "thickness": "1,85 mm",
+      "weight": "4,8 g",
+      "material": "ocel galvanicky pokovená niklem, magnetická",
+      "edge": "kulatá, hladká",
+      "obverse_motif": "český lev",
+      "reverse_motif": "Karlův most",
+      "color": "",
+      "designer": "Jiří Harcuba",
+      "introduced": "9. 6. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "10 korun / Kč",
+      "diameter_or_width": "24,5 mm",
+      "height": "",
+      "thickness": "2,55 mm",
+      "weight": "7,62 g",
+      "material": "ocel plátovaná a galvanicky pokovená mědí, magnetická",
+      "edge": "kulatá, vroubkovaná, 144 vroubků",
+      "obverse_motif": "český lev",
+      "reverse_motif": "pohled na brněnskou Katedrálu sv. Petra a Pavla",
+      "color": "",
+      "designer": "Ladislav Kozák",
+      "introduced": "12. 5. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "20 korun / Kč",
+      "diameter_or_width": "26 mm",
+      "height": "",
+      "thickness": "2,55 mm",
+      "weight": "8,43 g",
+      "material": "ocel plátovaná slitinou mědi a zinku v poměru 750:250 a galvanicky pokovená slitinou mědi a zinku v poměru 720:280, magnetická",
+      "edge": "třináctihran, zaoblená a hladká",
+      "obverse_motif": "český lev",
+      "reverse_motif": "sv. Václav na koni",
+      "color": "",
+      "designer": "Vladimír Oppl",
+      "introduced": "12. 5. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "50 korun / Kč",
+      "diameter_or_width": "27,5 mm, z toho střed 17 mm",
+      "height": "",
+      "thickness": "2,55 mm",
+      "weight": "9,7 g",
+      "material": "bimetalická mince, materiál ocel, ve středu plátovaná slitinou mědi a zinku v poměru 3:1, na mezikruží plátovaná a galvanicky pokovená mědí, magnetická",
+      "edge": "kulatá, hladká",
+      "obverse_motif": "český lev",
+      "reverse_motif": "stylizovaný pohled na Prahu",
+      "color": "",
+      "designer": "Ladislav Kozák",
+      "introduced": "7. 4. 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "mince",
+      "denomination": "10 haléřů / 0,10 Kč",
+      "diameter_or_width": "15,5 mm",
+      "height": "",
+      "thickness": "1,7 mm",
+      "weight": "0,6 g",
+      "material": "990 dílů hliníku, 10 dílů hořčíku, nemagnetická",
+      "edge": "kulatá, hladká",
+      "obverse_motif": "",
+      "reverse_motif": "",
+      "color": "",
+      "designer": "Jiří Prádler",
+      "introduced": "12. 5. 1993",
+      "valid_until": "31. 10. 2003"
+    },
+    {
+      "type": "mince",
+      "denomination": "20 haléřů / 0,20 Kč",
+      "diameter_or_width": "17 mm",
+      "height": "",
+      "thickness": "1,7 mm",
+      "weight": "0,74 g",
+      "material": "990 dílů hliníku, 10 dílů hořčíku, nemagnetická",
+      "edge": "kulatá – vnitřní strana okraje ve tvaru sedmihranu, vroubkovaná, 90 vroubků",
+      "obverse_motif": "",
+      "reverse_motif": "",
+      "color": "",
+      "designer": "Jaroslav Bejvl",
+      "introduced": "12. 5. 1993",
+      "valid_until": "31. 10. 2003"
+    },
+    {
+      "type": "mince",
+      "denomination": "50 haléřů / 0,50 Kč",
+      "diameter_or_width": "19 mm",
+      "height": "",
+      "thickness": "1,7 mm",
+      "weight": "0,9 g",
+      "material": "990 dílů hliníku, 10 dílů hořčíku, nemagnetická",
+      "edge": "kulatá, střídavě hladká a vroubkovaná, vždy šest plošek hladkých a šest vroubkovaných po 7 vroubcích",
+      "obverse_motif": "",
+      "reverse_motif": "",
+      "color": "",
+      "designer": "Vladimír Oppl",
+      "introduced": "12. 5. 1993",
+      "valid_until": "31. 8. 2008"
+    },
+    {
+      "type": "bankovka",
+      "denomination": "100 korun / Kč",
+      "diameter_or_width": "140 mm",
+      "height": "69 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Karel IV.",
+      "reverse_motif": "iniciála K ze zakládací listiny Univerzity Karlovy , pečeť univerzity",
+      "color": "světlezelená",
+      "designer": "",
+      "introduced": "30. června 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "200 korun / Kč",
+      "diameter_or_width": "146 mm",
+      "height": "69 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Jan Amos Komenský , pevnost města Naarden",
+      "reverse_motif": "spojené ruce dospělého a dítěte, kniha s nápisem Orbis Pictus",
+      "color": "oranžová",
+      "designer": "",
+      "introduced": "8. února 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "500 korun / Kč",
+      "diameter_or_width": "152 mm",
+      "height": "69 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Božena Němcová",
+      "reverse_motif": "ženská hlava (napůl mladá, napůl stará) ověnčená květy a trním",
+      "color": "růžová",
+      "designer": "",
+      "introduced": "21. července 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "1000 korun / Kč",
+      "diameter_or_width": "158 mm",
+      "height": "74 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "František Palacký",
+      "reverse_motif": "Moravská orlice, zámek v Kroměříži",
+      "color": "lila",
+      "designer": "",
+      "introduced": "12. května 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "2000 korun / Kč",
+      "diameter_or_width": "164 mm",
+      "height": "74 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Ema Destinnová",
+      "reverse_motif": "iniciála D, hlava múzy Euterpé , housle a violoncello",
+      "color": "tmavozelená",
+      "designer": "",
+      "introduced": "1. října 1996",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "5000 korun / Kč",
+      "diameter_or_width": "170 mm",
+      "height": "74 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Tomáš Garrigue Masaryk",
+      "reverse_motif": "seskupení významných pražských staveb",
+      "color": "šedá",
+      "designer": "",
+      "introduced": "15. prosince 1993",
+      "valid_until": ""
+    },
+    {
+      "type": "bankovka",
+      "denomination": "20 korun / Kč",
+      "diameter_or_width": "128 mm",
+      "height": "64 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "Přemysl Otakar I.",
+      "reverse_motif": "královská koruna a pečeť Zlaté buly sicilské",
+      "color": "modrá",
+      "designer": "",
+      "introduced": "20. dubna 1994",
+      "valid_until": "31. srpna 2008"
+    },
+    {
+      "type": "bankovka",
+      "denomination": "50 korun / Kč",
+      "diameter_or_width": "134 mm",
+      "height": "64 mm",
+      "thickness": "",
+      "weight": "",
+      "material": "",
+      "edge": "",
+      "obverse_motif": "sv. Anežka Česká",
+      "reverse_motif": "klenba kostela Sv. Salvátora v Anežském klášteře",
+      "color": "červená",
+      "designer": "",
+      "introduced": "6. října 1993",
+      "valid_until": "31. března 2011"
+    }
+  ],
+  "meta": {
+    "title": "Mince a bankovky koruny české - Free Download",
+    "description": "Přehled oběžných mincí a bankovek koruny české: nominální hodnota, rozměry, materiál, motivy, návrh, uvedení do oběhu a konec platnosti. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mince a bankovky koruny české | ListBase",
+    "seo_description": "Download Mince a bankovky koruny české — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Koruna_%C4%8Desk%C3%A1"
+    ]
+  }
+}
