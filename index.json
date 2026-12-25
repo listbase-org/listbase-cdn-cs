@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-24T02:31:54.568Z",
-  "total_datasets": 666,
-  "total_records": 439563,
+  "generated": "2026-12-25T02:27:16.522Z",
+  "total_datasets": 667,
+  "total_records": 439804,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -10821,6 +10821,32 @@
         "xlsx": {
           "name": "cs-nejsledovanejsi-ceska-hudebni-videa-youtube_CS.xlsx",
           "size": 9903
+        }
+      }
+    },
+    {
+      "id": "cs-opery-moravske-divadlo-olomouc",
+      "name": "Opery hrané v Moravském divadle Olomouc",
+      "category": "music",
+      "record_count": 241,
+      "columns": [
+        "opera",
+        "composer",
+        "first_performance",
+        "later_productions",
+        "note"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_oper_hran%C3%BDch_v_Moravsk%C3%A9m_divadle_Olomouc",
+      "updated": "2026-12",
+      "size": 54153,
+      "files": {
+        "csv": {
+          "name": "cs-opery-moravske-divadlo-olomouc_CS.csv",
+          "size": 23932
+        },
+        "xlsx": {
+          "name": "cs-opery-moravske-divadlo-olomouc_CS.xlsx",
+          "size": 20983
         }
       }
     },
