@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-26T02:53:47.707Z",
-  "total_datasets": 671,
-  "total_records": 439933,
+  "generated": "2026-12-26T02:53:56.945Z",
+  "total_datasets": 672,
+  "total_records": 439976,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -2349,6 +2349,31 @@
         "xlsx": {
           "name": "cs-rektori-olomoucke-univerzity_CS.xlsx",
           "size": 16499
+        }
+      }
+    },
+    {
+      "id": "cs-rektori-vsb-tu-ostrava",
+      "name": "Rektoři Vysoké školy báňské – Technické univerzity Ostrava",
+      "category": "education",
+      "record_count": 43,
+      "columns": [
+        "poradi",
+        "rektor",
+        "nastup",
+        "odchod"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_rektorů_Vysoké_školy_báňské_–_Technické_univerzity_Ostrava",
+      "updated": "2026-12",
+      "size": 7523,
+      "files": {
+        "csv": {
+          "name": "cs-rektori-vsb-tu-ostrava_CS.csv",
+          "size": 2231
+        },
+        "xlsx": {
+          "name": "cs-rektori-vsb-tu-ostrava_CS.xlsx",
+          "size": 8501
         }
       }
     },
