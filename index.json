@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-26T02:53:37.332Z",
-  "total_datasets": 670,
-  "total_records": 439875,
+  "generated": "2026-12-26T02:53:47.707Z",
+  "total_datasets": 671,
+  "total_records": 439933,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -17129,6 +17129,33 @@
         "xlsx": {
           "name": "cs-mistri-hokejove-extraligy_CS.xlsx",
           "size": 8520
+        }
+      }
+    },
+    {
+      "id": "cs-nejvetsi-fotbalove-stadiony",
+      "name": "Největší fotbalové stadiony v Česku podle kapacity",
+      "category": "sports",
+      "record_count": 58,
+      "columns": [
+        "poradi",
+        "stadion",
+        "mesto",
+        "muzstvo",
+        "kapacita_k_sezeni",
+        "celkova_kapacita"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_největších_fotbalových_stadionů_v_Česku_podle_kapacity",
+      "updated": "2026-12",
+      "size": 14363,
+      "files": {
+        "csv": {
+          "name": "cs-nejvetsi-fotbalove-stadiony_CS.csv",
+          "size": 4528
+        },
+        "xlsx": {
+          "name": "cs-nejvetsi-fotbalove-stadiony_CS.xlsx",
+          "size": 10053
         }
       }
     },

@@ -1,0 +1,520 @@
+{
+  "id": "cs-nejvetsi-fotbalove-stadiony",
+  "name": "Největší fotbalové stadiony v Česku podle kapacity",
+  "title": "Největší fotbalové stadiony v Česku podle kapacity",
+  "description": "Fotbalové stadiony v Česku seřazené podle kapacity, s městem, domácím mužstvem, kapacitou k sezení a celkovou kapacitou.",
+  "category": "sports",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_největších_fotbalových_stadionů_v_Česku_podle_kapacity",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_největších_fotbalových_stadionů_v_Česku_podle_kapacity",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "poradi",
+      "label": "Poradi",
+      "type": "number"
+    },
+    {
+      "key": "stadion",
+      "label": "Stadion",
+      "type": "string"
+    },
+    {
+      "key": "mesto",
+      "label": "Mesto",
+      "type": "string"
+    },
+    {
+      "key": "muzstvo",
+      "label": "Muzstvo",
+      "type": "string"
+    },
+    {
+      "key": "kapacita_k_sezeni",
+      "label": "Kapacita K Sezeni",
+      "type": "string"
+    },
+    {
+      "key": "celkova_kapacita",
+      "label": "Celkova Kapacita",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "poradi": "1",
+      "stadion": "Fortuna Aréna",
+      "mesto": "Praha",
+      "muzstvo": "SK Slavia Praha",
+      "kapacita_k_sezeni": "19 370",
+      "celkova_kapacita": "20 232"
+    },
+    {
+      "poradi": "2",
+      "stadion": "Stadion Letná",
+      "mesto": "Praha",
+      "muzstvo": "AC Sparta Praha",
+      "kapacita_k_sezeni": "18 349",
+      "celkova_kapacita": "18 349"
+    },
+    {
+      "poradi": "3",
+      "stadion": "Na Stínadlech",
+      "mesto": "Teplice",
+      "muzstvo": "FK Teplice",
+      "kapacita_k_sezeni": "18 221",
+      "celkova_kapacita": "18 221"
+    },
+    {
+      "poradi": "4",
+      "stadion": "Městský stadion v Ostravě-Vítkovicích",
+      "mesto": "Ostrava",
+      "muzstvo": "FC Baník Ostrava",
+      "kapacita_k_sezeni": "15 123",
+      "celkova_kapacita": "15 123"
+    },
+    {
+      "poradi": "5",
+      "stadion": "Andrův stadion",
+      "mesto": "Olomouc",
+      "muzstvo": "SK Sigma Olomouc",
+      "kapacita_k_sezeni": "12 541",
+      "celkova_kapacita": "12 541"
+    },
+    {
+      "poradi": "6",
+      "stadion": "Doosan Arena",
+      "mesto": "Plzeň",
+      "muzstvo": "FC Viktoria Plzeň",
+      "kapacita_k_sezeni": "11 700",
+      "celkova_kapacita": "11 700"
+    },
+    {
+      "poradi": "7",
+      "stadion": "Městský fotbalový stadion Srbská",
+      "mesto": "Brno",
+      "muzstvo": "FC Zbrojovka Brno , SK Artis Brno",
+      "kapacita_k_sezeni": "10 600",
+      "celkova_kapacita": "10 600"
+    },
+    {
+      "poradi": "8",
+      "stadion": "Stadion u Nisy",
+      "mesto": "Liberec",
+      "muzstvo": "FC Slovan Liberec",
+      "kapacita_k_sezeni": "9 900",
+      "celkova_kapacita": "9 900"
+    },
+    {
+      "poradi": "9",
+      "stadion": "Malšovická aréna",
+      "mesto": "Hradec Králové",
+      "muzstvo": "FC Hradec Králové",
+      "kapacita_k_sezeni": "9 300",
+      "celkova_kapacita": "9 300"
+    },
+    {
+      "poradi": "10",
+      "stadion": "Na Litavce",
+      "mesto": "Příbram",
+      "muzstvo": "1. FK Příbram",
+      "kapacita_k_sezeni": "9 100",
+      "celkova_kapacita": "9 100"
+    },
+    {
+      "poradi": "11",
+      "stadion": "Na Julisce",
+      "mesto": "Praha",
+      "muzstvo": "FK Dukla Praha",
+      "kapacita_k_sezeni": "8 150",
+      "celkova_kapacita": "8 150"
+    },
+    {
+      "poradi": "12",
+      "stadion": "Městský fotbalový stadion Miroslava Valenty",
+      "mesto": "Uherské Hradiště",
+      "muzstvo": "1. FC Slovácko",
+      "kapacita_k_sezeni": "8 000",
+      "celkova_kapacita": "8 000"
+    },
+    {
+      "poradi": "13",
+      "stadion": "Stadion v Městských sadech",
+      "mesto": "Opava",
+      "muzstvo": "Slezský FC Opava",
+      "kapacita_k_sezeni": "7 547",
+      "celkova_kapacita": "7 547"
+    },
+    {
+      "poradi": "14",
+      "stadion": "Fotbalový stadion Josefa Masopusta",
+      "mesto": "Most",
+      "muzstvo": "FK Baník Souš",
+      "kapacita_k_sezeni": "7 500",
+      "celkova_kapacita": "7 500"
+    },
+    {
+      "poradi": "15",
+      "stadion": "Fotbalový stadion Střelecký ostrov",
+      "mesto": "České Budějovice",
+      "muzstvo": "SK Dynamo České Budějovice",
+      "kapacita_k_sezeni": "6 681",
+      "celkova_kapacita": "6 681"
+    },
+    {
+      "poradi": "16",
+      "stadion": "Letná",
+      "mesto": "Zlín",
+      "muzstvo": "FC Trinity Zlín",
+      "kapacita_k_sezeni": "6 375",
+      "celkova_kapacita": "6 375"
+    },
+    {
+      "poradi": "17",
+      "stadion": "Střelnice",
+      "mesto": "Jablonec nad Nisou",
+      "muzstvo": "FK Baumit Jablonec",
+      "kapacita_k_sezeni": "6 108",
+      "celkova_kapacita": "6 108"
+    },
+    {
+      "poradi": "18",
+      "stadion": "Městský stadion",
+      "mesto": "Mladá Boleslav",
+      "muzstvo": "FK Mladá Boleslav",
+      "kapacita_k_sezeni": "5 000",
+      "celkova_kapacita": "5 000"
+    },
+    {
+      "poradi": "18",
+      "stadion": "Ďolíček",
+      "mesto": "Praha",
+      "muzstvo": "Bohemians Praha 1905",
+      "kapacita_k_sezeni": "5 000",
+      "celkova_kapacita": "6 300"
+    },
+    {
+      "poradi": "20",
+      "stadion": "Městský stadion Karviná",
+      "mesto": "Karviná",
+      "muzstvo": "MFK Karviná",
+      "kapacita_k_sezeni": "4 862",
+      "celkova_kapacita": "4 862"
+    },
+    {
+      "poradi": "21",
+      "stadion": "Letní stadion",
+      "mesto": "Chomutov",
+      "muzstvo": "FC Chomutov",
+      "kapacita_k_sezeni": "4 800",
+      "celkova_kapacita": "4 800"
+    },
+    {
+      "poradi": "22",
+      "stadion": "CFIG Arena",
+      "mesto": "Pardubice",
+      "muzstvo": "FK Pardubice",
+      "kapacita_k_sezeni": "4 600",
+      "celkova_kapacita": "4 600"
+    },
+    {
+      "poradi": "23",
+      "stadion": "Stadion Dukla",
+      "mesto": "Havířov",
+      "muzstvo": "MFK Havířov",
+      "kapacita_k_sezeni": "4 500",
+      "celkova_kapacita": "7 500"
+    },
+    {
+      "poradi": "23",
+      "stadion": "Stadion v Jiráskově ulici",
+      "mesto": "Jihlava",
+      "muzstvo": "FC Vysočina Jihlava",
+      "kapacita_k_sezeni": "4 500",
+      "celkova_kapacita": "4 500"
+    },
+    {
+      "poradi": "25",
+      "stadion": "Stadion Františka Kloze",
+      "mesto": "Kladno",
+      "muzstvo": "SK Kladno",
+      "kapacita_k_sezeni": "4 000",
+      "celkova_kapacita": "4 000"
+    },
+    {
+      "poradi": "25",
+      "stadion": "Městský stadion Ústí nad Labem",
+      "mesto": "Ústí nad Labem",
+      "muzstvo": "FK Ústí nad Labem",
+      "kapacita_k_sezeni": "4 000",
+      "celkova_kapacita": "4 000"
+    },
+    {
+      "poradi": "27",
+      "stadion": "Stadion Za Místním nádražím",
+      "mesto": "Prostějov",
+      "muzstvo": "1. SK Prostějov , TJ Haná Prostějov",
+      "kapacita_k_sezeni": "3 500",
+      "celkova_kapacita": "3 500"
+    },
+    {
+      "poradi": "27",
+      "stadion": "Sportovní areál Na Chvalech",
+      "mesto": "Praha",
+      "muzstvo": "SC Xaverov Horní Počernice",
+      "kapacita_k_sezeni": "3 500",
+      "celkova_kapacita": "3 500"
+    },
+    {
+      "poradi": "29",
+      "stadion": "Stadion FK Viktoria Žižkov",
+      "mesto": "Praha",
+      "muzstvo": "FK Viktoria Žižkov",
+      "kapacita_k_sezeni": "3 327",
+      "celkova_kapacita": "5 334"
+    },
+    {
+      "poradi": "30",
+      "stadion": "U Konopiště",
+      "mesto": "Benešov",
+      "muzstvo": "SK Benešov",
+      "kapacita_k_sezeni": "3 000",
+      "celkova_kapacita": "8 300"
+    },
+    {
+      "poradi": "30",
+      "stadion": "Stadion Pod Vinicí",
+      "mesto": "Pardubice",
+      "muzstvo": "FK Pardubice",
+      "kapacita_k_sezeni": "3 000",
+      "celkova_kapacita": "3 000"
+    },
+    {
+      "poradi": "32",
+      "stadion": "Stadion FC Dolní Benešov",
+      "mesto": "Dolní Benešov",
+      "muzstvo": "FC Dolní Benešov",
+      "kapacita_k_sezeni": "2 950",
+      "celkova_kapacita": "5 000"
+    },
+    {
+      "poradi": "33",
+      "stadion": "Stadion FK Holice",
+      "mesto": "Olomouc",
+      "muzstvo": "1. HFK Olomouc",
+      "kapacita_k_sezeni": "2 900",
+      "celkova_kapacita": "2 900"
+    },
+    {
+      "poradi": "34",
+      "stadion": "Městský stadion v Horním parku",
+      "mesto": "Znojmo",
+      "muzstvo": "1. SC Znojmo",
+      "kapacita_k_sezeni": "2 599",
+      "celkova_kapacita": "2 599"
+    },
+    {
+      "poradi": "35",
+      "stadion": "Městský stadion Třinec",
+      "mesto": "Třinec",
+      "muzstvo": "FK Třinec",
+      "kapacita_k_sezeni": "2 500",
+      "celkova_kapacita": "9 060"
+    },
+    {
+      "poradi": "36",
+      "stadion": "Stadion Stovky",
+      "mesto": "Frýdek-Místek",
+      "muzstvo": "MFK Frýdek-Místek",
+      "kapacita_k_sezeni": "2 400",
+      "celkova_kapacita": "12 400"
+    },
+    {
+      "poradi": "37",
+      "stadion": "Stadion FK Chmel Blšany",
+      "mesto": "Blšany",
+      "muzstvo": "FK Chmel Blšany",
+      "kapacita_k_sezeni": "2 300",
+      "celkova_kapacita": "2 300"
+    },
+    {
+      "poradi": "38",
+      "stadion": "Stadion Rudolfa Labaje",
+      "mesto": "Třinec",
+      "muzstvo": "FK Třinec",
+      "kapacita_k_sezeni": "2 200",
+      "celkova_kapacita": "2 200"
+    },
+    {
+      "poradi": "39",
+      "stadion": "Stadion SK Líšeň",
+      "mesto": "Brno",
+      "muzstvo": "SK Artis Brno",
+      "kapacita_k_sezeni": "2 000",
+      "celkova_kapacita": "2 000"
+    },
+    {
+      "poradi": "40",
+      "stadion": "Stadion Lokomotiva",
+      "mesto": "Cheb",
+      "muzstvo": "FK Hvězda Cheb",
+      "kapacita_k_sezeni": "1 600",
+      "celkova_kapacita": "15 000"
+    },
+    {
+      "poradi": "41",
+      "stadion": "Sportovní areál Soukeník",
+      "mesto": "Sezimovo Ústí",
+      "muzstvo": "FC Silon Táborsko",
+      "kapacita_k_sezeni": "1 550",
+      "celkova_kapacita": "1 550"
+    },
+    {
+      "poradi": "42",
+      "stadion": "Stadion na Plynárně",
+      "mesto": "Praha",
+      "muzstvo": "FK Loko Vltavín",
+      "kapacita_k_sezeni": "1 500",
+      "celkova_kapacita": "3 000"
+    },
+    {
+      "poradi": "43",
+      "stadion": "Městský stadion Lumíra Kota",
+      "mesto": "Hlučín",
+      "muzstvo": "FC Hlučín",
+      "kapacita_k_sezeni": "1 280",
+      "celkova_kapacita": "2 380"
+    },
+    {
+      "poradi": "44",
+      "stadion": "Stadion Jožky Silného",
+      "mesto": "Kroměříž",
+      "muzstvo": "SK Hanácká Slavia Kroměříž",
+      "kapacita_k_sezeni": "1 115",
+      "celkova_kapacita": "1 528"
+    },
+    {
+      "poradi": "45",
+      "stadion": "Stadion SK Prosek",
+      "mesto": "Praha",
+      "muzstvo": "FK Bohemians Praha",
+      "kapacita_k_sezeni": "1 000",
+      "celkova_kapacita": "2 600"
+    },
+    {
+      "poradi": "46",
+      "stadion": "Fotbalový stadion v Letohradě",
+      "mesto": "Letohrad",
+      "muzstvo": "FK Letohrad",
+      "kapacita_k_sezeni": "950",
+      "celkova_kapacita": "3 000"
+    },
+    {
+      "poradi": "47",
+      "stadion": "Městský fotbalový stadion v Kotlině",
+      "mesto": "Varnsdorf",
+      "muzstvo": "FK Varnsdorf",
+      "kapacita_k_sezeni": "900",
+      "celkova_kapacita": "5 000"
+    },
+    {
+      "poradi": "48",
+      "stadion": "Stadion v Kollárově ulici",
+      "mesto": "Vlašim",
+      "muzstvo": "FC Sellier & Bellot Vlašim",
+      "kapacita_k_sezeni": "800",
+      "celkova_kapacita": "1 200"
+    },
+    {
+      "poradi": "49",
+      "stadion": "Stadion FK Baník Sokolov",
+      "mesto": "Sokolov",
+      "muzstvo": "FK Baník Sokolov",
+      "kapacita_k_sezeni": "770",
+      "celkova_kapacita": "5 000"
+    },
+    {
+      "poradi": "50",
+      "stadion": "Fotbalový stadion Na Šlajsi",
+      "mesto": "Lanžhot",
+      "muzstvo": "TJ Sokol Lanžhot",
+      "kapacita_k_sezeni": "650",
+      "celkova_kapacita": "5500"
+    },
+    {
+      "poradi": "51",
+      "stadion": "Stadion pod Hrádkem",
+      "mesto": "Čáslav",
+      "muzstvo": "FK Čáslav",
+      "kapacita_k_sezeni": "575",
+      "celkova_kapacita": "2 575"
+    },
+    {
+      "poradi": "52",
+      "stadion": "Stadion FCT Kvapilova",
+      "mesto": "Tábor",
+      "muzstvo": "FC SILON Táborsko",
+      "kapacita_k_sezeni": "530",
+      "celkova_kapacita": "1 350"
+    },
+    {
+      "poradi": "53",
+      "stadion": "Stadion Kolín",
+      "mesto": "Kolín",
+      "muzstvo": "FK Kolín",
+      "kapacita_k_sezeni": "500",
+      "celkova_kapacita": "2 000"
+    },
+    {
+      "poradi": "54",
+      "stadion": "Bazaly",
+      "mesto": "Ostrava",
+      "muzstvo": "FAČR MSK",
+      "kapacita_k_sezeni": "450",
+      "celkova_kapacita": "—"
+    },
+    {
+      "poradi": "55",
+      "stadion": "Fotbalový stadion Studénka",
+      "mesto": "Studénka",
+      "muzstvo": "Fotbal Studénka",
+      "kapacita_k_sezeni": "350",
+      "celkova_kapacita": "5 000"
+    },
+    {
+      "poradi": "56",
+      "stadion": "Městský stadion Děčín",
+      "mesto": "Děčín",
+      "muzstvo": "FK Junior Děčín",
+      "kapacita_k_sezeni": "350",
+      "celkova_kapacita": "3 000"
+    },
+    {
+      "poradi": "57",
+      "stadion": "Stadion na Bělé",
+      "mesto": "Jablunkov",
+      "muzstvo": "1. FK Spartak Jablunkov",
+      "kapacita_k_sezeni": "300",
+      "celkova_kapacita": ""
+    },
+    {
+      "poradi": "58",
+      "stadion": "Stadion FK Slavoj Vyšehrad",
+      "mesto": "Praha",
+      "muzstvo": "FK Slavoj Vyšehrad",
+      "kapacita_k_sezeni": "100",
+      "celkova_kapacita": "2 500"
+    }
+  ],
+  "meta": {
+    "title": "Největší fotbalové stadiony v Česku podle kapacity - Free Download",
+    "description": "Fotbalové stadiony v Česku seřazené podle kapacity, s městem, domácím mužstvem, kapacitou k sezení a celkovou kapacitou. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Největší fotbalové stadiony v Česku podle kapacity | ListBase",
+    "seo_description": "Download Největší fotbalové stadiony v Česku podle kapacity — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_největších_fotbalových_stadionů_v_Česku_podle_kapacity"
+    ]
+  }
+}
