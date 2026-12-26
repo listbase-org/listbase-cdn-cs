@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-25T02:27:34.346Z",
-  "total_datasets": 669,
-  "total_records": 439862,
+  "generated": "2026-12-26T02:53:37.332Z",
+  "total_datasets": 670,
+  "total_records": 439875,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -9912,6 +9912,30 @@
         "xlsx": {
           "name": "cs-cetnost-pismen-v-cestine_CS.xlsx",
           "size": 8843
+        }
+      }
+    },
+    {
+      "id": "cs-hantec-slovnik",
+      "name": "Hantec – slovníček brněnského argotu s českými významy",
+      "category": "language",
+      "record_count": 13,
+      "columns": [
+        "hantec",
+        "cesky",
+        "puvod"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Hantec",
+      "updated": "2026-12",
+      "size": 2778,
+      "files": {
+        "csv": {
+          "name": "cs-hantec-slovnik_CS.csv",
+          "size": 563
+        },
+        "xlsx": {
+          "name": "cs-hantec-slovnik_CS.xlsx",
+          "size": 7184
         }
       }
     },

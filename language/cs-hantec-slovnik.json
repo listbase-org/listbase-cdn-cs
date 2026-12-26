@@ -1,0 +1,106 @@
+{
+  "id": "cs-hantec-slovnik",
+  "name": "Hantec – slovníček brněnského argotu s českými významy",
+  "title": "Hantec – slovníček brněnského argotu s českými významy",
+  "description": "Výrazy brněnského hantecu, jejich české významy a původ slov.",
+  "category": "language",
+  "source": "https://cs.wikipedia.org/wiki/Hantec",
+  "source_url": "https://cs.wikipedia.org/wiki/Hantec",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "hantec",
+      "label": "Hantec",
+      "type": "string"
+    },
+    {
+      "key": "cesky",
+      "label": "Cesky",
+      "type": "string"
+    },
+    {
+      "key": "puvod",
+      "label": "Puvod",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hantec": "augle",
+      "cesky": "oči",
+      "puvod": "z německého Augen"
+    },
+    {
+      "hantec": "betla",
+      "cesky": "postel",
+      "puvod": "z německého Bett"
+    },
+    {
+      "hantec": "cimra",
+      "cesky": "pokoj",
+      "puvod": "z německého Zimmer"
+    },
+    {
+      "hantec": "gómat",
+      "cesky": "chápat, vědět",
+      "puvod": "z českého koumat"
+    },
+    {
+      "hantec": "haksna",
+      "cesky": "noha",
+      "puvod": "z rakouského Haxe"
+    },
+    {
+      "hantec": "hercna",
+      "cesky": "srdce",
+      "puvod": "z německého Herz"
+    },
+    {
+      "hantec": "helfnót",
+      "cesky": "pomoci",
+      "puvod": "z německého helfen"
+    },
+    {
+      "hantec": "chálka",
+      "cesky": "jídlo",
+      "puvod": "z romštiny"
+    },
+    {
+      "hantec": "lochec",
+      "cesky": "smích",
+      "puvod": "z německého Lachen"
+    },
+    {
+      "hantec": "lont",
+      "cesky": "venkov, okolí",
+      "puvod": "z německého Land"
+    },
+    {
+      "hantec": "retych",
+      "cesky": "záchod",
+      "puvod": "z rakouského Rettich"
+    },
+    {
+      "hantec": "šlofnót",
+      "cesky": "spát",
+      "puvod": "z německého schlafen"
+    },
+    {
+      "hantec": "štatl",
+      "cesky": "centrum města",
+      "puvod": "z německého Stadt"
+    }
+  ],
+  "meta": {
+    "title": "Hantec – slovníček brněnského argotu s českými významy - Free Download",
+    "description": "Výrazy brněnského hantecu, jejich české významy a původ slov. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hantec – slovníček brněnského argotu s českými významy | ListBase",
+    "seo_description": "Download Hantec – slovníček brněnského argotu s českými významy — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Hantec"
+    ]
+  }
+}
