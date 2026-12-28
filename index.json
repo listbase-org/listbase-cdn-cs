@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-28T02:26:46.938Z",
-  "total_datasets": 674,
-  "total_records": 440042,
+  "generated": "2026-12-28T02:26:55.452Z",
+  "total_datasets": 675,
+  "total_records": 440072,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "units",
@@ -18666,6 +18666,33 @@
         "xlsx": {
           "name": "cs-iata-icao-letiste_CS.xlsx",
           "size": 7564
+        }
+      }
+    },
+    {
+      "id": "cs-integrovane-dopravni-systemy",
+      "name": "Integrované dopravní systémy v Česku",
+      "category": "transport",
+      "record_count": 30,
+      "columns": [
+        "name",
+        "abbreviation",
+        "area",
+        "existence",
+        "coordinator",
+        "note"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_integrovaných_dopravních_systémů_v_Česku",
+      "updated": "2026-12",
+      "size": 9043,
+      "files": {
+        "csv": {
+          "name": "cs-integrovane-dopravni-systemy_CS.csv",
+          "size": 3568
+        },
+        "xlsx": {
+          "name": "cs-integrovane-dopravni-systemy_CS.xlsx",
+          "size": 8692
         }
       }
     },

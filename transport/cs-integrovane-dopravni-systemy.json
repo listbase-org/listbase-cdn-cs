@@ -1,0 +1,296 @@
+{
+  "id": "cs-integrovane-dopravni-systemy",
+  "name": "Integrované dopravní systémy v Česku",
+  "title": "Integrované dopravní systémy v Česku",
+  "description": "Seznam integrovaných dopravních systémů (IDS) v Česku se zkratkou, územím, dobou existence, koordinátorem a poznámkami.",
+  "category": "transport",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_integrovaných_dopravních_systémů_v_Česku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_integrovaných_dopravních_systémů_v_Česku",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "existence",
+      "label": "Existence",
+      "type": "string"
+    },
+    {
+      "key": "coordinator",
+      "label": "Coordinator",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Pražská integrovaná doprava",
+      "abbreviation": "PID",
+      "area": "Hlavní město Praha , Středočeský kraj",
+      "existence": "od 1992",
+      "coordinator": "ROPID , IDSK",
+      "note": ""
+    },
+    {
+      "name": "Středočeská integrovaná doprava",
+      "abbreviation": "SID",
+      "area": "Středočeský kraj",
+      "existence": "2005–2022",
+      "coordinator": "kraj (do 2016), IDSK (od 2017)",
+      "note": "sloučena do PID"
+    },
+    {
+      "name": "Kladenská integrovaná doprava",
+      "abbreviation": "KLID",
+      "area": "Kladno a okolí",
+      "existence": "2004–2006",
+      "coordinator": "",
+      "note": "sloučena do SID"
+    },
+    {
+      "name": "Integrovaná doprava Benešovska",
+      "abbreviation": "",
+      "area": "linka Vlašim – Benešov",
+      "existence": "2004–2006?",
+      "coordinator": "",
+      "note": "sloučena do SID"
+    },
+    {
+      "name": "Integrovaná doprava Berounska",
+      "abbreviation": "IDB",
+      "area": "Beroun a okolí",
+      "existence": "2005–2006",
+      "coordinator": "",
+      "note": "sloučena do SID"
+    },
+    {
+      "name": "Integrovaný dopravní systém Jihočeského kraje",
+      "abbreviation": "IDS JK",
+      "area": "České Budějovice a okolí",
+      "existence": "2017–2026",
+      "coordinator": "JIKORD",
+      "note": "sloučena do IDESKA"
+    },
+    {
+      "name": "Integrovaný dopravní systém Jihočeského kraje",
+      "abbreviation": "IDESKA",
+      "area": "Jihočeský kraj",
+      "existence": "od 2026",
+      "coordinator": "JIKORD",
+      "note": ""
+    },
+    {
+      "name": "Českobudějovická integrovaná doprava",
+      "abbreviation": "IDS ČB",
+      "area": "České Budějovice , Hluboká nad Vltavou",
+      "existence": "2001–2009",
+      "coordinator": "",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Jindřichův Hradec",
+      "abbreviation": "IDS JH",
+      "area": "Jindřichův Hradec",
+      "existence": "2014–2026",
+      "coordinator": "",
+      "note": "sloučena do IDESKA"
+    },
+    {
+      "name": "Integrovaný dopravní systém Táborska",
+      "abbreviation": "IDS TA",
+      "area": "Tábor a okolí",
+      "existence": "2003–2026",
+      "coordinator": "",
+      "note": "sloučena do IDESKA"
+    },
+    {
+      "name": "Integrovaná doprava Plzeňského kraje",
+      "abbreviation": "IDPK",
+      "area": "Plzeňský kraj",
+      "existence": "od 2002",
+      "coordinator": "Plzeňský holding (2002–2007), PMDP (2008–2010), POVED (od 2010)",
+      "note": "původně Integrovaná doprava Plzeňska (IDP)"
+    },
+    {
+      "name": "Integrovaná doprava Karlovarského kraje",
+      "abbreviation": "IDOK",
+      "area": "Karlovarský kraj",
+      "existence": "od 2004",
+      "coordinator": "KIDS KK",
+      "note": ""
+    },
+    {
+      "name": "EgroNet",
+      "abbreviation": "",
+      "area": "Karlovarský kraj",
+      "existence": "",
+      "coordinator": "EgroNet",
+      "note": "přeshraniční IDS i na území Bavorska, Saska a Durynska"
+    },
+    {
+      "name": "Doprava Ústeckého kraje",
+      "abbreviation": "DÚK",
+      "area": "Ústecký kraj",
+      "existence": "od 2008",
+      "coordinator": "kraj",
+      "note": "původně Integrovaný dopravní systém Ústeckého kraje"
+    },
+    {
+      "name": "Integrovaný dopravní systém Libereckého kraje",
+      "abbreviation": "IDOL",
+      "area": "Liberecký kraj",
+      "existence": "od 2009",
+      "coordinator": "KORID LK",
+      "note": ""
+    },
+    {
+      "name": "Jablonecký regionální integrovaný dopravní systém",
+      "abbreviation": "JARIS",
+      "area": "Jablonec nad Nisou",
+      "existence": "2003–2009",
+      "coordinator": "ČSAD Jablonec nad Nisou",
+      "note": ""
+    },
+    {
+      "name": "Integrovaná regionální doprava Královéhradeckého a Pardubického kraje",
+      "abbreviation": "IREDO",
+      "area": "Královéhradecký kraj , Pardubický kraj",
+      "existence": "od 2004",
+      "coordinator": "OREDO",
+      "note": ""
+    },
+    {
+      "name": "Východočeský dopravní integrovaný systém",
+      "abbreviation": "VYDIS",
+      "area": "Pardubice , Hradec Králové a okolí",
+      "existence": "od 2002",
+      "coordinator": "České dráhy",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Pardubického kraje",
+      "abbreviation": "IDS Pk",
+      "area": "okres Pardubice , okres Chrudim",
+      "existence": "2008–2011",
+      "coordinator": "kraj (2008–2010), OREDO (2010–2011)",
+      "note": "nahrazen IREDO"
+    },
+    {
+      "name": "Veřejná doprava Vysočiny",
+      "abbreviation": "VDV",
+      "area": "Kraj Vysočina",
+      "existence": "od 2020",
+      "coordinator": "kraj",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Jihomoravského kraje",
+      "abbreviation": "IDS JMK",
+      "area": "Jihomoravský kraj",
+      "existence": "od 2004",
+      "coordinator": "KORDIS JMK",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Olomouckého kraje",
+      "abbreviation": "IDSOK",
+      "area": "Olomoucký kraj",
+      "existence": "od 2003",
+      "coordinator": "KIDSOK (od 2012)",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Olomoucka",
+      "abbreviation": "IDOS",
+      "area": "okres Olomouc",
+      "existence": "1997–2002",
+      "coordinator": "",
+      "note": "sloučen do IDSOK"
+    },
+    {
+      "name": "Integrovaný dopravní systém Hranice",
+      "abbreviation": "",
+      "area": "Hranice a okolí",
+      "existence": "2001–2002",
+      "coordinator": "",
+      "note": "sloučen do IDSOK"
+    },
+    {
+      "name": "Integrovaný dopravní systém Šumperk",
+      "abbreviation": "",
+      "area": "Šumperk a okolí",
+      "existence": "2001–2002",
+      "coordinator": "",
+      "note": "sloučen do IDSOK"
+    },
+    {
+      "name": "Integrovaný dopravní systém Zábřeh",
+      "abbreviation": "",
+      "area": "Zábřeh a okolí",
+      "existence": "2001–2002",
+      "coordinator": "",
+      "note": "sloučen do IDSOK"
+    },
+    {
+      "name": "Integrovaný dopravní systém Moravskoslezského kraje ODIS",
+      "abbreviation": "ODIS",
+      "area": "Moravskoslezský kraj",
+      "existence": "od 1997",
+      "coordinator": "Koordinátor ODIS",
+      "note": "původně Ostravský dopravní integrovaný systém (ODIS)"
+    },
+    {
+      "name": "Zlínská integrovaná doprava",
+      "abbreviation": "ZID",
+      "area": "Zlín , Otrokovice",
+      "existence": "od 1992",
+      "coordinator": "Dopravní společnost Zlín-Otrokovice",
+      "note": ""
+    },
+    {
+      "name": "Integrovaný dopravní systém Napajedla",
+      "abbreviation": "",
+      "area": "Napajedla",
+      "existence": "2007–2020?",
+      "coordinator": "",
+      "note": ""
+    },
+    {
+      "name": "Integrovaná doprava Zlínského kraje",
+      "abbreviation": "IDZK",
+      "area": "Zlínský kraj",
+      "existence": "od 2021",
+      "coordinator": "KOVED",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Integrované dopravní systémy v Česku - Free Download",
+    "description": "Seznam integrovaných dopravních systémů (IDS) v Česku se zkratkou, územím, dobou existence, koordinátorem a poznámkami. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Integrované dopravní systémy v Česku | ListBase",
+    "seo_description": "Download Integrované dopravní systémy v Česku — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_integrovaných_dopravních_systémů_v_Česku"
+    ]
+  }
+}
