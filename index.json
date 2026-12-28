@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-26T02:53:56.945Z",
-  "total_datasets": 672,
-  "total_records": 439976,
+  "generated": "2026-12-28T02:26:36.358Z",
+  "total_datasets": 673,
+  "total_records": 440017,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -16552,6 +16552,32 @@
         "xlsx": {
           "name": "science-solubility-rules_CS.xlsx",
           "size": 9238
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-noviny",
+      "name": "České noviny",
+      "category": "society",
+      "record_count": 41,
+      "columns": [
+        "name",
+        "publisher",
+        "founded",
+        "periodicity",
+        "note"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_českých_novin",
+      "updated": "2026-12",
+      "size": 8752,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-noviny_CS.csv",
+          "size": 3161
+        },
+        "xlsx": {
+          "name": "cs-ceske-noviny_CS.xlsx",
+          "size": 8527
         }
       }
     },

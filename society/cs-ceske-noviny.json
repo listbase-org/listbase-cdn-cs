@@ -1,0 +1,338 @@
+{
+  "id": "cs-ceske-noviny",
+  "name": "České noviny",
+  "title": "České noviny",
+  "description": "Seznam českých novin s vydavatelem, rokem založení, periodicitou a poznámkami.",
+  "category": "society",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_českých_novin",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_českých_novin",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "periodicity",
+      "label": "Periodicity",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aha!",
+      "publisher": "Czech News Center",
+      "founded": "2004",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Blesk",
+      "publisher": "Czech News Center",
+      "founded": "1992",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Deník N",
+      "publisher": "N Media",
+      "founded": "2018",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Hospodářské noviny",
+      "publisher": "Economia",
+      "founded": "1990",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "MF DNES",
+      "publisher": "MAFRA",
+      "founded": "1990",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Naše pravda",
+      "publisher": "Futura ( KSČM )",
+      "founded": "2022",
+      "periodicity": "týdeník",
+      "note": ""
+    },
+    {
+      "name": "Právo",
+      "publisher": "Borgis",
+      "founded": "1990",
+      "periodicity": "deník",
+      "note": "dříve Rudé právo"
+    },
+    {
+      "name": "Sport",
+      "publisher": "Czech News Center",
+      "founded": "1953",
+      "periodicity": "deník",
+      "note": "dříve Československý sport"
+    },
+    {
+      "name": "Blanenský, vyškovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Boleslavský, mělnický, nymburský, kolínský, kutnohorský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2024",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Brněnský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "1885",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Břeclavský, hodonínský, znojemský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Českobudějovický deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2006",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Děčínský, litoměřický, teplický deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Głos",
+      "publisher": "Kongres Poláků v České republice",
+      "founded": "1945",
+      "periodicity": "dvakrát týdně",
+      "note": ""
+    },
+    {
+      "name": "Hradecký deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2006",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Chomutovský, mostecký, žatecký, lounský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Chrudimský, svitavský, orlický deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Jičínský, krkonošský, náchodský, rychnovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Jihlavské listy",
+      "publisher": "Parola, spol. s r.o.",
+      "founded": "1993",
+      "periodicity": "dvakrát týdně",
+      "note": ""
+    },
+    {
+      "name": "Jihlavský, pelhřimovský, havlíčkobrodský, třebíčský, žďárský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Jindřichohradecký, táborský, písecký deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Karlovarský, chebský, sokolovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Karvinský, havířovský, frýdecko-místecký, třinecký deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Katolický týdeník",
+      "publisher": "KatMedia",
+      "founded": "1990",
+      "periodicity": "týdeník",
+      "note": "vychází s církevním schválením"
+    },
+    {
+      "name": "Kladenský, berounský, rakovnický, příbramský, benešovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2024",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Klatovský, domažlický, tachovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Liberecký, jablonecký, českolipský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Metro",
+      "publisher": "MAFRA",
+      "founded": "1997",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Moravskoslezský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2002",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Nedělní Aha!",
+      "publisher": "Czech News Center",
+      "founded": "2010",
+      "periodicity": "nedělník",
+      "note": ""
+    },
+    {
+      "name": "Nedělní Blesk",
+      "publisher": "Czech News Center",
+      "founded": "1997",
+      "periodicity": "nedělník",
+      "note": ""
+    },
+    {
+      "name": "Olomoucký deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2006",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Opavský, hlučínský, bruntálský, krnovský, novojičínský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Pardubický deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2006",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Plzeňský, rokycanský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Prachatický, strakonický, českokrumlovský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Pražský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2006",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Přerovský, hranický, prostějovský, šumperský, jesenický deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Ústecký deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "1993",
+      "periodicity": "deník",
+      "note": ""
+    },
+    {
+      "name": "Zlínský, slovácký, valašský, kroměřížský deník",
+      "publisher": "Vltava Labe Media",
+      "founded": "2023",
+      "periodicity": "deník",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "České noviny - Free Download",
+    "description": "Seznam českých novin s vydavatelem, rokem založení, periodicitou a poznámkami. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České noviny | ListBase",
+    "seo_description": "Download České noviny — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_českých_novin"
+    ]
+  }
+}
