@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-28T02:26:36.358Z",
-  "total_datasets": 673,
-  "total_records": 440017,
+  "generated": "2026-12-28T02:26:46.938Z",
+  "total_datasets": 674,
+  "total_records": 440042,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -2083,6 +2083,30 @@
         "xlsx": {
           "name": "cs-prumerna-mzda-podle-kraju_CS.xlsx",
           "size": 12576
+        }
+      }
+    },
+    {
+      "id": "cs-spolecnosti-se-statnim-podilem",
+      "name": "Akciové společnosti se státním podílem České republiky",
+      "category": "economy",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "state_share_pct",
+        "ministry"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_akciových_společností_se_státním_podílem_České_republiky",
+      "updated": "2026-12",
+      "size": 5060,
+      "files": {
+        "csv": {
+          "name": "cs-spolecnosti-se-statnim-podilem_CS.csv",
+          "size": 1509
+        },
+        "xlsx": {
+          "name": "cs-spolecnosti-se-statnim-podilem_CS.xlsx",
+          "size": 7570
         }
       }
     },
