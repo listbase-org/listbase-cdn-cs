@@ -1,0 +1,634 @@
+{
+  "id": "cs-dekrety-prezidenta-republiky-sbirka",
+  "name": "Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů",
+  "title": "Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů",
+  "description": "Dekrety prezidenta republiky z roku 1945 vyhlášené ve Sbírce zákonů, s datem, číslem a údajem o platnosti.",
+  "category": "law",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_dekret%C5%AF_prezidenta_republiky",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_dekret%C5%AF_prezidenta_republiky",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "decree",
+      "label": "Decree",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "collection_number",
+      "label": "Collection Number",
+      "type": "string"
+    },
+    {
+      "key": "validity",
+      "label": "Validity",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "decree": "Ústavní dekret presidenta republiky o nové organisaci vlády a ministerstev v době přechodné",
+      "date": "2. dubna 1945",
+      "collection_number": "1/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se mění a doplňují některá ustanovení vojenského trestního zákona a branného zákona",
+      "date": "23. dubna 1945",
+      "collection_number": "3/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o neplatnosti některých majetkově-právních jednání z doby nesvobody a o národní správě majetkových hodnot Němců, Maďarů, zrádců a kolaborantů a některých organisací a ústavů",
+      "date": "19. května 1945",
+      "collection_number": "5/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o věnování nemovitostí Svazu sovětských socialistických republik jako projev díků",
+      "date": "2. června 1945",
+      "collection_number": "8/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o konfiskaci a urychleném rozdělení zemědělského majetku Němců, Maďarů, jakož i zrádců a nepřátel českého a slovenského národa",
+      "date": "21. června 1945",
+      "collection_number": "12/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o potrestání nacistických zločinců, zrádců a jejich pomahačů a o mimořádných lidových soudech",
+      "date": "19. června 1945",
+      "collection_number": "16/1945 Sb.",
+      "validity": "pozbyl účinnosti 31. prosince 1948"
+    },
+    {
+      "decree": "Dekret presidenta republiky o Národním soudu",
+      "date": "19. června 1945",
+      "collection_number": "17/1945 Sb.",
+      "validity": "pozbyl účinnosti 4. května 1947"
+    },
+    {
+      "decree": "Dekret presidenta republiky o Sbírce zákonů a nařízení republiky Československé",
+      "date": "23. června 1945",
+      "collection_number": "19/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Ústavní dekret presidenta republiky o vyhlášení právních předpisů, vydaných mimo území republiky Československé",
+      "date": "23. června 1945",
+      "collection_number": "22/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o sjednocení celního práva na území republiky Československé",
+      "date": "23. června 1945",
+      "collection_number": "25/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zrušení zákona ze dne 4. července 1934, č. 165 Sb., o překládání soudců do výslužby podle věku",
+      "date": "9. července 1945",
+      "collection_number": "26/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o jednotném řízení vnitřního osídlení",
+      "date": "17. července 1945",
+      "collection_number": "27/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o osídlení zemědělské půdy Němců, Maďarů a jiných nepřátel státu českými, slovenskými a jinými slovanskými zemědělci",
+      "date": "20. července 1945",
+      "collection_number": "28/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Ústavní dekret presidenta republiky o úpravě československého státního občanství osob národnosti německé a maďarské",
+      "date": "2. srpna 1945",
+      "collection_number": "33/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodném omezení výplat vkladů u peněžních ústavů (peněžních podniků) v pohraničním území",
+      "date": "31. července 1945",
+      "collection_number": "35/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o plnění závazků znějících na říšské marky",
+      "date": "2. srpna 1945",
+      "collection_number": "36/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přísném trestání drancování",
+      "date": "31. července 1945",
+      "collection_number": "38/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o dočasné příslušnosti ve věcech náležejících soudům porotním a kmetským",
+      "date": "31. července 1945",
+      "collection_number": "39/1945 Sb.",
+      "validity": "pozbyl účinnosti 31. prosince 1945"
+    },
+    {
+      "decree": "Ústavní dekret presidenta republiky o Prozatímním Národním shromáždění",
+      "date": "25. srpna 1945",
+      "collection_number": "47/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o opatřeních v oblasti filmu",
+      "date": "11. srpna 1945",
+      "collection_number": "50/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zatímním vedení státního hospodářství",
+      "date": "14. srpna 1945",
+      "collection_number": "52/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o odčinění křivd československým veřejným zaměstnancům",
+      "date": "17. srpna 1945",
+      "collection_number": "53/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přihlašování a zjišťování válečných škod a škod způsobených mimořádnými poměry",
+      "date": "31. srpna 1945",
+      "collection_number": "54/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě platu presidenta Československé republiky",
+      "date": "22. srpna 1945",
+      "collection_number": "56/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o platu a o činovním a representačním přídavku členů vlády",
+      "date": "22. srpna 1945",
+      "collection_number": "57/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o platovém přídavku státním a některým jiným veřejným zaměstnancům",
+      "date": "20. srpna 1945",
+      "collection_number": "58/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, jímž se zrušují jmenování veřejných zaměstnanců z doby nesvobody",
+      "date": "20. srpna 1945",
+      "collection_number": "59/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Ústavní dekret presidenta republiky o přípravě provedení smlouvy mezi Československou republikou a Svazem sovětských socialistických republik o Zakarpatské Ukrajině ze dne 29. června 1945",
+      "date": "24. srpna 1945",
+      "collection_number": "60/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úlevách v trestním řízení soudním",
+      "date": "8. srpna 1945",
+      "collection_number": "62/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o Hospodářské radě",
+      "date": "25. srpna 1945",
+      "collection_number": "63/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o Úředním listě republiky Československé",
+      "date": "14. srpna 1945",
+      "collection_number": "66/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, jímž se obnovuje činnost disciplinárních a kvalifikačních komisí pro veřejné zaměstnance a zrušují se předpisy o omezení opravných prostředků",
+      "date": "21. srpna 1945",
+      "collection_number": "67/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o reaktivaci veřejných zaměstnanců",
+      "date": "24. srpna 1945",
+      "collection_number": "68/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přeložení vysoké školy báňské z Příbramě do Moravské Ostravy",
+      "date": "8. září 1945",
+      "collection_number": "69/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o pracovní povinnosti osob, které pozbyly československého státního občanství",
+      "date": "19. září 1945",
+      "collection_number": "71/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se mění a doplňuje platový zákon ze dne 24. června 1926, č. 103 Sb., pokud jde o profesory vysokých škol a vysokoškolské asistenty",
+      "date": "6. září 1945",
+      "collection_number": "73/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o reaktivaci a o opětném ustanovení provdaných žen ve veřejné službě",
+      "date": "10. září 1945",
+      "collection_number": "74/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o požadování dopravních prostředků po dobu mimořádných hospodářských poměrů",
+      "date": "21. září 1945",
+      "collection_number": "76/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o některých opatřeních k urychlení nakládky a vykládky zboží v železniční dopravě",
+      "date": "21. září 1945",
+      "collection_number": "77/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodném finančním zabezpečení hospodářských podniků",
+      "date": "19. září 1945",
+      "collection_number": "78/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zatímní úpravě soudnictví v zemích České a Moravskoslezské",
+      "date": "19. září 1945",
+      "collection_number": "79/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o opětném zavedení středoevropského času",
+      "date": "29. září 1945",
+      "collection_number": "80/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o některých opatřeních v oboru spolkovém",
+      "date": "25. září 1945",
+      "collection_number": "81/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zálohách na náhradu za některé válečné škody majetkové",
+      "date": "28. září 1945",
+      "collection_number": "82/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě branné povinnosti osob povolaných, jakož i dobrovolně nastoupivších do činné služby",
+      "date": "30. září 1945",
+      "collection_number": "83/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodné úpravě délky presenční služby",
+      "date": "30. září 1945",
+      "collection_number": "84/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se ruší školné na státních středních školách",
+      "date": "21. září 1945",
+      "collection_number": "85/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o znovuvybudování finanční stráže v zemích České a Moravskoslezské a o úpravě některých služebních a platových poměrů příslušníků finanční stráže",
+      "date": "2. října 1945",
+      "collection_number": "86/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o všeobecné pracovní povinnosti",
+      "date": "1. října 1945",
+      "collection_number": "88/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o vyznamenáních za zásluhy o výstavbu státu a za vynikající pracovní výkony",
+      "date": "12. října 1945",
+      "collection_number": "89/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě některých organisačních a služebních otázek v oboru soudnictví",
+      "date": "2. října 1945",
+      "collection_number": "90/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o obnovení československé měny",
+      "date": "19. října 1945",
+      "collection_number": "91/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o prozatímních opatřeních v oboru veřejnoprávního sociálního pojištění",
+      "date": "29. září 1945",
+      "collection_number": "93/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě některých otázek organisace a služebních a platových poměrů sboru uniformované vězeňské stráže",
+      "date": "1. října 1945",
+      "collection_number": "94/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přihlášení vkladů a jiných peněžních pohledávek u peněžních ústavů, jakož i životních pojištění a cenných papírů",
+      "date": "20. října 1945",
+      "collection_number": "95/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení pobočky lékařské fakulty university Karlovy v Hradci Králové",
+      "date": "13. října 1945",
+      "collection_number": "96/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se mění a doplňují ustanovení o zvláštní dani výdělkové",
+      "date": "13. října 1945",
+      "collection_number": "97/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodných opatřeních v oboru daně z obratu",
+      "date": "13. října 1945",
+      "collection_number": "98/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě přímých daní za kalendářní roky 1942 až 1944 a o úpravě poplatků a daní obchodových",
+      "date": "13. října 1945",
+      "collection_number": "99/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o znárodnění dolů a některých průmyslových podniků",
+      "date": "24. října 1945",
+      "collection_number": "100/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o znárodnění některých podniků průmyslu potravinářského",
+      "date": "24. října 1945",
+      "collection_number": "101/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o znárodnění akciových bank",
+      "date": "24. října 1945",
+      "collection_number": "102/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o znárodnění soukromých pojišťoven",
+      "date": "24. října 1945",
+      "collection_number": "103/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o závodních a podnikových radách",
+      "date": "24. října 1945",
+      "collection_number": "104/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o očistných komisích pro přezkoumání činnosti veřejných zaměstnanců",
+      "date": "4. října 1945",
+      "collection_number": "105/1945 Sb.",
+      "validity": "pozbyl účinnosti 4. května 1947"
+    },
+    {
+      "decree": "Dekret presidenta republiky o platech členů Prozatímního Národního shromáždění",
+      "date": "23. října 1945",
+      "collection_number": "106/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodné úpravě poplatkového ekvivalentu v zemích České a Moravskoslezské",
+      "date": "23. října 1945",
+      "collection_number": "107/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o konfiskaci nepřátelského majetku a Fondech národní obnovy",
+      "date": "25. října 1945",
+      "collection_number": "108/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o řízení výroby",
+      "date": "27. října 1945",
+      "collection_number": "109/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o organisaci lidové a umělecké výroby",
+      "date": "27. října 1945",
+      "collection_number": "110/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o správě soudních věznic a trestních ústavů",
+      "date": "26. října 1945",
+      "collection_number": "112/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o úpravě, řízení a kontrole zahraničního obchodu",
+      "date": "27. října 1945",
+      "collection_number": "113/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení nových ředitelství pošt a o úpravě obvodů ředitelství pošt v zemích České a Moravskoslezské",
+      "date": "27. října 1945",
+      "collection_number": "114/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o hospodaření uhlím a palivovým dřívím",
+      "date": "27. října 1945",
+      "collection_number": "115/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o změně zákona ze dne 25. června 1926, č. 122 Sb. a vládního nařízení ze dne 17. července 1928, č. 124 Sb., o úpravě platů duchovenstva církví a náboženských společností státem uznaných případně recipovaných, a o platovém přídavku k nejnižšímu ročnímu příjmu duchovenstva",
+      "date": "27. října 1945",
+      "collection_number": "116/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se upravují ustanovení o prohlášení za mrtvého",
+      "date": "27. října 1945",
+      "collection_number": "117/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o opatřeních v řízení vyživovacího hospodářství",
+      "date": "27. října 1945",
+      "collection_number": "118/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodné úpravě vojenského trestního řádu",
+      "date": "27. října 1945",
+      "collection_number": "119/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodné úpravě vojenského polního trestního řízení",
+      "date": "27. října 1945",
+      "collection_number": "120/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o územní organisaci správy, vykonávané národními výbory",
+      "date": "27. října 1945",
+      "collection_number": "121/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zrušení německé university v Praze",
+      "date": "18. října 1945",
+      "collection_number": "122/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zrušení německých vysokých škol technických v Praze a v Brně",
+      "date": "18. října 1945",
+      "collection_number": "123/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o některých opatřeních ve věcech knihovních",
+      "date": "27. října 1945",
+      "collection_number": "124/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení Svazu brannosti",
+      "date": "27. října 1945",
+      "collection_number": "125/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zvláštních nucených pracovních oddílech",
+      "date": "27. října 1945",
+      "collection_number": "126/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení vysoké školy „Akademie musických umění v Praze“",
+      "date": "27. října 1945",
+      "collection_number": "127/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zatímní územní organisaci některých finančních úřadů a změnách s tím spojených v zemích České a Moravskoslezské",
+      "date": "27. října 1945",
+      "collection_number": "128/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o státním orchestru Česká filharmonie",
+      "date": "22. října 1945",
+      "collection_number": "129/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o státní péči osvětové",
+      "date": "26. října 1945",
+      "collection_number": "130/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o vybudování Akademického domu – Památníku 17. listopadu",
+      "date": "27. října 1945",
+      "collection_number": "131/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o vzdělání učitelstva",
+      "date": "27. října 1945",
+      "collection_number": "132/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky, kterým se zřizuje Výzkumný ústav pedagogický Jana Amose Komenského",
+      "date": "27. října 1945",
+      "collection_number": "133/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení pobočky lékařské fakulty university Karlovy v Plzni",
+      "date": "27. října 1945",
+      "collection_number": "135/1945 Sb.",
+      "validity": "platný"
+    },
+    {
+      "decree": "Ústavní dekret presidenta republiky o zajištění osob, které byly považovány za státně nespolehlivé, v době revoluční",
+      "date": "27. října 1945",
+      "collection_number": "137/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o trestání některých provinění proti národní cti",
+      "date": "27. října 1945",
+      "collection_number": "138/1945 Sb.",
+      "validity": "pozbyl účinnosti 4. května 1947"
+    },
+    {
+      "decree": "Dekret presidenta republiky o přechodné úpravě právních poměrů Národní banky Československé",
+      "date": "19. října 1945",
+      "collection_number": "139/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o zřízení Vysoké školy politické a sociální v Praze",
+      "date": "26. října 1945",
+      "collection_number": "140/1945 Sb.",
+      "validity": "zrušen"
+    },
+    {
+      "decree": "Dekret presidenta republiky o omezení žalobního práva v trestním řízení",
+      "date": "27. října 1945",
+      "collection_number": "143/1945 Sb.",
+      "validity": "pozbyl účinnosti 31. prosince 1946"
+    }
+  ],
+  "meta": {
+    "title": "Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů - Free Download",
+    "description": "Dekrety prezidenta republiky z roku 1945 vyhlášené ve Sbírce zákonů, s datem, číslem a údajem o platnosti. Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů | ListBase",
+    "seo_description": "Download Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_dekret%C5%AF_prezidenta_republiky"
+    ]
+  }
+}

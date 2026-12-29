@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-29T02:27:21.417Z",
-  "total_datasets": 676,
-  "total_records": 440086,
+  "generated": "2026-12-29T02:27:31.309Z",
+  "total_datasets": 677,
+  "total_records": 440184,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "math",
@@ -10283,6 +10283,31 @@
         "xlsx": {
           "name": "lang-pinyin-table_CS.xlsx",
           "size": 32041
+        }
+      }
+    },
+    {
+      "id": "cs-dekrety-prezidenta-republiky-sbirka",
+      "name": "Dekrety prezidenta republiky vyhlášené ve Sbírce zákonů",
+      "category": "law",
+      "record_count": 98,
+      "columns": [
+        "decree",
+        "date",
+        "collection_number",
+        "validity"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_dekret%C5%AF_prezidenta_republiky",
+      "updated": "2026-12",
+      "size": 25434,
+      "files": {
+        "csv": {
+          "name": "cs-dekrety-prezidenta-republiky-sbirka_CS.csv",
+          "size": 14804
+        },
+        "xlsx": {
+          "name": "cs-dekrety-prezidenta-republiky-sbirka_CS.xlsx",
+          "size": 12262
         }
       }
     },
