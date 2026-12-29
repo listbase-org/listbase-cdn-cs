@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-29T02:27:31.309Z",
-  "total_datasets": 677,
-  "total_records": 440184,
+  "generated": "2026-12-29T02:27:40.797Z",
+  "total_datasets": 678,
+  "total_records": 440234,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "food",
@@ -3983,6 +3983,33 @@
         "xlsx": {
           "name": "cs-swift-kody_CS.xlsx",
           "size": 11997
+        }
+      }
+    },
+    {
+      "id": "cs-verejne-mineni-zavedeni-eura",
+      "name": "Veřejné mínění o zavedení eura v Česku",
+      "category": "finance",
+      "record_count": 50,
+      "columns": [
+        "year",
+        "yes",
+        "no",
+        "dont_know",
+        "lead",
+        "pollster"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Zaveden%C3%AD_eura_v_%C4%8Cesku",
+      "updated": "2026-12",
+      "size": 9623,
+      "files": {
+        "csv": {
+          "name": "cs-verejne-mineni-zavedeni-eura_CS.csv",
+          "size": 2510
+        },
+        "xlsx": {
+          "name": "cs-verejne-mineni-zavedeni-eura_CS.xlsx",
+          "size": 8498
         }
       }
     },

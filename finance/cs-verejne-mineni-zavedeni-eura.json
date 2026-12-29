@@ -1,0 +1,456 @@
+{
+  "id": "cs-verejne-mineni-zavedeni-eura",
+  "name": "Veřejné mínění o zavedení eura v Česku",
+  "title": "Veřejné mínění o zavedení eura v Česku",
+  "description": "Výsledky průzkumů veřejného mínění o zavedení eura v České republice podle jednotlivých let.",
+  "category": "finance",
+  "source": "https://cs.wikipedia.org/wiki/Zaveden%C3%AD_eura_v_%C4%8Cesku",
+  "source_url": "https://cs.wikipedia.org/wiki/Zaveden%C3%AD_eura_v_%C4%8Cesku",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "yes",
+      "label": "Yes",
+      "type": "string"
+    },
+    {
+      "key": "no",
+      "label": "No",
+      "type": "string"
+    },
+    {
+      "key": "dont_know",
+      "label": "Dont Know",
+      "type": "string"
+    },
+    {
+      "key": "lead",
+      "label": "Lead",
+      "type": "string"
+    },
+    {
+      "key": "pollster",
+      "label": "Pollster",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2005",
+      "yes": "44 %",
+      "no": "56 %",
+      "dont_know": "0 %",
+      "lead": "12 p. b.",
+      "pollster": "STEM"
+    },
+    {
+      "year": "2006",
+      "yes": "47 %",
+      "no": "53 %",
+      "dont_know": "0 %",
+      "lead": "6 p. b.",
+      "pollster": "STEM"
+    },
+    {
+      "year": "2010",
+      "yes": "30 %",
+      "no": "70 %",
+      "dont_know": "0 %",
+      "lead": "40 p. b.",
+      "pollster": "STEM"
+    },
+    {
+      "year": "2011",
+      "yes": "22 %",
+      "no": "78 %",
+      "dont_know": "0 %",
+      "lead": "56 p. b.",
+      "pollster": "STEM"
+    },
+    {
+      "year": "2001",
+      "yes": "52 %",
+      "no": "23 %",
+      "dont_know": "25 %",
+      "lead": "29 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2002",
+      "yes": "53 %",
+      "no": "24 %",
+      "dont_know": "23 %",
+      "lead": "29 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2003",
+      "yes": "58 %",
+      "no": "31 %",
+      "dont_know": "11 %",
+      "lead": "27 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2004",
+      "yes": "56 %",
+      "no": "35 %",
+      "dont_know": "9 %",
+      "lead": "21 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2005",
+      "yes": "52 %",
+      "no": "37 %",
+      "dont_know": "11 %",
+      "lead": "15 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2006",
+      "yes": "45 %",
+      "no": "45 %",
+      "dont_know": "10 %",
+      "lead": "0 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2007",
+      "yes": "45 %",
+      "no": "48 %",
+      "dont_know": "7 %",
+      "lead": "3 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2008",
+      "yes": "45 %",
+      "no": "46 %",
+      "dont_know": "9 %",
+      "lead": "1 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2009",
+      "yes": "44 %",
+      "no": "47 %",
+      "dont_know": "9 %",
+      "lead": "3 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2010",
+      "yes": "38 %",
+      "no": "55 %",
+      "dont_know": "7 %",
+      "lead": "17 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2011",
+      "yes": "21 %",
+      "no": "75 %",
+      "dont_know": "4 %",
+      "lead": "54 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2012",
+      "yes": "19 %",
+      "no": "76 %",
+      "dont_know": "5 %",
+      "lead": "57 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2013",
+      "yes": "18 %",
+      "no": "77 %",
+      "dont_know": "5 %",
+      "lead": "59 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2014",
+      "yes": "19 %",
+      "no": "76 %",
+      "dont_know": "5 %",
+      "lead": "57 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2015",
+      "yes": "24 %",
+      "no": "69 %",
+      "dont_know": "7 %",
+      "lead": "45 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2016",
+      "yes": "17 %",
+      "no": "78 %",
+      "dont_know": "5 %",
+      "lead": "61 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2017",
+      "yes": "21 %",
+      "no": "72 %",
+      "dont_know": "7 %",
+      "lead": "51 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2018",
+      "yes": "20 %",
+      "no": "73 %",
+      "dont_know": "7 %",
+      "lead": "53 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2019",
+      "yes": "20 %",
+      "no": "75 %",
+      "dont_know": "5 %",
+      "lead": "55 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2020",
+      "yes": "24 %",
+      "no": "69 %",
+      "dont_know": "7 %",
+      "lead": "45 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2021",
+      "yes": "25 %",
+      "no": "70 %",
+      "dont_know": "5 %",
+      "lead": "45 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2023",
+      "yes": "22 %",
+      "no": "73 %",
+      "dont_know": "5 %",
+      "lead": "51 p. b.",
+      "pollster": "CVVM"
+    },
+    {
+      "year": "2004",
+      "yes": "52 %",
+      "no": "48 %",
+      "dont_know": "0 %",
+      "lead": "4 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2005",
+      "yes": "49 %",
+      "no": "51 %",
+      "dont_know": "0 %",
+      "lead": "2 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2006",
+      "yes": "56 %",
+      "no": "44 %",
+      "dont_know": "0 %",
+      "lead": "12 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2007",
+      "yes": "57 %",
+      "no": "43 %",
+      "dont_know": "0 %",
+      "lead": "14 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2008",
+      "yes": "54 %",
+      "no": "46 %",
+      "dont_know": "0 %",
+      "lead": "8 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2009 – květen",
+      "yes": "61 %",
+      "no": "39 %",
+      "dont_know": "0 %",
+      "lead": "22 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2009 – září",
+      "yes": "48 %",
+      "no": "52 %",
+      "dont_know": "0 %",
+      "lead": "4 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2010",
+      "yes": "41 %",
+      "no": "59 %",
+      "dont_know": "0 %",
+      "lead": "18 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2011",
+      "yes": "13 %",
+      "no": "82 %",
+      "dont_know": "5 %",
+      "lead": "69 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2012",
+      "yes": "13 %",
+      "no": "81 %",
+      "dont_know": "6 %",
+      "lead": "68 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2013",
+      "yes": "14 %",
+      "no": "80 %",
+      "dont_know": "6 %",
+      "lead": "66 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2014",
+      "yes": "16 %",
+      "no": "77 %",
+      "dont_know": "7 %",
+      "lead": "61 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2015",
+      "yes": "29 %",
+      "no": "70 %",
+      "dont_know": "1 %",
+      "lead": "41 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2016",
+      "yes": "29 %",
+      "no": "70 %",
+      "dont_know": "1 %",
+      "lead": "41 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2017",
+      "yes": "29 %",
+      "no": "70 %",
+      "dont_know": "1 %",
+      "lead": "41 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2018",
+      "yes": "33 %",
+      "no": "66 %",
+      "dont_know": "1 %",
+      "lead": "33 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2019",
+      "yes": "39 %",
+      "no": "60 %",
+      "dont_know": "1 %",
+      "lead": "21 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2020",
+      "yes": "34 %",
+      "no": "63 %",
+      "dont_know": "3 %",
+      "lead": "29 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2021",
+      "yes": "33 %",
+      "no": "67 %",
+      "dont_know": "0 %",
+      "lead": "34 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2022",
+      "yes": "44 %",
+      "no": "55 %",
+      "dont_know": "2 %",
+      "lead": "11 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2023",
+      "yes": "45 %",
+      "no": "55 %",
+      "dont_know": "1 %",
+      "lead": "10 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2024",
+      "yes": "49 %",
+      "no": "50 %",
+      "dont_know": "1 %",
+      "lead": "1 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2025",
+      "yes": "46 %",
+      "no": "54 %",
+      "dont_know": "0 %",
+      "lead": "8 p. b.",
+      "pollster": "Eurobarometr"
+    },
+    {
+      "year": "2026",
+      "yes": "42 %",
+      "no": "58 %",
+      "dont_know": "0 %",
+      "lead": "16 p. b.",
+      "pollster": "Eurobarometr"
+    }
+  ],
+  "meta": {
+    "title": "Veřejné mínění o zavedení eura v Česku - Free Download",
+    "description": "Výsledky průzkumů veřejného mínění o zavedení eura v České republice podle jednotlivých let. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Veřejné mínění o zavedení eura v Česku | ListBase",
+    "seo_description": "Download Veřejné mínění o zavedení eura v Česku — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Zaveden%C3%AD_eura_v_%C4%8Cesku"
+    ]
+  }
+}
