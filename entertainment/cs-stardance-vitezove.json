@@ -1,0 +1,187 @@
+{
+  "id": "cs-stardance-vitezove",
+  "name": "StarDance – přehled řad a vítězů",
+  "title": "StarDance – přehled řad a vítězů",
+  "description": "Přehled řad české taneční soutěže StarDance s termíny vysílání, počtem párů a prvními třemi místy.",
+  "category": "entertainment",
+  "source": "https://cs.wikipedia.org/wiki/StarDance_%E2%80%A6kdy%C5%BE_hv%C4%9Bzdy_tan%C4%8D%C3%AD",
+  "source_url": "https://cs.wikipedia.org/wiki/StarDance_%E2%80%A6kdy%C5%BE_hv%C4%9Bzdy_tan%C4%8D%C3%AD",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "number_of_pairs",
+      "label": "Number Of Pairs",
+      "type": "number"
+    },
+    {
+      "key": "weeks",
+      "label": "Weeks",
+      "type": "number"
+    },
+    {
+      "key": "broadcast_period",
+      "label": "Broadcast Period",
+      "type": "string"
+    },
+    {
+      "key": "winners",
+      "label": "Winners",
+      "type": "string"
+    },
+    {
+      "key": "second_place",
+      "label": "Second Place",
+      "type": "string"
+    },
+    {
+      "key": "third_place",
+      "label": "Third Place",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "4. listopadu – 23. prosince 2006",
+      "winners": "Roman Vojtek & Kristýna Coufalová",
+      "second_place": "Václav Vydra & Petra Kostovčíková",
+      "third_place": "Tomáš Dvořák & Kamila Tománková"
+    },
+    {
+      "season": "2.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "3. listopadu – 22. prosince 2007",
+      "winners": "Aleš Valenta & Iva Langerová",
+      "second_place": "Tatiana Vilhelmová & Petr Čadek",
+      "third_place": "Jiří Schmitzer & Simona Švrčková"
+    },
+    {
+      "season": "3.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "1. listopadu – 20. prosince 2008",
+      "winners": "Dana Batulková & Jan Onder",
+      "second_place": "Zuzana Norisová & Jan Kliment",
+      "third_place": "Jaromír Bosák & Eva Krejčířová"
+    },
+    {
+      "season": "4.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "30. října – 18. prosince 2010",
+      "winners": "Pavel Kříž & Alice Stodůlková",
+      "second_place": "Aneta Langerová & Michal Kurtiš",
+      "third_place": "Monika Absolonová & Václav Masaryk"
+    },
+    {
+      "season": "5.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "3. listopadu – 22. prosince 2012",
+      "winners": "Kateřina Baďurová & Jan Onder",
+      "second_place": "Martin Procházka & Tereza Bufková",
+      "third_place": "David Švehlík & Simona Švrčková"
+    },
+    {
+      "season": "6.",
+      "number_of_pairs": "8",
+      "weeks": "8",
+      "broadcast_period": "2. listopadu – 21. prosince 2013",
+      "winners": "Anna Polívková & Michal Kurtiš",
+      "second_place": "Taťána Kuchařová & Jan Onder",
+      "third_place": "Imrich Bugár & Jitka Šorfová"
+    },
+    {
+      "season": "7.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "17. října – 19. prosince 2015",
+      "winners": "Marie Doležalová & Marek Zelinka",
+      "second_place": "Jitka Schneiderová & Marek Dědík",
+      "third_place": "Lukáš Pavlásek & Lucie Hunčárová"
+    },
+    {
+      "season": "8.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "8. října – 10. prosince 2016",
+      "winners": "Zdeněk Piškula & Veronika Lálová",
+      "second_place": "Ondřej Bank & Eva Krejčířová",
+      "third_place": "Jana Plodková & Michal Padevět"
+    },
+    {
+      "season": "9.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "13. října – 15. prosince 2018",
+      "winners": "Jiří Dvořák & Lenka Nora Návorková",
+      "second_place": "Pavla Tomicová & Marek Dědík",
+      "third_place": "David Svoboda & Veronika Lálová"
+    },
+    {
+      "season": "10.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "12. října – 14. prosince 2019",
+      "winners": "Veronika Khek Kubařová & Dominik Vodička",
+      "second_place": "Matouš Ruml & Natálie Otáhalová",
+      "third_place": "Jakub Vágner & Michaela Nováková"
+    },
+    {
+      "season": "11.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "16. října – 18. prosince 2021",
+      "winners": "Jan Cina & Adriana Mašková",
+      "second_place": "Martina Viktorie Kopecká & Marek Dědík",
+      "third_place": "Tomáš Verner & Kristýna Coufalová"
+    },
+    {
+      "season": "12.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "14. října – 16. prosince 2023",
+      "winners": "Darija Pavlovičová & Dominik Vodička",
+      "second_place": "Eva Adamczyková & Jakub Mazůch",
+      "third_place": "Vavřinec Hradilek & Kateřina Bartuněk Hrstková"
+    },
+    {
+      "season": "13.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "12. října – 14. prosince 2024",
+      "winners": "Oskar Hes & Kateřina Bartuněk Hrstková",
+      "second_place": "Marta Dancingerová & Martin Prágr",
+      "third_place": "Lucie Vondráčková & Lukáš Bartuněk"
+    },
+    {
+      "season": "14.",
+      "number_of_pairs": "10",
+      "weeks": "10",
+      "broadcast_period": "10. října – 12. prosince 2026",
+      "winners": "Vojtěch Dyk & Catharina Málek",
+      "second_place": "Tomas Sean Pšenička & Natálie Otáhalová",
+      "third_place": "Luciana Tomášová & Robin Ondráček"
+    }
+  ],
+  "meta": {
+    "title": "StarDance – přehled řad a vítězů - Free Download",
+    "description": "Přehled řad české taneční soutěže StarDance s termíny vysílání, počtem párů a prvními třemi místy. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "StarDance – přehled řad a vítězů | ListBase",
+    "seo_description": "Download StarDance – přehled řad a vítězů — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/StarDance_%E2%80%A6kdy%C5%BE_hv%C4%9Bzdy_tan%C4%8D%C3%AD"
+    ]
+  }
+}
