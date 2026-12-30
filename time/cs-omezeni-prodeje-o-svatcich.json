@@ -1,0 +1,88 @@
+{
+  "id": "cs-omezeni-prodeje-o-svatcich",
+  "name": "Omezení prodejní doby o svátcích v Česku",
+  "title": "Omezení prodejní doby o svátcích v Česku",
+  "description": "Přehled omezení prodejní doby obchodů v Česku během státních a dalších svátků.",
+  "category": "time",
+  "source": "https://cs.wikipedia.org/wiki/St%C3%A1tn%C3%AD_sv%C3%A1tky_%C4%8Ceska",
+  "source_url": "https://cs.wikipedia.org/wiki/St%C3%A1tn%C3%AD_sv%C3%A1tky_%C4%8Ceska",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "holiday",
+      "label": "Holiday",
+      "type": "string"
+    },
+    {
+      "key": "sales_restriction",
+      "label": "Sales Restriction",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "holiday": "1. ledna – Den obnovy samostatného českého státu, Nový rok",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "Velký pátek",
+      "sales_restriction": "bez omezení"
+    },
+    {
+      "holiday": "Velikonoční pondělí",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "1. května – Svátek práce",
+      "sales_restriction": "bez omezení"
+    },
+    {
+      "holiday": "8. května – Den vítězství",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "5. července – Den slovanských věrozvěstů Cyrila a Metoděje",
+      "sales_restriction": "bez omezení"
+    },
+    {
+      "holiday": "6. července – Den upálení mistra Jana Husa",
+      "sales_restriction": "bez omezení"
+    },
+    {
+      "holiday": "28. září – Den české státnosti",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "28. října – Den vzniku samostatného československého státu",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "17. listopadu – Den boje za svobodu a demokracii a Mezinárodní den studentstva",
+      "sales_restriction": "bez omezení"
+    },
+    {
+      "holiday": "24. prosince – Štědrý den",
+      "sales_restriction": "zavřeno od 12:00"
+    },
+    {
+      "holiday": "25. prosince – 1. svátek vánoční",
+      "sales_restriction": "zavřeno"
+    },
+    {
+      "holiday": "26. prosince – 2. svátek vánoční",
+      "sales_restriction": "zavřeno"
+    }
+  ],
+  "meta": {
+    "title": "Omezení prodejní doby o svátcích v Česku - Free Download",
+    "description": "Přehled omezení prodejní doby obchodů v Česku během státních a dalších svátků. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Omezení prodejní doby o svátcích v Česku | ListBase",
+    "seo_description": "Download Omezení prodejní doby o svátcích v Česku — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/St%C3%A1tn%C3%AD_sv%C3%A1tky_%C4%8Ceska"
+    ]
+  }
+}

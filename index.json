@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-29T02:27:40.797Z",
-  "total_datasets": 678,
-  "total_records": 440234,
+  "generated": "2026-12-30T02:22:18.182Z",
+  "total_datasets": 679,
+  "total_records": 440247,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tourism",
@@ -18073,6 +18073,29 @@
         "xlsx": {
           "name": "cs-liturgicky-kalendar-sanktoral_CS.xlsx",
           "size": 15913
+        }
+      }
+    },
+    {
+      "id": "cs-omezeni-prodeje-o-svatcich",
+      "name": "Omezení prodejní doby o svátcích v Česku",
+      "category": "time",
+      "record_count": 13,
+      "columns": [
+        "holiday",
+        "sales_restriction"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/St%C3%A1tn%C3%AD_sv%C3%A1tky_%C4%8Ceska",
+      "updated": "2026-12",
+      "size": 2985,
+      "files": {
+        "csv": {
+          "name": "cs-omezeni-prodeje-o-svatcich_CS.csv",
+          "size": 809
+        },
+        "xlsx": {
+          "name": "cs-omezeni-prodeje-o-svatcich_CS.xlsx",
+          "size": 7187
         }
       }
     },
