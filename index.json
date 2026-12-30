@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-30T02:22:27.325Z",
-  "total_datasets": 680,
-  "total_records": 440262,
+  "generated": "2026-12-30T02:22:36.705Z",
+  "total_datasets": 681,
+  "total_records": 440280,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "economy",
@@ -1467,6 +1467,30 @@
         "xlsx": {
           "name": "cs-umelecka-centra_CS.xlsx",
           "size": 11853
+        }
+      }
+    },
+    {
+      "id": "cs-vystavy-ceskych-korunovacnich-klenotu",
+      "name": "Výstavy českých korunovačních klenotů",
+      "category": "culture",
+      "record_count": 18,
+      "columns": [
+        "exhibition_dates",
+        "location",
+        "occasion"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A9_korunova%C4%8Dn%C3%AD_klenoty",
+      "updated": "2026-12",
+      "size": 5232,
+      "files": {
+        "csv": {
+          "name": "cs-vystavy-ceskych-korunovacnich-klenotu_CS.csv",
+          "size": 2251
+        },
+        "xlsx": {
+          "name": "cs-vystavy-ceskych-korunovacnich-klenotu_CS.xlsx",
+          "size": 7701
         }
       }
     },
