@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-30T02:22:18.182Z",
-  "total_datasets": 679,
-  "total_records": 440247,
+  "generated": "2026-12-30T02:22:27.325Z",
+  "total_datasets": 680,
+  "total_records": 440262,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -10040,6 +10040,30 @@
         "xlsx": {
           "name": "cs-hantec-slovnik_CS.xlsx",
           "size": 7184
+        }
+      }
+    },
+    {
+      "id": "cs-hlaskove-zmeny-stare-cestiny",
+      "name": "Hláskové změny ve staré češtině",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "change_type",
+        "sound_change",
+        "period"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Star%C3%A1_%C4%8De%C5%A1tina",
+      "updated": "2026-12",
+      "size": 3518,
+      "files": {
+        "csv": {
+          "name": "cs-hlaskove-zmeny-stare-cestiny_CS.csv",
+          "size": 910
+        },
+        "xlsx": {
+          "name": "cs-hlaskove-zmeny-stare-cestiny_CS.xlsx",
+          "size": 7323
         }
       }
     },

@@ -1,0 +1,116 @@
+{
+  "id": "cs-hlaskove-zmeny-stare-cestiny",
+  "name": "Hláskové změny ve staré češtině",
+  "title": "Hláskové změny ve staré češtině",
+  "description": "Přehled historických hláskových změn staré češtiny s uvedením změněných hlásek a doby, kdy ke změně došlo.",
+  "category": "language",
+  "source": "https://cs.wikipedia.org/wiki/Star%C3%A1_%C4%8De%C5%A1tina",
+  "source_url": "https://cs.wikipedia.org/wiki/Star%C3%A1_%C4%8De%C5%A1tina",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "change_type",
+      "label": "Change Type",
+      "type": "string"
+    },
+    {
+      "key": "sound_change",
+      "label": "Sound Change",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "change_type": "Přehláska",
+      "sound_change": "’ä > ě, ’ ȁ > ie",
+      "period": "přelom 12. a 13. stol."
+    },
+    {
+      "change_type": "Změna",
+      "sound_change": "g > h",
+      "period": "2. pol. 12. – 13. stol."
+    },
+    {
+      "change_type": "Asibilace",
+      "sound_change": "r’ > ř",
+      "period": "13. stol."
+    },
+    {
+      "change_type": "Přehláska",
+      "sound_change": "’u > i, ’ú > í",
+      "period": "2. a 3. čtvrtina 14. stol."
+    },
+    {
+      "change_type": "Přehláska",
+      "sound_change": "’o > ě, ’ó > ie",
+      "period": "2. pol. 14. stol."
+    },
+    {
+      "change_type": "Zánik párové měkkosti",
+      "sound_change": "palatalizované souhlásky",
+      "period": "zejm. 14. stol."
+    },
+    {
+      "change_type": "Ztráta jotace",
+      "sound_change": "ě > e",
+      "period": "2. pol. 14. stol., začátek 15. stol."
+    },
+    {
+      "change_type": "Disimilace",
+      "sound_change": "šč > šť",
+      "period": "14. – cca pol. 15. stol."
+    },
+    {
+      "change_type": "Diftongizace",
+      "sound_change": "ý > ej",
+      "period": "konec 14. stol. až poč. 16. stol."
+    },
+    {
+      "change_type": "Diftongizace",
+      "sound_change": "ú > ou",
+      "period": "konec 14. stol. až poč. 16. stol."
+    },
+    {
+      "change_type": "Změna",
+      "sound_change": "y > i, ý > í",
+      "period": "15. stol."
+    },
+    {
+      "change_type": "Diftongizace a monoftongizace",
+      "sound_change": "ó > uo uo > ú (ů)",
+      "period": "2. pol. 14. stol. 15. – poč. 16. stol."
+    },
+    {
+      "change_type": "Monoftongizace",
+      "sound_change": "ie > í",
+      "period": "15. – poč. 16. stol."
+    },
+    {
+      "change_type": "Úžení",
+      "sound_change": "é > í",
+      "period": "15.–16. stol."
+    },
+    {
+      "change_type": "Změna",
+      "sound_change": "aj > ej",
+      "period": "15. – poč. 16. stol."
+    }
+  ],
+  "meta": {
+    "title": "Hláskové změny ve staré češtině - Free Download",
+    "description": "Přehled historických hláskových změn staré češtiny s uvedením změněných hlásek a doby, kdy ke změně došlo. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hláskové změny ve staré češtině | ListBase",
+    "seo_description": "Download Hláskové změny ve staré češtině — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Star%C3%A1_%C4%8De%C5%A1tina"
+    ]
+  }
+}
