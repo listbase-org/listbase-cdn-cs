@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-31T02:28:31.977Z",
-  "total_datasets": 682,
-  "total_records": 440614,
+  "generated": "2026-12-31T02:28:44.150Z",
+  "total_datasets": 683,
+  "total_records": 440628,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -9432,6 +9432,29 @@
         "xlsx": {
           "name": "cs-pracovni-urazy-podle-odvetvi_CS.xlsx",
           "size": 11182
+        }
+      }
+    },
+    {
+      "id": "cs-sanatoria",
+      "name": "Sanatoria v Česku",
+      "category": "health",
+      "record_count": 14,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:Sanatoria_v_Česku",
+      "updated": "2026-12",
+      "size": 5725,
+      "files": {
+        "csv": {
+          "name": "cs-sanatoria_CS.csv",
+          "size": 3883
+        },
+        "xlsx": {
+          "name": "cs-sanatoria_CS.xlsx",
+          "size": 8543
         }
       }
     },
