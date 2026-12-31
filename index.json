@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-31T02:28:44.150Z",
-  "total_datasets": 683,
-  "total_records": 440628,
+  "generated": "2026-12-31T02:28:55.832Z",
+  "total_datasets": 684,
+  "total_records": 440638,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "geography",
@@ -4278,6 +4278,29 @@
         "xlsx": {
           "name": "cs-ceske-polevky_CS.xlsx",
           "size": 6972
+        }
+      }
+    },
+    {
+      "id": "cs-ceske-syry",
+      "name": "České sýry",
+      "category": "food",
+      "record_count": 10,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:České_sýry",
+      "updated": "2026-12",
+      "size": 4269,
+      "files": {
+        "csv": {
+          "name": "cs-ceske-syry_CS.csv",
+          "size": 2624
+        },
+        "xlsx": {
+          "name": "cs-ceske-syry_CS.xlsx",
+          "size": 8176
         }
       }
     },
