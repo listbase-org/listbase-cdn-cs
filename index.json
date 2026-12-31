@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-30T02:22:36.705Z",
-  "total_datasets": 681,
-  "total_records": 440280,
+  "generated": "2026-12-31T02:28:31.977Z",
+  "total_datasets": 682,
+  "total_records": 440614,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -11140,6 +11140,29 @@
         "xlsx": {
           "name": "cs-opery-narodni-divadlo_CS.xlsx",
           "size": 46539
+        }
+      }
+    },
+    {
+      "id": "cs-pisne-se-zeleznicni-tematikou",
+      "name": "České písně se železniční tematikou",
+      "category": "music",
+      "record_count": 334,
+      "columns": [
+        "song",
+        "performer"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_českých_písní_s_železniční_tematikou",
+      "updated": "2026-12",
+      "size": 29658,
+      "files": {
+        "csv": {
+          "name": "cs-pisne-se-zeleznicni-tematikou_CS.csv",
+          "size": 12549
+        },
+        "xlsx": {
+          "name": "cs-pisne-se-zeleznicni-tematikou_CS.xlsx",
+          "size": 15805
         }
       }
     },
