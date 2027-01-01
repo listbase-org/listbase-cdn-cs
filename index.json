@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2027-01-01T02:25:25.659Z",
-  "total_datasets": 685,
-  "total_records": 440658,
+  "generated": "2027-01-01T02:25:34.491Z",
+  "total_datasets": 686,
+  "total_records": 440755,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "entertainment",
@@ -2552,6 +2552,31 @@
         "xlsx": {
           "name": "cs-univerzity_CS.xlsx",
           "size": 8762
+        }
+      }
+    },
+    {
+      "id": "cs-vedeni-univerzity-karlovy-od-1990",
+      "name": "Rektoři a prorektoři Univerzity Karlovy od roku 1990",
+      "category": "education",
+      "record_count": 97,
+      "columns": [
+        "term",
+        "position",
+        "name",
+        "notes"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_rektor%C5%AF_a_prorektor%C5%AF_Univerzity_Karlovy_od_roku_1990",
+      "updated": "2027-01",
+      "size": 18435,
+      "files": {
+        "csv": {
+          "name": "cs-vedeni-univerzity-karlovy-od-1990_CS.csv",
+          "size": 9146
+        },
+        "xlsx": {
+          "name": "cs-vedeni-univerzity-karlovy-od-1990_CS.xlsx",
+          "size": 9980
         }
       }
     },
