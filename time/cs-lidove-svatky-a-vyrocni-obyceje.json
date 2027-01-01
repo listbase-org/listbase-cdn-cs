@@ -1,0 +1,116 @@
+{
+  "id": "cs-lidove-svatky-a-vyrocni-obyceje",
+  "name": "České lidové svátky a výroční obyčeje",
+  "title": "České lidové svátky a výroční obyčeje",
+  "description": "Přehled českých a moravských lidových svátků a výročních obyčejů během roku s jejich popisem.",
+  "category": "time",
+  "source": "https://cs.wikipedia.org/wiki/Kategorie:%C4%8Cesk%C3%A9_lidov%C3%A9_sv%C3%A1tky",
+  "source_url": "https://cs.wikipedia.org/wiki/Kategorie:%C4%8Cesk%C3%A9_lidov%C3%A9_sv%C3%A1tky",
+  "updated": "2027-01",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Babské hody",
+      "description": "Termínem babské hody se označuje zábava probíhající zpravidla na podzim, v sobotu v týden svátku sv. Václava."
+    },
+    {
+      "name": "Bartolomějské hody (Holásky)",
+      "description": "Bartolomějské hody v Holáskách jsou tradiční společenskou událostí obce."
+    },
+    {
+      "name": "Dočesná",
+      "description": "Dočesná je v české kultuře oslava slavená po dosklizení chmele."
+    },
+    {
+      "name": "Dožínky",
+      "description": "Dožínky jsou ve slovanské lidové kultuře svátek sklizně slavený na konci žní, patrně s předkřesťanskými kořeny."
+    },
+    {
+      "name": "Hromnice (svátek)",
+      "description": "Hromnice jsou křesťanský svátek připadající na 2. února, který připomíná událost z evangelií (Lk 2,22–38), kdy Ježíšova matka Maria přinesla podle židovského obyčeje svého syna 40.dne po narození do jeruzalémského chrámu, aby jej zasvětila jako prvorozeného Bohu."
+    },
+    {
+      "name": "Jízda králů",
+      "description": "Jízda králů je slovácký, hanácký, brněnský a podhorácký lidový obyčej, specifická podoba králenských slavností kdysi rozšířených po celém Česku, spojený povětšinou s křesťanským svátkem letnic."
+    },
+    {
+      "name": "Konopická",
+      "description": "Konopická je lidová vesnická zábava pořádaná na znamení ukončení sklizní v závěru léta hlavně v oblastech Šumavy, Pošumaví a jihu Prácheňska."
+    },
+    {
+      "name": "Králenské slavnosti",
+      "description": "Králenské slavnosti jsou český lidový svátek spadající do období křesťanských letnic, zelených neboli svatodušních svátků, především na svatodušní pondělí, ale také v neděli o týden dříve nebo po celý květen."
+    },
+    {
+      "name": "Masopust",
+      "description": "Masopust (lidově ostatky, fašank, morav. voračky, voráčí, končiny či obecně karneval) je slavnostní období mezi Vánocemi a postní dobou."
+    },
+    {
+      "name": "Masopustní koleda na Trhovosvinensku",
+      "description": "Masopustní koleda se koná každoročně v termínu, jenž zhruba odpovídá čtyřiceti dnům před Velikonocemi."
+    },
+    {
+      "name": "Masopustní průvody s maskami na Hlinecku",
+      "description": "Masopustní průvody s maskami na Hlinecku je folklórní tradice ve východních Čechách, roku 2010 zapsaná na seznam nehmotného světového kulturního dědictví UNESCO."
+    },
+    {
+      "name": "Mrkvancová pouť",
+      "description": "Mrkvancová pouť v Polné se slaví druhou neděli v září na památku zdejšího svatého patrona, poustevníka sv. Liguria (Liguriáše), pravděpodobně již od 18. století, církevní oslavy nuceně skončily po roce 1950, ovšem světské oslavy nikdy přerušeny nebyly a trvají od 18. století dodnes."
+    },
+    {
+      "name": "Památka svaté Kateřiny Alexandrijské",
+      "description": "Památka svaté Kateřiny Alexandrijské (Kateřinská) se slaví 25. listopadu."
+    },
+    {
+      "name": "Posvícení",
+      "description": "Posvícení (na Moravě hody, ve Slezsku krmáš s různými formami pravopisu (krmaš/karmaš/kiermaš/kiermasz aj., v bývalé německé jižní Moravě kiritog, a to z něm. Kirtag, co se v místních i východorakouských dialektech vyslovuje přesně kiritóg) je vzpomínková slavnost na posvěcení kostela."
+    },
+    {
+      "name": "Pálení čarodějnic",
+      "description": "Pálení čarodějnic, dříve též filipojakubská noc, je lidový zvyk spojený s pálením ohňů a vírou v čarodějnice, který se odehrává v noci ze 30. dubna na 1. května."
+    },
+    {
+      "name": "Svatojánská noc",
+      "description": "Svatojánská noc je evropský lidový svátek slavený v předvečer svátku křesťanského světce Jana Křtitele, který spadá na 24. června."
+    },
+    {
+      "name": "Svátek svaté Lucie",
+      "description": "Svátek svaté Lucie je křesťanský svátek jež je slaven 13. prosince na památku svaté Lucie."
+    },
+    {
+      "name": "Svátek svatého Ondřeje",
+      "description": "Svátek svatého Ondřeje, který se slaví 30. listopadu, je, kromě Štědrého večera, nejdůležitějším z věštebních dní celého roku."
+    },
+    {
+      "name": "Tučný čtvrtek",
+      "description": "Tučný čtvrtek či tučnák je v české lidové kultuře poslední čtvrtek před počátkem postní doby, kterým počínají masopustní oslavy."
+    },
+    {
+      "name": "Vítání jara",
+      "description": "Vynášení smrti a vítání jara je západoslovanský lidový zvyk, který byl nejpozději od roku 1366 (doklad k roku 1286 je považován za falzum) církví potírán jako přežitek pocházející z předkřesťanské éry."
+    }
+  ],
+  "meta": {
+    "title": "České lidové svátky a výroční obyčeje - Free Download",
+    "description": "Přehled českých a moravských lidových svátků a výročních obyčejů během roku s jejich popisem. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "České lidové svátky a výroční obyčeje | ListBase",
+    "seo_description": "Download České lidové svátky a výroční obyčeje — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Kategorie:%C4%8Cesk%C3%A9_lidov%C3%A9_sv%C3%A1tky"
+    ]
+  }
+}

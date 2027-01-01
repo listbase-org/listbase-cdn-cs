@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2026-12-31T02:28:55.832Z",
-  "total_datasets": 684,
-  "total_records": 440638,
+  "generated": "2027-01-01T02:25:25.659Z",
+  "total_datasets": 685,
+  "total_records": 440658,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "tourism",
@@ -18164,6 +18164,29 @@
         "xlsx": {
           "name": "cs-jmeniny-kalendar_CS.xlsx",
           "size": 14575
+        }
+      }
+    },
+    {
+      "id": "cs-lidove-svatky-a-vyrocni-obyceje",
+      "name": "České lidové svátky a výroční obyčeje",
+      "category": "time",
+      "record_count": 20,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Kategorie:%C4%8Cesk%C3%A9_lidov%C3%A9_sv%C3%A1tky",
+      "updated": "2027-01",
+      "size": 6408,
+      "files": {
+        "csv": {
+          "name": "cs-lidove-svatky-a-vyrocni-obyceje_CS.csv",
+          "size": 3948
+        },
+        "xlsx": {
+          "name": "cs-lidove-svatky-a-vyrocni-obyceje_CS.xlsx",
+          "size": 8839
         }
       }
     },
