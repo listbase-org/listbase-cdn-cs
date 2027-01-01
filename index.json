@@ -1,12 +1,12 @@
 {
   "lang": "cs",
-  "generated": "2027-01-01T02:25:34.491Z",
-  "total_datasets": 686,
-  "total_records": 440755,
+  "generated": "2027-01-01T02:25:43.242Z",
+  "total_datasets": 687,
+  "total_records": 440796,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "culture",
@@ -353,6 +353,30 @@
         "xlsx": {
           "name": "cs-osevni-plochy-plodin_CS.xlsx",
           "size": 23980
+        }
+      }
+    },
+    {
+      "id": "cs-prirodni-lesni-oblasti",
+      "name": "Přírodní lesní oblasti v Česku",
+      "category": "agriculture",
+      "record_count": 41,
+      "columns": [
+        "area_number",
+        "forest_area",
+        "responsible_branch"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_p%C5%99%C3%ADrodn%C3%ADch_lesn%C3%ADch_oblast%C3%AD_v_%C4%8Cesku",
+      "updated": "2027-01",
+      "size": 7224,
+      "files": {
+        "csv": {
+          "name": "cs-prirodni-lesni-oblasti_CS.csv",
+          "size": 2121
+        },
+        "xlsx": {
+          "name": "cs-prirodni-lesni-oblasti_CS.xlsx",
+          "size": 8099
         }
       }
     },

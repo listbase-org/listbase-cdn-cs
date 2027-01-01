@@ -1,0 +1,246 @@
+{
+  "id": "cs-prirodni-lesni-oblasti",
+  "name": "Přírodní lesní oblasti v Česku",
+  "title": "Přírodní lesní oblasti v Česku",
+  "description": "Seznam přírodních lesních oblastí v Česku a poboček Národního lesnického institutu, které za ně odpovídají.",
+  "category": "agriculture",
+  "source": "https://cs.wikipedia.org/wiki/Seznam_p%C5%99%C3%ADrodn%C3%ADch_lesn%C3%ADch_oblast%C3%AD_v_%C4%8Cesku",
+  "source_url": "https://cs.wikipedia.org/wiki/Seznam_p%C5%99%C3%ADrodn%C3%ADch_lesn%C3%ADch_oblast%C3%AD_v_%C4%8Cesku",
+  "updated": "2027-01",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "area_number",
+      "label": "Area Number",
+      "type": "number"
+    },
+    {
+      "key": "forest_area",
+      "label": "Forest Area",
+      "type": "string"
+    },
+    {
+      "key": "responsible_branch",
+      "label": "Responsible Branch",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "area_number": "1",
+      "forest_area": "Krušné hory",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "2",
+      "forest_area": "Podkrušnohorské pánve",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "3",
+      "forest_area": "Karlovarská vrchovina",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "4",
+      "forest_area": "Doupovské hory",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "5",
+      "forest_area": "České středohoří",
+      "responsible_branch": "pob. Jablonec"
+    },
+    {
+      "area_number": "6",
+      "forest_area": "Západočeská pahorkatina",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "7",
+      "forest_area": "Brdská vrchovina",
+      "responsible_branch": "pob. Stará Boleslav"
+    },
+    {
+      "area_number": "8",
+      "forest_area": "Křivoklátsko a Český kras",
+      "responsible_branch": "pob. Stará Boleslav"
+    },
+    {
+      "area_number": "9",
+      "forest_area": "Rakovnicko-kladenská pahorkatina",
+      "responsible_branch": "pob. Stará Boleslav"
+    },
+    {
+      "area_number": "10",
+      "forest_area": "Středočeská pahorkatina",
+      "responsible_branch": "pob. Stará Boleslav"
+    },
+    {
+      "area_number": "11",
+      "forest_area": "Český les",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "12",
+      "forest_area": "Předhoří Šumavy a Novohradských hor",
+      "responsible_branch": "pob. České Budějovice"
+    },
+    {
+      "area_number": "13",
+      "forest_area": "Šumava",
+      "responsible_branch": "pob. Plzeň"
+    },
+    {
+      "area_number": "14",
+      "forest_area": "Novohradské hory",
+      "responsible_branch": "pob. České Budějovice"
+    },
+    {
+      "area_number": "15",
+      "forest_area": "Jihočeské pánve",
+      "responsible_branch": "pob. České Budějovice"
+    },
+    {
+      "area_number": "16",
+      "forest_area": "Českomoravská vrchovina",
+      "responsible_branch": "pob. Brno"
+    },
+    {
+      "area_number": "17",
+      "forest_area": "Polabí",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "18",
+      "forest_area": "Severočeská pískovcová plošina a Český ráj",
+      "responsible_branch": "pob. Jablonec n. Nisou"
+    },
+    {
+      "area_number": "19",
+      "forest_area": "Lužická pískovcová vrchovina",
+      "responsible_branch": "pob. Jablonec n. Nisou"
+    },
+    {
+      "area_number": "20",
+      "forest_area": "Lužická pahorkatina",
+      "responsible_branch": "pob. Jablonec n. Nisou"
+    },
+    {
+      "area_number": "21",
+      "forest_area": "Jizerské hory a Ještěd",
+      "responsible_branch": "pob. Jablonec n. Nisou"
+    },
+    {
+      "area_number": "22",
+      "forest_area": "Krkonoše",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "23",
+      "forest_area": "Podkrkonoší",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "24",
+      "forest_area": "Sudetské mezihoří",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "25",
+      "forest_area": "Orlické hory",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "26",
+      "forest_area": "Předhoří Orlických hor",
+      "responsible_branch": "pob. Hradec Králové"
+    },
+    {
+      "area_number": "27",
+      "forest_area": "Hrubý Jeseník",
+      "responsible_branch": "pob. Olomouc"
+    },
+    {
+      "area_number": "28",
+      "forest_area": "Předhoří Hrubého Jeseníku",
+      "responsible_branch": "pob. Olomouc"
+    },
+    {
+      "area_number": "29",
+      "forest_area": "Nízký Jeseník",
+      "responsible_branch": "pob. Frýdek — Místek"
+    },
+    {
+      "area_number": "30",
+      "forest_area": "Drahanská vrchovina",
+      "responsible_branch": "pob. Brno"
+    },
+    {
+      "area_number": "31",
+      "forest_area": "Českomoravské mezihoří",
+      "responsible_branch": "pob. Olomouc"
+    },
+    {
+      "area_number": "32",
+      "forest_area": "Slezská nížina",
+      "responsible_branch": "pob. Frýdek – Místek"
+    },
+    {
+      "area_number": "33",
+      "forest_area": "Předhoří Českomoravské vrchoviny",
+      "responsible_branch": "pob. Brno"
+    },
+    {
+      "area_number": "34",
+      "forest_area": "Hornomoravský úval",
+      "responsible_branch": "pob. Olomouc"
+    },
+    {
+      "area_number": "35",
+      "forest_area": "Jihomoravské úvaly",
+      "responsible_branch": "pob. Brno"
+    },
+    {
+      "area_number": "36",
+      "forest_area": "Středomoravské Karpaty",
+      "responsible_branch": "pob. Kroměříž"
+    },
+    {
+      "area_number": "37",
+      "forest_area": "Kelečská pahorkatina",
+      "responsible_branch": "pob. Kroměříž"
+    },
+    {
+      "area_number": "38",
+      "forest_area": "Bílé Karpaty a Vizovické vrchy",
+      "responsible_branch": "pob. Kroměříž"
+    },
+    {
+      "area_number": "39",
+      "forest_area": "Podbeskydská pahorkatina",
+      "responsible_branch": "pob. Frýdek-Místek"
+    },
+    {
+      "area_number": "40",
+      "forest_area": "Moravskoslezské Beskydy",
+      "responsible_branch": "pob. Frýdek-Místek"
+    },
+    {
+      "area_number": "41",
+      "forest_area": "Hostýnskovsetínské vrchy a Javorníky",
+      "responsible_branch": "pob. Frýdek-Místek"
+    }
+  ],
+  "meta": {
+    "title": "Přírodní lesní oblasti v Česku - Free Download",
+    "description": "Seznam přírodních lesních oblastí v Česku a poboček Národního lesnického institutu, které za ně odpovídají. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Přírodní lesní oblasti v Česku | ListBase",
+    "seo_description": "Download Přírodní lesní oblasti v Česku — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Seznam_p%C5%99%C3%ADrodn%C3%ADch_lesn%C3%ADch_oblast%C3%AD_v_%C4%8Cesku"
+    ]
+  }
+}
