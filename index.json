@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2027-01-01T02:25:43.242Z",
-  "total_datasets": 687,
-  "total_records": 440796,
+  "generated": "2027-01-02T02:27:48.397Z",
+  "total_datasets": 688,
+  "total_records": 440822,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "sports",
@@ -16848,6 +16848,30 @@
         "xlsx": {
           "name": "cs-ceske-noviny_CS.xlsx",
           "size": 8527
+        }
+      }
+    },
+    {
+      "id": "cs-cizinci-podle-let-2000-2025",
+      "name": "Počet cizinců v Česku podle let (2000–2025)",
+      "category": "society",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "foreigners",
+        "population_share"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/%C4%8Cesko",
+      "updated": "2027-01",
+      "size": 4111,
+      "files": {
+        "csv": {
+          "name": "cs-cizinci-podle-let-2000-2025_CS.csv",
+          "size": 702
+        },
+        "xlsx": {
+          "name": "cs-cizinci-podle-let-2000-2025_CS.xlsx",
+          "size": 7450
         }
       }
     },
