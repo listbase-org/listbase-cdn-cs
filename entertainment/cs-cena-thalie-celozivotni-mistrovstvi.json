@@ -1,0 +1,661 @@
+{
+  "id": "cs-cena-thalie-celozivotni-mistrovstvi",
+  "name": "Ceny Thálie za celoživotní mistrovství v českém divadle",
+  "title": "Ceny Thálie za celoživotní mistrovství v českém divadle",
+  "description": "Nositelé českých divadelních cen Thálie za celoživotní mistrovství podle roku a oboru od roku 1993.",
+  "category": "entertainment",
+  "source": "https://cs.wikipedia.org/wiki/Cena_Th%C3%A1lie",
+  "source_url": "https://cs.wikipedia.org/wiki/Cena_Th%C3%A1lie",
+  "updated": "2027-01",
+  "record_count": 124,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "laureate",
+      "label": "Laureate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1993",
+      "category": "Činohra",
+      "laureate": "Josef Kemr"
+    },
+    {
+      "year": "1993",
+      "category": "Opera",
+      "laureate": "Karel Berman"
+    },
+    {
+      "year": "1993",
+      "category": "Opereta a muzikál",
+      "laureate": "Nelly Gaierová"
+    },
+    {
+      "year": "1994",
+      "category": "Činohra",
+      "laureate": "Zora Rozsypalová"
+    },
+    {
+      "year": "1994",
+      "category": "Balet a pantomima",
+      "laureate": "Miroslav Kůra"
+    },
+    {
+      "year": "1994",
+      "category": "Opera",
+      "laureate": "Maria Tauberová"
+    },
+    {
+      "year": "1995",
+      "category": "Činohra",
+      "laureate": "Radovan Lukavský"
+    },
+    {
+      "year": "1995",
+      "category": "Balet a pantomima",
+      "laureate": "Olga Skálová"
+    },
+    {
+      "year": "1995",
+      "category": "Opera",
+      "laureate": "Karel Kalaš"
+    },
+    {
+      "year": "1996",
+      "category": "Činohra",
+      "laureate": "Jaroslava Adamová"
+    },
+    {
+      "year": "1996",
+      "category": "Balet a pantomima",
+      "laureate": "Mira Figarová"
+    },
+    {
+      "year": "1996",
+      "category": "Opera",
+      "laureate": "Libuše Domanínská"
+    },
+    {
+      "year": "1997",
+      "category": "Činohra",
+      "laureate": "Vlastimil Brodský"
+    },
+    {
+      "year": "1997",
+      "category": "Balet a pantomima",
+      "laureate": "Viktor Malcev"
+    },
+    {
+      "year": "1997",
+      "category": "Opera",
+      "laureate": "Ivo Žídek"
+    },
+    {
+      "year": "1998",
+      "category": "Činohra",
+      "laureate": "Jiřina Jirásková"
+    },
+    {
+      "year": "1998",
+      "category": "Balet a pantomima",
+      "laureate": "Zora Šemberová"
+    },
+    {
+      "year": "1998",
+      "category": "Opera",
+      "laureate": "Milada Šubrtová"
+    },
+    {
+      "year": "1999",
+      "category": "Činohra",
+      "laureate": "Jiří Sovák"
+    },
+    {
+      "year": "1999",
+      "category": "Balet a pantomima",
+      "laureate": "Jaromír Petřík"
+    },
+    {
+      "year": "1999",
+      "category": "Opera",
+      "laureate": "Jiří Zahradníček"
+    },
+    {
+      "year": "2000",
+      "category": "Činohra",
+      "laureate": "Stella Zázvorková"
+    },
+    {
+      "year": "2000",
+      "category": "Balet a pantomima",
+      "laureate": "Marta Drottnerová"
+    },
+    {
+      "year": "2000",
+      "category": "Opera",
+      "laureate": "Ivana Mixová"
+    },
+    {
+      "year": "2001",
+      "category": "Činohra",
+      "laureate": "Lubor Tokoš"
+    },
+    {
+      "year": "2001",
+      "category": "Balet a pantomima",
+      "laureate": "Jiří Blažek"
+    },
+    {
+      "year": "2001",
+      "category": "Opera",
+      "laureate": "Richard Novák"
+    },
+    {
+      "year": "2002",
+      "category": "Činohra",
+      "laureate": "Věra Tichánková"
+    },
+    {
+      "year": "2002",
+      "category": "Balet a pantomima",
+      "laureate": "Vlasta Pavelcová"
+    },
+    {
+      "year": "2002",
+      "category": "Opera",
+      "laureate": "Ludmila Dvořáková"
+    },
+    {
+      "year": "2003",
+      "category": "Činohra",
+      "laureate": "Otakar Brousek"
+    },
+    {
+      "year": "2003",
+      "category": "Balet a pantomima",
+      "laureate": "Jiří Žalud"
+    },
+    {
+      "year": "2003",
+      "category": "Opera",
+      "laureate": "Antonín Švorc"
+    },
+    {
+      "year": "2004",
+      "category": "Činohra",
+      "laureate": "Antonie Hegerlíková"
+    },
+    {
+      "year": "2004",
+      "category": "Balet a pantomima",
+      "laureate": "Věra Vágnerová"
+    },
+    {
+      "year": "2004",
+      "category": "Opera",
+      "laureate": "Marie Steinerová"
+    },
+    {
+      "year": "2005",
+      "category": "Činohra",
+      "laureate": "Lubomír Lipský"
+    },
+    {
+      "year": "2005",
+      "category": "Balet a pantomima",
+      "laureate": "Jiří Nermut"
+    },
+    {
+      "year": "2005",
+      "category": "Opera",
+      "laureate": "Jaroslav Horáček"
+    },
+    {
+      "year": "2006",
+      "category": "Činohra",
+      "laureate": "Věra Kubánková"
+    },
+    {
+      "year": "2006",
+      "category": "Balet a pantomima",
+      "laureate": "Jiřina Šlezingrová-Škodová"
+    },
+    {
+      "year": "2006",
+      "category": "Opera",
+      "laureate": "Miloslava Fidlerová"
+    },
+    {
+      "year": "2007",
+      "category": "Činohra",
+      "laureate": "Ilja Racek"
+    },
+    {
+      "year": "2007",
+      "category": "Balet a pantomima",
+      "laureate": "Jaroslav Čejka"
+    },
+    {
+      "year": "2007",
+      "category": "Opera",
+      "laureate": "Václav Zítek"
+    },
+    {
+      "year": "2008",
+      "category": "Činohra",
+      "laureate": "Marie Tomášová"
+    },
+    {
+      "year": "2008",
+      "category": "Balet a pantomima",
+      "laureate": "Růžena Mazalová"
+    },
+    {
+      "year": "2008",
+      "category": "Opera",
+      "laureate": "Alena Míková"
+    },
+    {
+      "year": "2009",
+      "category": "Činohra",
+      "laureate": "Josef Karlík (in memoriam)"
+    },
+    {
+      "year": "2009",
+      "category": "Balet a pantomima",
+      "laureate": "Boris Hybner"
+    },
+    {
+      "year": "2009",
+      "category": "Opera",
+      "laureate": "Vladimír Krejčík"
+    },
+    {
+      "year": "2010",
+      "category": "Činohra",
+      "laureate": "Jiřina Bohdalová"
+    },
+    {
+      "year": "2010",
+      "category": "Balet a pantomima",
+      "laureate": "Věra Ždichyncová"
+    },
+    {
+      "year": "2010",
+      "category": "Opera",
+      "laureate": "Naděžda Kniplová; (odmítla cenu převzít)"
+    },
+    {
+      "year": "2011",
+      "category": "Činohra",
+      "laureate": "Luděk Munzar"
+    },
+    {
+      "year": "2011",
+      "category": "Balet a pantomima",
+      "laureate": "Vlastimil Harapes"
+    },
+    {
+      "year": "2011",
+      "category": "Opera",
+      "laureate": "René Tuček"
+    },
+    {
+      "year": "2012",
+      "category": "Činohra",
+      "laureate": "Jana Hlaváčová"
+    },
+    {
+      "year": "2012",
+      "category": "Balet a pantomima",
+      "laureate": "Jiřina Knížková"
+    },
+    {
+      "year": "2012",
+      "category": "Opera",
+      "laureate": "Helena Tattermuschová"
+    },
+    {
+      "year": "2012",
+      "category": "Opereta a muzikál",
+      "laureate": "Karel Fiala"
+    },
+    {
+      "year": "2012",
+      "category": "Loutkové divadlo",
+      "laureate": "Divadlo Spejbla a Hurvínka; Josef Krofta"
+    },
+    {
+      "year": "2013",
+      "category": "Činohra",
+      "laureate": "Josef Somr"
+    },
+    {
+      "year": "2013",
+      "category": "Balet a pantomima",
+      "laureate": "Petr Koželuh"
+    },
+    {
+      "year": "2013",
+      "category": "Opera",
+      "laureate": "Zdeněk Švehla"
+    },
+    {
+      "year": "2013",
+      "category": "Opereta a muzikál",
+      "laureate": "Dagmar Rosíková"
+    },
+    {
+      "year": "2013",
+      "category": "Loutkové divadlo",
+      "laureate": "Zdeněk Peřina"
+    },
+    {
+      "year": "2014",
+      "category": "Činohra",
+      "laureate": "Blanka Bohdanová"
+    },
+    {
+      "year": "2014",
+      "category": "Balet a pantomima",
+      "laureate": "Dagmar Ledecká"
+    },
+    {
+      "year": "2014",
+      "category": "Opera",
+      "laureate": "Zdenka Kareninová"
+    },
+    {
+      "year": "2014",
+      "category": "Opereta a muzikál",
+      "laureate": "Josef Zíma"
+    },
+    {
+      "year": "2014",
+      "category": "Loutkové divadlo",
+      "laureate": "Blanka Josephová-Luňáková"
+    },
+    {
+      "year": "2015",
+      "category": "Činohra",
+      "laureate": "Stanislav Zindulka"
+    },
+    {
+      "year": "2015",
+      "category": "Balet a pantomima",
+      "laureate": "Pavel Ždichynec"
+    },
+    {
+      "year": "2015",
+      "category": "Opera",
+      "laureate": "Dalibor Jedlička"
+    },
+    {
+      "year": "2015",
+      "category": "Opereta a muzikál",
+      "laureate": "Ladislav Županič"
+    },
+    {
+      "year": "2015",
+      "category": "Loutkové divadlo",
+      "laureate": "Jiří Vyšohlíd"
+    },
+    {
+      "year": "2016",
+      "category": "Činohra",
+      "laureate": "Alena Vránová"
+    },
+    {
+      "year": "2016",
+      "category": "Balet a pantomima",
+      "laureate": "Marcela Martiníková"
+    },
+    {
+      "year": "2016",
+      "category": "Opera",
+      "laureate": "Marcela Machotková"
+    },
+    {
+      "year": "2016",
+      "category": "Opereta a muzikál",
+      "laureate": "Pavla Břínková"
+    },
+    {
+      "year": "2016",
+      "category": "Loutkové divadlo",
+      "laureate": "Věra Říčařová; František Vítek"
+    },
+    {
+      "year": "2017",
+      "category": "Činohra",
+      "laureate": "Petr Kostka"
+    },
+    {
+      "year": "2017",
+      "category": "Balet a pantomima",
+      "laureate": "Richard Böhm"
+    },
+    {
+      "year": "2017",
+      "category": "Opera",
+      "laureate": "Miroslav Švejda"
+    },
+    {
+      "year": "2017",
+      "category": "Opereta a muzikál",
+      "laureate": "Jiří Korn"
+    },
+    {
+      "year": "2017",
+      "category": "Loutkové divadlo",
+      "laureate": "Bohuslav Šulc"
+    },
+    {
+      "year": "2018/2019",
+      "category": "Činohra",
+      "laureate": "Helena Kružíková; Ladislav Mrkvička"
+    },
+    {
+      "year": "2018/2019",
+      "category": "Balet a pantomima",
+      "laureate": "Zdenka Kratochvílová"
+    },
+    {
+      "year": "2018/2019",
+      "category": "Opera",
+      "laureate": "Gabriela Beňačková"
+    },
+    {
+      "year": "2018/2019",
+      "category": "Opereta a muzikál",
+      "laureate": "Věra Vlková"
+    },
+    {
+      "year": "2020",
+      "category": "Činohra",
+      "laureate": "Josef Abrhám; Hana Bauerová"
+    },
+    {
+      "year": "2020",
+      "category": "Balet a pantomima",
+      "laureate": "Aneta Voleská"
+    },
+    {
+      "year": "2020",
+      "category": "Opera",
+      "laureate": "Jan Malík"
+    },
+    {
+      "year": "2020",
+      "category": "Opereta a muzikál",
+      "laureate": "Hana Talpová"
+    },
+    {
+      "year": "2021",
+      "category": "Činohra",
+      "laureate": "Iva Janžurová; Libuše Švormová; Alois Švehlík; Jaroslav Satoranský; Zdenka Procházková (in memoriam); Karel Urbánek (in memoriam)"
+    },
+    {
+      "year": "2021",
+      "category": "Balet a pantomima",
+      "laureate": "Jaroslav Slavický"
+    },
+    {
+      "year": "2021",
+      "category": "Opera",
+      "laureate": "Eva Randová"
+    },
+    {
+      "year": "2021",
+      "category": "Opereta a muzikál",
+      "laureate": "Jitka Molavcová"
+    },
+    {
+      "year": "2021",
+      "category": "Loutkové divadlo",
+      "laureate": "Tomáš Dvořák"
+    },
+    {
+      "year": "2021",
+      "category": "Alternativní divadlo",
+      "laureate": "Ján Sedal"
+    },
+    {
+      "year": "2022",
+      "category": "Činohra",
+      "laureate": "František Němec; Veronika Forejtová"
+    },
+    {
+      "year": "2022",
+      "category": "Balet a pantomima",
+      "laureate": "Libuše Králová"
+    },
+    {
+      "year": "2022",
+      "category": "Opera",
+      "laureate": "Libuše Márová"
+    },
+    {
+      "year": "2022",
+      "category": "Opereta a muzikál",
+      "laureate": "Galla Macků"
+    },
+    {
+      "year": "2022",
+      "category": "Alternativní divadlo",
+      "laureate": "Bolek Polívka"
+    },
+    {
+      "year": "2023",
+      "category": "Činohra",
+      "laureate": "Daniela Kolářová; Stanislav Šárský Emília Vášáryová"
+    },
+    {
+      "year": "2023",
+      "category": "Balet a pantomima",
+      "laureate": "Miroslava Pešíková"
+    },
+    {
+      "year": "2023",
+      "category": "Opera",
+      "laureate": "Jan Hladík"
+    },
+    {
+      "year": "2023",
+      "category": "Opereta a muzikál",
+      "laureate": "František Zacharník; Jiří Suchý"
+    },
+    {
+      "year": "2024",
+      "category": "Činohra",
+      "laureate": "Štěpánka Ranošová; Viktor Preiss"
+    },
+    {
+      "year": "2024",
+      "category": "Balet a pantomima",
+      "laureate": "Josef Kotěšovský"
+    },
+    {
+      "year": "2024",
+      "category": "Opera",
+      "laureate": "Naďa Šormová"
+    },
+    {
+      "year": "2024",
+      "category": "Opereta a muzikál",
+      "laureate": "Helena Vondráčková"
+    },
+    {
+      "year": "2024",
+      "category": "Alternativní divadlo",
+      "laureate": "Jan Číhal (in memoriam)"
+    },
+    {
+      "year": "2025",
+      "category": "Činohra",
+      "laureate": "Dana Syslová; Ladislav Frej"
+    },
+    {
+      "year": "2025",
+      "category": "Balet a pantomima",
+      "laureate": "Alice Kvasnicová"
+    },
+    {
+      "year": "2025",
+      "category": "Opera",
+      "laureate": "Natálie Romanová"
+    },
+    {
+      "year": "2025",
+      "category": "Opereta a muzikál",
+      "laureate": "Jan Ježek"
+    },
+    {
+      "year": "2025",
+      "category": "Alternativní divadlo",
+      "laureate": "Lenka Machoninová"
+    },
+    {
+      "year": "2026",
+      "category": "Činohra",
+      "laureate": "Zdena Herfortová; Petr Nárožný"
+    },
+    {
+      "year": "2026",
+      "category": "Balet a pantomima",
+      "laureate": "Nelly Danko; Rostislav Novák"
+    },
+    {
+      "year": "2026",
+      "category": "Opera",
+      "laureate": "Luděk Vele"
+    },
+    {
+      "year": "2026",
+      "category": "Opereta a muzikál",
+      "laureate": "Jaroslava Kretschmerová"
+    }
+  ],
+  "meta": {
+    "title": "Ceny Thálie za celoživotní mistrovství v českém divadle - Free Download",
+    "description": "Nositelé českých divadelních cen Thálie za celoživotní mistrovství podle roku a oboru od roku 1993. Contains 124 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ceny Thálie za celoživotní mistrovství v českém divadle | ListBase",
+    "seo_description": "Download Ceny Thálie za celoživotní mistrovství v českém divadle — 124 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 124 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://cs.wikipedia.org/wiki/Cena_Th%C3%A1lie"
+    ]
+  }
+}

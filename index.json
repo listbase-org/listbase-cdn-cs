@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2027-01-02T02:27:48.397Z",
-  "total_datasets": 688,
-  "total_records": 440822,
+  "generated": "2027-01-02T02:27:57.282Z",
+  "total_datasets": 689,
+  "total_records": 440946,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "environment",
@@ -2627,6 +2627,30 @@
         "xlsx": {
           "name": "cs-vysoke-skoly-pocty-studentu_CS.xlsx",
           "size": 9392
+        }
+      }
+    },
+    {
+      "id": "cs-cena-thalie-celozivotni-mistrovstvi",
+      "name": "Ceny Thálie za celoživotní mistrovství v českém divadle",
+      "category": "entertainment",
+      "record_count": 124,
+      "columns": [
+        "year",
+        "category",
+        "laureate"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Cena_Th%C3%A1lie",
+      "updated": "2027-01",
+      "size": 15111,
+      "files": {
+        "csv": {
+          "name": "cs-cena-thalie-celozivotni-mistrovstvi_CS.csv",
+          "size": 5497
+        },
+        "xlsx": {
+          "name": "cs-cena-thalie-celozivotni-mistrovstvi_CS.xlsx",
+          "size": 10078
         }
       }
     },
