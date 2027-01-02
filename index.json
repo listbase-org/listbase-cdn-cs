@@ -1,8 +1,8 @@
 {
   "lang": "cs",
-  "generated": "2027-01-02T02:27:57.282Z",
-  "total_datasets": 689,
-  "total_records": 440946,
+  "generated": "2027-01-02T02:28:06.274Z",
+  "total_datasets": 690,
+  "total_records": 440966,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "history",
@@ -9402,6 +9402,33 @@
         "xlsx": {
           "name": "cs-ministri-zdravotnictvi_CS.xlsx",
           "size": 9193
+        }
+      }
+    },
+    {
+      "id": "cs-ministri-zdravotnictvi-ceskoslovenska-1918-1948",
+      "name": "Ministři zdravotnictví Československa (1918–1968)",
+      "category": "health",
+      "record_count": 20,
+      "columns": [
+        "period",
+        "name",
+        "party",
+        "government",
+        "term",
+        "notes"
+      ],
+      "source": "https://cs.wikipedia.org/wiki/Seznam_ministr%C5%AF_zdravotnictv%C3%AD_%C4%8Ceskoslovenska",
+      "updated": "2027-01",
+      "size": 9051,
+      "files": {
+        "csv": {
+          "name": "cs-ministri-zdravotnictvi-ceskoslovenska-1918-1948_CS.csv",
+          "size": 4883
+        },
+        "xlsx": {
+          "name": "cs-ministri-zdravotnictvi-ceskoslovenska-1918-1948_CS.xlsx",
+          "size": 8391
         }
       }
     },
